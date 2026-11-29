@@ -65,3 +65,10 @@ from their full text on 2026-11-29 and are now labelled as building on a COMMIT
 paper. One entry was dropped from the SUIF map with its citation record: a
 second copy of a Stanford dissertation the map already holds, listed under its
 cover-page text. No paper was moved.
+
+Updated a second time on 2026-11-29. Added: 4 entries (Halide 2, Raw 1, StreamIt
+1), 4 further links for papers already in the Raw and StreamIt maps, and one
+link between two COMMIT papers in StreamIt. They are citing works of Halide
+PLDI 2013, Raw MICRO 2002 and StreamIt CC 2002 that were listed without a label
+and are now labelled, from their full text, as building on the paper. No paper
+was moved.

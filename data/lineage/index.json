@@ -6,10 +6,10 @@
   {
    "slug": "halide",
    "title": "Halide lineage",
-   "count": 572,
+   "count": 574,
    "generations": 4,
    "roots": 25,
-   "outside": 556
+   "outside": 558
   },
   {
    "slug": "autotuning",
@@ -30,10 +30,10 @@
   {
    "slug": "raw",
    "title": "Raw lineage",
-   "count": 218,
+   "count": 219,
    "generations": 2,
    "roots": 38,
-   "outside": 204
+   "outside": 205
   },
   {
    "slug": "suif",
@@ -62,10 +62,10 @@
   {
    "slug": "streamit",
    "title": "StreamIt lineage",
-   "count": 249,
+   "count": 250,
    "generations": 3,
    "roots": 37,
-   "outside": 238
+   "outside": 239
   },
   {
    "slug": "taco-finch",
@@ -141,5 +141,5 @@
   }
  ],
  "generation1": "2026-11-29",
- "citations_commit": "12a7018527523798938b3f2f065b0f835e3641be"
+ "citations_commit": "7c5a215111b49c715c22286f28251f68c0d963f3"
 }
