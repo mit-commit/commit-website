@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "key": "tyler:ppopp:2016",
- "generated": "2026-11-27",
+ "generated": "2026-11-28",
  "codebook": "0.2",
  "counts": {
   "records_raw": 57,
@@ -11,6 +11,66 @@
   "gscholar": null
  },
  "citations": [
+  {
+   "title": "Making Halide Efficient for Multicore Systems",
+   "function": "extends",
+   "split": "detailed",
+   "year": 2018,
+   "venue": "International Conference on Big Data Computing and Communications",
+   "authors": "Yu Zhang, Yuxiang Zhang",
+   "url": "https://doi.org/10.1109/bigcom.2018.00041",
+   "cited_by": 0,
+   "centrality": "engaged",
+   "confidence": "high",
+   "secondary": [
+    "detailed-citation"
+   ],
+   "evidence": "contexts",
+   "prev_function": "positions",
+   "relabel": {
+    "by": "lineage verifier (quoted citing sentence)",
+    "date": "2026-10-12",
+    "evidence": "Title/abstract: “Making Halide Efficient for Multicore Systems”"
+   }
+  },
+  {
+   "title": "Extending Halide to Improve Software Development for Imaging DSPs",
+   "function": "extends",
+   "split": "detailed",
+   "year": 2017,
+   "venue": "ACM Transactions on Architecture and Code Optimization",
+   "authors": "Sander Vocke, Henk Corporaal, Roel Jordans et al.",
+   "url": "https://doi.org/10.1145/3106343",
+   "cited_by": 15,
+   "centrality": "peripheral",
+   "confidence": "medium",
+   "evidence": "fulltext",
+   "prev_function": "exemplifies",
+   "relabel": {
+    "by": "lineage verifier (quoted citing sentence)",
+    "date": "2026-10-12",
+    "evidence": "Title/abstract: “Extending Halide to Improve Software Development for Imaging DSPs”"
+   }
+  },
+  {
+   "title": "SlidingConv: Domain-Specific Description of Sliding Discrete Cosine Transform Convolution for Halide",
+   "function": "uses-tool",
+   "split": "detailed",
+   "year": 2024,
+   "venue": "IEEE Access",
+   "authors": "Yamato Kanetaka, Hiroyasu Takagi, Yoshihiro Maeda et al.",
+   "url": "https://doi.org/10.1109/access.2023.3345660",
+   "cited_by": 3,
+   "centrality": "peripheral",
+   "confidence": "high",
+   "evidence": "contexts",
+   "prev_function": "exemplifies",
+   "relabel": {
+    "by": "lineage verifier (quoted citing sentence)",
+    "date": "2026-10-12",
+    "evidence": "Title/abstract: “for Halide”"
+   }
+  },
   {
    "title": "Distributed and Heterogeneous SAR Backprojection with Halide",
    "function": "uses-tool",
@@ -25,6 +85,70 @@
     "detailed-citation"
    ],
    "evidence": "abstract"
+  },
+  {
+   "title": "Domain Specific Description in Halide for Randomized Image Convolution",
+   "function": "uses-tool",
+   "split": "detailed",
+   "year": 2021,
+   "venue": "Asia-Pacific Signal and Information Processing Association Annual Summit and Conference",
+   "authors": "Hiroyasu Takagi, Norishige Fukushima",
+   "url": "https://www.semanticscholar.org/paper/4ed7bb8568ffef3805532934a4b340c80a754842",
+   "cited_by": 1,
+   "centrality": "peripheral",
+   "confidence": "high",
+   "evidence": "contexts",
+   "prev_function": "detailed-citation",
+   "relabel": {
+    "by": "lineage verifier (quoted citing sentence)",
+    "date": "2026-10-12",
+    "evidence": "Title/abstract: “Description in Halide for Randomized Image Convolution”"
+   }
+  },
+  {
+   "title": "Supporting Very Large Models using Automatic Dataflow Graph Partitioning",
+   "function": "adopts-idea",
+   "split": "detailed",
+   "year": 2019,
+   "venue": "European Conference on Computer Systems",
+   "authors": "Minjie Wang, Chien-Chin Huang, Jinyang Li",
+   "url": "https://doi.org/10.1145/3302424.3303953",
+   "cited_by": 142,
+   "centrality": "peripheral",
+   "confidence": "high",
+   "flags": [
+    "lineage"
+   ],
+   "evidence": "contexts",
+   "prev_function": "detailed-citation",
+   "relabel": {
+    "by": "lineage verifier (quoted citing sentence)",
+    "date": "2026-10-12",
+    "evidence": "Title/abstract: “we propose to describe the semantics of an operator in a simple language inspired by Halide”"
+   }
+  },
+  {
+   "title": "Loop Tiling in Large-Scale Stencil Codes at Run-Time with OPS",
+   "function": "adopts-idea",
+   "split": "detailed",
+   "year": 2017,
+   "venue": "IEEE Transactions on Parallel and Distributed Systems",
+   "authors": "István Z. Reguly, Gihan R. Mudalige, Michael B. Giles",
+   "url": "https://doi.org/10.1109/tpds.2017.2778161",
+   "cited_by": 45,
+   "centrality": "engaged",
+   "confidence": "high",
+   "secondary": [
+    "exemplifies",
+    "detailed-citation"
+   ],
+   "evidence": "contexts",
+   "prev_function": "positions",
+   "relabel": {
+    "by": "lineage verifier (quoted citing sentence)",
+    "date": "2026-10-12",
+    "evidence": "This approach is largely the same as what is described in Distributed Halide [34], except that it is all done at run-time."
+   }
   },
   {
    "title": "Technical Report about Tiramisu: a Three-Layered Abstraction for Hiding Hardware Complexity from DSL Compilers",
@@ -288,28 +412,6 @@
    "evidence": "fulltext"
   },
   {
-   "title": "Making Halide Efficient for Multicore Systems",
-   "function": "extends",
-   "split": "detailed",
-   "year": 2018,
-   "venue": "International Conference on Big Data Computing and Communications",
-   "authors": "Yu Zhang, Yuxiang Zhang",
-   "url": "https://doi.org/10.1109/bigcom.2018.00041",
-   "cited_by": 0,
-   "centrality": "engaged",
-   "confidence": "high",
-   "secondary": [
-    "detailed-citation"
-   ],
-   "evidence": "contexts",
-   "prev_function": "positions",
-   "relabel": {
-    "by": "lineage verifier (quoted citing sentence)",
-    "date": "2026-10-12",
-    "evidence": "Title/abstract: “Making Halide Efficient for Multicore Systems”"
-   }
-  },
-  {
    "title": "HPAT",
    "function": "positions",
    "split": "detailed",
@@ -321,29 +423,6 @@
    "centrality": "engaged",
    "confidence": "high",
    "evidence": "fulltext"
-  },
-  {
-   "title": "Loop Tiling in Large-Scale Stencil Codes at Run-Time with OPS",
-   "function": "adopts-idea",
-   "split": "detailed",
-   "year": 2017,
-   "venue": "IEEE Transactions on Parallel and Distributed Systems",
-   "authors": "István Z. Reguly, Gihan R. Mudalige, Michael B. Giles",
-   "url": "https://doi.org/10.1109/tpds.2017.2778161",
-   "cited_by": 45,
-   "centrality": "engaged",
-   "confidence": "high",
-   "secondary": [
-    "exemplifies",
-    "detailed-citation"
-   ],
-   "evidence": "contexts",
-   "prev_function": "positions",
-   "relabel": {
-    "by": "lineage verifier (quoted citing sentence)",
-    "date": "2026-10-12",
-    "evidence": "This approach is largely the same as what is described in Distributed Halide [34], except that it is all done at run-time."
-   }
   },
   {
    "title": "Efficient Parallelization of MATLAB Stencil Applications for Multi-core Clusters",
@@ -402,25 +481,6 @@
    "centrality": "peripheral",
    "confidence": "high",
    "evidence": "contexts"
-  },
-  {
-   "title": "SlidingConv: Domain-Specific Description of Sliding Discrete Cosine Transform Convolution for Halide",
-   "function": "uses-tool",
-   "split": "passing",
-   "year": 2024,
-   "venue": "IEEE Access",
-   "authors": "Yamato Kanetaka, Hiroyasu Takagi, Yoshihiro Maeda et al.",
-   "url": "https://doi.org/10.1109/access.2023.3345660",
-   "cited_by": 3,
-   "centrality": "peripheral",
-   "confidence": "high",
-   "evidence": "contexts",
-   "prev_function": "exemplifies",
-   "relabel": {
-    "by": "lineage verifier (quoted citing sentence)",
-    "date": "2026-10-12",
-    "evidence": "Title/abstract: “for Halide”"
-   }
   },
   {
    "title": "Communication-Avoiding Optimizations for Large-Scale Unstructured-Mesh Applications with OP2",
@@ -515,26 +575,7 @@
    "evidence": "abstract+contexts"
   },
   {
-   "title": "Extending Halide to Improve Software Development for Imaging DSPs",
-   "function": "extends",
-   "split": "passing",
-   "year": 2017,
-   "venue": "ACM Transactions on Architecture and Code Optimization",
-   "authors": "Sander Vocke, Henk Corporaal, Roel Jordans et al.",
-   "url": "https://doi.org/10.1145/3106343",
-   "cited_by": 15,
-   "centrality": "peripheral",
-   "confidence": "medium",
-   "evidence": "fulltext",
-   "prev_function": "exemplifies",
-   "relabel": {
-    "by": "lineage verifier (quoted citing sentence)",
-    "date": "2026-10-12",
-    "evidence": "Title/abstract: “Extending Halide to Improve Software Development for Imaging DSPs”"
-   }
-  },
-  {
-   "title": "Edinburgh Research Explorer A shared compilation stack for distributed-memory parallelism in stencil DSLs",
+   "title": "A shared compilation stack for distributed-memory parallelism in stencil DSLs",
    "function": "exemplifies",
    "split": "passing",
    "authors": "George Bisbas, Anton Lydike, Emilien Bauer et al.",
@@ -569,25 +610,6 @@
    "evidence": "contexts"
   },
   {
-   "title": "Domain Specific Description in Halide for Randomized Image Convolution",
-   "function": "uses-tool",
-   "split": "detailed",
-   "year": 2021,
-   "venue": "Asia-Pacific Signal and Information Processing Association Annual Summit and Conference",
-   "authors": "Hiroyasu Takagi, Norishige Fukushima",
-   "url": "https://www.semanticscholar.org/paper/4ed7bb8568ffef3805532934a4b340c80a754842",
-   "cited_by": 1,
-   "centrality": "peripheral",
-   "confidence": "high",
-   "evidence": "contexts",
-   "prev_function": "detailed-citation",
-   "relabel": {
-    "by": "lineage verifier (quoted citing sentence)",
-    "date": "2026-10-12",
-    "evidence": "Title/abstract: “Description in Halide for Randomized Image Convolution”"
-   }
-  },
-  {
    "title": "Easy and efficient agent-based simulations with the OpenABL language and compiler",
    "function": "detailed-citation",
    "split": "detailed",
@@ -599,28 +621,6 @@
    "centrality": "peripheral",
    "confidence": "high",
    "evidence": "contexts"
-  },
-  {
-   "title": "Supporting Very Large Models using Automatic Dataflow Graph Partitioning",
-   "function": "adopts-idea",
-   "split": "detailed",
-   "year": 2019,
-   "venue": "European Conference on Computer Systems",
-   "authors": "Minjie Wang, Chien-Chin Huang, Jinyang Li",
-   "url": "https://doi.org/10.1145/3302424.3303953",
-   "cited_by": 142,
-   "centrality": "peripheral",
-   "confidence": "high",
-   "flags": [
-    "lineage"
-   ],
-   "evidence": "contexts",
-   "prev_function": "detailed-citation",
-   "relabel": {
-    "by": "lineage verifier (quoted citing sentence)",
-    "date": "2026-10-12",
-    "evidence": "Title/abstract: “we propose to describe the semantics of an operator in a simple language inspired by Halide”"
-   }
   },
   {
    "title": "Automatically Distributing Eulerian and Hybrid Fluid Simulations in the Cloud",

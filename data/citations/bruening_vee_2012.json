@@ -1,13 +1,13 @@
 {
  "schema": 1,
  "key": "bruening:vee:2012",
- "generated": "2026-11-27",
+ "generated": "2026-11-28",
  "codebook": "0.2",
  "counts": {
   "records_raw": 191,
-  "works": 163,
+  "works": 160,
   "commit": 3,
-  "judged": 137,
+  "judged": 136,
   "gscholar": null
  },
  "citations": [
@@ -322,17 +322,6 @@
    "authors": "Erzhou Zhu, Feng Liu, Xianyong Fang et al.",
    "url": "https://doi.org/10.4304/jsw.9.3.560-568",
    "cited_by": 4,
-   "centrality": "core",
-   "confidence": "high",
-   "evidence": "contexts"
-  },
-  {
-   "title": "Kent Academic Repository",
-   "function": "uses-tool",
-   "split": "detailed",
-   "authors": "A. Chawdhary, A. Chawdhary",
-   "url": "https://www.semanticscholar.org/paper/5b2038039e7e57730ee43abd8003d3030b46eaef",
-   "cited_by": 0,
    "centrality": "core",
    "confidence": "high",
    "evidence": "contexts"
@@ -1013,7 +1002,7 @@
    "split": "passing",
    "year": 2021,
    "venue": "AISec@CCS",
-   "authors": "Chinmay Deshpande, David Gen�s, Michael Franz",
+   "authors": "Chinmay Deshpande, David Gens, Michael Franz",
    "url": "https://doi.org/10.1145/3474369.3486865",
    "cited_by": 2,
    "centrality": "peripheral",
@@ -1895,20 +1884,6 @@
    "evidence": "abstract"
   },
   {
-   "title": "Fundamental Approaches to Software Engineering",
-   "function": "unknown",
-   "split": null,
-   "year": 2023,
-   "venue": "Lecture notes in computer science",
-   "authors": "Leen Lambers, Sebastián Uchitel",
-   "url": "https://doi.org/10.1007/978-3-031-30826-0",
-   "cited_by": 3,
-   "flags": [
-    "polluted-contexts"
-   ],
-   "evidence": "abstract"
-  },
-  {
    "title": "3PO: Programmed Far-Memory Prefetching for Oblivious Applications",
    "function": "unknown",
    "split": null,
@@ -1959,20 +1934,6 @@
    "authors": "Thodoris Sotiropoulos, Stefanos Chaliasos, Dimitris Mitropoulos et al.",
    "url": "https://doi.org/10.48550/arxiv.2005.06881",
    "cited_by": 0,
-   "flags": [
-    "polluted-contexts"
-   ],
-   "evidence": "abstract"
-  },
-  {
-   "title": "Parallel Processing and Applied Mathematics: 13th International Conference, PPAM 2019, Bialystok, Poland, September 8–11, 2019, Revised Selected Papers, Part II",
-   "function": "unknown",
-   "split": null,
-   "year": 2020,
-   "venue": "Parallel Processing and Applied Mathematics",
-   "authors": "Roman Wyrzykowski, E. Deelman, Jack Dongarra et al.",
-   "url": "https://doi.org/10.1007/978-3-030-43222-5",
-   "cited_by": 3,
    "flags": [
     "polluted-contexts"
    ],

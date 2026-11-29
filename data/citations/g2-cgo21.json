@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "key": "g2-cgo21",
- "generated": "2026-11-27",
+ "generated": "2026-11-28",
  "codebook": "0.2",
  "counts": {
   "records_raw": 39,
@@ -11,6 +11,33 @@
   "gscholar": null
  },
  "citations": [
+  {
+   "title": "GraphIt to CUDA Compiler in 2021 LOC: A Case for High-Performance DSL Implementation via Staging with BuilDSL",
+   "function": "extends",
+   "split": "detailed",
+   "year": 2022,
+   "venue": "IEEE/ACM International Symposium on Code Generation and Optimization",
+   "authors": "Ajay Brahmakshatriya, Saman Amarasinghe",
+   "url": "https://doi.org/10.1109/cgo53902.2022.9741280",
+   "cited_by": 5,
+   "centrality": "engaged",
+   "confidence": "high",
+   "secondary": [
+    "supports-claim",
+    "detailed-citation"
+   ],
+   "flags": [
+    "own-group"
+   ],
+   "evidence": "contexts",
+   "commit": true,
+   "prev_function": "positions",
+   "relabel": {
+    "by": "lineage verifier (quoted citing sentence)",
+    "date": "2026-10-12",
+    "evidence": "Title/abstract: “GraphIt to CUDA Compiler”"
+   }
+  },
   {
    "title": "Taming the Zoo: The Unified GraphIt Compiler Framework for Novel Architectures",
    "function": "extends",
@@ -179,33 +206,6 @@
     "detailed-citation"
    ],
    "evidence": "fulltext"
-  },
-  {
-   "title": "GraphIt to CUDA Compiler in 2021 LOC: A Case for High-Performance DSL Implementation via Staging with BuilDSL",
-   "function": "extends",
-   "split": "detailed",
-   "year": 2022,
-   "venue": "IEEE/ACM International Symposium on Code Generation and Optimization",
-   "authors": "Ajay Brahmakshatriya, Saman Amarasinghe",
-   "url": "https://doi.org/10.1109/cgo53902.2022.9741280",
-   "cited_by": 5,
-   "centrality": "engaged",
-   "confidence": "high",
-   "secondary": [
-    "supports-claim",
-    "detailed-citation"
-   ],
-   "flags": [
-    "own-group"
-   ],
-   "evidence": "contexts",
-   "commit": true,
-   "prev_function": "positions",
-   "relabel": {
-    "by": "lineage verifier (quoted citing sentence)",
-    "date": "2026-10-12",
-    "evidence": "Title/abstract: “GraphIt to CUDA Compiler”"
-   }
   },
   {
    "title": "Optimization Techniques for GPU Programming",

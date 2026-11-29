@@ -1,16 +1,39 @@
 {
  "schema": 1,
  "key": "ansel:cgo:2011",
- "generated": "2026-11-27",
+ "generated": "2026-11-28",
  "codebook": "0.2",
  "counts": {
   "records_raw": 169,
   "works": 162,
   "commit": 6,
-  "judged": 142,
+  "judged": 143,
   "gscholar": null
  },
  "citations": [
+  {
+   "title": "Siblingrivalry: online autotuning through local competitions",
+   "function": "extends",
+   "split": "detailed",
+   "year": 2012,
+   "venue": "International Conference on Compilers, Architecture, and Synthesis for Embedded Systems",
+   "authors": "Jason Ansel, Maciej Pacula, Y. Wong et al.",
+   "url": "https://doi.org/10.1145/2380403.2380425",
+   "cited_by": 44,
+   "centrality": "peripheral",
+   "confidence": "high",
+   "flags": [
+    "own-group"
+   ],
+   "evidence": "contexts",
+   "commit": true,
+   "prev_function": "detailed-citation",
+   "relabel": {
+    "by": "lineage verifier (quoted citing sentence)",
+    "date": "2026-10-12",
+    "evidence": "Title/abstract: “and programming languages, such as PetaBricks, have shown that autotuning computer programs can lead to significant speedups”"
+   }
+  },
   {
    "title": "Autotuning algorithmic choice for input sensitivity",
    "function": "uses-tool",
@@ -47,6 +70,22 @@
     "exemplifies"
    ],
    "evidence": "contexts"
+  },
+  {
+   "title": "Autotuning programs with algorithmic choice",
+   "function": "adopts-idea",
+   "split": "detailed",
+   "year": 2014,
+   "authors": "Jason Ansel",
+   "url": "https://www.semanticscholar.org/paper/7a405df6a900053f348b6cc276643d0d7df8182f",
+   "cited_by": 12,
+   "evidence": "title_only",
+   "prev_function": "unclassified",
+   "relabel": {
+    "by": "lineage verifier (quoted citing sentence)",
+    "date": "2026-10-12",
+    "evidence": "Title/abstract: “algorithmic choice”"
+   }
   },
   {
    "title": "Feedback-Driven Performance and Precision Tuning for Automatic Fixed Point Exploitation",
@@ -572,6 +611,17 @@
    "evidence": "contexts"
   },
   {
+   "title": "Cross-Layer Approximate Computing: From Circuits to Algorithms",
+   "function": "exemplifies",
+   "split": "passing",
+   "year": 2020,
+   "url": "https://www.semanticscholar.org/paper/b04ee2f24f228955f86997f289c2e1aa5d1adb6c",
+   "cited_by": 0,
+   "centrality": "peripheral",
+   "confidence": "high",
+   "evidence": "contexts"
+  },
+  {
    "title": "Exploiting Errors for Efficiency",
    "function": "exemplifies",
    "split": "passing",
@@ -593,17 +643,6 @@
    "authors": "Weiqiang Liu, Chongyan Gu, Máire O׳Neill et al.",
    "url": "https://doi.org/10.1109/jproc.2020.3030121",
    "cited_by": 63,
-   "centrality": "peripheral",
-   "confidence": "high",
-   "evidence": "contexts"
-  },
-  {
-   "title": "THE UNIVERSITY OF CHICAGO CROSS-LAYER APPROXIMATE COMPUTING: FROM CIRTCUITS TO ALGORITHMS A DISSERTATION SUBMITTED TO THE FACULTY OF THE DIVISION OF THE PHYSICAL SCIENCE DIVISION IN CANDIDACY FOR THE DEGREE OF DOCTOR OF PHILOSOPHY",
-   "function": "exemplifies",
-   "split": "passing",
-   "year": 2020,
-   "url": "https://www.semanticscholar.org/paper/b04ee2f24f228955f86997f289c2e1aa5d1adb6c",
-   "cited_by": 0,
    "centrality": "peripheral",
    "confidence": "high",
    "evidence": "contexts"
@@ -1228,29 +1267,6 @@
    "centrality": "peripheral",
    "confidence": "high",
    "evidence": "contexts"
-  },
-  {
-   "title": "Siblingrivalry: online autotuning through local competitions",
-   "function": "extends",
-   "split": "detailed",
-   "year": 2012,
-   "venue": "International Conference on Compilers, Architecture, and Synthesis for Embedded Systems",
-   "authors": "Jason Ansel, Maciej Pacula, Y. Wong et al.",
-   "url": "https://doi.org/10.1145/2380403.2380425",
-   "cited_by": 44,
-   "centrality": "peripheral",
-   "confidence": "high",
-   "flags": [
-    "own-group"
-   ],
-   "evidence": "contexts",
-   "commit": true,
-   "prev_function": "detailed-citation",
-   "relabel": {
-    "by": "lineage verifier (quoted citing sentence)",
-    "date": "2026-10-12",
-    "evidence": "Title/abstract: “and programming languages, such as PetaBricks, have shown that autotuning computer programs can lead to significant speedups”"
-   }
   },
   {
    "title": "Programming models for speculative and optimistic parallelism based on algorithmic properties",
@@ -2152,22 +2168,6 @@
    "url": "https://doi.org/10.1016/b978-0-12-804189-5.00008-9",
    "cited_by": 9,
    "evidence": "title_only"
-  },
-  {
-   "title": "Autotuning programs with algorithmic choice",
-   "function": "adopts-idea",
-   "split": null,
-   "year": 2014,
-   "authors": "Jason Ansel",
-   "url": "https://www.semanticscholar.org/paper/7a405df6a900053f348b6cc276643d0d7df8182f",
-   "cited_by": 12,
-   "evidence": "title_only",
-   "prev_function": "unclassified",
-   "relabel": {
-    "by": "lineage verifier (quoted citing sentence)",
-    "date": "2026-10-12",
-    "evidence": "Title/abstract: “algorithmic choice”"
-   }
   },
   {
    "title": "Design and Analysis for Multi-Clock and Data-Intensive Applications on Multiprocessor Systems-on-Chip",

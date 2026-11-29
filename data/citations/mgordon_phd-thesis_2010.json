@@ -1,13 +1,13 @@
 {
  "schema": 1,
  "key": "mgordon:phd-thesis:2010",
- "generated": "2026-11-27",
+ "generated": "2026-11-28",
  "codebook": "0.2",
  "counts": {
   "records_raw": 38,
-  "works": 38,
+  "works": 37,
   "commit": 3,
-  "judged": 35,
+  "judged": 34,
   "gscholar": null
  },
  "citations": [
@@ -58,19 +58,6 @@
    "secondary": [
     "uses-tool"
    ],
-   "evidence": "fulltext"
-  },
-  {
-   "title": "Proceedings of the 7th Junior Researcher Workshop on Real-Time Computing: JRWRTC 2013: Sophia Antipolis, France, October 16-18, 2013",
-   "function": "uses-benchmark",
-   "split": "detailed",
-   "year": 2013,
-   "venue": "UvA-DARE (University of Amsterdam)",
-   "authors": "Sue Altmeyer",
-   "url": "https://openalex.org/W2253367020",
-   "cited_by": 0,
-   "centrality": "engaged",
-   "confidence": "medium",
    "evidence": "fulltext"
   },
   {

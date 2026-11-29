@@ -1,15 +1,16 @@
 {
  "schema": 1,
  "key": "amarasinghe:ijpp:2005",
- "generated": "2026-08-24",
+ "generated": "2026-11-28",
  "codebook": "0.2",
  "counts": {
-  "records_raw": 91,
-  "works": 81,
+  "records_raw": 98,
+  "works": 88,
   "commit": 1,
-  "judged": 58,
+  "judged": 63,
   "gscholar": null
  },
+ "reception": "The citing literature treats the article mainly as a point of reference for the StreamIt model: streaming systems describe it and set their own designs against it, with StreamPI among those that compare directly, and it appears as a member of the standard list of streaming languages. A smaller number of works reuse its kernels in their evaluations or borrow its design rationale for other domains. Its reception largely mirrors, at smaller scale, that of the conference paper it expands.",
  "citations": [
   {
    "title": "Language and compiler support for stream programs",
@@ -158,6 +159,22 @@
    "centrality": "core",
    "confidence": "high",
    "evidence": "contexts"
+  },
+  {
+   "title": "Contributions pour l\u2019utilisation des machines parall\u00e8les, r\u00e9parties et h\u00e9t\u00e9rog\u00e8nes \u00e0 travers le prisme de la gestion des donn\u00e9es partag\u00e9es",
+   "function": "positions",
+   "split": "detailed",
+   "cited_by": 0,
+   "year": 2022,
+   "venue": "HAL",
+   "authors": "Lo\u00efc Cudennec",
+   "url": "https://openalex.org/W4392491704",
+   "centrality": "engaged",
+   "confidence": "high",
+   "secondary": [
+    "exemplifies"
+   ],
+   "evidence": "fulltext"
   },
   {
    "title": "DSL Stream Programming on Multicore Architectures",
@@ -446,6 +463,22 @@
    "evidence": "fulltext"
   },
   {
+   "title": "Optimization and parallelization methods for software-defined radio",
+   "function": "exemplifies",
+   "split": "passing",
+   "cited_by": 6,
+   "year": 2020,
+   "venue": "theses.fr (ABES)",
+   "authors": "Adrien Cassagne",
+   "url": "https://doi.org/10.70675/ee5f60d9za1fcz4612z8286zcd16cf9c17ff",
+   "centrality": "peripheral",
+   "confidence": "low",
+   "secondary": [
+    "detailed-citation"
+   ],
+   "evidence": "fulltext"
+  },
+  {
    "title": "Programming by Composing Filters",
    "function": "exemplifies",
    "split": "passing",
@@ -534,6 +567,21 @@
    "centrality": "peripheral",
    "confidence": "high",
    "evidence": "fulltext"
+  },
+  {
+   "title": "Automatic Tuning and Software Modularization Techniques for Optimized Large Scale Data Analytics",
+   "function": "exemplifies",
+   "split": "passing",
+   "cited_by": 0,
+   "year": 2013,
+   "authors": "Miyuru Dayarathna",
+   "url": "https://openalex.org/W2512578715",
+   "centrality": "peripheral",
+   "confidence": "low",
+   "secondary": [
+    "surveys"
+   ],
+   "evidence": "abstract"
   },
   {
    "title": "Better than Worst-Case Design for Streaming Applications under Process Variation",
@@ -720,6 +768,19 @@
    "evidence": "abstract+contexts"
   },
   {
+   "title": "A domain specific language for facilitating automatic parallelization and placement of SDR patterns into heterogeneous computing architectures",
+   "function": "passing-citation",
+   "split": "passing",
+   "cited_by": 1,
+   "year": 2017,
+   "venue": "Open University of Cape Town (University of Cape Town)",
+   "authors": "Lerato Mohapi",
+   "url": "https://openalex.org/W2909690191",
+   "centrality": "peripheral",
+   "confidence": "high",
+   "evidence": "fulltext"
+  },
+  {
    "title": "Fastflow: High\u2010Level and Efficient Streaming on Multicore",
    "function": "passing-citation",
    "split": "passing",
@@ -742,6 +803,19 @@
    "centrality": "peripheral",
    "confidence": "medium",
    "evidence": "contexts"
+  },
+  {
+   "title": "Program generation for Intel AES new instructions",
+   "function": "passing-citation",
+   "split": "passing",
+   "cited_by": 0,
+   "year": 2011,
+   "venue": "Trinity's Access to Research Output (TARA) (Trinity College Dublin)",
+   "authors": "Raymond Manley",
+   "url": "https://openalex.org/W2835520238",
+   "centrality": "peripheral",
+   "confidence": "high",
+   "evidence": "fulltext"
   },
   {
    "title": "Mapping Streaming Languages to General Purpose Processors through Vectorization",
@@ -781,6 +855,20 @@
    "centrality": "peripheral",
    "confidence": "medium",
    "evidence": "contexts"
+  },
+  {
+   "title": "Irregular : conception d'algorithmes parall\u00e8les efficaces pour des applications irr\u00e9guli\u00e8res sur des syst\u00e8mes de vision embarqu\u00e9s h\u00e9t\u00e9rog\u00e8nes",
+   "function": "unknown",
+   "split": null,
+   "cited_by": 0,
+   "year": 2024,
+   "venue": "theses.fr (ABES)",
+   "authors": "Nathan Maurice",
+   "url": "https://doi.org/10.70675/7f652733z1975z4ad5zbd19ze6176074753a",
+   "flags": [
+    "polluted-contexts"
+   ],
+   "evidence": "abstract"
   },
   {
    "title": "PolyGraph: a data flow model with frequency arithmetic",
@@ -1005,6 +1093,17 @@
    "evidence": "title_only"
   },
   {
+   "title": "NoC Programming",
+   "function": "unclassified",
+   "split": null,
+   "cited_by": 0,
+   "year": 2006,
+   "venue": "Elsevier eBooks",
+   "authors": "L. Benini, Giovanni De Micheli",
+   "url": "https://doi.org/10.1016/b978-012370521-1/50008-4",
+   "evidence": "title_only"
+  },
+  {
    "title": "The Next Generation Software Program",
    "function": "unclassified",
    "split": null,
@@ -1024,6 +1123,5 @@
    "url": "https://www.semanticscholar.org/paper/cc24eab217f6df1b815a97435ae0e5d867121578",
    "evidence": "title_only"
   }
- ],
- "reception": "The citing literature treats the article mainly as a point of reference for the StreamIt model: streaming systems describe it and set their own designs against it, with StreamPI among those that compare directly, and it appears as a member of the standard list of streaming languages. A smaller number of works reuse its kernels in their evaluations or borrow its design rationale for other domains. Its reception largely mirrors, at smaller scale, that of the conference paper it expands."
+ ]
 }

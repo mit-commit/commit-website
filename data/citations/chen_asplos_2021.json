@@ -1,34 +1,94 @@
 {
  "schema": 1,
  "key": "chen:asplos:2021",
- "generated": "2026-11-27",
+ "generated": "2026-11-28",
  "codebook": "0.2",
  "counts": {
   "records_raw": 65,
   "works": 61,
   "commit": 0,
-  "judged": 49,
+  "judged": 50,
   "gscholar": null
  },
  "citations": [
   {
-   "title": "Automatically Generating ML Compiler Backends from Tensor Accelerator ISA Descriptions",
-   "function": "positions",
+   "title": "ARMOR: Accelerating RTL Simulation by Mitigating the Front-End Bottleneck Using Node Compression",
+   "function": "extends",
    "split": "detailed",
    "year": 2026,
-   "venue": "Proceedings of the ACM on Programming Languages",
-   "authors": "Devansh Jain, Akash Pardeshi, Marco Frigo et al.",
-   "url": "https://doi.org/10.1145/3839457",
-   "cited_by": 7,
+   "authors": "Jiaping Tang, Jianan Mu, Zhiteng Chao et al.",
+   "url": "https://www.semanticscholar.org/paper/c0ef8719ba632d017364de1a4b4ac5246d9fea6e",
+   "cited_by": 0,
+   "centrality": "peripheral",
+   "confidence": "high",
+   "evidence": "contexts",
+   "prev_function": "passing-citation",
+   "relabel": {
+    "by": "lineage verifier (quoted citing sentence)",
+    "date": "2026-10-12",
+    "evidence": "Title/abstract: “preventing coordinated packing across structurally equivalent regions and leading to increased data rearrangement overhead”"
+   }
+  },
+  {
+   "title": "Co-Utilizing SIMD and Scalar to Accelerate the Data Analytics Workloads",
+   "function": "extends",
+   "split": "detailed",
+   "year": 2023,
+   "venue": "IEEE International Conference on Data Engineering",
+   "authors": "Zewen Sun, Zhifang Li, Chuliang Weng",
+   "url": "https://doi.org/10.1109/icde55515.2023.00387",
+   "cited_by": 0,
+   "flags": [
+    "polluted-contexts"
+   ],
+   "evidence": "abstract",
+   "prev_function": "unknown",
+   "relabel": {
+    "by": "lineage verifier (quoted citing sentence)",
+    "date": "2026-10-12",
+    "evidence": "Title/abstract: “We also extend the concept of pack to eliminate the data dependency between adjacent instructions”"
+   }
+  },
+  {
+   "title": "Coyote: A Compiler for Vectorizing Encrypted Arithmetic Circuits",
+   "function": "extends",
+   "split": "detailed",
+   "year": 2023,
+   "venue": "International Conference on Architectural Support for Programming Languages and Operating Systems",
+   "authors": "Raghav Malik, Kabir Sheth, Milind Kulkarni",
+   "url": "https://doi.org/10.1145/3582016.3582057",
+   "cited_by": 22,
    "centrality": "engaged",
    "confidence": "high",
    "secondary": [
-    "exemplifies"
+    "detailed-citation"
    ],
-   "flags": [
-    "own-group"
-   ],
-   "evidence": "fulltext"
+   "evidence": "contexts",
+   "prev_function": "positions",
+   "relabel": {
+    "by": "lineage verifier (quoted citing sentence)",
+    "date": "2026-10-12",
+    "evidence": "Title/abstract: “More recent takes on SLP, such as VeGen [4] and goSLP [16], recognize the need to take the cost of data movement into account.”"
+   }
+  },
+  {
+   "title": "An SLP Vectorization Method Based on Equivalent Extended Transformation",
+   "function": "extends",
+   "split": "detailed",
+   "year": 2022,
+   "venue": "Wireless Communications and Mobile Computing",
+   "authors": "Jing Ge Feng, Yeping He, Qiuming Tao et al.",
+   "url": "https://doi.org/10.1155/2022/1832522",
+   "cited_by": 2,
+   "centrality": "peripheral",
+   "confidence": "high",
+   "evidence": "contexts",
+   "prev_function": "detailed-citation",
+   "relabel": {
+    "by": "lineage verifier (quoted citing sentence)",
+    "date": "2026-10-12",
+    "evidence": "Title/abstract: “SLP Vectorization Method Based on Equivalent Extended Transformation”"
+   }
   },
   {
    "title": "CHEHAB RL: Learning to Optimize Fully Homomorphic Encryption Computations",
@@ -69,6 +129,25 @@
    }
   },
   {
+   "title": "Automatically Generating ML Compiler Backends from Tensor Accelerator ISA Descriptions",
+   "function": "positions",
+   "split": "detailed",
+   "year": 2026,
+   "venue": "Proceedings of the ACM on Programming Languages",
+   "authors": "Devansh Jain, Akash Pardeshi, Marco Frigo et al.",
+   "url": "https://doi.org/10.1145/3839457",
+   "cited_by": 7,
+   "centrality": "engaged",
+   "confidence": "high",
+   "secondary": [
+    "exemplifies"
+   ],
+   "flags": [
+    "own-group"
+   ],
+   "evidence": "fulltext"
+  },
+  {
    "title": "Hydride: A Retargetable and Extensible Synthesis-based Compiler for Modern Hardware Architectures",
    "function": "positions",
    "split": "detailed",
@@ -83,28 +162,6 @@
     "own-group"
    ],
    "evidence": "contexts"
-  },
-  {
-   "title": "Coyote: A Compiler for Vectorizing Encrypted Arithmetic Circuits",
-   "function": "extends",
-   "split": "detailed",
-   "year": 2023,
-   "venue": "International Conference on Architectural Support for Programming Languages and Operating Systems",
-   "authors": "Raghav Malik, Kabir Sheth, Milind Kulkarni",
-   "url": "https://doi.org/10.1145/3582016.3582057",
-   "cited_by": 22,
-   "centrality": "engaged",
-   "confidence": "high",
-   "secondary": [
-    "detailed-citation"
-   ],
-   "evidence": "contexts",
-   "prev_function": "positions",
-   "relabel": {
-    "by": "lineage verifier (quoted citing sentence)",
-    "date": "2026-10-12",
-    "evidence": "Title/abstract: “More recent takes on SLP, such as VeGen [4] and goSLP [16], recognize the need to take the cost of data movement into account.”"
-   }
   },
   {
    "title": "Minotaur: A SIMD-Oriented Synthesizing Superoptimizer",
@@ -370,25 +427,6 @@
    "evidence": "contexts"
   },
   {
-   "title": "An SLP Vectorization Method Based on Equivalent Extended Transformation",
-   "function": "extends",
-   "split": "detailed",
-   "year": 2022,
-   "venue": "Wireless Communications and Mobile Computing",
-   "authors": "Jing Ge Feng, Yeping He, Qiuming Tao et al.",
-   "url": "https://doi.org/10.1155/2022/1832522",
-   "cited_by": 2,
-   "centrality": "peripheral",
-   "confidence": "high",
-   "evidence": "contexts",
-   "prev_function": "detailed-citation",
-   "relabel": {
-    "by": "lineage verifier (quoted citing sentence)",
-    "date": "2026-10-12",
-    "evidence": "Title/abstract: “SLP Vectorization Method Based on Equivalent Extended Transformation”"
-   }
-  },
-  {
    "title": "Loner: utilizing the CPU vector datapath to process scalar integer data",
    "function": "detailed-citation",
    "split": "detailed",
@@ -426,24 +464,6 @@
    "centrality": "peripheral",
    "confidence": "high",
    "evidence": "contexts"
-  },
-  {
-   "title": "ARMOR: Accelerating RTL Simulation by Mitigating the Front-End Bottleneck Using Node Compression",
-   "function": "extends",
-   "split": "passing",
-   "year": 2026,
-   "authors": "Jiaping Tang, Jianan Mu, Zhiteng Chao et al.",
-   "url": "https://www.semanticscholar.org/paper/c0ef8719ba632d017364de1a4b4ac5246d9fea6e",
-   "cited_by": 0,
-   "centrality": "peripheral",
-   "confidence": "high",
-   "evidence": "contexts",
-   "prev_function": "passing-citation",
-   "relabel": {
-    "by": "lineage verifier (quoted citing sentence)",
-    "date": "2026-10-12",
-    "evidence": "Title/abstract: “preventing coordinated packing across structurally equivalent regions and leading to increased data rearrangement overhead”"
-   }
   },
   {
    "title": "A Vectorization Approach for Irregular Memory Access on Sunway Processors",
@@ -764,26 +784,6 @@
     "polluted-contexts"
    ],
    "evidence": "fulltext"
-  },
-  {
-   "title": "Co-Utilizing SIMD and Scalar to Accelerate the Data Analytics Workloads",
-   "function": "extends",
-   "split": null,
-   "year": 2023,
-   "venue": "IEEE International Conference on Data Engineering",
-   "authors": "Zewen Sun, Zhifang Li, Chuliang Weng",
-   "url": "https://doi.org/10.1109/icde55515.2023.00387",
-   "cited_by": 0,
-   "flags": [
-    "polluted-contexts"
-   ],
-   "evidence": "abstract",
-   "prev_function": "unknown",
-   "relabel": {
-    "by": "lineage verifier (quoted citing sentence)",
-    "date": "2026-10-12",
-    "evidence": "Title/abstract: “We also extend the concept of pack to eliminate the data dependency between adjacent instructions”"
-   }
   },
   {
    "title": "Research of progressive tools of parallel computations with the use of simd architecture",

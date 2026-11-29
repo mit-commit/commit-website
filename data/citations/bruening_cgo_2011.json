@@ -1,13 +1,13 @@
 {
  "schema": 1,
  "key": "bruening:cgo:2011",
- "generated": "2026-11-27",
+ "generated": "2026-11-28",
  "codebook": "0.2",
  "counts": {
   "records_raw": 242,
-  "works": 241,
+  "works": 238,
   "commit": 2,
-  "judged": 206,
+  "judged": 203,
   "gscholar": null
  },
  "citations": [
@@ -1172,18 +1172,6 @@
    "evidence": "contexts"
   },
   {
-   "title": "Untitled",
-   "function": "exemplifies",
-   "split": "passing",
-   "year": 2023,
-   "venue": "Proceedings of the Institute for System Programming of RAS",
-   "url": "https://doi.org/10.15514/ispras-2023-35(4)",
-   "cited_by": 0,
-   "centrality": "peripheral",
-   "confidence": "low",
-   "evidence": "fulltext"
-  },
-  {
    "title": "Forward-Mode Automatic Differentiation of Compiled Programs",
    "function": "exemplifies",
    "split": "passing",
@@ -2082,17 +2070,6 @@
    "evidence": "fulltext"
   },
   {
-   "title": "Proceedings of the 23rd ACM SIGPLAN International Workshop on Erlang",
-   "function": "passing-citation",
-   "split": "passing",
-   "year": 2024,
-   "url": "https://doi.org/10.1145/3677995",
-   "cited_by": 0,
-   "centrality": "peripheral",
-   "confidence": "high",
-   "evidence": "fulltext"
-  },
-  {
    "title": "Reorder Pointer Flow in Sound Concurrency Bug Prediction",
    "function": "passing-citation",
    "split": "passing",
@@ -2169,17 +2146,6 @@
    "centrality": "peripheral",
    "confidence": "high",
    "evidence": "contexts"
-  },
-  {
-   "title": "Proceedings of the 12th ACM SIGPLAN International Workshop on the State Of the Art in Program Analysis",
-   "function": "passing-citation",
-   "split": "passing",
-   "year": 2023,
-   "url": "https://doi.org/10.1145/3589250",
-   "cited_by": 1,
-   "centrality": "peripheral",
-   "confidence": "high",
-   "evidence": "fulltext"
   },
   {
    "title": "Discovery and Identification of Memory Corruption Vulnerabilities on Bare-Metal Embedded Devices",

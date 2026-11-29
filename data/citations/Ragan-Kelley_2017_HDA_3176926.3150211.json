@@ -1,13 +1,13 @@
 {
  "schema": 1,
  "key": "Ragan-Kelley:2017:HDA:3176926.3150211",
- "generated": "2026-11-27",
+ "generated": "2026-11-28",
  "codebook": "0.2",
  "counts": {
   "records_raw": 423,
-  "works": 419,
+  "works": 415,
   "commit": 11,
-  "judged": 343,
+  "judged": 341,
   "gscholar": null
  },
  "citations": [
@@ -89,6 +89,89 @@
     "uses-tool"
    ],
    "evidence": "fulltext"
+  },
+  {
+   "title": "Learning to optimize halide with tree search and random programs",
+   "function": "extends",
+   "split": "detailed",
+   "year": 2019,
+   "venue": "ACM Transactions on Graphics",
+   "authors": "Andrew Adams, Karima Ma, Luke Anderson et al.",
+   "url": "https://doi.org/10.1145/3306346.3322967",
+   "cited_by": 229,
+   "centrality": "peripheral",
+   "confidence": "high",
+   "flags": [
+    "own-group"
+   ],
+   "evidence": "contexts",
+   "prev_function": "detailed-citation",
+   "relabel": {
+    "by": "lineage verifier (quoted citing sentence)",
+    "date": "2026-10-12",
+    "evidence": "The original Halide autotuner [Ragan-Kelley et al. 2013] combined heuristic schedule templates with genetic search over random schedule rewrites, and relied entirely on ground-truth benchmarking to measure performance."
+   }
+  },
+  {
+   "title": "Model-Based Warp Overlapped Tiling for Image Processing Programs on GPUs",
+   "function": "extends",
+   "split": "detailed",
+   "year": 2019,
+   "venue": "International Conference on Parallel Architectures and Compilation Techniques",
+   "authors": "Abhinav Jangda, Arjun Guha",
+   "url": "https://doi.org/10.1145/3410463.3414649",
+   "cited_by": 0,
+   "centrality": "engaged",
+   "confidence": "high",
+   "evidence": "abstract",
+   "prev_function": "positions",
+   "relabel": {
+    "by": "lineage verifier (quoted citing sentence)",
+    "date": "2026-10-12",
+    "evidence": "Title/abstract: “Domain-specific languages that execute image processing pipelines on GPUs, such as Halide and Forma, operate by 1)~dividing the image into overlapped tiles, and 2)~fusing loops to improve memory locality. However, current approaches have limitations”"
+   }
+  },
+  {
+   "title": "Schedule Synthesis for Halide Pipelines through Reuse Analysis",
+   "function": "extends",
+   "split": "detailed",
+   "year": 2019,
+   "venue": "ACM Transactions on Architecture and Code Optimization (TACO)",
+   "authors": "Savvas Sioutas, S. Stuijk, Luc Waeijen et al.",
+   "url": "https://doi.org/10.1145/3310248",
+   "cited_by": 11,
+   "centrality": "engaged",
+   "confidence": "high",
+   "evidence": "contexts",
+   "prev_function": "detailed-citation",
+   "relabel": {
+    "by": "lineage verifier (quoted citing sentence)",
+    "date": "2026-10-12",
+    "evidence": "Title/abstract: “Schedule Synthesis for Halide Pipelines through Reuse Analysis”"
+   }
+  },
+  {
+   "title": "Differentiable programming for image processing and deep learning in halide",
+   "function": "extends",
+   "split": "detailed",
+   "year": 2018,
+   "venue": "ACM Transactions on Graphics",
+   "authors": "Tzu-Mao Li, Michaël Gharbi, Andrew Adams et al.",
+   "url": "https://doi.org/10.1145/3197517.3201383",
+   "cited_by": 108,
+   "centrality": "peripheral",
+   "confidence": "high",
+   "flags": [
+    "lineage",
+    "own-group"
+   ],
+   "evidence": "contexts",
+   "prev_function": "detailed-citation",
+   "relabel": {
+    "by": "lineage verifier (quoted citing sentence)",
+    "date": "2026-10-12",
+    "evidence": "Recently, the Halide domain-specific language [Ragan-Kelley et al. 2012, 2013] has enabled the implementation of high-performance image-processing pipelines."
+   }
   },
   {
    "title": "LLM-Triaged Vulnerability Analysis for Compiled DNNs",
@@ -234,6 +317,23 @@
    "centrality": "engaged",
    "confidence": "high",
    "evidence": "contexts"
+  },
+  {
+   "title": "A fast and concise parallel implementation of the 8x8 2D forward and inverse DCTs using halide",
+   "function": "uses-tool",
+   "split": "detailed",
+   "year": 2022,
+   "venue": "Journal of Parallel and Distributed Computing",
+   "authors": "Martin Johnson, D.P. Playne",
+   "url": "https://doi.org/10.1016/j.jpdc.2022.01.014",
+   "cited_by": 3,
+   "evidence": "title_only",
+   "prev_function": "unclassified",
+   "relabel": {
+    "by": "lineage verifier (quoted citing sentence)",
+    "date": "2026-10-12",
+    "evidence": "Title/abstract: “using halide”"
+   }
   },
   {
    "title": "Constant Time Median Filter Using 2D Wavelet Matrix",
@@ -593,20 +693,6 @@
    "centrality": "engaged",
    "confidence": "low",
    "evidence": "abstract"
-  },
-  {
-   "title": "Proceedings of the 11th ACM SIGPLAN International Workshop on Functional High-Performance and Numerical Computing",
-   "function": "adopts-idea",
-   "split": "detailed",
-   "year": 2023,
-   "url": "https://doi.org/10.1145/3609024",
-   "cited_by": 0,
-   "centrality": "engaged",
-   "confidence": "high",
-   "secondary": [
-    "positions"
-   ],
-   "evidence": "fulltext"
   },
   {
    "title": "Exocompilation for productive programming of hardware accelerators",
@@ -1246,25 +1332,6 @@
     "exemplifies"
    ],
    "evidence": "fulltext"
-  },
-  {
-   "title": "Model-Based Warp Overlapped Tiling for Image Processing Programs on GPUs",
-   "function": "extends",
-   "split": "detailed",
-   "year": 2019,
-   "venue": "International Conference on Parallel Architectures and Compilation Techniques",
-   "authors": "Abhinav Jangda, Arjun Guha",
-   "url": "https://doi.org/10.1145/3410463.3414649",
-   "cited_by": 0,
-   "centrality": "engaged",
-   "confidence": "high",
-   "evidence": "abstract",
-   "prev_function": "positions",
-   "relabel": {
-    "by": "lineage verifier (quoted citing sentence)",
-    "date": "2026-10-12",
-    "evidence": "Title/abstract: “Domain-specific languages that execute image processing pipelines on GPUs, such as Halide and Forma, operate by 1)~dividing the image into overlapped tiles, and 2)~fusing loops to improve memory locality. However, current approaches have limitations”"
-   }
   },
   {
    "title": "Taichi",
@@ -2256,17 +2323,6 @@
    "centrality": "peripheral",
    "confidence": "low",
    "evidence": "abstract"
-  },
-  {
-   "title": "Proceedings of the 10th ACM SIGPLAN International Workshop on Libraries, Languages and Compilers for Array Programming",
-   "function": "exemplifies",
-   "split": "passing",
-   "year": 2024,
-   "url": "https://doi.org/10.1145/3652586",
-   "cited_by": 0,
-   "centrality": "peripheral",
-   "confidence": "high",
-   "evidence": "fulltext"
   },
   {
    "title": "Pruner: A Draft-then-Verify Exploration Mechanism to Accelerate Tensor Program Tuning",
@@ -3653,70 +3709,6 @@
    "evidence": "fulltext"
   },
   {
-   "title": "Learning to optimize halide with tree search and random programs",
-   "function": "extends",
-   "split": "detailed",
-   "year": 2019,
-   "venue": "ACM Transactions on Graphics",
-   "authors": "Andrew Adams, Karima Ma, Luke Anderson et al.",
-   "url": "https://doi.org/10.1145/3306346.3322967",
-   "cited_by": 229,
-   "centrality": "peripheral",
-   "confidence": "high",
-   "flags": [
-    "own-group"
-   ],
-   "evidence": "contexts",
-   "prev_function": "detailed-citation",
-   "relabel": {
-    "by": "lineage verifier (quoted citing sentence)",
-    "date": "2026-10-12",
-    "evidence": "The original Halide autotuner [Ragan-Kelley et al. 2013] combined heuristic schedule templates with genetic search over random schedule rewrites, and relied entirely on ground-truth benchmarking to measure performance."
-   }
-  },
-  {
-   "title": "Schedule Synthesis for Halide Pipelines through Reuse Analysis",
-   "function": "extends",
-   "split": "detailed",
-   "year": 2019,
-   "venue": "ACM Transactions on Architecture and Code Optimization (TACO)",
-   "authors": "Savvas Sioutas, S. Stuijk, Luc Waeijen et al.",
-   "url": "https://doi.org/10.1145/3310248",
-   "cited_by": 11,
-   "centrality": "engaged",
-   "confidence": "high",
-   "evidence": "contexts",
-   "prev_function": "detailed-citation",
-   "relabel": {
-    "by": "lineage verifier (quoted citing sentence)",
-    "date": "2026-10-12",
-    "evidence": "Title/abstract: “Schedule Synthesis for Halide Pipelines through Reuse Analysis”"
-   }
-  },
-  {
-   "title": "Differentiable programming for image processing and deep learning in halide",
-   "function": "extends",
-   "split": "detailed",
-   "year": 2018,
-   "venue": "ACM Transactions on Graphics",
-   "authors": "Tzu-Mao Li, Michaël Gharbi, Andrew Adams et al.",
-   "url": "https://doi.org/10.1145/3197517.3201383",
-   "cited_by": 108,
-   "centrality": "peripheral",
-   "confidence": "high",
-   "flags": [
-    "lineage",
-    "own-group"
-   ],
-   "evidence": "contexts",
-   "prev_function": "detailed-citation",
-   "relabel": {
-    "by": "lineage verifier (quoted citing sentence)",
-    "date": "2026-10-12",
-    "evidence": "Recently, the Halide domain-specific language [Ragan-Kelley et al. 2012, 2013] has enabled the implementation of high-performance image-processing pipelines."
-   }
-  },
-  {
    "title": "ISA mapper: a compute and hardware agnostic deep learning compiler",
    "function": "detailed-citation",
    "split": "detailed",
@@ -4303,17 +4295,6 @@
    "centrality": "peripheral",
    "confidence": "low",
    "evidence": "abstract"
-  },
-  {
-   "title": "Proceedings of the 2nd International Workshop on Extreme Heterogeneity Solutions",
-   "function": "passing-citation",
-   "split": "passing",
-   "year": 2023,
-   "url": "https://doi.org/10.1145/3587278",
-   "cited_by": 0,
-   "centrality": "peripheral",
-   "confidence": "medium",
-   "evidence": "fulltext"
   },
   {
    "title": "Research on Graphic Design Image Processing Technology Based on Newton's method in Photoshop",
@@ -5140,20 +5121,6 @@
    "evidence": "abstract"
   },
   {
-   "title": "Tools and Algorithms for the Construction and Analysis of Systems: 30th International Conference, TACAS 2024, Held as Part of the European Joint Conferences on Theory and Practice of Software, ETAPS 2024, Luxembourg City, Luxembourg, April 6–11, 2024, Proceedings, Part III",
-   "function": "unknown",
-   "split": null,
-   "year": 2024,
-   "venue": "Lecture notes in computer science",
-   "authors": "Bernd Finkbeiner, Laura Kovács",
-   "url": "https://doi.org/10.1007/978-3-031-57256-2",
-   "cited_by": 14,
-   "flags": [
-    "polluted-contexts"
-   ],
-   "evidence": "fulltext"
-  },
-  {
    "title": "Towards Full Stack Adaptivity in Permissioned Blockchains",
    "function": "unknown",
    "split": null,
@@ -5685,23 +5652,6 @@
    "url": "https://www.semanticscholar.org/paper/62a5f7805f3a4cc01f0be3bce1c0fbe498e9c12a",
    "cited_by": 5,
    "evidence": "title_only"
-  },
-  {
-   "title": "A fast and concise parallel implementation of the 8x8 2D forward and inverse DCTs using halide",
-   "function": "uses-tool",
-   "split": null,
-   "year": 2022,
-   "venue": "Journal of Parallel and Distributed Computing",
-   "authors": "Martin Johnson, D.P. Playne",
-   "url": "https://doi.org/10.1016/j.jpdc.2022.01.014",
-   "cited_by": 3,
-   "evidence": "title_only",
-   "prev_function": "unclassified",
-   "relabel": {
-    "by": "lineage verifier (quoted citing sentence)",
-    "date": "2026-10-12",
-    "evidence": "Title/abstract: “using halide”"
-   }
   },
   {
    "title": "Efficient microscopy image analysis on CPU-GPU systems with cost-aware irregular data partitioning",

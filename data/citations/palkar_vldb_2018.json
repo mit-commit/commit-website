@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "key": "palkar:vldb:2018",
- "generated": "2026-11-27",
+ "generated": "2026-11-28",
  "codebook": "0.2",
  "counts": {
   "records_raw": 122,
@@ -1213,7 +1213,7 @@
    "evidence": "fulltext"
   },
   {
-   "title": "Amazon Redshi � Re-invented",
+   "title": "Amazon Redshift Re-invented",
    "function": "passing-citation",
    "split": "passing",
    "year": 2022,

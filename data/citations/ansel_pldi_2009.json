@@ -1,16 +1,38 @@
 {
  "schema": 1,
  "key": "ansel:pldi:2009",
- "generated": "2026-11-27",
+ "generated": "2026-11-28",
  "codebook": "0.2",
  "counts": {
   "records_raw": 600,
-  "works": 483,
+  "works": 482,
   "commit": 15,
   "judged": 408,
   "gscholar": null
  },
  "citations": [
+  {
+   "title": "Online-Autotuning in the Presence of Algorithmic Choice",
+   "function": "extends",
+   "split": "detailed",
+   "year": 2017,
+   "venue": "IEEE International Symposium on Parallel & Distributed Processing, Workshops and Phd Forum",
+   "authors": "Philip Pfaffe, Martin Tillmann, Sigmar Walter et al.",
+   "url": "https://doi.org/10.1109/ipdpsw.2017.28",
+   "cited_by": 13,
+   "centrality": "engaged",
+   "confidence": "high",
+   "secondary": [
+    "positions"
+   ],
+   "evidence": "contexts",
+   "prev_function": "detailed-citation",
+   "relabel": {
+    "by": "lineage verifier (quoted citing sentence)",
+    "date": "2026-10-12",
+    "evidence": "Title/abstract: “Algorithmic Choice”"
+   }
+  },
   {
    "title": "Autotuning algorithmic choice for input sensitivity",
    "function": "extends",
@@ -63,6 +85,29 @@
    "evidence": "abstract"
   },
   {
+   "title": "OpenTuner",
+   "function": "extends",
+   "split": "detailed",
+   "year": 2014,
+   "venue": "International Conference on Parallel Architectures and Compilation Techniques",
+   "authors": "Jason Ansel, Shoaib Kamil, Kalyan Veeramachaneni et al.",
+   "url": "https://doi.org/10.1145/2628071.2628092",
+   "cited_by": 528,
+   "centrality": "engaged",
+   "confidence": "medium",
+   "flags": [
+    "own-group"
+   ],
+   "evidence": "abstract",
+   "commit": true,
+   "prev_function": "detailed-citation",
+   "relabel": {
+    "by": "author's genealogy, confirmed in the OpenTuner paper's full text",
+    "date": "2026-10-12",
+    "evidence": "OpenTuner (PACT'14) section 4.4 tunes PetaBricks programs and compares against “the native PetaBricks autotuner”."
+   }
+  },
+  {
    "title": "Portable performance on heterogeneous architectures",
    "function": "extends",
    "split": "detailed",
@@ -109,6 +154,71 @@
    ],
    "evidence": "contexts",
    "commit": true
+  },
+  {
+   "title": "Autotuning CUDA compiler parameters for heterogeneous applications using the OpenTuner framework",
+   "function": "uses-tool",
+   "split": "detailed",
+   "year": 2017,
+   "venue": "Concurrency and Computation Practice and Experience",
+   "authors": "Pedro Bruel, Marcos Amarís, Alfredo Goldman",
+   "url": "https://doi.org/10.1002/cpe.3973",
+   "cited_by": 14,
+   "centrality": "peripheral",
+   "confidence": "high",
+   "evidence": "contexts",
+   "prev_function": "exemplifies",
+   "relabel": {
+    "by": "lineage verifier (quoted citing sentence)",
+    "date": "2026-10-12",
+    "evidence": "Title/abstract: “using the OpenTuner framework”"
+   }
+  },
+  {
+   "title": "Autotuning high-level synthesis for FPGAs using OpenTuner and LegUp",
+   "function": "uses-tool",
+   "split": "detailed",
+   "year": 2017,
+   "venue": "International Conference on Reconfigurable Computing and FPGAs",
+   "authors": "P. Bruel, A. Goldman, S. R. Chalamalasetti et al.",
+   "url": "https://doi.org/10.1109/reconfig.2017.8279778",
+   "cited_by": 7,
+   "centrality": "peripheral",
+   "confidence": "low",
+   "secondary": [
+    "surveys"
+   ],
+   "flags": [
+    "own-group"
+   ],
+   "evidence": "abstract",
+   "prev_function": "exemplifies",
+   "relabel": {
+    "by": "lineage verifier (quoted citing sentence)",
+    "date": "2026-10-12",
+    "evidence": "Title/abstract: “using OpenTuner and LegUp”"
+   }
+  },
+  {
+   "title": "Autotuning GPU Compiler Parameters Using OpenTuner",
+   "function": "uses-tool",
+   "split": "detailed",
+   "year": 2015,
+   "authors": "P. Bruel, Marcos Amarís, A. Goldman",
+   "url": "https://doi.org/10.5753/wscad.2015.14268",
+   "cited_by": 5,
+   "centrality": "peripheral",
+   "confidence": "medium",
+   "flags": [
+    "polluted-contexts"
+   ],
+   "evidence": "contexts",
+   "prev_function": "exemplifies",
+   "relabel": {
+    "by": "lineage verifier (quoted citing sentence)",
+    "date": "2026-10-12",
+    "evidence": "Title/abstract: “Using OpenTuner”"
+   }
   },
   {
    "title": "6.338 Project Report: Implementing PetaBricks in Julia",
@@ -272,6 +382,24 @@
     "own-group"
    ],
    "evidence": "abstract"
+  },
+  {
+   "title": "Exploring Parallel Algorithmic Choices for Graph Analytics",
+   "function": "adopts-idea",
+   "split": "detailed",
+   "year": 2019,
+   "authors": "Akif Rehman",
+   "url": "https://www.semanticscholar.org/paper/768a63aede6e2b232d2258f2ad2a7ffb0225347f",
+   "cited_by": 0,
+   "centrality": "engaged",
+   "confidence": "high",
+   "evidence": "contexts",
+   "prev_function": "positions",
+   "relabel": {
+    "by": "lineage verifier (quoted citing sentence)",
+    "date": "2026-10-12",
+    "evidence": "Title/abstract: “Algorithmic Choices”"
+   }
   },
   {
    "title": "Conditional component composition for GPU-based systems",
@@ -578,24 +706,6 @@
     "exemplifies"
    ],
    "evidence": "abstract"
-  },
-  {
-   "title": "Exploring Parallel Algorithmic Choices for Graph Analytics",
-   "function": "adopts-idea",
-   "split": "detailed",
-   "year": 2019,
-   "authors": "Akif Rehman",
-   "url": "https://www.semanticscholar.org/paper/768a63aede6e2b232d2258f2ad2a7ffb0225347f",
-   "cited_by": 0,
-   "centrality": "engaged",
-   "confidence": "high",
-   "evidence": "contexts",
-   "prev_function": "positions",
-   "relabel": {
-    "by": "lineage verifier (quoted citing sentence)",
-    "date": "2026-10-12",
-    "evidence": "Title/abstract: “Algorithmic Choices”"
-   }
   },
   {
    "title": "Finding and Exploiting Parallelism with Data-Structure-Aware Static and Dynamic Analysis",
@@ -2331,50 +2441,6 @@
    "evidence": "contexts"
   },
   {
-   "title": "Autotuning CUDA compiler parameters for heterogeneous applications using the OpenTuner framework",
-   "function": "uses-tool",
-   "split": "passing",
-   "year": 2017,
-   "venue": "Concurrency and Computation Practice and Experience",
-   "authors": "Pedro Bruel, Marcos Amarís, Alfredo Goldman",
-   "url": "https://doi.org/10.1002/cpe.3973",
-   "cited_by": 14,
-   "centrality": "peripheral",
-   "confidence": "high",
-   "evidence": "contexts",
-   "prev_function": "exemplifies",
-   "relabel": {
-    "by": "lineage verifier (quoted citing sentence)",
-    "date": "2026-10-12",
-    "evidence": "Title/abstract: “using the OpenTuner framework”"
-   }
-  },
-  {
-   "title": "Autotuning high-level synthesis for FPGAs using OpenTuner and LegUp",
-   "function": "uses-tool",
-   "split": "passing",
-   "year": 2017,
-   "venue": "International Conference on Reconfigurable Computing and FPGAs",
-   "authors": "P. Bruel, A. Goldman, S. R. Chalamalasetti et al.",
-   "url": "https://doi.org/10.1109/reconfig.2017.8279778",
-   "cited_by": 7,
-   "centrality": "peripheral",
-   "confidence": "low",
-   "secondary": [
-    "surveys"
-   ],
-   "flags": [
-    "own-group"
-   ],
-   "evidence": "abstract",
-   "prev_function": "exemplifies",
-   "relabel": {
-    "by": "lineage verifier (quoted citing sentence)",
-    "date": "2026-10-12",
-    "evidence": "Title/abstract: “using OpenTuner and LegUp”"
-   }
-  },
-  {
    "title": "BOAT",
    "function": "exemplifies",
    "split": "passing",
@@ -2553,7 +2619,7 @@
    "split": "passing",
    "year": 2016,
    "venue": "Brazilian Symposium on Computing System Engineering",
-   "authors": "Jo�ão Gabriel Reis, Antônio Augusto Fröhlich",
+   "authors": "João Gabriel Reis, Antônio Augusto Fröhlich",
    "url": "https://doi.org/10.1109/sbesc.2016.023",
    "cited_by": 0,
    "centrality": "peripheral",
@@ -2609,27 +2675,6 @@
    "centrality": "peripheral",
    "confidence": "high",
    "evidence": "contexts"
-  },
-  {
-   "title": "Autotuning GPU Compiler Parameters Using OpenTuner",
-   "function": "uses-tool",
-   "split": "passing",
-   "year": 2015,
-   "authors": "P. Bruel, Marcos Amarís, A. Goldman",
-   "url": "https://doi.org/10.5753/wscad.2015.14268",
-   "cited_by": 5,
-   "centrality": "peripheral",
-   "confidence": "medium",
-   "flags": [
-    "polluted-contexts"
-   ],
-   "evidence": "contexts",
-   "prev_function": "exemplifies",
-   "relabel": {
-    "by": "lineage verifier (quoted citing sentence)",
-    "date": "2026-10-12",
-    "evidence": "Title/abstract: “Using OpenTuner”"
-   }
   },
   {
    "title": "CAreDroid",
@@ -2772,7 +2817,7 @@
    "split": "passing",
    "year": 2015,
    "venue": "RSP",
-   "authors": "Jo�ão Gabriel Reis, Antônio Augusto Fröhlich, Lucas Wanner",
+   "authors": "João Gabriel Reis, Antônio Augusto Fröhlich, Lucas Wanner",
    "url": "https://doi.org/10.1109/rsp.2015.7416542",
    "cited_by": 5,
    "centrality": "peripheral",
@@ -3638,7 +3683,7 @@
    "evidence": "contexts"
   },
   {
-   "title": "Edinburgh Research Explorer Generating Performance Portable Code using Rewrite Rules: From High-Level Functional Expressions to High-Performance OpenCL Code",
+   "title": "Generating Performance Portable Code using Rewrite Rules: From High-Level Functional Expressions to High-Performance OpenCL Code",
    "function": "exemplifies",
    "split": "passing",
    "authors": "Michel Steuwer, Christian Fensch, S. Lindley et al.",
@@ -3903,28 +3948,6 @@
    "evidence": "fulltext"
   },
   {
-   "title": "Online-Autotuning in the Presence of Algorithmic Choice",
-   "function": "extends",
-   "split": "detailed",
-   "year": 2017,
-   "venue": "IEEE International Symposium on Parallel & Distributed Processing, Workshops and Phd Forum",
-   "authors": "Philip Pfaffe, Martin Tillmann, Sigmar Walter et al.",
-   "url": "https://doi.org/10.1109/ipdpsw.2017.28",
-   "cited_by": 13,
-   "centrality": "engaged",
-   "confidence": "high",
-   "secondary": [
-    "positions"
-   ],
-   "evidence": "contexts",
-   "prev_function": "detailed-citation",
-   "relabel": {
-    "by": "lineage verifier (quoted citing sentence)",
-    "date": "2026-10-12",
-    "evidence": "Title/abstract: “Algorithmic Choice”"
-   }
-  },
-  {
    "title": "Towards Enhancing Performance, Programmability, and Portability in Heterogeneous Computing",
    "function": "detailed-citation",
    "split": "detailed",
@@ -4071,29 +4094,6 @@
     "supports-claim"
    ],
    "evidence": "contexts"
-  },
-  {
-   "title": "OpenTuner",
-   "function": "extends",
-   "split": "detailed",
-   "year": 2014,
-   "venue": "International Conference on Parallel Architectures and Compilation Techniques",
-   "authors": "Jason Ansel, Shoaib Kamil, Kalyan Veeramachaneni et al.",
-   "url": "https://doi.org/10.1145/2628071.2628092",
-   "cited_by": 528,
-   "centrality": "engaged",
-   "confidence": "medium",
-   "flags": [
-    "own-group"
-   ],
-   "evidence": "abstract",
-   "commit": true,
-   "prev_function": "detailed-citation",
-   "relabel": {
-    "by": "author's genealogy, confirmed in the OpenTuner paper's full text",
-    "date": "2026-10-12",
-    "evidence": "OpenTuner (PACT'14) section 4.4 tunes PetaBricks programs and compares against “the native PetaBricks autotuner”."
-   }
   },
   {
    "title": "Optimization of algorithms with OPAL",
@@ -4323,7 +4323,7 @@
    "evidence": "abstract"
   },
   {
-   "title": "Lawrence Berkeley National Laboratory Recent Work Title Leveraging High Performance Computation for Statistical Wind Prediction Permalink",
+   "title": "Leveraging High Performance Computation for Statistical Wind Prediction",
    "function": "detailed-citation",
    "split": "detailed",
    "year": 2010,
@@ -5999,20 +5999,6 @@
     "polluted-contexts"
    ],
    "evidence": "fulltext"
-  },
-  {
-   "title": "Software Composition",
-   "function": "unknown",
-   "split": null,
-   "year": 2012,
-   "venue": "Lecture Notes in Computer Science",
-   "authors": "G. Goos, J. Hartmanis, J. Leeuwen et al.",
-   "url": "https://doi.org/10.1007/978-3-642-30564-1",
-   "cited_by": null,
-   "flags": [
-    "polluted-contexts"
-   ],
-   "evidence": "contexts"
   },
   {
    "title": "Static Guarantees for Coordinated Components: a Statically Typed Composition Model for Stream-Processing Networks",

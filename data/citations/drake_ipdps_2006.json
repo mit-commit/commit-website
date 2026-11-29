@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "key": "drake:ipdps:2006",
- "generated": "2026-11-27",
+ "generated": "2026-11-28",
  "codebook": "0.2",
  "counts": {
   "records_raw": 51,
@@ -11,6 +11,25 @@
   "gscholar": null
  },
  "citations": [
+  {
+   "title": "Using UML as a Front-end for StreamIt Programs Verification and Generation",
+   "function": "uses-tool",
+   "split": "detailed",
+   "year": 2010,
+   "venue": "J. Multim.",
+   "authors": "Fateh Boutekkouk, M. Benmohammed",
+   "url": "https://doi.org/10.4304/jmm.5.5.501-513",
+   "cited_by": 1,
+   "centrality": "peripheral",
+   "confidence": "medium",
+   "evidence": "abstract",
+   "prev_function": "exemplifies",
+   "relabel": {
+    "by": "lineage verifier (quoted citing sentence)",
+    "date": "2026-10-12",
+    "evidence": "Title/abstract: “StreamIt Programs Verification and Generation”"
+   }
+  },
   {
    "title": "The canals language and its compiler",
    "function": "adopts-idea",
@@ -330,25 +349,6 @@
    "centrality": "peripheral",
    "confidence": "low",
    "evidence": "abstract"
-  },
-  {
-   "title": "Using UML as a Front-end for StreamIt Programs Verification and Generation",
-   "function": "uses-tool",
-   "split": "passing",
-   "year": 2010,
-   "venue": "J. Multim.",
-   "authors": "Fateh Boutekkouk, M. Benmohammed",
-   "url": "https://doi.org/10.4304/jmm.5.5.501-513",
-   "cited_by": 1,
-   "centrality": "peripheral",
-   "confidence": "medium",
-   "evidence": "abstract",
-   "prev_function": "exemplifies",
-   "relabel": {
-    "by": "lineage verifier (quoted citing sentence)",
-    "date": "2026-10-12",
-    "evidence": "Title/abstract: “StreamIt Programs Verification and Generation”"
-   }
   },
   {
    "title": "A hybrid static/dynamic approach to scheduling stream programs",

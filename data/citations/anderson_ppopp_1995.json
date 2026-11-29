@@ -1,13 +1,13 @@
 {
  "schema": 1,
  "key": "anderson:ppopp:1995",
- "generated": "2026-11-27",
+ "generated": "2026-11-28",
  "codebook": "0.2",
  "counts": {
   "records_raw": 205,
   "works": 202,
   "commit": 7,
-  "judged": 132,
+  "judged": 134,
   "gscholar": null
  },
  "citations": [
@@ -1513,6 +1513,19 @@
    "evidence": "fulltext"
   },
   {
+   "title": "An automatic object inlining optimization and its evaluation",
+   "function": "passing-citation",
+   "split": "passing",
+   "year": 2000,
+   "venue": "ACM SIGPLAN Conference on Programming Language Design and Implementation (PLDI)",
+   "authors": "Julian Dolby, Andrew A. Chien",
+   "url": "https://doi.org/10.1145/349299.349344",
+   "cited_by": 102,
+   "centrality": "peripheral",
+   "confidence": "high",
+   "evidence": "fulltext"
+  },
+  {
    "title": "Cacheminer: A runtime approach to exploit cache locality on SMP",
    "function": "passing-citation",
    "split": "passing",
@@ -1523,6 +1536,19 @@
    "cited_by": 20,
    "centrality": "peripheral",
    "confidence": "medium",
+   "evidence": "fulltext"
+  },
+  {
+   "title": "Coarse-grain Task Parallel Processing Using the OpenMP Backend of the OSCAR Multigrain Parallelizing Compiler",
+   "function": "passing-citation",
+   "split": "passing",
+   "year": 2000,
+   "venue": "Lecture notes in computer science",
+   "authors": "Kazuhisa Ishizaka, Motoki Obata, Hironori Kasahara",
+   "url": "https://doi.org/10.1007/3-540-39999-2_43",
+   "cited_by": 8,
+   "centrality": "peripheral",
+   "confidence": "high",
    "evidence": "fulltext"
   },
   {
@@ -2225,20 +2251,6 @@
    "evidence": "abstract"
   },
   {
-   "title": "An automatic object inlining optimization and its evaluation",
-   "function": "unknown",
-   "split": null,
-   "year": 2000,
-   "venue": "ACM SIGPLAN Conference on Programming Language Design and Implementation (PLDI)",
-   "authors": "Julian Dolby, Andrew A. Chien",
-   "url": "https://doi.org/10.1145/349299.349344",
-   "cited_by": 102,
-   "flags": [
-    "polluted-contexts"
-   ],
-   "evidence": "fulltext"
-  },
-  {
    "title": "Guiding program transformations with modal performance models",
    "function": "unknown",
    "split": null,
@@ -2504,17 +2516,6 @@
    "evidence": "title_only"
   },
   {
-   "title": "Coarse-grain Task Parallel Processing Using the OpenMP Backend of the OSCAR Multigrain Parallelizing Compiler",
-   "function": "unclassified",
-   "split": null,
-   "year": 2000,
-   "venue": "Lecture notes in computer science",
-   "authors": "Kazuhisa Ishizaka, Motoki Obata, Hironori Kasahara",
-   "url": "https://doi.org/10.1007/3-540-39999-2_43",
-   "cited_by": 8,
-   "evidence": "title_only"
-  },
-  {
    "title": "Inter-array Data Regrouping",
    "function": "unclassified",
    "split": null,
@@ -2526,7 +2527,7 @@
    "evidence": "title_only"
   },
   {
-   "title": "Untitled",
+   "title": "Transformations of a 3D Image Reconstruction Algorithm for Data Transfer and Storage Optimisation",
    "function": "unclassified",
    "split": null,
    "year": 2000,

@@ -1,13 +1,13 @@
 {
  "schema": 1,
  "key": "zhao:cc:2008",
- "generated": "2026-11-27",
+ "generated": "2026-11-28",
  "codebook": "0.2",
  "counts": {
   "records_raw": 81,
-  "works": 66,
+  "works": 64,
   "commit": 6,
-  "judged": 52,
+  "judged": 51,
   "gscholar": null
  },
  "citations": [
@@ -404,17 +404,6 @@
    "evidence": "contexts"
   },
   {
-   "title": "Proceedings of the 16th ACM SIGPLAN International Conference on Software Language Engineering",
-   "function": "passing-citation",
-   "split": "passing",
-   "year": 2023,
-   "url": "https://doi.org/10.1145/3623476",
-   "cited_by": 2,
-   "centrality": "peripheral",
-   "confidence": "high",
-   "evidence": "fulltext"
-  },
-  {
    "title": "Temporal Breakpoints for Multiverse Debugging",
    "function": "passing-citation",
    "split": "passing",
@@ -787,20 +776,6 @@
    "authors": "Huynh Tu Dang, Fabien Hermenier",
    "url": "https://doi.org/10.1145/2524224.2524226",
    "cited_by": 18,
-   "flags": [
-    "polluted-contexts"
-   ],
-   "evidence": "fulltext"
-  },
-  {
-   "title": "Proceedings of the Twenty-Fourth ACM Symposium on Operating Systems Principles",
-   "function": "unknown",
-   "split": null,
-   "year": 2013,
-   "venue": "Symposium on Operating Systems Principles",
-   "authors": "M. Kaminsky, M. Dahlin",
-   "url": "https://doi.org/10.1145/2517349",
-   "cited_by": 82,
    "flags": [
     "polluted-contexts"
    ],

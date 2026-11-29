@@ -1,11 +1,11 @@
 {
  "schema": 1,
  "key": "ansel:pact:2014",
- "generated": "2026-11-27",
+ "generated": "2026-11-28",
  "codebook": "0.2",
  "counts": {
   "records_raw": 899,
-  "works": 817,
+  "works": 816,
   "commit": 21,
   "judged": 717,
   "gscholar": null
@@ -861,6 +861,27 @@
    "evidence": "fulltext"
   },
   {
+   "title": "Exploring Parallel Algorithmic Choices for Graph Analytics",
+   "function": "uses-tool",
+   "split": "detailed",
+   "year": 2019,
+   "authors": "Akif Rehman",
+   "url": "https://www.semanticscholar.org/paper/768a63aede6e2b232d2258f2ad2a7ffb0225347f",
+   "cited_by": 0,
+   "centrality": "engaged",
+   "confidence": "high",
+   "secondary": [
+    "positions"
+   ],
+   "evidence": "contexts",
+   "prev_function": "baseline",
+   "relabel": {
+    "by": "lineage verifier (quoted citing sentence)",
+    "date": "2026-10-12",
+    "evidence": "OpenTuner optimized [12] SSSP and A* for strict, relax and unordered parallel variations running on the Intel Xeon E5-2650 v3 (40 core) machine"
+   }
+  },
+  {
    "title": "Generating Portable High-Performance Code via Multi-Dimensional Homomorphisms",
    "function": "uses-tool",
    "split": "detailed",
@@ -1074,6 +1095,18 @@
    "evidence": "contexts"
   },
   {
+   "title": "A Study of Clustering Techniques and Hierarchical Matrix Formats for Kernel Ridge Regression",
+   "function": "uses-tool",
+   "split": "detailed",
+   "year": 2018,
+   "authors": "Gustavo Chavez, Yang Liu, P. Ghysels et al.",
+   "url": "https://www.semanticscholar.org/paper/eecd741b92183b5b848fe41d61e10bbee758ed3d",
+   "cited_by": 0,
+   "centrality": "engaged",
+   "confidence": "high",
+   "evidence": "contexts"
+  },
+  {
    "title": "Algorithm Selection of MPI Collectives Using Machine Learning Techniques",
    "function": "uses-tool",
    "split": "detailed",
@@ -1188,18 +1221,6 @@
    "flags": [
     "polluted-contexts"
    ],
-   "evidence": "contexts"
-  },
-  {
-   "title": "Lawrence Berkeley National Laboratory Recent Work Title A Study of Clustering Techniques and Hierarchical Matrix Formats for Kernel Ridge Regression Permalink",
-   "function": "uses-tool",
-   "split": "detailed",
-   "year": 2018,
-   "authors": "Gustavo Chavez, Yang Liu, P. Ghysels et al.",
-   "url": "https://www.semanticscholar.org/paper/eecd741b92183b5b848fe41d61e10bbee758ed3d",
-   "cited_by": 0,
-   "centrality": "engaged",
-   "confidence": "high",
    "evidence": "contexts"
   },
   {
@@ -1323,6 +1344,29 @@
     "supports-claim"
    ],
    "evidence": "contexts"
+  },
+  {
+   "title": "Autotuning divide‐and‐conquer stencil computations",
+   "function": "uses-tool",
+   "split": "detailed",
+   "year": 2017,
+   "venue": "Concurrency and Computation Practice and Experience",
+   "authors": "Ekanathan Palamadai Natarajan, Maryam Mehri Dehnavi, Charles E. Leiserson",
+   "url": "https://doi.org/10.1002/cpe.4127",
+   "cited_by": 4,
+   "centrality": "engaged",
+   "confidence": "high",
+   "secondary": [
+    "supports-claim",
+    "detailed-citation"
+   ],
+   "evidence": "contexts",
+   "prev_function": "baseline",
+   "relabel": {
+    "by": "lineage verifier (quoted citing sentence)",
+    "date": "2026-10-12",
+    "evidence": "we used the state-of-the-art OpenTuner framework [31] to perform heuristic search over the the base domain, and find optimal values for the threshold constants"
+   }
   },
   {
    "title": "Autotuning high-level synthesis for FPGAs using OpenTuner and LegUp",
@@ -2954,27 +2998,6 @@
    "evidence": "abstract"
   },
   {
-   "title": "Exploring Parallel Algorithmic Choices for Graph Analytics",
-   "function": "uses-tool",
-   "split": "detailed",
-   "year": 2019,
-   "authors": "Akif Rehman",
-   "url": "https://www.semanticscholar.org/paper/768a63aede6e2b232d2258f2ad2a7ffb0225347f",
-   "cited_by": 0,
-   "centrality": "engaged",
-   "confidence": "high",
-   "secondary": [
-    "positions"
-   ],
-   "evidence": "contexts",
-   "prev_function": "baseline",
-   "relabel": {
-    "by": "lineage verifier (quoted citing sentence)",
-    "date": "2026-10-12",
-    "evidence": "OpenTuner optimized [12] SSSP and A* for strict, relax and unordered parallel variations running on the Intel Xeon E5-2650 v3 (40 core) machine"
-   }
-  },
-  {
    "title": "FuncyTuner",
    "function": "baseline",
    "split": "detailed",
@@ -3086,29 +3109,6 @@
     "detailed-citation"
    ],
    "evidence": "contexts"
-  },
-  {
-   "title": "Autotuning divide‐and‐conquer stencil computations",
-   "function": "uses-tool",
-   "split": "detailed",
-   "year": 2017,
-   "venue": "Concurrency and Computation Practice and Experience",
-   "authors": "Ekanathan Palamadai Natarajan, Maryam Mehri Dehnavi, Charles E. Leiserson",
-   "url": "https://doi.org/10.1002/cpe.4127",
-   "cited_by": 4,
-   "centrality": "engaged",
-   "confidence": "high",
-   "secondary": [
-    "supports-claim",
-    "detailed-citation"
-   ],
-   "evidence": "contexts",
-   "prev_function": "baseline",
-   "relabel": {
-    "by": "lineage verifier (quoted citing sentence)",
-    "date": "2026-10-12",
-    "evidence": "we used the state-of-the-art OpenTuner framework [31] to perform heuristic search over the the base domain, and find optimal values for the threshold constants"
-   }
   },
   {
    "title": "Autotuning Stencil Computations with Structural Ordinal Regression Learning",
@@ -6225,6 +6225,17 @@
    "evidence": "fulltext"
   },
   {
+   "title": "Cross-Layer Approximate Computing: From Circuits to Algorithms",
+   "function": "exemplifies",
+   "split": "passing",
+   "year": 2020,
+   "url": "https://www.semanticscholar.org/paper/b04ee2f24f228955f86997f289c2e1aa5d1adb6c",
+   "cited_by": 0,
+   "centrality": "peripheral",
+   "confidence": "medium",
+   "evidence": "contexts"
+  },
+  {
    "title": "EGGS: Sparsity‐Specific Code Generation",
    "function": "exemplifies",
    "split": "passing",
@@ -6396,17 +6407,6 @@
    "cited_by": 6,
    "centrality": "peripheral",
    "confidence": "high",
-   "evidence": "contexts"
-  },
-  {
-   "title": "THE UNIVERSITY OF CHICAGO CROSS-LAYER APPROXIMATE COMPUTING: FROM CIRTCUITS TO ALGORITHMS A DISSERTATION SUBMITTED TO THE FACULTY OF THE DIVISION OF THE PHYSICAL SCIENCE DIVISION IN CANDIDACY FOR THE DEGREE OF DOCTOR OF PHILOSOPHY",
-   "function": "exemplifies",
-   "split": "passing",
-   "year": 2020,
-   "url": "https://www.semanticscholar.org/paper/b04ee2f24f228955f86997f289c2e1aa5d1adb6c",
-   "cited_by": 0,
-   "centrality": "peripheral",
-   "confidence": "medium",
    "evidence": "contexts"
   },
   {
@@ -10466,20 +10466,6 @@
    "evidence": "abstract"
   },
   {
-   "title": "High Performance Computing: 35th International Conference, ISC High Performance 2020, Frankfurt/Main, Germany, June 22–25, 2020, Proceedings",
-   "function": "unknown",
-   "split": null,
-   "year": 2020,
-   "venue": "ISC High Performance",
-   "authors": "P. Sadayappan, B. Chamberlain, Guido Juckeland et al.",
-   "url": "https://doi.org/10.1007/978-3-030-50743-5",
-   "cited_by": 6,
-   "flags": [
-    "polluted-contexts"
-   ],
-   "evidence": "abstract"
-  },
-  {
    "title": "Learning to Schedule Halide Pipelines for the GPU.",
    "function": "unknown",
    "split": null,
@@ -11158,21 +11144,21 @@
    "evidence": "title_only"
   },
   {
+   "title": "Bayesian Optimization for auto-tuning GPU kernels",
+   "function": "unclassified",
+   "split": null,
+   "authors": "Floris-Jan Willemsen, R. V. Nieuwpoort, B. V. Werkhoven",
+   "url": "https://www.semanticscholar.org/paper/b6f70b9a25b49c4dbe1e0cec03060835f358bba9",
+   "cited_by": 23,
+   "evidence": "title_only"
+  },
+  {
    "title": "dEsign enVironmEnt foR Extreme-Scale big data analyTics on heterogeneous platforms",
    "function": "unclassified",
    "split": null,
    "authors": "SK Syg, Christian Pilato – Politecnico, Di Milano",
    "url": "https://www.semanticscholar.org/paper/8c435e653c32b84abdfbd8f8cab440658d58ba43",
    "cited_by": 1,
-   "evidence": "title_only"
-  },
-  {
-   "title": "Edinburgh Research Explorer Revealing Compiler Heuristics through Automated Discovery and Optimization",
-   "function": "unclassified",
-   "split": null,
-   "authors": "Volker Seeker, Chris Cummins, Murray Cole et al.",
-   "url": "https://www.semanticscholar.org/paper/bd6b2c1c7203bbecb6dc151c46b4eac1f6965b94",
-   "cited_by": 0,
    "evidence": "title_only"
   },
   {
@@ -11193,21 +11179,21 @@
    "evidence": "title_only"
   },
   {
+   "title": "Revealing Compiler Heuristics through Automated Discovery and Optimization",
+   "function": "unclassified",
+   "split": null,
+   "authors": "Volker Seeker, Chris Cummins, Murray Cole et al.",
+   "url": "https://www.semanticscholar.org/paper/bd6b2c1c7203bbecb6dc151c46b4eac1f6965b94",
+   "cited_by": 0,
+   "evidence": "title_only"
+  },
+  {
    "title": "SemanticXR: Low Power, Real-time Queryable Semantic Mapping with a Device-Cloud Architecture",
    "function": "unclassified",
    "split": null,
    "authors": "Rahul Singh, Devdeep Ray, Connor Smith et al.",
    "url": "https://www.semanticscholar.org/paper/d31b352fc7fce19bed9078dd4959a8a0688001ab",
    "cited_by": 0,
-   "evidence": "title_only"
-  },
-  {
-   "title": "UvA-DARE (Digital Academic Repository) Bayesian Optimization for auto-tuning GPU kernels",
-   "function": "unclassified",
-   "split": null,
-   "authors": "Floris-Jan Willemsen, R. V. Nieuwpoort, B. V. Werkhoven",
-   "url": "https://www.semanticscholar.org/paper/b6f70b9a25b49c4dbe1e0cec03060835f358bba9",
-   "cited_by": 23,
    "evidence": "title_only"
   }
  ]

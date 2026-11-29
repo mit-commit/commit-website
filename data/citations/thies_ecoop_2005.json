@@ -1,13 +1,13 @@
 {
  "schema": 1,
  "key": "thies:ecoop:2005",
- "generated": "2026-11-27",
+ "generated": "2026-11-28",
  "codebook": "0.2",
  "counts": {
   "records_raw": 188,
-  "works": 158,
+  "works": 154,
   "commit": 0,
-  "judged": 140,
+  "judged": 137,
   "gscholar": null
  },
  "citations": [
@@ -306,19 +306,6 @@
    "evidence": "abstract"
   },
   {
-   "title": "Proceedings of Formal Methods in Computer Aided Design, FMCAD 2006",
-   "function": "positions",
-   "split": "detailed",
-   "year": 2006,
-   "venue": "Texas ScholarWorks (Texas Digital Library)",
-   "authors": "Formal Methods in Computer Aided Design",
-   "url": "https://openalex.org/W7208567334",
-   "cited_by": 0,
-   "centrality": "engaged",
-   "confidence": "high",
-   "evidence": "fulltext"
-  },
-  {
    "title": "Discovering Concurrency Errors",
    "function": "surveys",
    "split": "detailed",
@@ -467,22 +454,6 @@
    "centrality": "peripheral",
    "confidence": "low",
    "evidence": "abstract+contexts"
-  },
-  {
-   "title": "Model Checking Software",
-   "function": "supports-claim",
-   "split": "detailed",
-   "year": 2015,
-   "venue": "Lecture Notes in Computer Science",
-   "authors": "B. Fischer, J. Geldenhuys",
-   "url": "https://doi.org/10.1007/978-3-319-23404-5",
-   "cited_by": 9,
-   "centrality": "engaged",
-   "confidence": "high",
-   "secondary": [
-    "detailed-citation"
-   ],
-   "evidence": "fulltext"
   },
   {
    "title": "ConLock: a constraint-based approach to dynamic checking on deadlocks in multithreaded programs",
@@ -1067,22 +1038,6 @@
    "cited_by": 12,
    "centrality": "peripheral",
    "confidence": "medium",
-   "evidence": "fulltext"
-  },
-  {
-   "title": "Automated Technology for Verification and Analysis",
-   "function": "passing-citation",
-   "split": "passing",
-   "year": 2017,
-   "venue": "Lecture Notes in Computer Science",
-   "authors": "J. Kittler, F. Mattern, J.C. Mitchell",
-   "url": "https://doi.org/10.1007/978-3-319-68167-2",
-   "cited_by": 13,
-   "centrality": "peripheral",
-   "confidence": "high",
-   "flags": [
-    "polluted-contexts"
-   ],
    "evidence": "fulltext"
   },
   {
@@ -1972,20 +1927,6 @@
     "polluted-contexts"
    ],
    "evidence": "abstract"
-  },
-  {
-   "title": "Tools and Methods of Program Analysis",
-   "function": "unknown",
-   "split": null,
-   "year": 2017,
-   "venue": "Communications in Computer and Information Science",
-   "authors": "V. Itsykson, A. Scedrov, V. Zakharov",
-   "url": "https://doi.org/10.1007/978-3-319-71734-0",
-   "cited_by": 0,
-   "flags": [
-    "polluted-contexts"
-   ],
-   "evidence": "contexts"
   },
   {
    "title": "A flexible simulaton framework for the study of deadlock resolution algorithms in multicore systems",

@@ -1,13 +1,13 @@
 {
  "schema": 1,
  "key": "hall:sc:1995",
- "generated": "2026-11-27",
+ "generated": "2026-11-28",
  "codebook": "0.2",
  "counts": {
   "records_raw": 228,
   "works": 182,
   "commit": 9,
-  "judged": 142,
+  "judged": 143,
   "gscholar": null
  },
  "citations": [
@@ -244,6 +244,23 @@
    "evidence": "contexts"
   },
   {
+   "title": "Achieving High Performance on Digital AlphaServerswith the SUIF",
+   "function": "uses-tool",
+   "split": "detailed",
+   "year": 1999,
+   "authors": "CompilerJennifer, M., Andersony et al.",
+   "url": "https://www.semanticscholar.org/paper/ab6c4287c8dde1674b93c216a1c30f050d4c798f",
+   "cited_by": 0,
+   "evidence": "title_only",
+   "commit": true,
+   "prev_function": "unclassified",
+   "relabel": {
+    "by": "lineage verifier (quoted citing sentence)",
+    "date": "2026-10-12",
+    "evidence": "Title/abstract: “with the SUIF”"
+   }
+  },
+  {
    "title": "Combining Compile‐Time and Run‐Time Parallelization",
    "function": "uses-tool",
    "split": "detailed",
@@ -393,6 +410,53 @@
     "own-group"
    ],
    "evidence": "abstract"
+  },
+  {
+   "title": "Getting Performance out of Multiprocessorswith the SUIF",
+   "function": "uses-tool",
+   "split": "detailed",
+   "year": 1996,
+   "authors": "CompilerMary, W., Hally et al.",
+   "url": "https://www.semanticscholar.org/paper/9d37863b570165bf1706159622850e940f88b27b",
+   "cited_by": 0,
+   "centrality": "peripheral",
+   "confidence": "medium",
+   "secondary": [
+    "passing-citation"
+   ],
+   "flags": [
+    "own-group"
+   ],
+   "evidence": "contexts",
+   "prev_function": "detailed-citation",
+   "relabel": {
+    "by": "lineage verifier (quoted citing sentence)",
+    "date": "2026-10-12",
+    "evidence": "Title/abstract: “with the SUIF”"
+   }
+  },
+  {
+   "title": "Maximizing Multiprocessor Performance with the SUIF Compiler",
+   "function": "uses-tool",
+   "split": "detailed",
+   "year": 1996,
+   "venue": "Digital technical journal of Digital Equipment Corporation",
+   "authors": "Mary W. Hall, Jennifer M. Anderson, Saman P. Amarasinghe et al.",
+   "url": "https://doi.org/10.1109/2.546613",
+   "cited_by": 5,
+   "centrality": "peripheral",
+   "confidence": "medium",
+   "flags": [
+    "own-group"
+   ],
+   "evidence": "contexts",
+   "commit": true,
+   "prev_function": "detailed-citation",
+   "relabel": {
+    "by": "lineage verifier (quoted citing sentence)",
+    "date": "2026-10-12",
+    "evidence": "Title/abstract: “with the SUIF Compiler”"
+   }
   },
   {
    "title": "Memory Referencing Behavior in Compiler-Parallelized Applications",
@@ -1265,53 +1329,6 @@
    "commit": true
   },
   {
-   "title": "Getting Performance out of Multiprocessorswith the SUIF",
-   "function": "uses-tool",
-   "split": "detailed",
-   "year": 1996,
-   "authors": "CompilerMary, W., Hally et al.",
-   "url": "https://www.semanticscholar.org/paper/9d37863b570165bf1706159622850e940f88b27b",
-   "cited_by": 0,
-   "centrality": "peripheral",
-   "confidence": "medium",
-   "secondary": [
-    "passing-citation"
-   ],
-   "flags": [
-    "own-group"
-   ],
-   "evidence": "contexts",
-   "prev_function": "detailed-citation",
-   "relabel": {
-    "by": "lineage verifier (quoted citing sentence)",
-    "date": "2026-10-12",
-    "evidence": "Title/abstract: “with the SUIF”"
-   }
-  },
-  {
-   "title": "Maximizing Multiprocessor Performance with the SUIF Compiler",
-   "function": "uses-tool",
-   "split": "detailed",
-   "year": 1996,
-   "venue": "Digital technical journal of Digital Equipment Corporation",
-   "authors": "Mary W. Hall, Jennifer M. Anderson, Saman P. Amarasinghe et al.",
-   "url": "https://doi.org/10.1109/2.546613",
-   "cited_by": 5,
-   "centrality": "peripheral",
-   "confidence": "medium",
-   "flags": [
-    "own-group"
-   ],
-   "evidence": "contexts",
-   "commit": true,
-   "prev_function": "detailed-citation",
-   "relabel": {
-    "by": "lineage verifier (quoted citing sentence)",
-    "date": "2026-10-12",
-    "evidence": "Title/abstract: “with the SUIF Compiler”"
-   }
-  },
-  {
    "title": "Fine-Granular Computation and Data Layout Reorganization for Improving Locality",
    "function": "passing-citation",
    "split": "passing",
@@ -1912,9 +1929,9 @@
    "function": "passing-citation",
    "split": "passing",
    "year": 2000,
-   "venue": "ACM-SIGPLAN Symposium on Programming Language Design and Implementation",
+   "venue": "ACM SIGPLAN Notices",
    "authors": "Yuan Lin, David Padua",
-   "url": "https://doi.org/10.1145/349299.349322",
+   "url": "https://doi.org/10.1145/358438.349322",
    "cited_by": 36,
    "centrality": "peripheral",
    "confidence": "high",
@@ -2346,23 +2363,6 @@
    "url": "https://www.semanticscholar.org/paper/155419bf0cc1d1878353d1a6a56c1720da059533",
    "cited_by": 0,
    "evidence": "title_only"
-  },
-  {
-   "title": "Achieving High Performance on Digital AlphaServerswith the SUIF",
-   "function": "uses-tool",
-   "split": null,
-   "year": 1999,
-   "authors": "CompilerJennifer, M., Andersony et al.",
-   "url": "https://www.semanticscholar.org/paper/ab6c4287c8dde1674b93c216a1c30f050d4c798f",
-   "cited_by": 0,
-   "evidence": "title_only",
-   "commit": true,
-   "prev_function": "unclassified",
-   "relabel": {
-    "by": "lineage verifier (quoted citing sentence)",
-    "date": "2026-10-12",
-    "evidence": "Title/abstract: “with the SUIF”"
-   }
   },
   {
    "title": "Parallel Programming for Everyone",

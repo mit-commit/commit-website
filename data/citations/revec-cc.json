@@ -1,16 +1,55 @@
 {
  "schema": 1,
  "key": "revec-cc",
- "generated": "2026-11-27",
+ "generated": "2026-11-28",
  "codebook": "0.2",
  "counts": {
   "records_raw": 17,
   "works": 17,
   "commit": 0,
-  "judged": 16,
+  "judged": 17,
   "gscholar": null
  },
  "citations": [
+  {
+   "title": "An SLP Vectorization Method Based on Equivalent Extended Transformation",
+   "function": "extends",
+   "split": "detailed",
+   "year": 2022,
+   "venue": "Wireless Communications and Mobile Computing",
+   "authors": "Jing Ge Feng, Yeping He, Qiuming Tao et al.",
+   "url": "https://doi.org/10.1155/2022/1832522",
+   "cited_by": 2,
+   "centrality": "peripheral",
+   "confidence": "high",
+   "evidence": "contexts",
+   "prev_function": "passing-citation",
+   "relabel": {
+    "by": "lineage verifier (quoted citing sentence)",
+    "date": "2026-10-12",
+    "evidence": "Title/abstract: “SLP Vectorization Method Based on Equivalent Extended Transformation”"
+   }
+  },
+  {
+   "title": "PostSLP: Cross-Region Vectorization of Fully or Partially Vectorized Code",
+   "function": "extends",
+   "split": "detailed",
+   "year": 2021,
+   "venue": "Lecture notes in computer science",
+   "authors": "Vasileios Porpodas, Pushkar Ratnalikar",
+   "url": "https://doi.org/10.1007/978-3-030-72789-5_2",
+   "cited_by": 2,
+   "flags": [
+    "polluted-contexts"
+   ],
+   "evidence": "fulltext",
+   "prev_function": "unknown",
+   "relabel": {
+    "by": "lineage verifier (quoted citing sentence)",
+    "date": "2026-10-12",
+    "evidence": "Title/abstract: “PostSLP: Cross-Region Vectorization of Fully or Partially Vectorized Code”"
+   }
+  },
   {
    "title": "Optimizing Irregular Computations on Parallel Processors",
    "function": "uses-benchmark",
@@ -170,25 +209,6 @@
    "evidence": "fulltext"
   },
   {
-   "title": "An SLP Vectorization Method Based on Equivalent Extended Transformation",
-   "function": "extends",
-   "split": "passing",
-   "year": 2022,
-   "venue": "Wireless Communications and Mobile Computing",
-   "authors": "Jing Ge Feng, Yeping He, Qiuming Tao et al.",
-   "url": "https://doi.org/10.1155/2022/1832522",
-   "cited_by": 2,
-   "centrality": "peripheral",
-   "confidence": "high",
-   "evidence": "contexts",
-   "prev_function": "passing-citation",
-   "relabel": {
-    "by": "lineage verifier (quoted citing sentence)",
-    "date": "2026-10-12",
-    "evidence": "Title/abstract: “SLP Vectorization Method Based on Equivalent Extended Transformation”"
-   }
-  },
-  {
    "title": "Effective exploitation of SIMD resources in cross-ISA virtualization",
    "function": "passing-citation",
    "split": "passing",
@@ -226,26 +246,6 @@
    "centrality": "peripheral",
    "confidence": "high",
    "evidence": "fulltext"
-  },
-  {
-   "title": "PostSLP: Cross-Region Vectorization of Fully or Partially Vectorized Code",
-   "function": "extends",
-   "split": null,
-   "year": 2021,
-   "venue": "Lecture notes in computer science",
-   "authors": "Vasileios Porpodas, Pushkar Ratnalikar",
-   "url": "https://doi.org/10.1007/978-3-030-72789-5_2",
-   "cited_by": 2,
-   "flags": [
-    "polluted-contexts"
-   ],
-   "evidence": "fulltext",
-   "prev_function": "unknown",
-   "relabel": {
-    "by": "lineage verifier (quoted citing sentence)",
-    "date": "2026-10-12",
-    "evidence": "Title/abstract: “PostSLP: Cross-Region Vectorization of Fully or Partially Vectorized Code”"
-   }
   }
  ]
 }

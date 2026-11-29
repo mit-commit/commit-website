@@ -1,13 +1,13 @@
 {
  "schema": 1,
  "key": "gordon:asplos:2002",
- "generated": "2026-11-27",
+ "generated": "2026-11-28",
  "codebook": "0.2",
  "counts": {
   "records_raw": 543,
   "works": 420,
   "commit": 28,
-  "judged": 355,
+  "judged": 356,
   "gscholar": null
  },
  "citations": [
@@ -428,6 +428,26 @@
     "own-group"
    ],
    "evidence": "abstract"
+  },
+  {
+   "title": "Compiling Stream-Language Applications to a Reconfigurable Array Processor",
+   "function": "uses-tool",
+   "split": "detailed",
+   "year": 2005,
+   "venue": "International Conference on Engineering of Reconfigurable Systems and Algorithms",
+   "authors": "Zain-ul-Abdin, B. Svensson",
+   "url": "https://openalex.org/W78688708",
+   "cited_by": 2,
+   "flags": [
+    "polluted-contexts"
+   ],
+   "evidence": "contexts",
+   "prev_function": "unknown",
+   "relabel": {
+    "by": "lineage verifier (quoted citing sentence)",
+    "date": "2026-10-12",
+    "evidence": "Now the code generation of StreamIt primitives is described."
+   }
   },
   {
    "title": "Teleport messaging for distributed stream programs",
@@ -3711,6 +3731,18 @@
    "evidence": "contexts"
   },
   {
+   "title": "Asynchronous Stream Processing with S-Net",
+   "function": "detailed-citation",
+   "split": "detailed",
+   "year": 2010,
+   "authors": "Clemens Grelck, Sven-Bodo Scholz, Alex Shafarenko",
+   "url": "https://www.semanticscholar.org/paper/0371260649863ce8f02b12c155c8edd2cfd727d3",
+   "cited_by": 0,
+   "centrality": "peripheral",
+   "confidence": "high",
+   "evidence": "contexts"
+  },
+  {
    "title": "Partitioning streaming parallelism for multi-cores",
    "function": "detailed-citation",
    "split": "detailed",
@@ -3724,18 +3756,6 @@
    "secondary": [
     "exemplifies"
    ],
-   "evidence": "contexts"
-  },
-  {
-   "title": "UvA-DARE ( Digital Academic Repository ) Asynchronous stream processing with SNet Grelck",
-   "function": "detailed-citation",
-   "split": "detailed",
-   "year": 2010,
-   "authors": "A. Shafarenko",
-   "url": "https://www.semanticscholar.org/paper/0371260649863ce8f02b12c155c8edd2cfd727d3",
-   "cited_by": 0,
-   "centrality": "peripheral",
-   "confidence": "high",
    "evidence": "contexts"
   },
   {
@@ -5428,26 +5448,6 @@
     "polluted-contexts"
    ],
    "evidence": "abstract"
-  },
-  {
-   "title": "Compiling Stream-Language Applications to a Reconfigurable Array Processor",
-   "function": "uses-tool",
-   "split": null,
-   "year": 2005,
-   "venue": "International Conference on Engineering of Reconfigurable Systems and Algorithms",
-   "authors": "Zain-ul-Abdin, B. Svensson",
-   "url": "https://openalex.org/W78688708",
-   "cited_by": 2,
-   "flags": [
-    "polluted-contexts"
-   ],
-   "evidence": "contexts",
-   "prev_function": "unknown",
-   "relabel": {
-    "by": "lineage verifier (quoted citing sentence)",
-    "date": "2026-10-12",
-    "evidence": "Now the code generation of StreamIt primitives is described."
-   }
   },
   {
    "title": "Reptile : a distributed ILP compiler",

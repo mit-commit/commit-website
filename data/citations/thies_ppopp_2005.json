@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "key": "thies:ppopp:2005",
- "generated": "2026-11-27",
+ "generated": "2026-11-28",
  "codebook": "0.2",
  "counts": {
   "records_raw": 89,
@@ -101,6 +101,27 @@
    ],
    "evidence": "contexts",
    "commit": true
+  },
+  {
+   "title": "Integrating stream parallelism and task parallelism in a dataflow programming model",
+   "function": "adopts-idea",
+   "split": "detailed",
+   "year": 2012,
+   "authors": "Dragos Sbirlea",
+   "url": "https://www.semanticscholar.org/paper/cd893abb1228f4422293522604f8e88a824491cd",
+   "cited_by": 0,
+   "centrality": "peripheral",
+   "confidence": "medium",
+   "secondary": [
+    "detailed-citation"
+   ],
+   "evidence": "contexts",
+   "prev_function": "supports-claim",
+   "relabel": {
+    "by": "lineage verifier (quoted citing sentence)",
+    "date": "2026-10-12",
+    "evidence": "The decoupling between the data and control can be used to emulate StreamIt’s message passing [23], by making the signaler the control producer of the filter."
+   }
   },
   {
    "title": "Checking for Circular Dependencies in Distributed Stream Programs",
@@ -297,27 +318,6 @@
     "detailed-citation"
    ],
    "evidence": "contexts"
-  },
-  {
-   "title": "Integrating stream parallelism and task parallelism in a dataflow programming model",
-   "function": "adopts-idea",
-   "split": "detailed",
-   "year": 2012,
-   "authors": "Dragos Sbirlea",
-   "url": "https://www.semanticscholar.org/paper/cd893abb1228f4422293522604f8e88a824491cd",
-   "cited_by": 0,
-   "centrality": "peripheral",
-   "confidence": "medium",
-   "secondary": [
-    "detailed-citation"
-   ],
-   "evidence": "contexts",
-   "prev_function": "supports-claim",
-   "relabel": {
-    "by": "lineage verifier (quoted citing sentence)",
-    "date": "2026-10-12",
-    "evidence": "The decoupling between the data and control can be used to emulate StreamIt’s message passing [23], by making the signaler the control producer of the filter."
-   }
   },
   {
    "title": "Tÿcho",

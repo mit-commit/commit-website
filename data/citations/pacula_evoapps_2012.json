@@ -1,13 +1,13 @@
 {
  "schema": 1,
  "key": "pacula:evoapps:2012",
- "generated": "2026-11-27",
+ "generated": "2026-11-28",
  "codebook": "0.2",
  "counts": {
   "records_raw": 26,
-  "works": 22,
+  "works": 21,
   "commit": 2,
-  "judged": 20,
+  "judged": 19,
   "gscholar": null
  },
  "citations": [
@@ -203,22 +203,6 @@
    ],
    "evidence": "abstract",
    "commit": true
-  },
-  {
-   "title": "Applications of Evolutionary Computation",
-   "function": "detailed-citation",
-   "split": "detailed",
-   "year": 2012,
-   "venue": "Lecture notes in computer science",
-   "authors": "Cecilia Di Chio, Georgios N. Yannakakis, A. Şima Uyar et al.",
-   "url": "https://doi.org/10.1007/978-3-642-29178-4",
-   "cited_by": 1,
-   "centrality": "core",
-   "confidence": "high",
-   "flags": [
-    "own-group"
-   ],
-   "evidence": "fulltext"
   },
   {
    "title": "Adaptive Operator Selection for Meta-Heuristics: A Survey",

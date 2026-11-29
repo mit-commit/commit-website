@@ -1,16 +1,53 @@
 {
  "schema": 1,
  "key": "wilson:sigplan:1994",
- "generated": "2026-11-27",
+ "generated": "2026-11-28",
  "codebook": "0.2",
  "counts": {
   "records_raw": 840,
-  "works": 685,
+  "works": 684,
   "commit": 22,
-  "judged": 510,
+  "judged": 514,
   "gscholar": null
  },
  "citations": [
+  {
+   "title": "Program Transformations and Memory Architecture Optimizations for High-Level Synthesis of Hardware Accelerators. (Transformations de programmes et optimisations de l'architecture mémoire pour la synthèse de haut niveau d'accélérateurs matériels)",
+   "function": "extends",
+   "split": "detailed",
+   "year": 2010,
+   "authors": "Alexandru Plesco",
+   "url": "https://www.semanticscholar.org/paper/91e9c09e2cb72c2bb7f31292452784e0dffc047e",
+   "cited_by": 14,
+   "centrality": "peripheral",
+   "confidence": "high",
+   "secondary": [
+    "exemplifies"
+   ],
+   "evidence": "contexts",
+   "prev_function": "detailed-citation",
+   "relabel": {
+    "by": "lineage verifier (quoted citing sentence)",
+    "date": "2026-10-12",
+    "evidence": "It is based on the SUIF research compiler [108]."
+   }
+  },
+  {
+   "title": "SUIF EXPLORER :A N I NTERACTIVE AND INTERPROCEDURAL PARALLELIZER",
+   "function": "extends",
+   "split": "detailed",
+   "year": 2000,
+   "authors": "Shih-Wei Liao",
+   "url": "https://www.semanticscholar.org/paper/fcf449a655b8b094e3a6303b54dce42e58f4c66d",
+   "cited_by": 0,
+   "evidence": "title_only",
+   "prev_function": "unclassified",
+   "relabel": {
+    "by": "lineage verifier (quoted citing sentence)",
+    "date": "2026-10-12",
+    "evidence": "The SUIF Explorer is based on the SUIF parallelizing compiler[10][24], which is a state-of-the-art interprocedural parallelizer."
+   }
+  },
   {
    "title": "Looking Back 25 Years to the HP Labs ASIC Synthesis Project, PICO",
    "function": "uses-tool",
@@ -587,6 +624,27 @@
    "centrality": "core",
    "confidence": "high",
    "evidence": "contexts"
+  },
+  {
+   "title": "Memory Management on Runtime Reconfigurable SoC Fabric",
+   "function": "uses-tool",
+   "split": "detailed",
+   "year": 2009,
+   "authors": "Bharath Reddy Devireddy",
+   "url": "https://openalex.org/W2184816943",
+   "cited_by": 0,
+   "centrality": "peripheral",
+   "confidence": "high",
+   "flags": [
+    "polluted-contexts"
+   ],
+   "evidence": "contexts",
+   "prev_function": "exemplifies",
+   "relabel": {
+    "by": "lineage verifier (quoted citing sentence)",
+    "date": "2026-10-12",
+    "evidence": "The SUIF [19] compiler parallelizes and optimizes a given sequential program"
+   }
   },
   {
    "title": "Selective Vectorization for Short-Vector Instructions",
@@ -2480,6 +2538,28 @@
    "evidence": "contexts"
   },
   {
+   "title": "A dynamically adaptive parallelization model based on speculative multithreading",
+   "function": "uses-tool",
+   "split": "detailed",
+   "year": 2000,
+   "authors": "D. Lilja, Iffat H. Kazi",
+   "url": "https://www.semanticscholar.org/paper/a76061e72f26611a734a3469141d56ab33be74bf",
+   "cited_by": 2,
+   "centrality": "engaged",
+   "confidence": "high",
+   "secondary": [
+    "detailed-citation",
+    "supports-claim"
+   ],
+   "evidence": "contexts",
+   "prev_function": "positions",
+   "relabel": {
+    "by": "lineage verifier (quoted citing sentence)",
+    "date": "2026-10-12",
+    "evidence": "2 Adaptive Parallelism in SUIF Compiler-generated Code The Stanford University SUIF compiler [50] generates parallel SPMD C programs from sequential Fortran or C programs."
+   }
+  },
+  {
    "title": "Bidwidth analysis with application to silicon compilation",
    "function": "uses-tool",
    "split": "detailed",
@@ -2788,6 +2868,24 @@
    "centrality": "core",
    "confidence": "high",
    "evidence": "contexts"
+  },
+  {
+   "title": "Design and Implementation of a Framework for Integrating Front-End and Back-End Compilers",
+   "function": "uses-tool",
+   "split": "detailed",
+   "year": 1999,
+   "authors": "Pen-Chung Yew, Zhiyuan Li, Younghong Song et al.",
+   "url": "https://doi.org/10.21236/ada439468",
+   "cited_by": 0,
+   "centrality": "engaged",
+   "confidence": "high",
+   "evidence": "contexts",
+   "prev_function": "detailed-citation",
+   "relabel": {
+    "by": "lineage verifier (quoted citing sentence)",
+    "date": "2026-10-12",
+    "evidence": "A version of the HLI described in the previous section has been implemented in t he SUIF parallelizing compiler [33] and the GCC back-end compiler [28]."
+   }
   },
   {
    "title": "Locality optimizations for multi-level caches",
@@ -3125,6 +3223,22 @@
    "evidence": "contexts"
   },
   {
+   "title": "Silicon c: a hardware backend for suif",
+   "function": "uses-tool",
+   "split": "detailed",
+   "year": 1998,
+   "authors": "C. Ananian",
+   "url": "https://www.semanticscholar.org/paper/4d4a2e09de4ca567468d5238076afdf2c28b801e",
+   "cited_by": 12,
+   "evidence": "title_only",
+   "prev_function": "unclassified",
+   "relabel": {
+    "by": "lineage verifier (quoted citing sentence)",
+    "date": "2026-10-12",
+    "evidence": "Title/abstract: “a hardware backend for suif”"
+   }
+  },
+  {
    "title": "Space-time scheduling of instruction-level parallelism on a raw machine",
    "function": "uses-tool",
    "split": "detailed",
@@ -3238,6 +3352,22 @@
    "evidence": "fulltext"
   },
   {
+   "title": "Global Instruction Scheduling In Machine SUIF",
+   "function": "uses-tool",
+   "split": "detailed",
+   "year": 1997,
+   "authors": "Gang Chen, Michael D. Smith",
+   "url": "https://www.semanticscholar.org/paper/7e989b994dbc48a628248ca43c28f988cabf22ee",
+   "cited_by": 0,
+   "evidence": "title_only",
+   "prev_function": "unclassified",
+   "relabel": {
+    "by": "lineage verifier (quoted citing sentence)",
+    "date": "2026-10-12",
+    "evidence": "Title/abstract: “In Machine SUIF”"
+   }
+  },
+  {
    "title": "Initial results on the performance and cost of vector microprocessors",
    "function": "uses-tool",
    "split": "detailed",
@@ -3252,6 +3382,22 @@
     "polluted-contexts"
    ],
    "evidence": "fulltext"
+  },
+  {
+   "title": "j2s: A SUIF Java Compiler",
+   "function": "uses-tool",
+   "split": "detailed",
+   "year": 1997,
+   "authors": "H. Kienle, Urs Hölzle",
+   "url": "https://www.semanticscholar.org/paper/19e25a42418d0a525be65e8e922e768584bf9e61",
+   "cited_by": 8,
+   "evidence": "title_only",
+   "prev_function": "unclassified",
+   "relabel": {
+    "by": "lineage verifier (quoted citing sentence)",
+    "date": "2026-10-12",
+    "evidence": "Title/abstract: “A SUIF Java Compiler”"
+   }
   },
   {
    "title": "Near-optimal intraprocedural branch alignment",
@@ -3829,28 +3975,6 @@
    "evidence": "fulltext"
   },
   {
-   "title": "A dynamically adaptive parallelization model based on speculative multithreading",
-   "function": "uses-tool",
-   "split": "detailed",
-   "year": 2000,
-   "authors": "D. Lilja, Iffat H. Kazi",
-   "url": "https://www.semanticscholar.org/paper/a76061e72f26611a734a3469141d56ab33be74bf",
-   "cited_by": 2,
-   "centrality": "engaged",
-   "confidence": "high",
-   "secondary": [
-    "detailed-citation",
-    "supports-claim"
-   ],
-   "evidence": "contexts",
-   "prev_function": "positions",
-   "relabel": {
-    "by": "lineage verifier (quoted citing sentence)",
-    "date": "2026-10-12",
-    "evidence": "2 Adaptive Parallelism in SUIF Compiler-generated Code The Stanford University SUIF compiler [50] generates parallel SPMD C programs from sequential Fortran or C programs."
-   }
-  },
-  {
    "title": "Designing the Agassiz Compiler for Concurrent Multithreaded Architectures",
    "function": "positions",
    "split": "detailed",
@@ -4106,7 +4230,7 @@
    "evidence": "abstract+contexts"
   },
   {
-   "title": "Edinburgh Research Explorer “It Looks Like You’re Writing a Parallel Loop”",
+   "title": "“It Looks Like You’re Writing a Parallel Loop”",
    "function": "supports-claim",
    "split": "detailed",
    "authors": "Aleksandr Maramzin, Christos Vasiladiotis, Roberto Castañeda Lozano et al.",
@@ -4672,27 +4796,6 @@
     "detailed-citation"
    ],
    "evidence": "contexts"
-  },
-  {
-   "title": "Memory Management on Runtime Reconfigurable SoC Fabric",
-   "function": "uses-tool",
-   "split": "passing",
-   "year": 2009,
-   "authors": "Bharath Reddy Devireddy",
-   "url": "https://openalex.org/W2184816943",
-   "cited_by": 0,
-   "centrality": "peripheral",
-   "confidence": "high",
-   "flags": [
-    "polluted-contexts"
-   ],
-   "evidence": "contexts",
-   "prev_function": "exemplifies",
-   "relabel": {
-    "by": "lineage verifier (quoted citing sentence)",
-    "date": "2026-10-12",
-    "evidence": "The SUIF [19] compiler parallelizes and optimizes a given sequential program"
-   }
   },
   {
    "title": "Modern development methods and tools for embedded reconfigurable systems: A survey",
@@ -5601,27 +5704,6 @@
    "evidence": "contexts"
   },
   {
-   "title": "Program Transformations and Memory Architecture Optimizations for High-Level Synthesis of Hardware Accelerators. (Transformations de programmes et optimisations de l'architecture mémoire pour la synthèse de haut niveau d'accélérateurs matériels)",
-   "function": "extends",
-   "split": "detailed",
-   "year": 2010,
-   "authors": "Alexandru Plesco",
-   "url": "https://www.semanticscholar.org/paper/91e9c09e2cb72c2bb7f31292452784e0dffc047e",
-   "cited_by": 14,
-   "centrality": "peripheral",
-   "confidence": "high",
-   "secondary": [
-    "exemplifies"
-   ],
-   "evidence": "contexts",
-   "prev_function": "detailed-citation",
-   "relabel": {
-    "by": "lineage verifier (quoted citing sentence)",
-    "date": "2026-10-12",
-    "evidence": "It is based on the SUIF research compiler [108]."
-   }
-  },
-  {
    "title": "An Internal Representation for Adaptive Online Parallelization",
    "function": "detailed-citation",
    "split": "detailed",
@@ -5852,24 +5934,6 @@
    "centrality": "peripheral",
    "confidence": "high",
    "evidence": "fulltext"
-  },
-  {
-   "title": "Design and Implementation of a Framework for Integrating Front-End and Back-End Compilers",
-   "function": "uses-tool",
-   "split": "detailed",
-   "year": 1999,
-   "authors": "Pen-Chung Yew, Zhiyuan Li, Younghong Song et al.",
-   "url": "https://doi.org/10.21236/ada439468",
-   "cited_by": 0,
-   "centrality": "engaged",
-   "confidence": "high",
-   "evidence": "contexts",
-   "prev_function": "detailed-citation",
-   "relabel": {
-    "by": "lineage verifier (quoted citing sentence)",
-    "date": "2026-10-12",
-    "evidence": "A version of the HLI described in the previous section has been implemented in t he SUIF parallelizing compiler [33] and the GCC back-end compiler [28]."
-   }
   },
   {
    "title": "Generating program analyzers",
@@ -8140,6 +8204,16 @@
    "evidence": "title_only"
   },
   {
+   "title": "Dynamic Trace-Based Data Dependency Analysis for Parallelization of C Programs",
+   "function": "unclassified",
+   "split": null,
+   "year": 2015,
+   "authors": "M. Lazarescu, L. Lavagno",
+   "url": "https://www.semanticscholar.org/paper/c8227f030c2087607c0f736b72471743328af918",
+   "cited_by": 0,
+   "evidence": "title_only"
+  },
+  {
    "title": "Empirically examining the roadblocks to the automatic parallelization and analysis of open source software systems",
    "function": "unclassified",
    "split": null,
@@ -8158,16 +8232,6 @@
    "authors": "Rui C. Gonçalves",
    "url": "https://www.semanticscholar.org/paper/1cd78507ca7efe890b1e622abdb03f29a7e4533d",
    "cited_by": 2,
-   "evidence": "title_only"
-  },
-  {
-   "title": "Politecnico di Torino Porto Institutional Repository [ Proceeding ] Dynamic Trace-Based Data Dependency Analysis for Parallelization of C Programs",
-   "function": "unclassified",
-   "split": null,
-   "year": 2015,
-   "authors": "M. Lazarescu, L. Lavagno",
-   "url": "https://www.semanticscholar.org/paper/c8227f030c2087607c0f736b72471743328af918",
-   "cited_by": 0,
    "evidence": "title_only"
   },
   {
@@ -8492,16 +8556,6 @@
    "evidence": "title_only"
   },
   {
-   "title": "Èöóóööñññòò Øøø Ððüêêå Áòøøðððððòø Ååñóöý Ö Blockinøø Blockinøùöö",
-   "function": "unclassified",
-   "split": null,
-   "year": 2007,
-   "authors": "B. Fraguela, Jose Renau, Paul Feautrier et al.",
-   "url": "https://www.semanticscholar.org/paper/b52b7f57570ed77fdf7cc1608b5ff74f1e1d6162",
-   "cited_by": 0,
-   "evidence": "title_only"
-  },
-  {
    "title": "Costing stepwise refinements of parallel programs",
    "function": "unclassified",
    "split": null,
@@ -8716,22 +8770,6 @@
    "evidence": "title_only"
   },
   {
-   "title": "SUIF EXPLORER :A N I NTERACTIVE AND INTERPROCEDURAL PARALLELIZER",
-   "function": "extends",
-   "split": null,
-   "year": 2000,
-   "authors": "Shih-Wei Liao",
-   "url": "https://www.semanticscholar.org/paper/fcf449a655b8b094e3a6303b54dce42e58f4c66d",
-   "cited_by": 0,
-   "evidence": "title_only",
-   "prev_function": "unclassified",
-   "relabel": {
-    "by": "lineage verifier (quoted citing sentence)",
-    "date": "2026-10-12",
-    "evidence": "The SUIF Explorer is based on the SUIF parallelizing compiler[10][24], which is a state-of-the-art interprocedural parallelizer."
-   }
-  },
-  {
    "title": "The Impact of Symmetry on Software Distributed Shared Memory",
    "function": "unclassified",
    "split": null,
@@ -8817,22 +8855,6 @@
    "evidence": "title_only"
   },
   {
-   "title": "Silicon c: a hardware backend for suif",
-   "function": "uses-tool",
-   "split": null,
-   "year": 1998,
-   "authors": "C. Ananian",
-   "url": "https://www.semanticscholar.org/paper/4d4a2e09de4ca567468d5238076afdf2c28b801e",
-   "cited_by": 12,
-   "evidence": "title_only",
-   "prev_function": "unclassified",
-   "relabel": {
-    "by": "lineage verifier (quoted citing sentence)",
-    "date": "2026-10-12",
-    "evidence": "Title/abstract: “a hardware backend for suif”"
-   }
-  },
-  {
    "title": "Superthreading: Integrating Compilation Technology and Processor Architecture for Cost-Effective Concurrent Multithreading",
    "function": "unclassified",
    "split": null,
@@ -8881,38 +8903,6 @@
    "url": "https://www.semanticscholar.org/paper/83bb73ef95c34471165111dec8a70e711bbcf605",
    "cited_by": 0,
    "evidence": "title_only"
-  },
-  {
-   "title": "Global Instruction Scheduling In Machine SUIF",
-   "function": "uses-tool",
-   "split": null,
-   "year": 1997,
-   "authors": "Gang Chen, Michael D. Smith",
-   "url": "https://www.semanticscholar.org/paper/7e989b994dbc48a628248ca43c28f988cabf22ee",
-   "cited_by": 0,
-   "evidence": "title_only",
-   "prev_function": "unclassified",
-   "relabel": {
-    "by": "lineage verifier (quoted citing sentence)",
-    "date": "2026-10-12",
-    "evidence": "Title/abstract: “In Machine SUIF”"
-   }
-  },
-  {
-   "title": "j2s: A SUIF Java Compiler",
-   "function": "uses-tool",
-   "split": null,
-   "year": 1997,
-   "authors": "H. Kienle, Urs Hölzle",
-   "url": "https://www.semanticscholar.org/paper/19e25a42418d0a525be65e8e922e768584bf9e61",
-   "cited_by": 8,
-   "evidence": "title_only",
-   "prev_function": "unclassified",
-   "relabel": {
-    "by": "lineage verifier (quoted citing sentence)",
-    "date": "2026-10-12",
-    "evidence": "Title/abstract: “A SUIF Java Compiler”"
-   }
   },
   {
    "title": "Towards Optimizing Code Generation by Domain-Sensitive Macro Expansion",

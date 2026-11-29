@@ -1,16 +1,41 @@
 {
  "schema": 1,
  "key": "waingold:computer:1997",
- "generated": "2026-11-27",
+ "generated": "2026-11-28",
  "codebook": "0.2",
  "counts": {
   "records_raw": 972,
-  "works": 758,
+  "works": 756,
   "commit": 34,
   "judged": 559,
   "gscholar": null
  },
  "citations": [
+  {
+   "title": "Tiled microprocessors",
+   "function": "extends",
+   "split": "detailed",
+   "year": 2007,
+   "authors": "M. Taylor",
+   "url": "https://www.semanticscholar.org/paper/ae8b15bc8271a77350cd5cbabd283babe7402cdd",
+   "cited_by": 7,
+   "centrality": "engaged",
+   "confidence": "high",
+   "secondary": [
+    "surveys",
+    "exemplifies"
+   ],
+   "flags": [
+    "own-group"
+   ],
+   "evidence": "contexts",
+   "prev_function": "detailed-citation",
+   "relabel": {
+    "by": "lineage verifier (quoted citing sentence)",
+    "date": "2026-10-12",
+    "evidence": "To that end, we created the Raw Architecture, which is the culmination of the design proposed in [121, 106, 107]."
+   }
+  },
   {
    "title": "Raw fabric hardware implementation and characterization",
    "function": "extends",
@@ -26,6 +51,94 @@
     "own-group"
    ],
    "evidence": "abstract"
+  },
+  {
+   "title": "Exploring optimal cost-performance designs for Raw microprocessors",
+   "function": "extends",
+   "split": "detailed",
+   "year": 2002,
+   "venue": "Proceedings. IEEE Symposium on FPGAs for Custom Computing Machines (Cat. No.98TB100251)",
+   "authors": "Csaba Andras Moritz, Donald Yeung, Anant Agarwal",
+   "url": "https://doi.org/10.1109/fpga.1998.707877",
+   "cited_by": 26,
+   "centrality": "peripheral",
+   "confidence": "high",
+   "flags": [
+    "own-group"
+   ],
+   "evidence": "contexts",
+   "prev_function": "detailed-citation",
+   "relabel": {
+    "by": "lineage verifier (quoted citing sentence)",
+    "date": "2026-10-12",
+    "evidence": "Title/abstract: “designs for Raw microprocessors”"
+   }
+  },
+  {
+   "title": "SimpleFit: a framework for analyzing design trade-offs in Raw architectures",
+   "function": "extends",
+   "split": "detailed",
+   "year": 2001,
+   "venue": "IEEE Transactions on Parallel and Distributed Systems",
+   "authors": "Csaba Andras Moritz, Donald Yeung, Anant Agarwal",
+   "url": "https://doi.org/10.1109/71.940747",
+   "cited_by": 23,
+   "centrality": "engaged",
+   "confidence": "high",
+   "flags": [
+    "own-group"
+   ],
+   "evidence": "contexts",
+   "prev_function": "detailed-citation",
+   "relabel": {
+    "by": "lineage verifier (quoted citing sentence)",
+    "date": "2026-10-12",
+    "evidence": "Title/abstract: “framework for analyzing design trade-offs in Raw architectures”"
+   }
+  },
+  {
+   "title": "Hot Pages : Software Caching for Raw Microprocessors Csaba",
+   "function": "extends",
+   "split": "detailed",
+   "year": 1999,
+   "authors": "A. Moritz, M. Frank, Walter Lee et al.",
+   "url": "https://www.semanticscholar.org/paper/2cf0d949a1580868162d268f8898760782723235",
+   "cited_by": 0,
+   "centrality": "engaged",
+   "confidence": "medium",
+   "flags": [
+    "own-group"
+   ],
+   "evidence": "contexts",
+   "commit": true,
+   "prev_function": "detailed-citation",
+   "relabel": {
+    "by": "lineage verifier (quoted citing sentence)",
+    "date": "2026-10-12",
+    "evidence": "Title/abstract: “Software Caching for Raw Microprocessors”"
+   }
+  },
+  {
+   "title": "Hot Pages: Software Caching for Raw Microprocessors",
+   "function": "extends",
+   "split": "detailed",
+   "year": 1999,
+   "authors": "C. A. Moritz, M. Frank, Walter Lee et al.",
+   "url": "https://openalex.org/W1812749193",
+   "cited_by": 38,
+   "centrality": "peripheral",
+   "confidence": "medium",
+   "flags": [
+    "own-group"
+   ],
+   "evidence": "contexts",
+   "commit": true,
+   "prev_function": "detailed-citation",
+   "relabel": {
+    "by": "lineage verifier (quoted citing sentence)",
+    "date": "2026-10-12",
+    "evidence": "Title/abstract: “Software Caching for Raw Microprocessors”"
+   }
   },
   {
    "title": "Abstract Machines for Polymorphous Computing",
@@ -317,6 +430,50 @@
    "evidence": "fulltext"
   },
   {
+   "title": "The Raw microprocessor: a computational fabric for software circuits and general-purpose programs",
+   "function": "uses-tool",
+   "split": "detailed",
+   "year": 2002,
+   "venue": "IEEE Micro",
+   "authors": "Michael Taylor, Jeehwan Kim, Joel B. Miller et al.",
+   "url": "https://doi.org/10.1109/mm.2002.997877",
+   "cited_by": 971,
+   "centrality": "peripheral",
+   "confidence": "high",
+   "flags": [
+    "own-group"
+   ],
+   "evidence": "abstract",
+   "commit": true,
+   "prev_function": "detailed-citation",
+   "relabel": {
+    "by": "lineage verifier (quoted citing sentence)",
+    "date": "2026-10-12",
+    "evidence": "Title/abstract: “Raw Microprocessor: Enabling Embedded Signal Processing on a General Purpose Computer Architecture”"
+   }
+  },
+  {
+   "title": "The Raw Microprocessor: Enabling Embedded Signal Processing on a General Purpose Computer Architecture",
+   "function": "uses-tool",
+   "split": "detailed",
+   "year": 2002,
+   "authors": "H. Hoffmann, V. Strumpen, A. Agarwal",
+   "url": "https://www.semanticscholar.org/paper/7a1c51066e2657c8eb8979798896ce3ec6740fdb",
+   "cited_by": 1,
+   "centrality": "core",
+   "confidence": "medium",
+   "flags": [
+    "own-group"
+   ],
+   "evidence": "contexts",
+   "prev_function": "detailed-citation",
+   "relabel": {
+    "by": "lineage verifier (quoted citing sentence)",
+    "date": "2026-10-12",
+    "evidence": "Title/abstract: “Raw Microprocessor: Enabling Embedded Signal Processing on a General Purpose Computer Architecture”"
+   }
+  },
+  {
    "title": "Compiler support for scalable and efficient memory systems",
    "function": "uses-tool",
    "split": "detailed",
@@ -347,6 +504,45 @@
     "polluted-contexts"
    ],
    "evidence": "fulltext"
+  },
+  {
+   "title": "THE RAW MICROPROCESSOR : A COMPUTATIONAL FABRIC FOR SOFTWARE CIRCUITS AND GENERAL",
+   "function": "uses-tool",
+   "split": "detailed",
+   "year": 2001,
+   "authors": "Michael B. Taylor, J. Kim, Jason E. Miller et al.",
+   "url": "https://www.semanticscholar.org/paper/daaf54ba324ef0e2d5475e7f339e95ebaba3b0af",
+   "cited_by": 1,
+   "evidence": "title_only",
+   "commit": true,
+   "prev_function": "unclassified",
+   "relabel": {
+    "by": "lineage verifier (quoted citing sentence)",
+    "date": "2026-10-12",
+    "evidence": "Title/abstract: “Raw Microprocessor: Enabling Embedded Signal Processing on a General Purpose Computer Architecture”"
+   }
+  },
+  {
+   "title": "The Raw Processor: A Composeable 32-Bit Fabric for Embedded and General Purpose Computing",
+   "function": "uses-tool",
+   "split": "detailed",
+   "year": 2001,
+   "authors": "Michael Taylor, Jason Z. Kim, Jason Miller et al.",
+   "url": "https://openalex.org/W38722360",
+   "cited_by": 26,
+   "centrality": "core",
+   "confidence": "high",
+   "flags": [
+    "own-group"
+   ],
+   "evidence": "abstract",
+   "commit": true,
+   "prev_function": "detailed-citation",
+   "relabel": {
+    "by": "lineage verifier (quoted citing sentence)",
+    "date": "2026-10-12",
+    "evidence": "Title/abstract: “The Raw Processor: A Composeable 32-Bit Fabric for Embedded and General Purpose Computing”"
+   }
   },
   {
    "title": "SIFt: A Compiler for Streaming Applications",
@@ -476,6 +672,142 @@
    ],
    "evidence": "contexts",
    "commit": true
+  },
+  {
+   "title": "Affine Loop Optimization Based on Modulo Unrolling in Chapel",
+   "function": "adopts-idea",
+   "split": "detailed",
+   "year": 2014,
+   "venue": "International Conference on Partitioned Global Address Space Programming Models",
+   "authors": "Aroon Sharma, D. L. Smith, Joshua Koehler et al.",
+   "url": "https://doi.org/10.1145/2676870.2676877",
+   "cited_by": 8,
+   "centrality": "engaged",
+   "confidence": "high",
+   "secondary": [
+    "detailed-citation"
+   ],
+   "flags": [
+    "own-group"
+   ],
+   "evidence": "contexts",
+   "prev_function": "supports-claim",
+   "relabel": {
+    "by": "lineage verifier (quoted citing sentence)",
+    "date": "2026-10-12",
+    "evidence": "Our optimiza­tion for message aggregation is based on a technique known as modulo unrolling, pioneered by Barua [3]"
+   }
+  },
+  {
+   "title": "Cogene: An Automated Design Framework for Domain-Specific Architectures",
+   "function": "adopts-idea",
+   "split": "detailed",
+   "year": 2012,
+   "authors": "K. Ramani",
+   "url": "https://openalex.org/W2254321601",
+   "cited_by": 3,
+   "centrality": "peripheral",
+   "confidence": "high",
+   "evidence": "contexts",
+   "prev_function": "detailed-citation",
+   "relabel": {
+    "by": "lineage verifier (quoted citing sentence)",
+    "date": "2026-10-12",
+    "evidence": "This very fine grained approach was inspired by the RAW project [17]."
+   }
+  },
+  {
+   "title": "CoGenE : Automating the Design of Embedded Domain Specific Architectures",
+   "function": "adopts-idea",
+   "split": "detailed",
+   "year": 2007,
+   "authors": "K. Ramani",
+   "url": "https://www.semanticscholar.org/paper/6352121d0ed94ae75d3dead0721edab25e1a8828",
+   "cited_by": 0,
+   "centrality": "peripheral",
+   "confidence": "high",
+   "evidence": "contexts",
+   "prev_function": "detailed-citation",
+   "relabel": {
+    "by": "lineage verifier (quoted citing sentence)",
+    "date": "2026-10-12",
+    "evidence": "This very fine grained approach was inspired by the RAW project [17]."
+   }
+  },
+  {
+   "title": "Design decision in the implementation of a raw architecture workstation",
+   "function": "adopts-idea",
+   "split": "detailed",
+   "year": 1999,
+   "venue": "DSpace@MIT (Massachusetts Institute of Technology)",
+   "authors": "M. Taylor",
+   "url": "https://openalex.org/W2224113243",
+   "cited_by": 22,
+   "centrality": "core",
+   "confidence": "high",
+   "flags": [
+    "own-group"
+   ],
+   "evidence": "contexts",
+   "prev_function": "detailed-citation",
+   "relabel": {
+    "by": "lineage verifier (quoted citing sentence)",
+    "date": "2026-10-12",
+    "evidence": "Based on our conclusions, we arrived at a new model of the architecture, which is described in the September 1997 IEEE Computer “Billion Transistor” issue [Waingold97]."
+   }
+  },
+  {
+   "title": "Reactive Computer Vision System with Reconfigurable Architecture",
+   "function": "adopts-idea",
+   "split": "detailed",
+   "year": 1999,
+   "venue": "Lecture notes in computer science",
+   "authors": "Domingo Benítez, Jorge Cabrera‐Gámez",
+   "url": "https://doi.org/10.1007/3-540-49256-9_21",
+   "cited_by": 14,
+   "centrality": "peripheral",
+   "confidence": "medium",
+   "evidence": "contexts",
+   "prev_function": "supports-claim",
+   "relabel": {
+    "by": "lineage verifier (quoted citing sentence)",
+    "date": "2026-10-12",
+    "evidence": "our architecture exposes the hardware low-level details to the software which determines the best resource allocation for each approach"
+   }
+  },
+  {
+   "title": "CoGenE : A Design Automation Framework for Embedded Domain Specific Accelerators",
+   "function": "adopts-idea",
+   "split": "detailed",
+   "authors": "K. Ramani",
+   "url": "https://www.semanticscholar.org/paper/9291febae849d9547fa32843258fa3729402bf80",
+   "cited_by": 0,
+   "centrality": "peripheral",
+   "confidence": "medium",
+   "evidence": "contexts",
+   "prev_function": "supports-claim",
+   "relabel": {
+    "by": "lineage verifier (quoted citing sentence)",
+    "date": "2026-10-12",
+    "evidence": "This very fine grained approach was inspired by the RAW project [17]."
+   }
+  },
+  {
+   "title": "CoGenE : A Design Automation Framework for Embedded Domain Specific Architectures",
+   "function": "adopts-idea",
+   "split": "detailed",
+   "authors": "K. Ramani, A. Davis",
+   "url": "https://www.semanticscholar.org/paper/51be3f8c22c24211d7baccaf83cec69eecfa9cf2",
+   "cited_by": 0,
+   "centrality": "peripheral",
+   "confidence": "medium",
+   "evidence": "contexts",
+   "prev_function": "detailed-citation",
+   "relabel": {
+    "by": "lineage verifier (quoted citing sentence)",
+    "date": "2026-10-12",
+    "evidence": "This very fine grained approach was inspired by the RAW project [17]."
+   }
   },
   {
    "title": "CoGenE : An Optimizing Compiler for Domain Specific Architectures",
@@ -1309,31 +1641,6 @@
    "evidence": "fulltext"
   },
   {
-   "title": "Affine Loop Optimization Based on Modulo Unrolling in Chapel",
-   "function": "adopts-idea",
-   "split": "detailed",
-   "year": 2014,
-   "venue": "International Conference on Partitioned Global Address Space Programming Models",
-   "authors": "Aroon Sharma, D. L. Smith, Joshua Koehler et al.",
-   "url": "https://doi.org/10.1145/2676870.2676877",
-   "cited_by": 8,
-   "centrality": "engaged",
-   "confidence": "high",
-   "secondary": [
-    "detailed-citation"
-   ],
-   "flags": [
-    "own-group"
-   ],
-   "evidence": "contexts",
-   "prev_function": "supports-claim",
-   "relabel": {
-    "by": "lineage verifier (quoted citing sentence)",
-    "date": "2026-10-12",
-    "evidence": "Our optimiza­tion for message aggregation is based on a technique known as modulo unrolling, pioneered by Barua [3]"
-   }
-  },
-  {
    "title": "Improving Energy Efficiency of Network-on-Chips Using Emerging Wireless Technology and Router Optimizations",
    "function": "supports-claim",
    "split": "detailed",
@@ -1521,25 +1828,6 @@
    "evidence": "contexts"
   },
   {
-   "title": "Reactive Computer Vision System with Reconfigurable Architecture",
-   "function": "adopts-idea",
-   "split": "detailed",
-   "year": 1999,
-   "venue": "Lecture notes in computer science",
-   "authors": "Domingo Benítez, Jorge Cabrera‐Gámez",
-   "url": "https://doi.org/10.1007/3-540-49256-9_21",
-   "cited_by": 14,
-   "centrality": "peripheral",
-   "confidence": "medium",
-   "evidence": "contexts",
-   "prev_function": "supports-claim",
-   "relabel": {
-    "by": "lineage verifier (quoted citing sentence)",
-    "date": "2026-10-12",
-    "evidence": "our architecture exposes the hardware low-level details to the software which determines the best resource allocation for each approach"
-   }
-  },
-  {
    "title": "A Cluster Architecture for Embedded Perception",
    "function": "supports-claim",
    "split": "detailed",
@@ -1549,23 +1837,6 @@
    "centrality": "peripheral",
    "confidence": "medium",
    "evidence": "contexts"
-  },
-  {
-   "title": "CoGenE : A Design Automation Framework for Embedded Domain Specific Accelerators",
-   "function": "adopts-idea",
-   "split": "detailed",
-   "authors": "K. Ramani",
-   "url": "https://www.semanticscholar.org/paper/9291febae849d9547fa32843258fa3729402bf80",
-   "cited_by": 0,
-   "centrality": "peripheral",
-   "confidence": "medium",
-   "evidence": "contexts",
-   "prev_function": "supports-claim",
-   "relabel": {
-    "by": "lineage verifier (quoted citing sentence)",
-    "date": "2026-10-12",
-    "evidence": "This very fine grained approach was inspired by the RAW project [17]."
-   }
   },
   {
    "title": "HyperFPGA: A Scalable Reconfigurable Platform for Computing Paradigms Research",
@@ -1692,20 +1963,6 @@
    "centrality": "peripheral",
    "confidence": "low",
    "evidence": "abstract"
-  },
-  {
-   "title": "Proceedings of the 21st ACM-IEEE International Conference on Formal Methods and Models for System Design",
-   "function": "exemplifies",
-   "split": "passing",
-   "year": 2023,
-   "url": "https://doi.org/10.1145/3610579",
-   "cited_by": 1,
-   "centrality": "peripheral",
-   "confidence": "high",
-   "flags": [
-    "lineage"
-   ],
-   "evidence": "fulltext"
   },
   {
    "title": "A 16-nm 784-Core Digital Signal Processor Array, Assembled as a 2 × 2 Dielet With 10-μm Pitch Interdielet I/O for Runtime Multiprogram Reconfiguration",
@@ -5047,24 +5304,6 @@
    "evidence": "fulltext"
   },
   {
-   "title": "Cogene: An Automated Design Framework for Domain-Specific Architectures",
-   "function": "adopts-idea",
-   "split": "detailed",
-   "year": 2012,
-   "authors": "K. Ramani",
-   "url": "https://openalex.org/W2254321601",
-   "cited_by": 3,
-   "centrality": "peripheral",
-   "confidence": "high",
-   "evidence": "contexts",
-   "prev_function": "detailed-citation",
-   "relabel": {
-    "by": "lineage verifier (quoted citing sentence)",
-    "date": "2026-10-12",
-    "evidence": "This very fine grained approach was inspired by the RAW project [17]."
-   }
-  },
-  {
    "title": "Compiling For Coarse-Grained Reconfigurable Architectures Based On Dataflow Execution Paradigm",
    "function": "detailed-citation",
    "split": "detailed",
@@ -5285,24 +5524,6 @@
    "evidence": "contexts"
   },
   {
-   "title": "CoGenE : Automating the Design of Embedded Domain Specific Architectures",
-   "function": "adopts-idea",
-   "split": "detailed",
-   "year": 2007,
-   "authors": "K. Ramani",
-   "url": "https://www.semanticscholar.org/paper/6352121d0ed94ae75d3dead0721edab25e1a8828",
-   "cited_by": 0,
-   "centrality": "peripheral",
-   "confidence": "high",
-   "evidence": "contexts",
-   "prev_function": "detailed-citation",
-   "relabel": {
-    "by": "lineage verifier (quoted citing sentence)",
-    "date": "2026-10-12",
-    "evidence": "This very fine grained approach was inspired by the RAW project [17]."
-   }
-  },
-  {
    "title": "Design and evaluation of a technology-scalable architecture for instruction-level parallelism",
    "function": "detailed-citation",
    "split": "detailed",
@@ -5372,31 +5593,6 @@
    "centrality": "engaged",
    "confidence": "high",
    "evidence": "fulltext"
-  },
-  {
-   "title": "Tiled microprocessors",
-   "function": "extends",
-   "split": "detailed",
-   "year": 2007,
-   "authors": "M. Taylor",
-   "url": "https://www.semanticscholar.org/paper/ae8b15bc8271a77350cd5cbabd283babe7402cdd",
-   "cited_by": 7,
-   "centrality": "engaged",
-   "confidence": "high",
-   "secondary": [
-    "surveys",
-    "exemplifies"
-   ],
-   "flags": [
-    "own-group"
-   ],
-   "evidence": "contexts",
-   "prev_function": "detailed-citation",
-   "relabel": {
-    "by": "lineage verifier (quoted citing sentence)",
-    "date": "2026-10-12",
-    "evidence": "To that end, we created the Raw Architecture, which is the culmination of the design proposed in [121, 106, 107]."
-   }
   },
   {
    "title": "Exploration de l'espace de conception des architectures reconfigurables",
@@ -5652,28 +5848,6 @@
    "evidence": "fulltext"
   },
   {
-   "title": "Exploring optimal cost-performance designs for Raw microprocessors",
-   "function": "extends",
-   "split": "detailed",
-   "year": 2002,
-   "venue": "Proceedings. IEEE Symposium on FPGAs for Custom Computing Machines (Cat. No.98TB100251)",
-   "authors": "Csaba Andras Moritz, Donald Yeung, Anant Agarwal",
-   "url": "https://doi.org/10.1109/fpga.1998.707877",
-   "cited_by": 26,
-   "centrality": "peripheral",
-   "confidence": "high",
-   "flags": [
-    "own-group"
-   ],
-   "evidence": "contexts",
-   "prev_function": "detailed-citation",
-   "relabel": {
-    "by": "lineage verifier (quoted citing sentence)",
-    "date": "2026-10-12",
-    "evidence": "Title/abstract: “designs for Raw microprocessors”"
-   }
-  },
-  {
    "title": "Mapping a Single Assignment Programming Language to Reconfigurable Systems",
    "function": "detailed-citation",
    "split": "detailed",
@@ -5698,50 +5872,6 @@
    "centrality": "peripheral",
    "confidence": "high",
    "evidence": "contexts"
-  },
-  {
-   "title": "The Raw microprocessor: a computational fabric for software circuits and general-purpose programs",
-   "function": "uses-tool",
-   "split": "detailed",
-   "year": 2002,
-   "venue": "IEEE Micro",
-   "authors": "Michael Taylor, Jeehwan Kim, Joel B. Miller et al.",
-   "url": "https://doi.org/10.1109/mm.2002.997877",
-   "cited_by": 971,
-   "centrality": "peripheral",
-   "confidence": "high",
-   "flags": [
-    "own-group"
-   ],
-   "evidence": "abstract",
-   "commit": true,
-   "prev_function": "detailed-citation",
-   "relabel": {
-    "by": "lineage verifier (quoted citing sentence)",
-    "date": "2026-10-12",
-    "evidence": "Title/abstract: “Raw Microprocessor: Enabling Embedded Signal Processing on a General Purpose Computer Architecture”"
-   }
-  },
-  {
-   "title": "The Raw Microprocessor: Enabling Embedded Signal Processing on a General Purpose Computer Architecture",
-   "function": "uses-tool",
-   "split": "detailed",
-   "year": 2002,
-   "authors": "H. Hoffmann, V. Strumpen, A. Agarwal",
-   "url": "https://www.semanticscholar.org/paper/7a1c51066e2657c8eb8979798896ce3ec6740fdb",
-   "cited_by": 1,
-   "centrality": "core",
-   "confidence": "medium",
-   "flags": [
-    "own-group"
-   ],
-   "evidence": "contexts",
-   "prev_function": "detailed-citation",
-   "relabel": {
-    "by": "lineage verifier (quoted citing sentence)",
-    "date": "2026-10-12",
-    "evidence": "Title/abstract: “Raw Microprocessor: Enabling Embedded Signal Processing on a General Purpose Computer Architecture”"
-   }
   },
   {
    "title": "Towards a Universal Building Block of Molecular and Silicon Computation",
@@ -5819,50 +5949,6 @@
    "evidence": "contexts"
   },
   {
-   "title": "SimpleFit: a framework for analyzing design trade-offs in Raw architectures",
-   "function": "extends",
-   "split": "detailed",
-   "year": 2001,
-   "venue": "IEEE Transactions on Parallel and Distributed Systems",
-   "authors": "Csaba Andras Moritz, Donald Yeung, Anant Agarwal",
-   "url": "https://doi.org/10.1109/71.940747",
-   "cited_by": 23,
-   "centrality": "engaged",
-   "confidence": "high",
-   "flags": [
-    "own-group"
-   ],
-   "evidence": "contexts",
-   "prev_function": "detailed-citation",
-   "relabel": {
-    "by": "lineage verifier (quoted citing sentence)",
-    "date": "2026-10-12",
-    "evidence": "Title/abstract: “framework for analyzing design trade-offs in Raw architectures”"
-   }
-  },
-  {
-   "title": "The Raw Processor: A Composeable 32-Bit Fabric for Embedded and General Purpose Computing",
-   "function": "uses-tool",
-   "split": "detailed",
-   "year": 2001,
-   "authors": "Michael Taylor, Jason Z. Kim, Jason Miller et al.",
-   "url": "https://openalex.org/W38722360",
-   "cited_by": 26,
-   "centrality": "core",
-   "confidence": "high",
-   "flags": [
-    "own-group"
-   ],
-   "evidence": "abstract",
-   "commit": true,
-   "prev_function": "detailed-citation",
-   "relabel": {
-    "by": "lineage verifier (quoted citing sentence)",
-    "date": "2026-10-12",
-    "evidence": "Title/abstract: “The Raw Processor: A Composeable 32-Bit Fabric for Embedded and General Purpose Computing”"
-   }
-  },
-  {
    "title": "Co-Synthesis to a Hybrid RISC/FPGA Architecture",
    "function": "detailed-citation",
    "split": "detailed",
@@ -5905,72 +5991,6 @@
    "evidence": "fulltext"
   },
   {
-   "title": "Design decision in the implementation of a raw architecture workstation",
-   "function": "adopts-idea",
-   "split": "detailed",
-   "year": 1999,
-   "venue": "DSpace@MIT (Massachusetts Institute of Technology)",
-   "authors": "M. Taylor",
-   "url": "https://openalex.org/W2224113243",
-   "cited_by": 22,
-   "centrality": "core",
-   "confidence": "high",
-   "flags": [
-    "own-group"
-   ],
-   "evidence": "contexts",
-   "prev_function": "detailed-citation",
-   "relabel": {
-    "by": "lineage verifier (quoted citing sentence)",
-    "date": "2026-10-12",
-    "evidence": "Based on our conclusions, we arrived at a new model of the architecture, which is described in the September 1997 IEEE Computer “Billion Transistor” issue [Waingold97]."
-   }
-  },
-  {
-   "title": "Hot Pages : Software Caching for Raw Microprocessors Csaba",
-   "function": "extends",
-   "split": "detailed",
-   "year": 1999,
-   "authors": "A. Moritz, M. Frank, Walter Lee et al.",
-   "url": "https://www.semanticscholar.org/paper/2cf0d949a1580868162d268f8898760782723235",
-   "cited_by": 0,
-   "centrality": "engaged",
-   "confidence": "medium",
-   "flags": [
-    "own-group"
-   ],
-   "evidence": "contexts",
-   "commit": true,
-   "prev_function": "detailed-citation",
-   "relabel": {
-    "by": "lineage verifier (quoted citing sentence)",
-    "date": "2026-10-12",
-    "evidence": "Title/abstract: “Software Caching for Raw Microprocessors”"
-   }
-  },
-  {
-   "title": "Hot Pages: Software Caching for Raw Microprocessors",
-   "function": "extends",
-   "split": "detailed",
-   "year": 1999,
-   "authors": "C. A. Moritz, M. Frank, Walter Lee et al.",
-   "url": "https://openalex.org/W1812749193",
-   "cited_by": 38,
-   "centrality": "peripheral",
-   "confidence": "medium",
-   "flags": [
-    "own-group"
-   ],
-   "evidence": "contexts",
-   "commit": true,
-   "prev_function": "detailed-citation",
-   "relabel": {
-    "by": "lineage verifier (quoted citing sentence)",
-    "date": "2026-10-12",
-    "evidence": "Title/abstract: “Software Caching for Raw Microprocessors”"
-   }
-  },
-  {
    "title": "Compiling for the multiscalar architecture",
    "function": "detailed-citation",
    "split": "detailed",
@@ -5995,23 +6015,6 @@
    "centrality": "peripheral",
    "confidence": "medium",
    "evidence": "contexts"
-  },
-  {
-   "title": "CoGenE : A Design Automation Framework for Embedded Domain Specific Architectures",
-   "function": "adopts-idea",
-   "split": "detailed",
-   "authors": "K. Ramani, A. Davis",
-   "url": "https://www.semanticscholar.org/paper/51be3f8c22c24211d7baccaf83cec69eecfa9cf2",
-   "cited_by": 0,
-   "centrality": "peripheral",
-   "confidence": "medium",
-   "evidence": "contexts",
-   "prev_function": "detailed-citation",
-   "relabel": {
-    "by": "lineage verifier (quoted citing sentence)",
-    "date": "2026-10-12",
-    "evidence": "This very fine grained approach was inspired by the RAW project [17]."
-   }
   },
   {
    "title": "High Performance Image Processing on FPGAs",
@@ -9595,6 +9598,17 @@
    "evidence": "title_only"
   },
   {
+   "title": "A Theoretical and Practical Approach to Instruction Scheduling on Spatial Architectures",
+   "function": "unclassified",
+   "split": null,
+   "year": 2007,
+   "authors": "S. Amarasinghe, David R Karger, W. Lee et al.",
+   "url": "https://www.semanticscholar.org/paper/22d770ea3310f39ca67ed3bb4ac20b1b7ce0461c",
+   "cited_by": 0,
+   "evidence": "title_only",
+   "commit": true
+  },
+  {
    "title": "Instruction Scheduling",
    "function": "unclassified",
    "split": null,
@@ -9623,7 +9637,7 @@
    "evidence": "title_only"
   },
   {
-   "title": "Memory and Control Organizations of Stream Processors a Dissertation Submitted to the Department of Electrical Engineering and the Committee on Graduate Studies of Stanford University in Partial Fulfillment of the Requirements for the Degree of Doctor of Philosophy",
+   "title": "Memory and Control Organizations of Stream Processors",
    "function": "unclassified",
    "split": null,
    "year": 2007,
@@ -9643,27 +9657,6 @@
    "evidence": "title_only"
   },
   {
-   "title": "Èöóóööñññòò Øøø Ððüêêå Áòøøðððððòø Ååñóöý Ö Blockinøø Blockinøùöö",
-   "function": "unclassified",
-   "split": null,
-   "year": 2007,
-   "authors": "B. Fraguela, Jose Renau, Paul Feautrier et al.",
-   "url": "https://www.semanticscholar.org/paper/b52b7f57570ed77fdf7cc1608b5ff74f1e1d6162",
-   "cited_by": 0,
-   "evidence": "title_only"
-  },
-  {
-   "title": "Øøøóööøø Blockin Blockinð Òò Ôöö Blockinøø Blockin Blockinð Ôôöóó Øó Ò×øöù Blockinøøóò × Blockinùððòò Óò ×ôôøøøð Ö Blockinøø Blockinøùöö×",
-   "function": "unclassified",
-   "split": null,
-   "year": 2007,
-   "authors": "S. Amarasinghe, David R Karger, W. Lee et al.",
-   "url": "https://www.semanticscholar.org/paper/22d770ea3310f39ca67ed3bb4ac20b1b7ce0461c",
-   "cited_by": 0,
-   "evidence": "title_only",
-   "commit": true
-  },
-  {
    "title": "A SURVEY OF LOGIC BLOCK ARCHITECTURES FOR DIGITAL SIGNAL PROCESSING APPLICATIONS",
    "function": "unclassified",
    "split": null,
@@ -9674,7 +9667,7 @@
    "evidence": "title_only"
   },
   {
-   "title": "Automated Design Synthesis and Partitioning for Adaptive Recon � gurable Hardware",
+   "title": "Automated Design Synthesis and Partitioning for Adaptive Reconfigurable Hardware",
    "function": "unclassified",
    "split": null,
    "year": 2006,
@@ -10010,23 +10003,6 @@
    "url": "https://www.semanticscholar.org/paper/c23b0c389d03e231c51596274fe0dbe7bb2ebe5f",
    "cited_by": 0,
    "evidence": "title_only"
-  },
-  {
-   "title": "THE RAW MICROPROCESSOR : A COMPUTATIONAL FABRIC FOR SOFTWARE CIRCUITS AND GENERAL",
-   "function": "uses-tool",
-   "split": null,
-   "year": 2001,
-   "authors": "Michael B. Taylor, J. Kim, Jason E. Miller et al.",
-   "url": "https://www.semanticscholar.org/paper/daaf54ba324ef0e2d5475e7f339e95ebaba3b0af",
-   "cited_by": 1,
-   "evidence": "title_only",
-   "commit": true,
-   "prev_function": "unclassified",
-   "relabel": {
-    "by": "lineage verifier (quoted citing sentence)",
-    "date": "2026-10-12",
-    "evidence": "Title/abstract: “Raw Microprocessor: Enabling Embedded Signal Processing on a General Purpose Computer Architecture”"
-   }
   },
   {
    "title": "Challenges in Interconnection Network Design in the Era of Multiprocessor and Massively Parallel Mic",

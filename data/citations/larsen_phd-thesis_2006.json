@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "key": "larsen:phd-thesis:2006",
- "generated": "2026-11-27",
+ "generated": "2026-11-28",
  "codebook": "0.2",
  "counts": {
   "records_raw": 4,
@@ -11,6 +11,25 @@
   "gscholar": null
  },
  "citations": [
+  {
+   "title": "Compiler-controlled caching in superword register files for multimedia extension architectures",
+   "function": "extends",
+   "split": "detailed",
+   "year": 2003,
+   "venue": "Proceedings.International Conference on Parallel Architectures and Compilation Techniques",
+   "authors": "Jaewook Shin, Jacqueline Chame, Mary Hall",
+   "url": "https://doi.org/10.1109/pact.2002.1106003",
+   "cited_by": 12,
+   "centrality": "peripheral",
+   "confidence": "medium",
+   "evidence": "contexts",
+   "prev_function": "detailed-citation",
+   "relabel": {
+    "by": "lineage verifier (quoted citing sentence)",
+    "date": "2026-10-12",
+    "evidence": "Title/abstract: “Compiler-controlled caching in superword register files for multimedia extension architectures”"
+   }
+  },
   {
    "title": "A compiler framework for extracting superword level parallelism",
    "function": "adopts-idea",
@@ -42,25 +61,6 @@
    "centrality": "peripheral",
    "confidence": "high",
    "evidence": "fulltext"
-  },
-  {
-   "title": "Compiler-controlled caching in superword register files for multimedia extension architectures",
-   "function": "extends",
-   "split": "detailed",
-   "year": 2003,
-   "venue": "Proceedings.International Conference on Parallel Architectures and Compilation Techniques",
-   "authors": "Jaewook Shin, Jacqueline Chame, Mary Hall",
-   "url": "https://doi.org/10.1109/pact.2002.1106003",
-   "cited_by": 12,
-   "centrality": "peripheral",
-   "confidence": "medium",
-   "evidence": "contexts",
-   "prev_function": "detailed-citation",
-   "relabel": {
-    "by": "lineage verifier (quoted citing sentence)",
-    "date": "2026-10-12",
-    "evidence": "Title/abstract: “Compiler-controlled caching in superword register files for multimedia extension architectures”"
-   }
   }
  ]
 }

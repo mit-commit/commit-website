@@ -1,16 +1,34 @@
 {
  "schema": 1,
  "key": "hall:computer:1996",
- "generated": "2026-11-27",
+ "generated": "2026-11-28",
  "codebook": "0.2",
  "counts": {
   "records_raw": 683,
-  "works": 666,
+  "works": 665,
   "commit": 6,
-  "judged": 506,
+  "judged": 512,
   "gscholar": null
  },
  "citations": [
+  {
+   "title": "SUIF-Adapt: An Integrated Compiler/Run-Time System for Global and Dynamic Data Distributions",
+   "function": "extends",
+   "split": "detailed",
+   "year": 2002,
+   "authors": "D. Lowenthal, Grégory Howard, D. G. Morris et al.",
+   "url": "https://www.semanticscholar.org/paper/d7fdade097548bb11c3a883fc76a86f0642b4ed2",
+   "cited_by": 3,
+   "centrality": "peripheral",
+   "confidence": "high",
+   "evidence": "contexts",
+   "prev_function": "passing-citation",
+   "relabel": {
+    "by": "lineage verifier (quoted citing sentence)",
+    "date": "2026-10-12",
+    "evidence": "Title/abstract: “SUIF-Adapt: An Integrated Compiler/Run-Time System”"
+   }
+  },
   {
    "title": "Evaluation of predicated array data-flow analysis for automatic parallelization",
    "function": "extends",
@@ -31,6 +49,22 @@
    "evidence": "fulltext"
   },
   {
+   "title": "A vectorizing SUIF compiler, implementation and performance",
+   "function": "extends",
+   "split": "detailed",
+   "year": 1997,
+   "authors": "D. DeVries",
+   "url": "https://www.semanticscholar.org/paper/155948d657ef8339b33aacd2d3191897b7c4e4fd",
+   "cited_by": 25,
+   "evidence": "title_only",
+   "prev_function": "unclassified",
+   "relabel": {
+    "by": "lineage verifier (quoted citing sentence)",
+    "date": "2026-10-12",
+    "evidence": "Title/abstract: “A vectorizing SUIF compiler”"
+   }
+  },
+  {
    "title": "Rapid Prototyping and Exploration Environment for Generating C-to-Hardware-Compilers",
    "function": "uses-tool",
    "split": "detailed",
@@ -42,6 +76,24 @@
    "centrality": "peripheral",
    "confidence": "medium",
    "evidence": "fulltext"
+  },
+  {
+   "title": "Exploiting DSP block capabilities in FPGA high level design flows",
+   "function": "uses-tool",
+   "split": "detailed",
+   "year": 2017,
+   "authors": "Ronak Bajaj",
+   "url": "https://doi.org/10.32657/10356/69815",
+   "cited_by": 6,
+   "centrality": "peripheral",
+   "confidence": "medium",
+   "evidence": "contexts",
+   "prev_function": "detailed-citation",
+   "relabel": {
+    "by": "lineage verifier (quoted citing sentence)",
+    "date": "2026-10-12",
+    "evidence": "Implementation is based on the SUIF (Stanford University Intermediate Format) [97] framework, developed at Stanford University."
+   }
   },
   {
    "title": "Literature Survey",
@@ -1172,6 +1224,26 @@
    "evidence": "contexts"
   },
   {
+   "title": "Languages and Compilers for Parallel Computing",
+   "function": "uses-tool",
+   "split": "detailed",
+   "year": 2003,
+   "venue": "Lecture Notes in Computer Science",
+   "authors": "J. Leeuwen",
+   "url": "https://doi.org/10.1007/b95707",
+   "cited_by": 2,
+   "flags": [
+    "polluted-contexts"
+   ],
+   "evidence": "contexts",
+   "prev_function": "unknown",
+   "relabel": {
+    "by": "lineage verifier (quoted citing sentence)",
+    "date": "2026-10-12",
+    "evidence": "Written using MachSUIF [11], the back-end allows us to easily vary the number of clusters, functional units, and registers in the target architecture."
+   }
+  },
+  {
    "title": "Optimizing SMT Processors for High Single-Thread Performance",
    "function": "uses-tool",
    "split": "detailed",
@@ -1195,6 +1267,27 @@
    "centrality": "peripheral",
    "confidence": "medium",
    "evidence": "contexts"
+  },
+  {
+   "title": "Search Space Properties for Mapping Coarse-Grain Pipelined FPGA Applications",
+   "function": "uses-tool",
+   "split": "detailed",
+   "year": 2003,
+   "venue": "International Workshop on Languages and Compilers for Parallel Computing",
+   "authors": "H. Ziegler, Mary W. Hall, Byoungro So",
+   "url": "https://doi.org/10.1007/978-3-540-24644-2_1",
+   "cited_by": 4,
+   "flags": [
+    "own-group",
+    "polluted-contexts"
+   ],
+   "evidence": "contexts",
+   "prev_function": "unknown",
+   "relabel": {
+    "by": "lineage verifier (quoted citing sentence)",
+    "date": "2026-10-12",
+    "evidence": "Written using MachSUIF [11], the back-end allows us to easily vary the number of clusters, functional units, and registers in the target architecture."
+   }
   },
   {
    "title": "Synthesis Techniques and Optimizations for Reconfigurable Systems",
@@ -1349,6 +1442,22 @@
    "evidence": "fulltext"
   },
   {
+   "title": "The Paraguin Compiler-Message-passing Code Generation Using SUIF",
+   "function": "uses-tool",
+   "split": "detailed",
+   "year": 2002,
+   "authors": "Clayton S. Femer",
+   "url": "https://www.semanticscholar.org/paper/90820dbf7fabae32f4c70cc0181ac6a6be2512a7",
+   "cited_by": 16,
+   "evidence": "title_only",
+   "prev_function": "unclassified",
+   "relabel": {
+    "by": "lineage verifier (quoted citing sentence)",
+    "date": "2026-10-12",
+    "evidence": "Title/abstract: “Code Generation Using SUIF”"
+   }
+  },
+  {
    "title": "A decade of reconfigurable computing: a visionary retrospective",
    "function": "uses-tool",
    "split": "detailed",
@@ -1410,6 +1519,22 @@
    "centrality": "core",
    "confidence": "high",
    "evidence": "contexts"
+  },
+  {
+   "title": "Procedure Call Duplication : Minimization of Energy Consumption with Error Detection Latency Constraint",
+   "function": "uses-tool",
+   "split": "detailed",
+   "year": 2001,
+   "authors": "N. Oh, E. McCluskey",
+   "url": "https://www.semanticscholar.org/paper/239c8198588eeb3f7ef0fe6902f050b951992c02",
+   "cited_by": 0,
+   "evidence": "title_only",
+   "prev_function": "unclassified",
+   "relabel": {
+    "by": "lineage verifier (quoted citing sentence)",
+    "date": "2026-10-12",
+    "evidence": "We first build a CG for each benchmark program using cg, one of the SUIF compiler tools building a call graph of a program [8]."
+   }
   },
   {
    "title": "Procedure call duplication: minimization of energy consumption with constrained error detection latency",
@@ -1595,6 +1720,23 @@
    "centrality": "engaged",
    "confidence": "high",
    "evidence": "contexts"
+  },
+  {
+   "title": "Achieving High Performance on Digital AlphaServerswith the SUIF",
+   "function": "uses-tool",
+   "split": "detailed",
+   "year": 1999,
+   "authors": "CompilerJennifer, M., Andersony et al.",
+   "url": "https://www.semanticscholar.org/paper/ab6c4287c8dde1674b93c216a1c30f050d4c798f",
+   "cited_by": 0,
+   "evidence": "title_only",
+   "commit": true,
+   "prev_function": "unclassified",
+   "relabel": {
+    "by": "lineage verifier (quoted citing sentence)",
+    "date": "2026-10-12",
+    "evidence": "Title/abstract: “Digital AlphaServerswith the SUIF”"
+   }
   },
   {
    "title": "An Efficient And Flexible Methodology For Modelling And Simulation Of Heterogeneous Mechatronic Systems",
@@ -4295,24 +4437,6 @@
    "evidence": "contexts"
   },
   {
-   "title": "Exploiting DSP block capabilities in FPGA high level design flows",
-   "function": "uses-tool",
-   "split": "detailed",
-   "year": 2017,
-   "authors": "Ronak Bajaj",
-   "url": "https://doi.org/10.32657/10356/69815",
-   "cited_by": 6,
-   "centrality": "peripheral",
-   "confidence": "medium",
-   "evidence": "contexts",
-   "prev_function": "detailed-citation",
-   "relabel": {
-    "by": "lineage verifier (quoted citing sentence)",
-    "date": "2026-10-12",
-    "evidence": "Implementation is based on the SUIF (Stanford University Intermediate Format) [97] framework, developed at Stanford University."
-   }
-  },
-  {
    "title": "Extracting Parallelism from Legacy Sequential Code Using Software Transactional Memory",
    "function": "detailed-citation",
    "split": "detailed",
@@ -6224,24 +6348,6 @@
    "evidence": "contexts"
   },
   {
-   "title": "SUIF-Adapt: An Integrated Compiler/Run-Time System for Global and Dynamic Data Distributions",
-   "function": "extends",
-   "split": "passing",
-   "year": 2002,
-   "authors": "D. Lowenthal, Grégory Howard, D. G. Morris et al.",
-   "url": "https://www.semanticscholar.org/paper/d7fdade097548bb11c3a883fc76a86f0642b4ed2",
-   "cited_by": 3,
-   "centrality": "peripheral",
-   "confidence": "high",
-   "evidence": "contexts",
-   "prev_function": "passing-citation",
-   "relabel": {
-    "by": "lineage verifier (quoted citing sentence)",
-    "date": "2026-10-12",
-    "evidence": "Title/abstract: “SUIF-Adapt: An Integrated Compiler/Run-Time System”"
-   }
-  },
-  {
    "title": "A parallel compiler scheduler",
    "function": "passing-citation",
    "split": "passing",
@@ -6343,7 +6449,7 @@
    "url": "https://doi.org/10.1145/568014.379547",
    "cited_by": 1,
    "centrality": "peripheral",
-   "confidence": "medium",
+   "confidence": "high",
    "evidence": "fulltext"
   },
   {
@@ -6383,7 +6489,7 @@
    "cited_by": 7,
    "centrality": "peripheral",
    "confidence": "high",
-   "evidence": "contexts"
+   "evidence": "fulltext"
   },
   {
    "title": "Dynamic data layouts for cache-conscious factorization of DFT",
@@ -6954,6 +7060,20 @@
    "evidence": "abstract+contexts"
   },
   {
+   "title": "High Performance General-Purpose Microprocessors: Past and Future",
+   "function": "unknown",
+   "split": null,
+   "year": 2006,
+   "venue": "Journal of Computational Science and Technology",
+   "authors": "Weiwu Hu, Rui Hou, Jun-Hua Xiao et al.",
+   "url": "https://doi.org/10.1007/s11390-006-0631-6",
+   "cited_by": 6,
+   "flags": [
+    "polluted-contexts"
+   ],
+   "evidence": "fulltext"
+  },
+  {
    "title": "Power-Aware Compilation for Embedded Processors with Dynamic Voltage Scaling and Adaptive Body Biasing Capabilities",
    "function": "unknown",
    "split": null,
@@ -7074,47 +7194,6 @@
     "polluted-contexts"
    ],
    "evidence": "fulltext"
-  },
-  {
-   "title": "Languages and Compilers for Parallel Computing",
-   "function": "uses-tool",
-   "split": null,
-   "year": 2003,
-   "venue": "Lecture Notes in Computer Science",
-   "authors": "J. Leeuwen",
-   "url": "https://doi.org/10.1007/b95707",
-   "cited_by": 2,
-   "flags": [
-    "polluted-contexts"
-   ],
-   "evidence": "contexts",
-   "prev_function": "unknown",
-   "relabel": {
-    "by": "lineage verifier (quoted citing sentence)",
-    "date": "2026-10-12",
-    "evidence": "Written using MachSUIF [11], the back-end allows us to easily vary the number of clusters, functional units, and registers in the target architecture."
-   }
-  },
-  {
-   "title": "Search Space Properties for Mapping Coarse-Grain Pipelined FPGA Applications",
-   "function": "uses-tool",
-   "split": null,
-   "year": 2003,
-   "venue": "International Workshop on Languages and Compilers for Parallel Computing",
-   "authors": "H. Ziegler, Mary W. Hall, Byoungro So",
-   "url": "https://doi.org/10.1007/978-3-540-24644-2_1",
-   "cited_by": 4,
-   "flags": [
-    "own-group",
-    "polluted-contexts"
-   ],
-   "evidence": "contexts",
-   "prev_function": "unknown",
-   "relabel": {
-    "by": "lineage verifier (quoted citing sentence)",
-    "date": "2026-10-12",
-    "evidence": "Written using MachSUIF [11], the back-end allows us to easily vary the number of clusters, functional units, and registers in the target architecture."
-   }
   },
   {
    "title": "Source level transformations to improve I/O data partitioning",
@@ -7652,6 +7731,16 @@
    "evidence": "title_only"
   },
   {
+   "title": "The Structure of a Compiler for Explicit and Implicit Parallelism",
+   "function": "unclassified",
+   "split": null,
+   "year": 2007,
+   "authors": "Chong-liang Ooi",
+   "url": "https://www.semanticscholar.org/paper/7db7a5aa705e97e35d18dd7d5db5a2e1a2ad806c",
+   "cited_by": 0,
+   "evidence": "title_only"
+  },
+  {
    "title": "Tuning an adaptive-compilation search space with loop unrolling",
    "function": "unclassified",
    "split": null,
@@ -7662,32 +7751,12 @@
    "evidence": "title_only"
   },
   {
-   "title": "×× Óö Óñòòòò Óñôôðð¹ììññ Òò Êùò¹ììññ Èööðððððþþøøóò",
-   "function": "unclassified",
-   "split": null,
-   "year": 2007,
-   "authors": "Sungdo Moon, Byoungro So, Mary W. Hall et al.",
-   "url": "https://www.semanticscholar.org/paper/018ab927f1b54af65967e152a287460d128a7866",
-   "cited_by": 0,
-   "evidence": "title_only"
-  },
-  {
    "title": "Ììì Ëëðð ×øöööùøøòò ××ó Blockin Blockin Blockinøøú Ö Blockinøø Blockinøùöö Ëëê Öòò Ãððùùö¸êóòòðð Åóóöö¸ãððù× Ïðð× Blockinñññø Âºïººóøøø¹íòòúö××øý¸óü ½½ ½½ ¿¾¸¹¹¼¼¼¼ Ööòòòùöø¸öññòý",
    "function": "unclassified",
    "split": null,
    "year": 2007,
    "authors": "Ronald Moore, Klaus Walds",
    "url": "https://www.semanticscholar.org/paper/48f11cfcf0abc33137297bf83a4e63724e21e220",
-   "cited_by": 0,
-   "evidence": "title_only"
-  },
-  {
-   "title": "Ììì Ëøöù Blockinøùöö Óó Óñôôððö Óö Üôðð Blockin Blockinø Òò Áñôðð Blockin Blockinø Èööððððð×ñ Ëëóò Ïóóó Ããñ¸óòò¹äääòò Çóó¸òò Êùùóðð Òññòò Ë Blockinóóð Óó Ðð Blockinøöö Blockin Blockinð Òò Óñôùøøö Òòòòòòööòò Èùööùù Íòòúö××øý¸ï×ø Ääääýøøø¸áae",
-   "function": "unclassified",
-   "split": null,
-   "year": 2007,
-   "authors": "Chong-liang Ooi",
-   "url": "https://www.semanticscholar.org/paper/7db7a5aa705e97e35d18dd7d5db5a2e1a2ad806c",
    "cited_by": 0,
    "evidence": "title_only"
   },
@@ -7719,17 +7788,6 @@
    "authors": "J. Rabaey, R. A. Sutton",
    "url": "https://www.semanticscholar.org/paper/a56a6b47158b0f9e355c77b4fe0909254eb8b46d",
    "cited_by": 0,
-   "evidence": "title_only"
-  },
-  {
-   "title": "High Performance General-Purpose Microprocessors: Past and Future",
-   "function": "unclassified",
-   "split": null,
-   "year": 2006,
-   "venue": "Journal of Computational Science and Technology",
-   "authors": "Weiwu Hu, Rui Hou, Jun-Hua Xiao et al.",
-   "url": "https://doi.org/10.1007/s11390-006-0631-6",
-   "cited_by": 6,
    "evidence": "title_only"
   },
   {
@@ -7965,22 +8023,6 @@
    "evidence": "title_only"
   },
   {
-   "title": "The Paraguin Compiler-Message-passing Code Generation Using SUIF",
-   "function": "uses-tool",
-   "split": null,
-   "year": 2002,
-   "authors": "Clayton S. Femer",
-   "url": "https://www.semanticscholar.org/paper/90820dbf7fabae32f4c70cc0181ac6a6be2512a7",
-   "cited_by": 16,
-   "evidence": "title_only",
-   "prev_function": "unclassified",
-   "relabel": {
-    "by": "lineage verifier (quoted citing sentence)",
-    "date": "2026-10-12",
-    "evidence": "Title/abstract: “Code Generation Using SUIF”"
-   }
-  },
-  {
    "title": "An All-Software Thread-Level Data Dependence Speculation System for Multiprocessors",
    "function": "unclassified",
    "split": null,
@@ -8030,22 +8072,6 @@
    "url": "https://www.semanticscholar.org/paper/3486f7151c93d2fbde72a5c1d9d68353e8a5048c",
    "cited_by": 24,
    "evidence": "title_only"
-  },
-  {
-   "title": "Procedure Call Duplication : Minimization of Energy Consumption with Error Detection Latency Constraint",
-   "function": "uses-tool",
-   "split": null,
-   "year": 2001,
-   "authors": "N. Oh, E. McCluskey",
-   "url": "https://www.semanticscholar.org/paper/239c8198588eeb3f7ef0fe6902f050b951992c02",
-   "cited_by": 0,
-   "evidence": "title_only",
-   "prev_function": "unclassified",
-   "relabel": {
-    "by": "lineage verifier (quoted citing sentence)",
-    "date": "2026-10-12",
-    "evidence": "We first build a CG for each benchmark program using cg, one of the SUIF compiler tools building a call graph of a program [8]."
-   }
   },
   {
    "title": "The design and implementation of a region-based parallel programming language",
@@ -8182,7 +8208,7 @@
    "evidence": "title_only"
   },
   {
-   "title": "Untitled",
+   "title": "Transformations of a 3D Image Reconstruction Algorithm for Data Transfer and Storage Optimisation",
    "function": "unclassified",
    "split": null,
    "year": 2000,
@@ -8211,23 +8237,6 @@
    "url": "https://www.semanticscholar.org/paper/b064ef55ae875190cbc7b278d69f67e09194a970",
    "cited_by": 13,
    "evidence": "title_only"
-  },
-  {
-   "title": "Achieving High Performance on Digital AlphaServerswith the SUIF",
-   "function": "uses-tool",
-   "split": null,
-   "year": 1999,
-   "authors": "CompilerJennifer, M., Andersony et al.",
-   "url": "https://www.semanticscholar.org/paper/ab6c4287c8dde1674b93c216a1c30f050d4c798f",
-   "cited_by": 0,
-   "evidence": "title_only",
-   "commit": true,
-   "prev_function": "unclassified",
-   "relabel": {
-    "by": "lineage verifier (quoted citing sentence)",
-    "date": "2026-10-12",
-    "evidence": "Title/abstract: “Digital AlphaServerswith the SUIF”"
-   }
   },
   {
    "title": "C or Fortran Program Custom Logic Generation Traditional CAD Optimizations Traditional Compiler Optimzations Virtual Wires Scheduling Small Memory Partitioning",
@@ -8380,22 +8389,6 @@
    "url": "https://www.semanticscholar.org/paper/312acfa9bc4f64c54c4fa34300639fb071614f34",
    "cited_by": 2,
    "evidence": "title_only"
-  },
-  {
-   "title": "A vectorizing SUIF compiler, implementation and performance",
-   "function": "extends",
-   "split": null,
-   "year": 1997,
-   "authors": "D. DeVries",
-   "url": "https://www.semanticscholar.org/paper/155948d657ef8339b33aacd2d3191897b7c4e4fd",
-   "cited_by": 25,
-   "evidence": "title_only",
-   "prev_function": "unclassified",
-   "relabel": {
-    "by": "lineage verifier (quoted citing sentence)",
-    "date": "2026-10-12",
-    "evidence": "Title/abstract: “A vectorizing SUIF compiler”"
-   }
   },
   {
    "title": "Charon Toolkit for Parallel, Implicit Structured-grid Computations: Literature Survey and Conceptual Design",

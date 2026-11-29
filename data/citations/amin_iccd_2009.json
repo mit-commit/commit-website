@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "key": "amin:iccd:2009",
- "generated": "2026-11-27",
+ "generated": "2026-11-28",
  "codebook": "0.2",
  "counts": {
   "records_raw": 76,
@@ -11,6 +11,43 @@
   "gscholar": null
  },
  "citations": [
+  {
+   "title": "Towards Microfluidic Design Automation",
+   "function": "extends",
+   "split": "detailed",
+   "year": 2016,
+   "authors": "Asif Khan",
+   "url": "https://www.semanticscholar.org/paper/8ba8aee5c20d51604f3e3c187083291624e67246",
+   "cited_by": 1,
+   "centrality": "peripheral",
+   "confidence": "medium",
+   "evidence": "contexts",
+   "prev_function": "detailed-citation",
+   "relabel": {
+    "by": "lineage verifier (quoted citing sentence)",
+    "date": "2026-10-12",
+    "evidence": "Title/abstract: “Microfluidic Design Automation”"
+   }
+  },
+  {
+   "title": "Optimization of Fluid Loading on Programmable Microfluidic Devices for Bio-protocol Execution",
+   "function": "uses-tool",
+   "split": "detailed",
+   "year": 2020,
+   "venue": "Asia and South Pacific Design Automation Conference",
+   "authors": "Satoru Maruyama, Debraj Kundu, Shigeru Yamashita et al.",
+   "url": "https://doi.org/10.1109/asp-dac47756.2020.9045675",
+   "cited_by": 3,
+   "centrality": "peripheral",
+   "confidence": "high",
+   "evidence": "abstract+contexts",
+   "prev_function": "passing-citation",
+   "relabel": {
+    "by": "lineage verifier (quoted citing sentence)",
+    "date": "2026-10-12",
+    "evidence": "Title/abstract: “Programmable Microfluidic Devices for Bio-protocol Execution”"
+   }
+  },
   {
    "title": "Fluigi",
    "function": "uses-tool",
@@ -472,24 +509,6 @@
    "evidence": "contexts"
   },
   {
-   "title": "Towards Microfluidic Design Automation",
-   "function": "extends",
-   "split": "detailed",
-   "year": 2016,
-   "authors": "Asif Khan",
-   "url": "https://www.semanticscholar.org/paper/8ba8aee5c20d51604f3e3c187083291624e67246",
-   "cited_by": 1,
-   "centrality": "peripheral",
-   "confidence": "medium",
-   "evidence": "contexts",
-   "prev_function": "detailed-citation",
-   "relabel": {
-    "by": "lineage verifier (quoted citing sentence)",
-    "date": "2026-10-12",
-    "evidence": "Title/abstract: “Microfluidic Design Automation”"
-   }
-  },
-  {
    "title": "Integrated Flow-Control Codesign Methodology for Flow-Based Microfluidic Biochips",
    "function": "detailed-citation",
    "split": "detailed",
@@ -592,25 +611,6 @@
    "centrality": "peripheral",
    "confidence": "medium",
    "evidence": "contexts"
-  },
-  {
-   "title": "Optimization of Fluid Loading on Programmable Microfluidic Devices for Bio-protocol Execution",
-   "function": "uses-tool",
-   "split": "passing",
-   "year": 2020,
-   "venue": "Asia and South Pacific Design Automation Conference",
-   "authors": "Satoru Maruyama, Debraj Kundu, Shigeru Yamashita et al.",
-   "url": "https://doi.org/10.1109/asp-dac47756.2020.9045675",
-   "cited_by": 3,
-   "centrality": "peripheral",
-   "confidence": "high",
-   "evidence": "abstract+contexts",
-   "prev_function": "passing-citation",
-   "relabel": {
-    "by": "lineage verifier (quoted citing sentence)",
-    "date": "2026-10-12",
-    "evidence": "Title/abstract: “Programmable Microfluidic Devices for Bio-protocol Execution”"
-   }
   },
   {
    "title": "Automatic Design of Microfluidic Devices: An Overview of Platforms and Corresponding Design Tasks",

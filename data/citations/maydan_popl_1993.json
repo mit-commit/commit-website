@@ -1,13 +1,13 @@
 {
  "schema": 1,
  "key": "maydan:popl:1993",
- "generated": "2026-11-27",
+ "generated": "2026-11-28",
  "codebook": "0.2",
  "counts": {
   "records_raw": 274,
   "works": 221,
   "commit": 14,
-  "judged": 161,
+  "judged": 162,
   "gscholar": null
  },
  "citations": [
@@ -94,6 +94,22 @@
    "commit": true
   },
   {
+   "title": "The Paraguin Compiler-Message-passing Code Generation Using SUIF",
+   "function": "uses-tool",
+   "split": "detailed",
+   "year": 2002,
+   "authors": "Clayton S. Femer",
+   "url": "https://www.semanticscholar.org/paper/90820dbf7fabae32f4c70cc0181ac6a6be2512a7",
+   "cited_by": 16,
+   "evidence": "title_only",
+   "prev_function": "unclassified",
+   "relabel": {
+    "by": "lineage verifier (quoted citing sentence)",
+    "date": "2026-10-12",
+    "evidence": "Title/abstract: “Using SUIF”"
+   }
+  },
+  {
    "title": "SUIF Explorer",
    "function": "uses-tool",
    "split": "detailed",
@@ -108,6 +124,24 @@
     "own-group"
    ],
    "evidence": "abstract"
+  },
+  {
+   "title": "Communication generation for data-parallel languages",
+   "function": "uses-tool",
+   "split": "detailed",
+   "year": 1997,
+   "authors": "A. Sethi",
+   "url": "https://www.semanticscholar.org/paper/1011158ff091568b47ec740dac8ec5355623754f",
+   "cited_by": 4,
+   "centrality": "peripheral",
+   "confidence": "medium",
+   "evidence": "contexts",
+   "prev_function": "detailed-citation",
+   "relabel": {
+    "by": "lineage verifier (quoted citing sentence)",
+    "date": "2026-10-12",
+    "evidence": "SUIF compiler uses last write trees (LWTs) for computing precise array dataow information e ciently for commonly occuring special cases [74, 4]."
+   }
   },
   {
    "title": "SUIF",
@@ -161,6 +195,27 @@
    "commit": true
   },
   {
+   "title": "Enhanced Automated Data Dependency Analysis for Functionally Correct Parallel Code",
+   "function": "adopts-idea",
+   "split": "detailed",
+   "year": 2014,
+   "authors": "Prasad Pawar, Pramit Mehta, Naveen Boggarapu et al.",
+   "url": "https://www.semanticscholar.org/paper/5d83816ab8a80173f5a6f9d50c2e943e01a55f0a",
+   "cited_by": 2,
+   "centrality": "engaged",
+   "confidence": "medium",
+   "secondary": [
+    "detailed-citation"
+   ],
+   "evidence": "contexts",
+   "prev_function": "supports-claim",
+   "relabel": {
+    "by": "lineage verifier (quoted citing sentence)",
+    "date": "2026-10-12",
+    "evidence": "The parallelization is acheived through privatization of the array [13]"
+   }
+  },
+  {
    "title": "Exposed-set Calculating Algorithm for Eliminating Redundant Communication",
    "function": "adopts-idea",
    "split": "detailed",
@@ -185,6 +240,24 @@
    "centrality": "engaged",
    "confidence": "medium",
    "evidence": "fulltext"
+  },
+  {
+   "title": "Static dependency analysis of recursive structures for parallelisation",
+   "function": "adopts-idea",
+   "split": "detailed",
+   "year": 2005,
+   "authors": "T. Lewis",
+   "url": "https://www.semanticscholar.org/paper/7b16027d0368bb7dbcf2139dc9bb31a1a6d2fa4f",
+   "cited_by": 0,
+   "centrality": "peripheral",
+   "confidence": "medium",
+   "evidence": "contexts",
+   "prev_function": "supports-claim",
+   "relabel": {
+    "by": "lineage verifier (quoted citing sentence)",
+    "date": "2026-10-12",
+    "evidence": "This has been done using an array dataflow analysis as in [34]."
+   }
   },
   {
    "title": "Loop Transformations for Reducing Data Space Requirements of Resource-Constrained Applications",
@@ -606,27 +679,6 @@
    "evidence": "contexts"
   },
   {
-   "title": "Enhanced Automated Data Dependency Analysis for Functionally Correct Parallel Code",
-   "function": "adopts-idea",
-   "split": "detailed",
-   "year": 2014,
-   "authors": "Prasad Pawar, Pramit Mehta, Naveen Boggarapu et al.",
-   "url": "https://www.semanticscholar.org/paper/5d83816ab8a80173f5a6f9d50c2e943e01a55f0a",
-   "cited_by": 2,
-   "centrality": "engaged",
-   "confidence": "medium",
-   "secondary": [
-    "detailed-citation"
-   ],
-   "evidence": "contexts",
-   "prev_function": "supports-claim",
-   "relabel": {
-    "by": "lineage verifier (quoted citing sentence)",
-    "date": "2026-10-12",
-    "evidence": "The parallelization is acheived through privatization of the array [13]"
-   }
-  },
-  {
    "title": "Improved loop tiling based on the removal of spurious false dependences",
    "function": "supports-claim",
    "split": "detailed",
@@ -670,24 +722,6 @@
    "evidence": "contexts"
   },
   {
-   "title": "Static dependency analysis of recursive structures for parallelisation",
-   "function": "adopts-idea",
-   "split": "detailed",
-   "year": 2005,
-   "authors": "T. Lewis",
-   "url": "https://www.semanticscholar.org/paper/7b16027d0368bb7dbcf2139dc9bb31a1a6d2fa4f",
-   "cited_by": 0,
-   "centrality": "peripheral",
-   "confidence": "medium",
-   "evidence": "contexts",
-   "prev_function": "supports-claim",
-   "relabel": {
-    "by": "lineage verifier (quoted citing sentence)",
-    "date": "2026-10-12",
-    "evidence": "This has been done using an array dataflow analysis as in [34]."
-   }
-  },
-  {
    "title": "Algorithm recognition based on demand-driven data-.ow analysis",
    "function": "supports-claim",
    "split": "detailed",
@@ -714,19 +748,16 @@
    "evidence": "fulltext"
   },
   {
-   "title": "Compiler analysis of irregular memory accesses",
+   "title": "Data locality enhancement by memory reduction",
    "function": "supports-claim",
    "split": "detailed",
-   "year": 2000,
-   "venue": "ACM SIGPLAN Notices",
-   "authors": "Yuan Lin, David Padua",
-   "url": "https://doi.org/10.1145/358438.349322",
-   "cited_by": 36,
-   "centrality": "engaged",
-   "confidence": "medium",
-   "secondary": [
-    "detailed-citation"
-   ],
+   "year": 2001,
+   "venue": "International Conference on Supercomputing",
+   "authors": "Yonghong Song, Rong Xu, Cheng Wang et al.",
+   "url": "https://doi.org/10.1145/377792.377806",
+   "cited_by": 61,
+   "centrality": "peripheral",
+   "confidence": "high",
    "evidence": "fulltext"
   },
   {
@@ -916,6 +947,19 @@
    "centrality": "peripheral",
    "confidence": "high",
    "evidence": "contexts"
+  },
+  {
+   "title": "Compiler analysis of irregular memory accesses",
+   "function": "exemplifies",
+   "split": "passing",
+   "year": 2000,
+   "venue": "ACM SIGPLAN Notices",
+   "authors": "Yuan Lin, David Padua",
+   "url": "https://doi.org/10.1145/358438.349322",
+   "cited_by": 36,
+   "centrality": "peripheral",
+   "confidence": "high",
+   "evidence": "fulltext"
   },
   {
    "title": "Converting weakly dynamic programs to equivalent process network specifications",
@@ -1121,24 +1165,6 @@
     "exemplifies"
    ],
    "evidence": "fulltext"
-  },
-  {
-   "title": "Communication generation for data-parallel languages",
-   "function": "uses-tool",
-   "split": "detailed",
-   "year": 1997,
-   "authors": "A. Sethi",
-   "url": "https://www.semanticscholar.org/paper/1011158ff091568b47ec740dac8ec5355623754f",
-   "cited_by": 4,
-   "centrality": "peripheral",
-   "confidence": "medium",
-   "evidence": "contexts",
-   "prev_function": "detailed-citation",
-   "relabel": {
-    "by": "lineage verifier (quoted citing sentence)",
-    "date": "2026-10-12",
-    "evidence": "SUIF compiler uses last write trees (LWTs) for computing precise array dataow information e ciently for commonly occuring special cases [74, 4]."
-   }
   },
   {
    "title": "Parallelizing Compiler Techniques Based on Linear Inequalities",
@@ -1947,19 +1973,6 @@
    "evidence": "fulltext"
   },
   {
-   "title": "Data locality enhancement by memory reduction",
-   "function": "passing-citation",
-   "split": "passing",
-   "year": 2001,
-   "venue": "International Conference on Supercomputing",
-   "authors": "Yonghong Song, Rong Xu, Cheng Wang et al.",
-   "url": "https://doi.org/10.1145/377792.377806",
-   "cited_by": 61,
-   "centrality": "peripheral",
-   "confidence": "medium",
-   "evidence": "fulltext"
-  },
-  {
    "title": "Global optimization techniques for automatic parallelization of hybrid applications",
    "function": "passing-citation",
    "split": "passing",
@@ -2696,22 +2709,6 @@
    "url": "https://doi.org/10.1201/9781420040579.ch12",
    "cited_by": 0,
    "evidence": "title_only"
-  },
-  {
-   "title": "The Paraguin Compiler-Message-passing Code Generation Using SUIF",
-   "function": "uses-tool",
-   "split": null,
-   "year": 2002,
-   "authors": "Clayton S. Femer",
-   "url": "https://www.semanticscholar.org/paper/90820dbf7fabae32f4c70cc0181ac6a6be2512a7",
-   "cited_by": 16,
-   "evidence": "title_only",
-   "prev_function": "unclassified",
-   "relabel": {
-    "by": "lineage verifier (quoted citing sentence)",
-    "date": "2026-10-12",
-    "evidence": "Title/abstract: “Using SUIF”"
-   }
   },
   {
    "title": "A dissertation submitted in partial satisfaction of the requirements for the degree Doctor of Philosophy in Computer Science",

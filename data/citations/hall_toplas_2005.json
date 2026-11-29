@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "key": "hall:toplas:2005",
- "generated": "2026-11-27",
+ "generated": "2026-11-28",
  "codebook": "0.2",
  "counts": {
   "records_raw": 107,
@@ -370,7 +370,7 @@
    "evidence": "contexts"
   },
   {
-   "title": "Area Optimisation in SystemC Hardware Compilation �",
+   "title": "Area Optimisation in SystemC Hardware Compilation",
    "function": "supports-claim",
    "split": "detailed",
    "year": 2007,

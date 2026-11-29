@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "key": "maydan:lcpc:1992",
- "generated": "2026-11-27",
+ "generated": "2026-11-28",
  "codebook": "0.2",
  "counts": {
   "records_raw": 75,
@@ -26,6 +26,24 @@
     "positions"
    ],
    "evidence": "abstract"
+  },
+  {
+   "title": "SUIF EXPLORER :A N I NTERACTIVE AND INTERPROCEDURAL PARALLELIZER",
+   "function": "extends",
+   "split": "detailed",
+   "year": 2000,
+   "authors": "Shih-Wei Liao",
+   "url": "https://www.semanticscholar.org/paper/fcf449a655b8b094e3a6303b54dce42e58f4c66d",
+   "cited_by": 0,
+   "centrality": "peripheral",
+   "confidence": "high",
+   "evidence": "contexts",
+   "prev_function": "detailed-citation",
+   "relabel": {
+    "by": "lineage verifier (quoted citing sentence)",
+    "date": "2026-10-12",
+    "evidence": "Title/abstract: “SUIF EXPLORER :A N I NTERACTIVE AND INTERPROCEDURAL PARALLELIZER”"
+   }
   },
   {
    "title": "Translating affine nested-loop programs to process networks",
@@ -311,24 +329,6 @@
    "centrality": "peripheral",
    "confidence": "high",
    "evidence": "fulltext"
-  },
-  {
-   "title": "SUIF EXPLORER :A N I NTERACTIVE AND INTERPROCEDURAL PARALLELIZER",
-   "function": "extends",
-   "split": "detailed",
-   "year": 2000,
-   "authors": "Shih-Wei Liao",
-   "url": "https://www.semanticscholar.org/paper/fcf449a655b8b094e3a6303b54dce42e58f4c66d",
-   "cited_by": 0,
-   "centrality": "peripheral",
-   "confidence": "high",
-   "evidence": "contexts",
-   "prev_function": "detailed-citation",
-   "relabel": {
-    "by": "lineage verifier (quoted citing sentence)",
-    "date": "2026-10-12",
-    "evidence": "Title/abstract: “SUIF EXPLORER :A N I NTERACTIVE AND INTERPROCEDURAL PARALLELIZER”"
-   }
   },
   {
    "title": "A DISSERTATION SUBMITTED TO THE DEPARTMENT OF MECHANICAL ENGINEERING AND THE COMMITTEE ON GRADUATE STUDIES OF STANFORD UNIVERSITY IN PARTIAL FULFILLMENT OF THE REQUIREMENTS FOR THE DEGREE OF DOCTOR OF PHILOSOPHY",

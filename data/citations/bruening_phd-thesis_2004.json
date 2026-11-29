@@ -1,16 +1,35 @@
 {
  "schema": 1,
  "key": "bruening:phd-thesis:2004",
- "generated": "2026-11-27",
+ "generated": "2026-11-28",
  "codebook": "0.2",
  "counts": {
   "records_raw": 349,
-  "works": 344,
+  "works": 343,
   "commit": 7,
   "judged": 272,
   "gscholar": null
  },
  "citations": [
+  {
+   "title": "Light-weight kernel instrumentation framework using dynamic binary translation",
+   "function": "extends",
+   "split": "detailed",
+   "year": 2013,
+   "venue": "The Journal of Supercomputing",
+   "authors": "Dongwoo Lee, Inhyuk Kim, Jeehong Kim et al.",
+   "url": "https://doi.org/10.1007/s11227-013-0954-3",
+   "cited_by": 3,
+   "centrality": "peripheral",
+   "confidence": "low",
+   "evidence": "contexts",
+   "prev_function": "detailed-citation",
+   "relabel": {
+    "by": "lineage verifier (quoted citing sentence)",
+    "date": "2026-10-12",
+    "evidence": "DynamoRIO is ported to the kernel [8]: DynamoRIO kernel module (DRK)."
+   }
+  },
   {
    "title": "ATLAS: A Multi-Agent Framework for Lifting Binary to Canonical Compiler IR",
    "function": "uses-tool",
@@ -753,6 +772,25 @@
     "baseline"
    ],
    "evidence": "contexts"
+  },
+  {
+   "title": "MT-Profiler: A Parallel Dynamic Analysis Framework Based on Two-Stage Sampling",
+   "function": "uses-tool",
+   "split": "detailed",
+   "year": 2011,
+   "venue": "Lecture notes in computer science",
+   "authors": "Zhibin Yu, Weifu Zhang, Xuping Tu",
+   "url": "https://doi.org/10.1007/978-3-642-24151-2_13",
+   "cited_by": 4,
+   "centrality": "peripheral",
+   "confidence": "low",
+   "evidence": "contexts",
+   "prev_function": "detailed-citation",
+   "relabel": {
+    "by": "lineage verifier (quoted citing sentence)",
+    "date": "2026-10-12",
+    "evidence": "our framework is implemented based on DynamoRIO[5]"
+   }
   },
   {
    "title": "Optimization of naïve dynamic binary instrumentation Tools",
@@ -2644,25 +2682,6 @@
    "evidence": "contexts"
   },
   {
-   "title": "Light-weight kernel instrumentation framework using dynamic binary translation",
-   "function": "extends",
-   "split": "detailed",
-   "year": 2013,
-   "venue": "The Journal of Supercomputing",
-   "authors": "Dongwoo Lee, Inhyuk Kim, Jeehong Kim et al.",
-   "url": "https://doi.org/10.1007/s11227-013-0954-3",
-   "cited_by": 3,
-   "centrality": "peripheral",
-   "confidence": "low",
-   "evidence": "contexts",
-   "prev_function": "detailed-citation",
-   "relabel": {
-    "by": "lineage verifier (quoted citing sentence)",
-    "date": "2026-10-12",
-    "evidence": "DynamoRIO is ported to the kernel [8]: DynamoRIO kernel module (DRK)."
-   }
-  },
-  {
    "title": "ShadowVM",
    "function": "detailed-citation",
    "split": "detailed",
@@ -2704,25 +2723,6 @@
    ],
    "evidence": "contexts",
    "commit": true
-  },
-  {
-   "title": "MT-Profiler: A Parallel Dynamic Analysis Framework Based on Two-Stage Sampling",
-   "function": "uses-tool",
-   "split": "detailed",
-   "year": 2011,
-   "venue": "Lecture notes in computer science",
-   "authors": "Zhibin Yu, Weifu Zhang, Xuping Tu",
-   "url": "https://doi.org/10.1007/978-3-642-24151-2_13",
-   "cited_by": 4,
-   "centrality": "peripheral",
-   "confidence": "low",
-   "evidence": "contexts",
-   "prev_function": "detailed-citation",
-   "relabel": {
-    "by": "lineage verifier (quoted citing sentence)",
-    "date": "2026-10-12",
-    "evidence": "our framework is implemented based on DynamoRIO[5]"
-   }
   },
   {
    "title": "Virtual Machine Based Program Modification - Code Rewriting and Instrumentation using LLVM",
@@ -3966,20 +3966,6 @@
    "url": "https://openalex.org/W1823377586",
    "cited_by": 498,
    "evidence": "abstract"
-  },
-  {
-   "title": "Proceedings of the Twenty-Fourth ACM Symposium on Operating Systems Principles",
-   "function": "unknown",
-   "split": null,
-   "year": 2013,
-   "venue": "Symposium on Operating Systems Principles",
-   "authors": "M. Kaminsky, M. Dahlin",
-   "url": "https://doi.org/10.1145/2517349",
-   "cited_by": 82,
-   "flags": [
-    "polluted-contexts"
-   ],
-   "evidence": "contexts"
   },
   {
    "title": "Schnauzer: scalable profiling for likely security bug sites",

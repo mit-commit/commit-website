@@ -1,13 +1,13 @@
 {
  "schema": 1,
  "key": "amarasinghe:pldi:1993",
- "generated": "2026-11-27",
+ "generated": "2026-11-28",
  "codebook": "0.2",
  "counts": {
   "records_raw": 365,
   "works": 299,
   "commit": 9,
-  "judged": 224,
+  "judged": 225,
   "gscholar": null
  },
  "citations": [
@@ -58,6 +58,67 @@
    "evidence": "fulltext"
   },
   {
+   "title": "The Paraguin Compiler-Message-passing Code Generation Using SUIF",
+   "function": "extends",
+   "split": "detailed",
+   "year": 2002,
+   "authors": "Clayton S. Femer",
+   "url": "https://www.semanticscholar.org/paper/90820dbf7fabae32f4c70cc0181ac6a6be2512a7",
+   "cited_by": 16,
+   "evidence": "title_only",
+   "prev_function": "unclassified",
+   "relabel": {
+    "by": "lineage verifier (quoted citing sentence)",
+    "date": "2026-10-12",
+    "evidence": "The work that we have done is largely based on work presented by Amarasinghe and Lam [1]."
+   }
+  },
+  {
+   "title": "Parallelizing Compiler Techniques Based on Linear Inequalities",
+   "function": "extends",
+   "split": "detailed",
+   "year": 1997,
+   "authors": "Saman P. Amarasinghe",
+   "url": "https://openalex.org/W2134788617",
+   "cited_by": 54,
+   "centrality": "core",
+   "confidence": "high",
+   "flags": [
+    "own-group"
+   ],
+   "evidence": "contexts",
+   "commit": true,
+   "prev_function": "detailed-citation",
+   "relabel": {
+    "by": "lineage verifier (quoted citing sentence)",
+    "date": "2026-10-12",
+    "evidence": "We have extended Fourier-Motzkin elimination to handle simple non-linear systems [9]."
+   }
+  },
+  {
+   "title": "An Overview of the SUIF Compiler for Scalable Parallel Machines",
+   "function": "uses-tool",
+   "split": "detailed",
+   "year": 1995,
+   "venue": "PP",
+   "authors": "Saman P. Amarasinghe, Jennifer M. Anderson, M. Lam et al.",
+   "url": "https://www.semanticscholar.org/paper/99cb9c8dd8482d9a21107f2a29b5b40d97d134f7",
+   "cited_by": 74,
+   "centrality": "peripheral",
+   "confidence": "high",
+   "flags": [
+    "own-group"
+   ],
+   "evidence": "contexts",
+   "commit": true,
+   "prev_function": "detailed-citation",
+   "relabel": {
+    "by": "lineage verifier (quoted citing sentence)",
+    "date": "2026-10-12",
+    "evidence": "By composing data and computation mappings and array references as a system of linear inequalities, non-local accesses and the identity of the sending and receiving processors may be calculated by applying Fourier-Motzkin elimination[1]."
+   }
+  },
+  {
    "title": "Unified compilation techniques for shared and distributed address space machines",
    "function": "uses-tool",
    "split": "detailed",
@@ -76,6 +137,51 @@
    ],
    "evidence": "abstract",
    "commit": true
+  },
+  {
+   "title": "An overview of a compiler for scalable parallel machines",
+   "function": "uses-tool",
+   "split": "detailed",
+   "year": 1994,
+   "venue": "Lecture notes in computer science",
+   "authors": "Saman Amarasinghe, Jennifer M. Anderson, Monica S. Lam et al.",
+   "url": "https://doi.org/10.1007/3-540-57659-2_15",
+   "cited_by": 94,
+   "centrality": "core",
+   "confidence": "high",
+   "flags": [
+    "own-group"
+   ],
+   "evidence": "contexts",
+   "commit": true,
+   "prev_function": "detailed-citation",
+   "relabel": {
+    "by": "lineage verifier (quoted citing sentence)",
+    "date": "2026-10-12",
+    "evidence": "If data- ow information is available, our communication generation algorithm uses the given data decompositions only as boundary conditions for the region[1]."
+   }
+  },
+  {
+   "title": "Locality optimizations for parallel machines",
+   "function": "uses-tool",
+   "split": "detailed",
+   "year": 1994,
+   "venue": "Lecture notes in computer science",
+   "authors": "Monica S. Lam",
+   "url": "https://doi.org/10.1007/3-540-58430-7_3",
+   "cited_by": 14,
+   "centrality": "engaged",
+   "confidence": "high",
+   "flags": [
+    "own-group"
+   ],
+   "evidence": "contexts",
+   "prev_function": "detailed-citation",
+   "relabel": {
+    "by": "lineage verifier (quoted citing sentence)",
+    "date": "2026-10-12",
+    "evidence": "Our code generation techniques[1] are based on Ancourt and Irigion's polyhedron-scanning techniques[2]."
+   }
   },
   {
    "title": "An Improved Automatic MPI Code Generation Algorithm for Distributed Memory Machine",
@@ -151,6 +257,24 @@
     "own-group"
    ],
    "evidence": "contexts"
+  },
+  {
+   "title": "Improving the Compiler/Software DSM Interface: Preliminary Results",
+   "function": "adopts-idea",
+   "split": "detailed",
+   "year": 1996,
+   "authors": "C. Tseng, P. Keleher",
+   "url": "https://www.semanticscholar.org/paper/2b19eead452e48a7700e710678a54cc82209de21",
+   "cited_by": 2,
+   "centrality": "peripheral",
+   "confidence": "medium",
+   "evidence": "contexts",
+   "prev_function": "supports-claim",
+   "relabel": {
+    "by": "lineage verifier (quoted citing sentence)",
+    "date": "2026-10-12",
+    "evidence": "The placement copy code can be determined by data dependences using message vectorization [2, 19]."
+   }
   },
   {
    "title": "Automatic decomposition in EPPP compiler",
@@ -871,24 +995,6 @@
    "evidence": "contexts"
   },
   {
-   "title": "Improving the Compiler/Software DSM Interface: Preliminary Results",
-   "function": "adopts-idea",
-   "split": "detailed",
-   "year": 1996,
-   "authors": "C. Tseng, P. Keleher",
-   "url": "https://www.semanticscholar.org/paper/2b19eead452e48a7700e710678a54cc82209de21",
-   "cited_by": 2,
-   "centrality": "peripheral",
-   "confidence": "medium",
-   "evidence": "contexts",
-   "prev_function": "supports-claim",
-   "relabel": {
-    "by": "lineage verifier (quoted citing sentence)",
-    "date": "2026-10-12",
-    "evidence": "The placement copy code can be determined by data dependences using message vectorization [2, 19]."
-   }
-  },
-  {
    "title": "Static analysis to reduce synchronization costs in data-parallel programs",
    "function": "supports-claim",
    "split": "detailed",
@@ -1405,28 +1511,6 @@
    "evidence": "contexts"
   },
   {
-   "title": "Parallelizing Compiler Techniques Based on Linear Inequalities",
-   "function": "extends",
-   "split": "detailed",
-   "year": 1997,
-   "authors": "Saman P. Amarasinghe",
-   "url": "https://openalex.org/W2134788617",
-   "cited_by": 54,
-   "centrality": "core",
-   "confidence": "high",
-   "flags": [
-    "own-group"
-   ],
-   "evidence": "contexts",
-   "commit": true,
-   "prev_function": "detailed-citation",
-   "relabel": {
-    "by": "lineage verifier (quoted citing sentence)",
-    "date": "2026-10-12",
-    "evidence": "We have extended Fourier-Motzkin elimination to handle simple non-linear systems [9]."
-   }
-  },
-  {
    "title": "A Lazy, Self-optimizing Parallel Matrix Library",
    "function": "detailed-citation",
    "split": "detailed",
@@ -1441,29 +1525,6 @@
     "adopts-idea"
    ],
    "evidence": "contexts"
-  },
-  {
-   "title": "An Overview of the SUIF Compiler for Scalable Parallel Machines",
-   "function": "uses-tool",
-   "split": "detailed",
-   "year": 1995,
-   "venue": "PP",
-   "authors": "Saman P. Amarasinghe, Jennifer M. Anderson, M. Lam et al.",
-   "url": "https://www.semanticscholar.org/paper/99cb9c8dd8482d9a21107f2a29b5b40d97d134f7",
-   "cited_by": 74,
-   "centrality": "peripheral",
-   "confidence": "high",
-   "flags": [
-    "own-group"
-   ],
-   "evidence": "contexts",
-   "commit": true,
-   "prev_function": "detailed-citation",
-   "relabel": {
-    "by": "lineage verifier (quoted citing sentence)",
-    "date": "2026-10-12",
-    "evidence": "By composing data and computation mappings and array references as a system of linear inequalities, non-local accesses and the identity of the sending and receiving processors may be calculated by applying Fourier-Motzkin elimination[1]."
-   }
   },
   {
    "title": "Analysis for Shared and Distributed Memory Machines",
@@ -1481,29 +1542,6 @@
    "evidence": "contexts"
   },
   {
-   "title": "An overview of a compiler for scalable parallel machines",
-   "function": "uses-tool",
-   "split": "detailed",
-   "year": 1994,
-   "venue": "Lecture notes in computer science",
-   "authors": "Saman Amarasinghe, Jennifer M. Anderson, Monica S. Lam et al.",
-   "url": "https://doi.org/10.1007/3-540-57659-2_15",
-   "cited_by": 94,
-   "centrality": "core",
-   "confidence": "high",
-   "flags": [
-    "own-group"
-   ],
-   "evidence": "contexts",
-   "commit": true,
-   "prev_function": "detailed-citation",
-   "relabel": {
-    "by": "lineage verifier (quoted citing sentence)",
-    "date": "2026-10-12",
-    "evidence": "If data- ow information is available, our communication generation algorithm uses the given data decompositions only as boundary conditions for the region[1]."
-   }
-  },
-  {
    "title": "Evaluating Compiler Optimizations for Fortran D",
    "function": "detailed-citation",
    "split": "detailed",
@@ -1515,28 +1553,6 @@
    "centrality": "peripheral",
    "confidence": "medium",
    "evidence": "contexts"
-  },
-  {
-   "title": "Locality optimizations for parallel machines",
-   "function": "uses-tool",
-   "split": "detailed",
-   "year": 1994,
-   "venue": "Lecture notes in computer science",
-   "authors": "Monica S. Lam",
-   "url": "https://doi.org/10.1007/3-540-58430-7_3",
-   "cited_by": 14,
-   "centrality": "engaged",
-   "confidence": "high",
-   "flags": [
-    "own-group"
-   ],
-   "evidence": "contexts",
-   "prev_function": "detailed-citation",
-   "relabel": {
-    "by": "lineage verifier (quoted citing sentence)",
-    "date": "2026-10-12",
-    "evidence": "Our code generation techniques[1] are based on Ancourt and Irigion's polyhedron-scanning techniques[2]."
-   }
   },
   {
    "title": "Models, languages, and compiler technology for high performance computers",
@@ -2948,6 +2964,19 @@
    "evidence": "contexts"
   },
   {
+   "title": "A Source-Level Transformation Framework for RPC-Based Distributed Programs",
+   "function": "passing-citation",
+   "split": "passing",
+   "year": 1995,
+   "venue": "University Libraries (University of Maryland)",
+   "authors": "Kim, Tae-Hyung, Purtilo, James M.",
+   "url": "https://openalex.org/W7111524850",
+   "cited_by": 0,
+   "centrality": "peripheral",
+   "confidence": "high",
+   "evidence": "fulltext"
+  },
+  {
    "title": "Automatic Generation of Eecient Array Redistribution Routines for Distributed Memory Multicomputers",
    "function": "passing-citation",
    "split": "passing",
@@ -3010,19 +3039,6 @@
    "centrality": "peripheral",
    "confidence": "low",
    "evidence": "abstract"
-  },
-  {
-   "title": "TITLE: A Source-Level Transformation Framwork for RPC-Based Distributed Programs",
-   "function": "passing-citation",
-   "split": "passing",
-   "year": 1995,
-   "venue": "University Libraries (University of Maryland)",
-   "authors": "Kim, Tae-Hyung, Purtilo, James M.",
-   "url": "https://openalex.org/W7111524850",
-   "cited_by": 0,
-   "centrality": "peripheral",
-   "confidence": "high",
-   "evidence": "fulltext"
   },
   {
    "title": "An exact method for analysis of value-based array data dependences",
@@ -3706,22 +3722,6 @@
    "url": "https://doi.org/10.1201/9781420040579.ch11",
    "cited_by": 0,
    "evidence": "title_only"
-  },
-  {
-   "title": "The Paraguin Compiler-Message-passing Code Generation Using SUIF",
-   "function": "extends",
-   "split": null,
-   "year": 2002,
-   "authors": "Clayton S. Femer",
-   "url": "https://www.semanticscholar.org/paper/90820dbf7fabae32f4c70cc0181ac6a6be2512a7",
-   "cited_by": 16,
-   "evidence": "title_only",
-   "prev_function": "unclassified",
-   "relabel": {
-    "by": "lineage verifier (quoted citing sentence)",
-    "date": "2026-10-12",
-    "evidence": "The work that we have done is largely based on work presented by Amarasinghe and Lam [1]."
-   }
   },
   {
    "title": "Static Single Assignment Form for Message-Passing Programs",

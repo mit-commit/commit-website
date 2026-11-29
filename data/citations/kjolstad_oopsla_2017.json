@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "key": "kjolstad:oopsla:2017",
- "generated": "2026-11-27",
+ "generated": "2026-11-28",
  "codebook": "0.2",
  "counts": {
   "records_raw": 609,
@@ -147,6 +147,29 @@
     "own-group"
    ],
    "evidence": "fulltext"
+  },
+  {
+   "title": "Polyhedral Specification and Code Generation of Sparse Tensor Contraction with Co-iteration",
+   "function": "extends",
+   "split": "detailed",
+   "year": 2022,
+   "venue": "ACM Transactions on Architecture and Code Optimization",
+   "authors": "Tuowen Zhao, Tobi Popoola, Mary Hall et al.",
+   "url": "https://doi.org/10.1145/3566054",
+   "cited_by": 19,
+   "centrality": "engaged",
+   "confidence": "high",
+   "secondary": [
+    "positions",
+    "detailed-citation"
+   ],
+   "evidence": "contexts",
+   "prev_function": "baseline",
+   "relabel": {
+    "by": "lineage verifier (quoted citing sentence)",
+    "date": "2026-10-12",
+    "evidence": "This is as a sparse polyhedral definition of merge lattices proposed by TACO [34, 41]."
+   }
   },
   {
    "title": "SparseLNR",
@@ -324,6 +347,28 @@
     "own-group"
    ],
    "evidence": "contexts"
+  },
+  {
+   "title": "Building parallel programming language constructs in the AbleC extensible C compiler framework",
+   "function": "extends",
+   "split": "detailed",
+   "year": 2019,
+   "venue": "ACM SIGPLAN Symposium on Principles & Practice of Parallel Programming",
+   "authors": "Travis Carlson, Eric Van Wyk",
+   "url": "https://doi.org/10.1145/3293883.3302574",
+   "cited_by": 3,
+   "centrality": "peripheral",
+   "confidence": "high",
+   "flags": [
+    "own-group"
+   ],
+   "evidence": "contexts",
+   "prev_function": "detailed-citation",
+   "relabel": {
+    "by": "lineage verifier (quoted citing sentence)",
+    "date": "2026-10-12",
+    "evidence": "a reimplementation of much of Kjolstad’s tensor algebra compiler [6] (TACO) as an ableC extension"
+   }
   },
   {
    "title": "Tensor Algebra Compilation with Workspaces",
@@ -583,6 +628,29 @@
    "evidence": "fulltext"
   },
   {
+   "title": "TENSURE: Fuzzing Sparse Tensor Compilers (Registered Report)",
+   "function": "uses-tool",
+   "split": "detailed",
+   "year": 2026,
+   "venue": "Proceedings 2026 International Fuzzing Workshop",
+   "authors": "Kabilan Mahathevan, Yining Zhang, Muhammad Ali Gulzar et al.",
+   "url": "https://doi.org/10.14722/fuzzing.2026.23006",
+   "cited_by": 0,
+   "centrality": "core",
+   "confidence": "high",
+   "secondary": [
+    "detailed-citation",
+    "positions"
+   ],
+   "evidence": "contexts",
+   "prev_function": "baseline",
+   "relabel": {
+    "by": "lineage verifier (quoted citing sentence)",
+    "date": "2026-10-12",
+    "evidence": "serves as a primary subject of our evaluation"
+   }
+  },
+  {
    "title": "A Probabilistic Perspective on Tiling Sparse Tensor Algebra",
    "function": "uses-tool",
    "split": "detailed",
@@ -646,6 +714,31 @@
     "supports-claim"
    ],
    "evidence": "fulltext"
+  },
+  {
+   "title": "Distributed Sparse Tensor Computations in MLIR",
+   "function": "uses-tool",
+   "split": "detailed",
+   "year": 2025,
+   "venue": "SC25-W: Workshops of the International Conference for High Performance Computing, Networking, Storage and Analysis",
+   "authors": "Miheer Vaidya, Shreya Singh, Devanshu Mantri et al.",
+   "url": "https://doi.org/10.1145/3731599.3767484",
+   "cited_by": 1,
+   "centrality": "engaged",
+   "confidence": "high",
+   "secondary": [
+    "supports-claim"
+   ],
+   "flags": [
+    "lineage"
+   ],
+   "evidence": "contexts",
+   "prev_function": "detailed-citation",
+   "relabel": {
+    "by": "lineage verifier (quoted citing sentence)",
+    "date": "2026-10-12",
+    "evidence": "The specification is lowered by MLIR to loop-level code based on the techniques from the TACO compiler [10]."
+   }
   },
   {
    "title": "Galley: Modern Query Optimization for Sparse Tensor Programs",
@@ -761,6 +854,28 @@
     "adopts-idea"
    ],
    "evidence": "contexts"
+  },
+  {
+   "title": "Improving Locality in Sparse and Dense Matrix Multiplications",
+   "function": "uses-tool",
+   "split": "detailed",
+   "year": 2024,
+   "venue": "arXiv.org",
+   "authors": "Mohammad Mahdi Salehi Dezfuli, Kazem Cheshmi",
+   "url": "https://doi.org/10.48550/arxiv.2407.00243",
+   "cited_by": 0,
+   "centrality": "engaged",
+   "confidence": "high",
+   "secondary": [
+    "positions"
+   ],
+   "evidence": "contexts",
+   "prev_function": "baseline",
+   "relabel": {
+    "by": "lineage verifier (quoted citing sentence)",
+    "date": "2026-10-12",
+    "evidence": "we use the generated C++ code from TACO [16] and SparseLNR [12] tensor compilers for the expression"
+   }
   },
   {
    "title": "Onyx: A Programmable Accelerator for Sparse Tensor Algebra",
@@ -959,6 +1074,28 @@
    "commit": true
   },
   {
+   "title": "AHA: An Agile Approach to the Design of Coarse-Grained Reconfigurable Accelerators and Compilers",
+   "function": "uses-tool",
+   "split": "detailed",
+   "year": 2022,
+   "venue": "ACM Transactions on Embedded Computing Systems",
+   "authors": "Kalhan Koul, Jackson Melchert, Kavya Sreedhar et al.",
+   "url": "https://doi.org/10.1145/3534933",
+   "cited_by": 38,
+   "centrality": "peripheral",
+   "confidence": "high",
+   "flags": [
+    "own-group"
+   ],
+   "evidence": "fulltext",
+   "prev_function": "detailed-citation",
+   "relabel": {
+    "by": "lineage verifier (quoted citing sentence)",
+    "date": "2026-10-12",
+    "evidence": "a new spatial dataflow IR targeted by a TACO [26] frontend, we can easily swap in sparse components for their dense counterparts"
+   }
+  },
+  {
    "title": "Autoscheduling for sparse tensor algebra with an asymptotic cost model",
    "function": "uses-tool",
    "split": "detailed",
@@ -1133,6 +1270,26 @@
    "evidence": "contexts"
   },
   {
+   "title": "C2TACO: Lifting Tensor Code to TACO",
+   "function": "uses-tool",
+   "split": "detailed",
+   "authors": "José Wesley de Souza Magalhães, Jackson Woodruff, Elizabeth Polgreen et al.",
+   "url": "https://www.semanticscholar.org/paper/11296e9b85c887f7e9c5b37ff29d7379fe53e8ef",
+   "cited_by": 0,
+   "centrality": "engaged",
+   "confidence": "high",
+   "secondary": [
+    "exemplifies"
+   ],
+   "evidence": "contexts",
+   "prev_function": "detailed-citation",
+   "relabel": {
+    "by": "lineage verifier (quoted citing sentence)",
+    "date": "2026-10-12",
+    "evidence": "Title/abstract: “Lifting Tensor Code to TACO”"
+   }
+  },
+  {
    "title": "Can LLMs Perform Verified Lifting of Code?",
    "function": "uses-tool",
    "split": "detailed",
@@ -1230,6 +1387,29 @@
    "evidence": "abstract"
   },
   {
+   "title": "TensorBench: Benchmarking Coding Agents on a Compiler-Based Tensor Framework",
+   "function": "adopts-idea",
+   "split": "detailed",
+   "year": 2026,
+   "venue": "arXiv.org",
+   "authors": "Bobby Yan, Fredrik Kjolstad",
+   "url": "https://doi.org/10.48550/arxiv.2606.05570",
+   "cited_by": 0,
+   "centrality": "engaged",
+   "confidence": "high",
+   "flags": [
+    "lineage",
+    "own-group"
+   ],
+   "evidence": "contexts",
+   "prev_function": "detailed-citation",
+   "relabel": {
+    "by": "lineage verifier (quoted citing sentence)",
+    "date": "2026-10-12",
+    "evidence": "Scorch’s design follows the TACO [10] lineage of sparse compilers, with CIN echoing the concrete index notation of Kjolstad et al. [11]"
+   }
+  },
+  {
    "title": "A Compiler for Operations on Relations with Bag Semantics",
    "function": "adopts-idea",
    "split": "detailed",
@@ -1282,6 +1462,48 @@
    "evidence": "contexts"
   },
   {
+   "title": "Minimum Cost Loop Nests for Contraction of a Sparse Tensor with a Tensor Network",
+   "function": "adopts-idea",
+   "split": "detailed",
+   "year": 2024,
+   "venue": "ACM Symposium on Parallelism in Algorithms and Architectures",
+   "authors": "Raghavendra Kanakagiri, Edgar Solomonik",
+   "url": "https://doi.org/10.1145/3626183.3659985",
+   "cited_by": 9,
+   "centrality": "engaged",
+   "confidence": "high",
+   "secondary": [
+    "positions",
+    "exemplifies"
+   ],
+   "evidence": "fulltext",
+   "prev_function": "baseline",
+   "relabel": {
+    "by": "lineage verifier (quoted citing sentence)",
+    "date": "2026-10-12",
+    "evidence": "In line with prior work [31], we represent such loop nest as a trees, in which each vertex is a loop and its descendants are the loops contained within it."
+   }
+  },
+  {
+   "title": "ISOSceles: Accelerating Sparse CNNs through Inter-Layer Pipelining",
+   "function": "adopts-idea",
+   "split": "detailed",
+   "year": 2023,
+   "venue": "International Symposium on High-Performance Computer Architecture",
+   "authors": "Yifan Yang, Joel Emer, Daniel Sánchez",
+   "url": "https://doi.org/10.1109/hpca56546.2023.10071080",
+   "cited_by": 25,
+   "centrality": "peripheral",
+   "confidence": "medium",
+   "evidence": "contexts",
+   "prev_function": "detailed-citation",
+   "relabel": {
+    "by": "lineage verifier (quoted citing sentence)",
+    "date": "2026-10-12",
+    "evidence": "ISOSceles uses the Compressed Sparse Fiber (CSF) [25, 37] format for all data structures."
+   }
+  },
+  {
    "title": "TeAAL: A Declarative Framework for Modeling Sparse Tensor Accelerators",
    "function": "adopts-idea",
    "split": "detailed",
@@ -1316,6 +1538,27 @@
     "own-group"
    ],
    "evidence": "fulltext"
+  },
+  {
+   "title": "A High Performance Sparse Tensor Algebra Compiler in MLIR",
+   "function": "adopts-idea",
+   "split": "detailed",
+   "year": 2021,
+   "authors": "Ruiqin Tian, Luanzheng Guo, Jiajia Li et al.",
+   "url": "https://doi.org/10.1109/llvmhpc54804.2021.00009",
+   "cited_by": 33,
+   "centrality": "engaged",
+   "confidence": "high",
+   "secondary": [
+    "positions"
+   ],
+   "evidence": "fulltext",
+   "prev_function": "baseline",
+   "relabel": {
+    "by": "lineage verifier (quoted citing sentence)",
+    "date": "2026-10-12",
+    "evidence": "Representing every tensor dimension separately has been shown to be an effective way to generalize tensor storage formats and support efficient code generation [34]."
+   }
   },
   {
    "title": "Cortex: A Compiler for Recursive Deep Learning Models",
@@ -1646,29 +1889,6 @@
    "evidence": "contexts"
   },
   {
-   "title": "TENSURE: Fuzzing Sparse Tensor Compilers (Registered Report)",
-   "function": "uses-tool",
-   "split": "detailed",
-   "year": 2026,
-   "venue": "Proceedings 2026 International Fuzzing Workshop",
-   "authors": "Kabilan Mahathevan, Yining Zhang, Muhammad Ali Gulzar et al.",
-   "url": "https://doi.org/10.14722/fuzzing.2026.23006",
-   "cited_by": 0,
-   "centrality": "core",
-   "confidence": "high",
-   "secondary": [
-    "detailed-citation",
-    "positions"
-   ],
-   "evidence": "contexts",
-   "prev_function": "baseline",
-   "relabel": {
-    "by": "lineage verifier (quoted citing sentence)",
-    "date": "2026-10-12",
-    "evidence": "serves as a primary subject of our evaluation"
-   }
-  },
-  {
    "title": "Compressed and Parallelized Structured Tensor Algebra",
    "function": "baseline",
    "split": "detailed",
@@ -1816,51 +2036,6 @@
     "exemplifies"
    ],
    "evidence": "contexts"
-  },
-  {
-   "title": "Improving Locality in Sparse and Dense Matrix Multiplications",
-   "function": "uses-tool",
-   "split": "detailed",
-   "year": 2024,
-   "venue": "arXiv.org",
-   "authors": "Mohammad Mahdi Salehi Dezfuli, Kazem Cheshmi",
-   "url": "https://doi.org/10.48550/arxiv.2407.00243",
-   "cited_by": 0,
-   "centrality": "engaged",
-   "confidence": "high",
-   "secondary": [
-    "positions"
-   ],
-   "evidence": "contexts",
-   "prev_function": "baseline",
-   "relabel": {
-    "by": "lineage verifier (quoted citing sentence)",
-    "date": "2026-10-12",
-    "evidence": "we use the generated C++ code from TACO [16] and SparseLNR [12] tensor compilers for the expression"
-   }
-  },
-  {
-   "title": "Minimum Cost Loop Nests for Contraction of a Sparse Tensor with a Tensor Network",
-   "function": "adopts-idea",
-   "split": "detailed",
-   "year": 2024,
-   "venue": "ACM Symposium on Parallelism in Algorithms and Architectures",
-   "authors": "Raghavendra Kanakagiri, Edgar Solomonik",
-   "url": "https://doi.org/10.1145/3626183.3659985",
-   "cited_by": 9,
-   "centrality": "engaged",
-   "confidence": "high",
-   "secondary": [
-    "positions",
-    "exemplifies"
-   ],
-   "evidence": "fulltext",
-   "prev_function": "baseline",
-   "relabel": {
-    "by": "lineage verifier (quoted citing sentence)",
-    "date": "2026-10-12",
-    "evidence": "In line with prior work [31], we represent such loop nest as a trees, in which each vertex is a loop and its descendants are the loops contained within it."
-   }
   },
   {
    "title": "SparseAuto: An Auto-scheduler for Sparse Tensor Computations using Recursive Loop Nest Restructuring",
@@ -2107,29 +2282,6 @@
    "evidence": "contexts"
   },
   {
-   "title": "Polyhedral Specification and Code Generation of Sparse Tensor Contraction with Co-iteration",
-   "function": "extends",
-   "split": "detailed",
-   "year": 2022,
-   "venue": "ACM Transactions on Architecture and Code Optimization",
-   "authors": "Tuowen Zhao, Tobi Popoola, Mary Hall et al.",
-   "url": "https://doi.org/10.1145/3566054",
-   "cited_by": 19,
-   "centrality": "engaged",
-   "confidence": "high",
-   "secondary": [
-    "positions",
-    "detailed-citation"
-   ],
-   "evidence": "contexts",
-   "prev_function": "baseline",
-   "relabel": {
-    "by": "lineage verifier (quoted citing sentence)",
-    "date": "2026-10-12",
-    "evidence": "This is as a sparse polyhedral definition of merge lattices proposed by TACO [34, 41]."
-   }
-  },
-  {
    "title": "Sparsity-Specific Code Optimization using Expression Trees",
    "function": "baseline",
    "split": "detailed",
@@ -2148,27 +2300,6 @@
     "own-group"
    ],
    "evidence": "fulltext"
-  },
-  {
-   "title": "A High Performance Sparse Tensor Algebra Compiler in MLIR",
-   "function": "adopts-idea",
-   "split": "detailed",
-   "year": 2021,
-   "authors": "Ruiqin Tian, Luanzheng Guo, Jiajia Li et al.",
-   "url": "https://doi.org/10.1109/llvmhpc54804.2021.00009",
-   "cited_by": 33,
-   "centrality": "engaged",
-   "confidence": "high",
-   "secondary": [
-    "positions"
-   ],
-   "evidence": "fulltext",
-   "prev_function": "baseline",
-   "relabel": {
-    "by": "lineage verifier (quoted citing sentence)",
-    "date": "2026-10-12",
-    "evidence": "Representing every tensor dimension separately has been shown to be an effective way to generalize tensor storage formats and support efficient code generation [34]."
-   }
   },
   {
    "title": "A High-Performance Sparse Tensor Algebra Compiler in Multi-Level IR",
@@ -2417,7 +2548,7 @@
    "evidence": "contexts"
   },
   {
-   "title": "Edinburgh Research Explorer A semi-ring dictionary query language for data science",
+   "title": "A semi-ring dictionary query language for data science",
    "function": "baseline",
    "split": "detailed",
    "authors": "Amir Shaikhha, Mathieu Huot, Shideh Hashemian et al.",
@@ -5662,6 +5793,17 @@
    "evidence": "abstract"
   },
   {
+   "title": "A shared compilation stack for distributed-memory parallelism in stencil DSLs",
+   "function": "exemplifies",
+   "split": "passing",
+   "authors": "George Bisbas, Anton Lydike, Emilien Bauer et al.",
+   "url": "https://www.semanticscholar.org/paper/f7e446ea09c6a1f0460411f4304e87664f64f788",
+   "cited_by": 1,
+   "centrality": "peripheral",
+   "confidence": "high",
+   "evidence": "contexts"
+  },
+  {
    "title": "Automated Data Selection for Efficient Cost Model Training to Optimize Sparse Matrix Kernels on Emerging Hardware Accelerators",
    "function": "exemplifies",
    "split": "passing",
@@ -5679,17 +5821,6 @@
    "authors": "Maya Gokhale, Usa Lawrence Livermore National Laboratory, Ganesh Gopalakrishnan et al.",
    "url": "https://www.semanticscholar.org/paper/0057dbe26ad2a2fdf75c5fe5510f4f004ed3a1f1",
    "cited_by": 0,
-   "centrality": "peripheral",
-   "confidence": "high",
-   "evidence": "contexts"
-  },
-  {
-   "title": "Edinburgh Research Explorer A shared compilation stack for distributed-memory parallelism in stencil DSLs",
-   "function": "exemplifies",
-   "split": "passing",
-   "authors": "George Bisbas, Anton Lydike, Emilien Bauer et al.",
-   "url": "https://www.semanticscholar.org/paper/f7e446ea09c6a1f0460411f4304e87664f64f788",
-   "cited_by": 1,
    "centrality": "peripheral",
    "confidence": "high",
    "evidence": "contexts"
@@ -5806,29 +5937,6 @@
    "evidence": "contexts"
   },
   {
-   "title": "TensorBench: Benchmarking Coding Agents on a Compiler-Based Tensor Framework",
-   "function": "adopts-idea",
-   "split": "detailed",
-   "year": 2026,
-   "venue": "arXiv.org",
-   "authors": "Bobby Yan, Fredrik Kjolstad",
-   "url": "https://doi.org/10.48550/arxiv.2606.05570",
-   "cited_by": 0,
-   "centrality": "engaged",
-   "confidence": "high",
-   "flags": [
-    "lineage",
-    "own-group"
-   ],
-   "evidence": "contexts",
-   "prev_function": "detailed-citation",
-   "relabel": {
-    "by": "lineage verifier (quoted citing sentence)",
-    "date": "2026-10-12",
-    "evidence": "Scorch’s design follows the TACO [10] lineage of sparse compilers, with CIN echoing the concrete index notation of Kjolstad et al. [11]"
-   }
-  },
-  {
    "title": "The Einsum-Enabled Design Space for Graph Algorithms: A BFS Case Study",
    "function": "detailed-citation",
    "split": "detailed",
@@ -5874,31 +5982,6 @@
     "adopts-idea"
    ],
    "evidence": "contexts"
-  },
-  {
-   "title": "Distributed Sparse Tensor Computations in MLIR",
-   "function": "uses-tool",
-   "split": "detailed",
-   "year": 2025,
-   "venue": "SC25-W: Workshops of the International Conference for High Performance Computing, Networking, Storage and Analysis",
-   "authors": "Miheer Vaidya, Shreya Singh, Devanshu Mantri et al.",
-   "url": "https://doi.org/10.1145/3731599.3767484",
-   "cited_by": 1,
-   "centrality": "engaged",
-   "confidence": "high",
-   "secondary": [
-    "supports-claim"
-   ],
-   "flags": [
-    "lineage"
-   ],
-   "evidence": "contexts",
-   "prev_function": "detailed-citation",
-   "relabel": {
-    "by": "lineage verifier (quoted citing sentence)",
-    "date": "2026-10-12",
-    "evidence": "The specification is lowered by MLIR to loop-level code based on the techniques from the TACO compiler [10]."
-   }
   },
   {
    "title": "Enabling Efficient Sparse Computations using Linear Algebra Aware Compilers",
@@ -6091,25 +6174,6 @@
    "evidence": "contexts"
   },
   {
-   "title": "ISOSceles: Accelerating Sparse CNNs through Inter-Layer Pipelining",
-   "function": "adopts-idea",
-   "split": "detailed",
-   "year": 2023,
-   "venue": "International Symposium on High-Performance Computer Architecture",
-   "authors": "Yifan Yang, Joel Emer, Daniel Sánchez",
-   "url": "https://doi.org/10.1109/hpca56546.2023.10071080",
-   "cited_by": 25,
-   "centrality": "peripheral",
-   "confidence": "medium",
-   "evidence": "contexts",
-   "prev_function": "detailed-citation",
-   "relabel": {
-    "by": "lineage verifier (quoted citing sentence)",
-    "date": "2026-10-12",
-    "evidence": "ISOSceles uses the Compressed Sparse Fiber (CSF) [25, 37] format for all data structures."
-   }
-  },
-  {
    "title": "JaxPruner: A concise library for sparsity research",
    "function": "detailed-citation",
    "split": "detailed",
@@ -6168,28 +6232,6 @@
     "supports-claim"
    ],
    "evidence": "contexts"
-  },
-  {
-   "title": "AHA: An Agile Approach to the Design of Coarse-Grained Reconfigurable Accelerators and Compilers",
-   "function": "uses-tool",
-   "split": "detailed",
-   "year": 2022,
-   "venue": "ACM Transactions on Embedded Computing Systems",
-   "authors": "Kalhan Koul, Jackson Melchert, Kavya Sreedhar et al.",
-   "url": "https://doi.org/10.1145/3534933",
-   "cited_by": 38,
-   "centrality": "peripheral",
-   "confidence": "high",
-   "flags": [
-    "own-group"
-   ],
-   "evidence": "fulltext",
-   "prev_function": "detailed-citation",
-   "relabel": {
-    "by": "lineage verifier (quoted citing sentence)",
-    "date": "2026-10-12",
-    "evidence": "a new spatial dataflow IR targeted by a TACO [26] frontend, we can easily swap in sparse components for their dense counterparts"
-   }
   },
   {
    "title": "A Structured Grid Solver with Polyhedral+Dataflow Representation",
@@ -6318,28 +6360,6 @@
    "evidence": "contexts"
   },
   {
-   "title": "Building parallel programming language constructs in the AbleC extensible C compiler framework",
-   "function": "extends",
-   "split": "detailed",
-   "year": 2019,
-   "venue": "ACM SIGPLAN Symposium on Principles & Practice of Parallel Programming",
-   "authors": "Travis Carlson, Eric Van Wyk",
-   "url": "https://doi.org/10.1145/3293883.3302574",
-   "cited_by": 3,
-   "centrality": "peripheral",
-   "confidence": "high",
-   "flags": [
-    "own-group"
-   ],
-   "evidence": "contexts",
-   "prev_function": "detailed-citation",
-   "relabel": {
-    "by": "lineage verifier (quoted citing sentence)",
-    "date": "2026-10-12",
-    "evidence": "a reimplementation of much of Kjolstad’s tensor algebra compiler [6] (TACO) as an ableC extension"
-   }
-  },
-  {
    "title": "Generating piecewise-regular code from irregular structures",
    "function": "detailed-citation",
    "split": "detailed",
@@ -6432,26 +6452,6 @@
    "centrality": "peripheral",
    "confidence": "high",
    "evidence": "contexts"
-  },
-  {
-   "title": "Edinburgh Research Explorer C2TACO: Lifting Tensor Code to TACO",
-   "function": "uses-tool",
-   "split": "detailed",
-   "authors": "José Wesley de, Souza Magalhães, Elizabeth Polgreen et al.",
-   "url": "https://www.semanticscholar.org/paper/11296e9b85c887f7e9c5b37ff29d7379fe53e8ef",
-   "cited_by": 0,
-   "centrality": "engaged",
-   "confidence": "high",
-   "secondary": [
-    "exemplifies"
-   ],
-   "evidence": "contexts",
-   "prev_function": "detailed-citation",
-   "relabel": {
-    "by": "lineage verifier (quoted citing sentence)",
-    "date": "2026-10-12",
-    "evidence": "Title/abstract: “Lifting Tensor Code to TACO”"
-   }
   },
   {
    "title": "Partial Evaluation of Dense Code on Sparse Structures",

@@ -1,13 +1,13 @@
 {
  "schema": 1,
  "key": "gordon:asplos:2006",
- "generated": "2026-11-27",
+ "generated": "2026-11-28",
  "codebook": "0.2",
  "counts": {
   "records_raw": 857,
-  "works": 689,
+  "works": 686,
   "commit": 10,
-  "judged": 555,
+  "judged": 554,
   "gscholar": null
  },
  "citations": [
@@ -345,6 +345,28 @@
    "centrality": "peripheral",
    "confidence": "medium",
    "evidence": "contexts"
+  },
+  {
+   "title": "Orchestration by approximation",
+   "function": "adopts-idea",
+   "split": "detailed",
+   "year": 2011,
+   "venue": "ACM SIGPLAN Notices",
+   "authors": "S. M. Farhad, Yousun Ko, Bernd Burgstaller et al.",
+   "url": "https://doi.org/10.1145/1961296.1950406",
+   "cited_by": 30,
+   "centrality": "engaged",
+   "confidence": "medium",
+   "secondary": [
+    "positions"
+   ],
+   "evidence": "fulltext",
+   "prev_function": "baseline",
+   "relabel": {
+    "by": "lineage verifier (quoted citing sentence)",
+    "date": "2026-10-12",
+    "evidence": "We employ multi-buffering similar to [ 11 ] to remove filter dependencies within a steady-state iteration of the stream graph."
+   }
   },
   {
    "title": "Distributed quantum programming",
@@ -1016,28 +1038,6 @@
    "evidence": "abstract"
   },
   {
-   "title": "Orchestration by approximation",
-   "function": "adopts-idea",
-   "split": "detailed",
-   "year": 2011,
-   "venue": "ACM SIGPLAN Notices",
-   "authors": "S. M. Farhad, Yousun Ko, Bernd Burgstaller et al.",
-   "url": "https://doi.org/10.1145/1961296.1950406",
-   "cited_by": 30,
-   "centrality": "engaged",
-   "confidence": "medium",
-   "secondary": [
-    "positions"
-   ],
-   "evidence": "fulltext",
-   "prev_function": "baseline",
-   "relabel": {
-    "by": "lineage verifier (quoted citing sentence)",
-    "date": "2026-10-12",
-    "evidence": "We employ multi-buffering similar to [ 11 ] to remove filter dependencies within a steady-state iteration of the stream graph."
-   }
-  },
-  {
    "title": "StreamPI: a stream-parallel programming extension for object-oriented programming languages",
    "function": "baseline",
    "split": "detailed",
@@ -1162,22 +1162,6 @@
    "centrality": "engaged",
    "confidence": "high",
    "evidence": "contexts"
-  },
-  {
-   "title": "Transactions on High-Performance Embedded Architectures and Compilers V",
-   "function": "positions",
-   "split": "detailed",
-   "year": 2019,
-   "venue": "Lecture Notes in Computer Science",
-   "authors": "P. Stenström, C. Silvano",
-   "url": "https://doi.org/10.1007/978-3-662-58834-5",
-   "cited_by": 0,
-   "centrality": "engaged",
-   "confidence": "high",
-   "secondary": [
-    "detailed-citation"
-   ],
-   "evidence": "fulltext"
   },
   {
    "title": "Optimal functional unit assignment and voltage selection for pipelined MPSoC with guaranteed probability on time performance",
@@ -4376,6 +4360,19 @@
    "evidence": "contexts"
   },
   {
+   "title": "Elimination Techniques of Redundant Data Transfers Among GPUs and CPU on Recursive Stream-Based Applications",
+   "function": "exemplifies",
+   "split": "passing",
+   "year": 2011,
+   "venue": "IEEE International Symposium on Parallel & Distributed Processing, Workshops and Phd Forum",
+   "authors": "Pablo Lamilla Álvarez, Shinichi Yamagiwa, Masahiro ARAI et al.",
+   "url": "https://doi.org/10.1109/ipdps.2011.211",
+   "cited_by": 4,
+   "centrality": "peripheral",
+   "confidence": "high",
+   "evidence": "fulltext"
+  },
+  {
    "title": "Intel Concurrent Collections for Haskell",
    "function": "exemplifies",
    "split": "passing",
@@ -4387,19 +4384,6 @@
    "centrality": "peripheral",
    "confidence": "medium",
    "evidence": "contexts"
-  },
-  {
-   "title": "Languages and Compilers for Parallel Computing",
-   "function": "exemplifies",
-   "split": "passing",
-   "year": 2011,
-   "venue": "Lecture Notes in Computer Science",
-   "authors": "Hiroki Mikami, Shumpei Kitaki, M. Mase et al.",
-   "url": "https://doi.org/10.1007/978-3-642-36036-7",
-   "cited_by": 1,
-   "centrality": "peripheral",
-   "confidence": "medium",
-   "evidence": "fulltext"
   },
   {
    "title": "Optimizing constrainted concurrent applications at run-time",
@@ -8413,20 +8397,6 @@
    "evidence": "abstract"
   },
   {
-   "title": "Elimination Techniques of Redundant Data Transfers Among GPUs and CPU on Recursive Stream-Based Applications",
-   "function": "unknown",
-   "split": null,
-   "year": 2011,
-   "venue": "IEEE International Symposium on Parallel & Distributed Processing, Workshops and Phd Forum",
-   "authors": "Pablo Lamilla Álvarez, Shinichi Yamagiwa, Masahiro ARAI et al.",
-   "url": "https://doi.org/10.1109/ipdps.2011.211",
-   "cited_by": 4,
-   "flags": [
-    "polluted-contexts"
-   ],
-   "evidence": "abstract"
-  },
-  {
    "title": "Extraktion und Identifikation von Entitäten in Textdaten im Umfeld der Enterprise Search",
    "function": "unknown",
    "split": null,
@@ -8662,19 +8632,6 @@
    "authors": "Chris Messom, Andre L. C. Barczak",
    "url": "https://doi.org/10.1109/icara.2000.4804024",
    "cited_by": 0,
-   "flags": [
-    "polluted-contexts"
-   ],
-   "evidence": "abstract"
-  },
-  {
-   "title": "Untitled",
-   "function": "unknown",
-   "split": null,
-   "year": 2009,
-   "venue": "Concurrency and Computation Practice and Experience",
-   "url": "https://doi.org/10.1002/cpe.v21:10",
-   "cited_by": 86,
    "flags": [
     "polluted-contexts"
    ],

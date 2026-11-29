@@ -1,13 +1,13 @@
 {
  "schema": 1,
  "key": "perkins:sosp:2009",
- "generated": "2026-11-27",
+ "generated": "2026-11-28",
  "codebook": "0.2",
  "counts": {
   "records_raw": 608,
-  "works": 491,
+  "works": 488,
   "commit": 2,
-  "judged": 436,
+  "judged": 434,
   "gscholar": null
  },
  "citations": [
@@ -102,6 +102,28 @@
    "centrality": "engaged",
    "confidence": "high",
    "evidence": "contexts"
+  },
+  {
+   "title": "Runtime repair of software faults using event-driven monitoring",
+   "function": "adopts-idea",
+   "split": "detailed",
+   "year": 2010,
+   "venue": "2010 ACM/IEEE 32nd International Conference on Software Engineering",
+   "authors": "Chris Lewis, Jim Whitehead",
+   "url": "https://doi.org/10.1145/1810295.1810352",
+   "cited_by": 14,
+   "centrality": "engaged",
+   "confidence": "high",
+   "secondary": [
+    "detailed-citation"
+   ],
+   "evidence": "contexts",
+   "prev_function": "positions",
+   "relabel": {
+    "by": "lineage verifier (quoted citing sentence)",
+    "date": "2026-10-12",
+    "evidence": "Lakitu can be seen as a combination of the real-time temporal specifications provided by RT-MaC, the decoupling ethos of DBRover, and the repairs of ClearView."
+   }
   },
   {
    "title": "Automatic Program Repair with Condition Synthesis and Compound Mutations",
@@ -572,28 +594,6 @@
    "centrality": "engaged",
    "confidence": "high",
    "evidence": "fulltext"
-  },
-  {
-   "title": "Runtime repair of software faults using event-driven monitoring",
-   "function": "adopts-idea",
-   "split": "detailed",
-   "year": 2010,
-   "venue": "2010 ACM/IEEE 32nd International Conference on Software Engineering",
-   "authors": "Chris Lewis, Jim Whitehead",
-   "url": "https://doi.org/10.1145/1810295.1810352",
-   "cited_by": 14,
-   "centrality": "engaged",
-   "confidence": "high",
-   "secondary": [
-    "detailed-citation"
-   ],
-   "evidence": "contexts",
-   "prev_function": "positions",
-   "relabel": {
-    "by": "lineage verifier (quoted citing sentence)",
-    "date": "2026-10-12",
-    "evidence": "Lakitu can be seen as a combination of the real-time temporal specifications provided by RT-MaC, the decoupling ethos of DBRover, and the repairs of ClearView."
-   }
   },
   {
    "title": "Hot Fixing Software: A Comprehensive Review of Terminology, Techniques, and Applications",
@@ -4113,18 +4113,6 @@
    "evidence": "contexts"
   },
   {
-   "title": "Trends in Computational Intelligence, Security and Internet of Things: Third International Conference, ICCISIoT 2020, Tripura, India, December 29-30, 2020, Proceedings",
-   "function": "passing-citation",
-   "split": "passing",
-   "year": 2020,
-   "authors": "Sanjai Pathak, A. Mani, Mayank Sharma et al.",
-   "url": "https://doi.org/10.1007/978-3-030-66763-4",
-   "cited_by": 0,
-   "centrality": "peripheral",
-   "confidence": "high",
-   "evidence": "fulltext"
-  },
-  {
    "title": "Verification and Synthesis of Information Flow Secure Hardware Designs",
    "function": "passing-citation",
    "split": "passing",
@@ -4856,19 +4844,6 @@
    "centrality": "peripheral",
    "confidence": "high",
    "evidence": "contexts"
-  },
-  {
-   "title": "Software Engineering for Resilient Systems",
-   "function": "passing-citation",
-   "split": "passing",
-   "year": 2017,
-   "venue": "Lecture Notes in Computer Science",
-   "authors": "A. Romanovsky, E. Troubitsyna",
-   "url": "https://doi.org/10.1007/978-3-319-65948-0",
-   "cited_by": 5,
-   "centrality": "peripheral",
-   "confidence": "high",
-   "evidence": "fulltext"
   },
   {
    "title": "Symlnfer: Inferring program invariants using symbolic states",
@@ -6132,20 +6107,6 @@
     "polluted-contexts"
    ],
    "evidence": "abstract"
-  },
-  {
-   "title": "Computer Security – ESORICS 2019: 24th European Symposium on Research in Computer Security, Luxembourg, September 23–27, 2019, Proceedings, Part II",
-   "function": "unknown",
-   "split": null,
-   "year": 2019,
-   "venue": "European Symposium on Research in Computer Security",
-   "authors": "Kazue Sako, Steve A. Schneider, P. Ryan",
-   "url": "https://doi.org/10.1007/978-3-030-29962-0",
-   "cited_by": 7,
-   "flags": [
-    "polluted-contexts"
-   ],
-   "evidence": "contexts"
   },
   {
    "title": "Protecting Persistent Data with Run-time Invariant Checking",

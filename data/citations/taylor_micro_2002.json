@@ -1,15 +1,16 @@
 {
  "schema": 1,
  "key": "taylor:micro:2002",
- "generated": "2026-08-24",
+ "generated": "2026-11-28",
  "codebook": "0.2",
  "counts": {
-  "records_raw": 1104,
-  "works": 947,
+  "records_raw": 1208,
+  "works": 1050,
   "commit": 15,
-  "judged": 342,
+  "judged": 442,
   "gscholar": null
  },
+ "reception": "In the wider literature Raw stands as the exemplar of the tiled microprocessor. Much of its influence is routed through descendants \u2014 the tiled-microprocessor line that followed it and the commercial many-core designs it led to \u2014 so a portion of the citing literature engages Raw's ideas through successor machines rather than the original. The fabricated chip also had a working life of its own: a 1020-node microphone-array beamformer, software-based instruction caching, and stream-algorithm studies used the Raw machine as their platform.\n\nA second, quieter pattern runs through the architecture literature: individual measurements from this paper became standing evidence. The fraction of chip resources consumed by the interconnect and the latencies of the scalar operand network are cited across a long line of network-on-chip papers as the motivating numbers for their designs. Beyond that, the paper appears wherever tiled architectures are enumerated \u2014 a fixture of the related-work paragraph that places any spatial architecture in context.",
  "citations": [
   {
    "title": "Software instruction caching",
@@ -158,6 +159,19 @@
    "evidence": "contexts"
   },
   {
+   "title": "The Arsenal Tool Chain for the GreenDroid Mobile Application Processor",
+   "function": "uses-tool",
+   "split": "detailed",
+   "cited_by": 0,
+   "year": 2013,
+   "venue": "eScholarship (California Digital Library)",
+   "authors": "Fei Jia",
+   "url": "https://openalex.org/W91502798",
+   "centrality": "engaged",
+   "confidence": "high",
+   "evidence": "fulltext"
+  },
+  {
    "title": "Kismet",
    "function": "uses-tool",
    "split": "detailed",
@@ -293,6 +307,22 @@
    "evidence": "contexts"
   },
   {
+   "title": "Tolerating SEU Faults in the Raw Architecture",
+   "function": "uses-tool",
+   "split": "detailed",
+   "cited_by": 21,
+   "year": 2006,
+   "authors": "Karandeep Singh, A. Agbaria, D. Kang et al.",
+   "url": "https://www.semanticscholar.org/paper/2a88e43033bac447fd5055a25651b66eb831ab5f",
+   "evidence": "title_only",
+   "prev_function": "unclassified",
+   "relabel": {
+    "by": "lineage verifier (quoted citing sentence)",
+    "date": "2026-10-12",
+    "evidence": "Title/abstract: \u201cRaw Architecture\u201d"
+   }
+  },
+  {
    "title": "Data structure repair using goal-directed reasoning",
    "function": "uses-tool",
    "split": "detailed",
@@ -304,6 +334,19 @@
    "centrality": "engaged",
    "confidence": "high",
    "evidence": "contexts"
+  },
+  {
+   "title": "Load-balanced rendering on a general-purpose tiled architecture",
+   "function": "uses-tool",
+   "split": "detailed",
+   "cited_by": 1,
+   "year": 2005,
+   "venue": "DSpace@MIT (Massachusetts Institute of Technology)",
+   "authors": "Jiawen Chen",
+   "url": "https://openalex.org/W1494242375",
+   "centrality": "core",
+   "confidence": "high",
+   "evidence": "fulltext"
   },
   {
    "title": "MPEG-2 in a Stream Programming Language",
@@ -339,6 +382,25 @@
    "evidence": "contexts"
   },
   {
+   "title": "A shared-memory multiprocessor system using the raw tiled architecture",
+   "function": "uses-tool",
+   "split": "detailed",
+   "cited_by": 0,
+   "year": 2004,
+   "venue": "DSpace@MIT (Massachusetts Institute of Technology)",
+   "authors": "Levente Jakab",
+   "url": "https://openalex.org/W2264733111",
+   "centrality": "core",
+   "confidence": "high",
+   "secondary": [
+    "detailed-citation"
+   ],
+   "flags": [
+    "own-group"
+   ],
+   "evidence": "fulltext"
+  },
+  {
    "title": "Stream Algorithms and Architecture",
    "function": "uses-tool",
    "split": "detailed",
@@ -356,6 +418,25 @@
     "own-group"
    ],
    "evidence": "contexts"
+  },
+  {
+   "title": "The design and implementation of a 3D graphics pipeline for the raw reconfigurable architecture",
+   "function": "uses-tool",
+   "split": "detailed",
+   "cited_by": 0,
+   "year": 2004,
+   "venue": "DSpace@MIT (Massachusetts Institute of Technology)",
+   "authors": "Kenneth W. Taylor",
+   "url": "https://openalex.org/W2222996107",
+   "centrality": "core",
+   "confidence": "high",
+   "secondary": [
+    "detailed-citation"
+   ],
+   "flags": [
+    "own-group"
+   ],
+   "evidence": "fulltext"
   },
   {
    "title": "Convergent scheduling",
@@ -595,6 +676,23 @@
    "evidence": "contexts"
   },
   {
+   "title": "Fault-tolerant cache coherence protocols for CMPs: evaluation and trade-offs",
+   "function": "adopts-idea",
+   "split": "detailed",
+   "cited_by": 3,
+   "year": 2008,
+   "venue": "IEEE International Conference on High Performance Computing, Data, and Analytics",
+   "authors": "Ricardo Fern\u00e1ndez\u2010Pascual, Jos\u00e9 M. Garc\u0131\u0301a, Manuel E. Acacio et al.",
+   "url": "https://doi.org/10.5555/1791889.1791946",
+   "evidence": "title_only",
+   "prev_function": "unclassified",
+   "relabel": {
+    "by": "lineage verifier (quoted citing sentence)",
+    "date": "2026-10-12",
+    "evidence": "Para desarrollar y evaluar las propuestas de esta tesis, partimos de una arquitectura basada en tiled CMPs [127,128,14]."
+   }
+  },
+  {
    "title": "Evolve : a preliminary multicore architecture for Introspective Computing",
    "function": "adopts-idea",
    "split": "detailed",
@@ -724,6 +822,22 @@
     "own-group"
    ],
    "evidence": "abstract"
+  },
+  {
+   "title": "A RISC-V Implementation of the Sharing Architecture",
+   "function": "positions",
+   "split": "detailed",
+   "cited_by": 0,
+   "year": 2026,
+   "venue": "eScholarship (California Digital Library)",
+   "authors": "Minh Bui",
+   "url": "https://openalex.org/W7213485350",
+   "centrality": "peripheral",
+   "confidence": "high",
+   "secondary": [
+    "exemplifies"
+   ],
+   "evidence": "fulltext"
   },
   {
    "title": "M^2 -DFU: Multi-Mode Dataflow Architecture for Adaptive and High-Efficiency Data Processing",
@@ -1021,6 +1135,22 @@
    "evidence": "contexts"
   },
   {
+   "title": "Design and Evaluation of Dynamically Specialized Datapaths with the DySER Architecture",
+   "function": "positions",
+   "split": "detailed",
+   "cited_by": 1,
+   "year": 2010,
+   "venue": "Minds at UW (University of Wisconsin)",
+   "authors": "Venkatraman Govindaraju, Chen-Han Ho, Karthikeyan Sankaralingam",
+   "url": "https://openalex.org/W2974997014",
+   "centrality": "engaged",
+   "confidence": "high",
+   "secondary": [
+    "exemplifies"
+   ],
+   "evidence": "fulltext"
+  },
+  {
    "title": "FleXilicon: a New Coarse-grained Reconfigurable Architecture for Multimedia and Wireless Communications",
    "function": "positions",
    "split": "detailed",
@@ -1141,6 +1271,32 @@
    "evidence": "contexts"
   },
   {
+   "title": "DECODING RE-CONFIGURABLE PROCESSOR ARCHITECTURES",
+   "function": "surveys",
+   "split": "detailed",
+   "cited_by": 0,
+   "year": 2024,
+   "venue": "International journal of engineering science & humanities.",
+   "authors": "Rohit Kumar",
+   "url": "https://doi.org/10.62904/tsrn1e82",
+   "centrality": "peripheral",
+   "confidence": "medium",
+   "evidence": "fulltext"
+  },
+  {
+   "title": "Optimization of data transfer on many-core processors, applied to dense linear algebra and stencil computations",
+   "function": "surveys",
+   "split": "detailed",
+   "cited_by": 3,
+   "year": 2018,
+   "venue": "theses.fr (ABES)",
+   "authors": "Minh Quan Ho",
+   "url": "https://doi.org/10.70675/54f5b6c6ze525z40c7zb59ezc4abe0841933",
+   "centrality": "peripheral",
+   "confidence": "medium",
+   "evidence": "fulltext"
+  },
+  {
    "title": "Improving scalability of chip-multiprocessors with many HW accelerators",
    "function": "surveys",
    "split": "detailed",
@@ -1242,6 +1398,22 @@
    "evidence": "contexts"
   },
   {
+   "title": "Dynamic coarse grained reconfigurable architectures.",
+   "function": "surveys",
+   "split": "detailed",
+   "cited_by": 1,
+   "year": 2010,
+   "venue": "OPUS (Augsburg University)",
+   "authors": "Basher Shehan",
+   "url": "https://openalex.org/W2402434824",
+   "centrality": "peripheral",
+   "confidence": "medium",
+   "secondary": [
+    "exemplifies"
+   ],
+   "evidence": "fulltext"
+  },
+  {
    "title": "Microarchitecture and Implementation of Networks-on-Chip with a Flexible Concept for Communication Media Sharing",
    "function": "surveys",
    "split": "detailed",
@@ -1334,6 +1506,19 @@
    "evidence": "contexts"
   },
   {
+   "title": "Ressourceneffiziente Schaltungstechnik eingebetteter Parallelrechner - GigaNetIC",
+   "function": "surveys",
+   "split": "detailed",
+   "cited_by": 6,
+   "year": 2008,
+   "venue": "Amtliche Mitteilungen (Universit\u00e4tsbibliothek Paderborn)",
+   "authors": "Niemann, J\u00f6rg-Christian",
+   "url": "https://openalex.org/W2403795086",
+   "centrality": "engaged",
+   "confidence": "high",
+   "evidence": "fulltext"
+  },
+  {
    "title": "Programming Tools for Reconfigurable Processors",
    "function": "surveys",
    "split": "detailed",
@@ -1369,6 +1554,19 @@
    "centrality": "peripheral",
    "confidence": "low",
    "evidence": "abstract"
+  },
+  {
+   "title": "Hierarchical N-Body problem on graphics processor unit",
+   "function": "surveys",
+   "split": "detailed",
+   "cited_by": 0,
+   "year": 2006,
+   "venue": "RIT Scholar Works (Rochester Institute of Technology)",
+   "authors": "Mohammad Faisal Siddiqui",
+   "url": "https://openalex.org/W800992450",
+   "centrality": "peripheral",
+   "confidence": "high",
+   "evidence": "fulltext"
   },
   {
    "title": "Exploiting multi-threaded application characteristics to optimize performance and power of chip-multiprocessors",
@@ -1423,6 +1621,18 @@
    "evidence": "contexts"
   },
   {
+   "title": "Tiled Architectures & Recent Proposals for Chip Multiprocessors",
+   "function": "surveys",
+   "split": "detailed",
+   "cited_by": 0,
+   "year": 2005,
+   "authors": "Sandro Bartolini, Roberto Giorgi, Enrico Martinelli et al.",
+   "url": "https://openalex.org/W2801167919",
+   "centrality": "engaged",
+   "confidence": "medium",
+   "evidence": "abstract"
+  },
+  {
    "title": "Trends in design of massively parallel coprocessors implemented in digital ASICs",
    "function": "surveys",
    "split": "detailed",
@@ -1465,6 +1675,19 @@
    "evidence": "contexts"
   },
   {
+   "title": "2D Mesh Topology in Clusters for Network-on-Chip Architecture at Large Scales",
+   "function": "supports-claim",
+   "split": "detailed",
+   "cited_by": 1,
+   "year": 2026,
+   "venue": "International Journal of Engineering",
+   "authors": "Mehdi Baboli, Hossein Asgharpour\u2010Alamdari",
+   "url": "https://doi.org/10.5829/ije.2026.39.02b.07",
+   "centrality": "peripheral",
+   "confidence": "medium",
+   "evidence": "fulltext"
+  },
+  {
    "title": "Buffer Association of Network on Chip (NoC) Using Simulated Network",
    "function": "supports-claim",
    "split": "detailed",
@@ -1476,6 +1699,18 @@
    "centrality": "peripheral",
    "confidence": "low",
    "evidence": "contexts"
+  },
+  {
+   "title": "High-performance interconnection and memory systems for parallel architectures",
+   "function": "supports-claim",
+   "split": "detailed",
+   "cited_by": 0,
+   "year": 2024,
+   "authors": "Fan Jiang",
+   "url": "https://doi.org/10.14711/thesis-991013340448303412",
+   "centrality": "peripheral",
+   "confidence": "high",
+   "evidence": "fulltext"
   },
   {
    "title": "SCNoCs: An Adaptive Heterogeneous Multi-NoC with Selective Compression and Power Gating",
@@ -1559,6 +1794,19 @@
    "evidence": "contexts"
   },
   {
+   "title": "Techniques d\u2019apprentissage pour le contr\u00f4le adaptatif multi-niveaux du calcul distribu\u00e9",
+   "function": "supports-claim",
+   "split": "detailed",
+   "cited_by": 0,
+   "year": 2021,
+   "venue": "theses.fr (ABES)",
+   "authors": "Maxime Mirka",
+   "url": "https://doi.org/10.70675/5120b1b4zeee9z464dz9a7az2b56971707a3",
+   "centrality": "peripheral",
+   "confidence": "high",
+   "evidence": "fulltext"
+  },
+  {
    "title": "A Voting Approach for Adaptive Network-on-Chip Power-Gating",
    "function": "supports-claim",
    "split": "detailed",
@@ -1570,6 +1818,48 @@
    "centrality": "peripheral",
    "confidence": "medium",
    "evidence": "abstract+contexts"
+  },
+  {
+   "title": "Bibliometric Review of NoC Router Optimization",
+   "function": "supports-claim",
+   "split": "detailed",
+   "cited_by": 1,
+   "year": 2020,
+   "venue": "Lincoln (University of Nebraska)",
+   "authors": "Priti M. Shahane, J. B. Pande",
+   "url": "https://openalex.org/W3115299541",
+   "centrality": "peripheral",
+   "confidence": "high",
+   "evidence": "fulltext"
+  },
+  {
+   "title": "Efficient Interconnection Network Design for Heterogeneous Architectures",
+   "function": "supports-claim",
+   "split": "detailed",
+   "cited_by": 0,
+   "year": 2020,
+   "venue": "OakTrust (Texas A&M University Libraries)",
+   "authors": "Jiayi Huang",
+   "url": "https://openalex.org/W3138427401",
+   "centrality": "peripheral",
+   "confidence": "medium",
+   "evidence": "fulltext"
+  },
+  {
+   "title": "On the power efficiency, low latency, and quality of service in network-on-chip",
+   "function": "supports-claim",
+   "split": "detailed",
+   "cited_by": 0,
+   "year": 2020,
+   "venue": "Leiden Repository (Leiden University)",
+   "authors": "P. Wang",
+   "url": "https://openalex.org/W3010596957",
+   "centrality": "peripheral",
+   "confidence": "high",
+   "secondary": [
+    "exemplifies"
+   ],
+   "evidence": "fulltext"
   },
   {
    "title": "Approximate Communication Strategies for Energy-Efficient and High Performance NoC",
@@ -1724,6 +2014,19 @@
    "evidence": "abstract"
   },
   {
+   "title": "Exploration of multicore systems based on silicon integrated communication networks",
+   "function": "supports-claim",
+   "split": "detailed",
+   "cited_by": 2,
+   "year": 2017,
+   "venue": "theses.fr (ABES)",
+   "authors": "Charles Effiong",
+   "url": "https://doi.org/10.70675/6ee3d5c1zfa27z4edbz8ff2z9ac3b7eebfaa",
+   "centrality": "peripheral",
+   "confidence": "high",
+   "evidence": "fulltext"
+  },
+  {
    "title": "Fly-Over: A Light-Weight Distributed Power-Gating Mechanism for Energy-Efficient Networks-on-Chip",
    "function": "supports-claim",
    "split": "detailed",
@@ -1852,7 +2155,7 @@
    "evidence": "abstract+contexts"
   },
   {
-   "title": "UNIVERSITY OF CALIFORNIA Santa Barbara Interconnect Fabric Reconfigurability for Network on Chip A Thesis submitted in partial satisfaction of the requirements for the degree Master of Science in Electrical and Computer Engineering by",
+   "title": "Interconnect Fabric Reconfigurability for Network on Chip",
    "function": "supports-claim",
    "split": "detailed",
    "cited_by": 0,
@@ -1862,6 +2165,35 @@
    "centrality": "peripheral",
    "confidence": "medium",
    "evidence": "contexts"
+  },
+  {
+   "title": "Methoden und Werkzeuge zum Einsatz von rekonfigurierbaren Akzeleratoren in Mehrkernsystemen",
+   "function": "supports-claim",
+   "split": "detailed",
+   "cited_by": 0,
+   "year": 2015,
+   "venue": "Repository KITopen (Karlsruhe Institute of Technology)",
+   "authors": "Fabian Nowak",
+   "url": "https://doi.org/10.5445/ir/1000048026",
+   "centrality": "peripheral",
+   "confidence": "high",
+   "secondary": [
+    "detailed-citation"
+   ],
+   "evidence": "fulltext"
+  },
+  {
+   "title": "Multi-core Architectures for Feed-forward Neural Networks",
+   "function": "supports-claim",
+   "split": "detailed",
+   "cited_by": 2,
+   "year": 2014,
+   "venue": "OhioLink ETD Center (Ohio Library and Information Network)",
+   "authors": "Md. Raqibul Hasan",
+   "url": "https://openalex.org/W2712260783",
+   "centrality": "peripheral",
+   "confidence": "high",
+   "evidence": "fulltext"
   },
   {
    "title": "Networks-on-Chip Power Reduction by Encoding Scheme",
@@ -1874,6 +2206,19 @@
    "centrality": "peripheral",
    "confidence": "high",
    "evidence": "contexts"
+  },
+  {
+   "title": "On hard real-time scheduling of cyclo-static dataflow and its application in system-level design",
+   "function": "supports-claim",
+   "split": "detailed",
+   "cited_by": 7,
+   "year": 2014,
+   "venue": "Leiden Repository (Leiden University)",
+   "authors": "Mohamed A. Bamakhrama",
+   "url": "https://openalex.org/W2589295511",
+   "centrality": "peripheral",
+   "confidence": "high",
+   "evidence": "fulltext"
   },
   {
    "title": "SSBD: Single Side Buffered Deflection Router for On-Chip Networks",
@@ -2037,6 +2382,31 @@
    "evidence": "contexts"
   },
   {
+   "title": "Mejora del Rendimiento y Reducci\u00f3n de Consumo de los Procesadores Multin\u00facleo usando Redes Heterog\u00e9neas",
+   "function": "supports-claim",
+   "split": "detailed",
+   "cited_by": 0,
+   "year": 2010,
+   "venue": "Tesis Doctorals en Xarxa (Consorci de Serveis Universitaris de Catalunya)",
+   "authors": "Antonio Flores Gil",
+   "url": "https://openalex.org/W1820979776",
+   "centrality": "peripheral",
+   "confidence": "high",
+   "evidence": "fulltext"
+  },
+  {
+   "title": "Exploiting reconfigurable heterogenous parallel architectures in a multitasking context",
+   "function": "supports-claim",
+   "split": "detailed",
+   "cited_by": 0,
+   "year": 2009,
+   "authors": "\u0394\u03b7\u03bc\u03ae\u03c4\u03c1\u03b9\u03bf\u03c2 \u03a3\u03c5\u03c1\u03af\u03b2\u03b5\u03bb\u03b7\u03c2",
+   "url": "https://doi.org/10.12681/eadd/17425",
+   "centrality": "peripheral",
+   "confidence": "high",
+   "evidence": "fulltext"
+  },
+  {
    "title": "Efficient Message Management in Tiled CMP Architectures Using a Heterogeneous Interconnection Network",
    "function": "supports-claim",
    "split": "detailed",
@@ -2061,6 +2431,19 @@
    "centrality": "peripheral",
    "confidence": "high",
    "evidence": "contexts"
+  },
+  {
+   "title": "Design and synthesis of hybrid nanophotonic-electric network-on-chip architectures",
+   "function": "supports-claim",
+   "split": "detailed",
+   "cited_by": 0,
+   "year": 2007,
+   "venue": "Digital Collections of Colorado (Colorado State University)",
+   "authors": "Shirish Bahirat, Pasricha, Sudeep, Bohm, Wim et al.",
+   "url": "https://doi.org/10.25675/3.021870",
+   "centrality": "peripheral",
+   "confidence": "high",
+   "evidence": "fulltext"
   },
   {
    "title": "Executing irregular scientific applications on stream architectures",
@@ -2219,6 +2602,35 @@
    "evidence": "contexts"
   },
   {
+   "title": "CacheFlex: Direct Software-Managed Access to Higher-Level Cache for Scalable Vector Support",
+   "function": "exemplifies",
+   "split": "passing",
+   "cited_by": 0,
+   "year": 2026,
+   "venue": "arXiv",
+   "authors": "Jingqun Zhang, Maohua Nie, Jiayi Wang et al.",
+   "url": "https://doi.org/10.48550/arxiv.2610.12940",
+   "centrality": "peripheral",
+   "confidence": "high",
+   "evidence": "fulltext"
+  },
+  {
+   "title": "R5-Link: Enhancing RISC-V Multi-Core Efficiency with Hardware Message Passing Channels in a 2D Mesh Network",
+   "function": "exemplifies",
+   "split": "passing",
+   "cited_by": 0,
+   "year": 2026,
+   "venue": "IFIP/IEEE International Conference on Very Large Scale Integration",
+   "authors": "Yosef Ida, Nachman Abergil, Alexander Grinshpun et al.",
+   "url": "https://doi.org/10.1109/vlsi-soc70418.2026.11740562",
+   "centrality": "peripheral",
+   "confidence": "high",
+   "secondary": [
+    "supports-claim"
+   ],
+   "evidence": "fulltext"
+  },
+  {
    "title": "An MLIR-based Compilation Framework for Control Flow Management on CGRAs",
    "function": "exemplifies",
    "split": "passing",
@@ -2284,6 +2696,19 @@
    "evidence": "contexts"
   },
   {
+   "title": "Efficient Ageing-Aware Techniques for Emerging Low Power Multi-Core Systems",
+   "function": "exemplifies",
+   "split": "passing",
+   "cited_by": 0,
+   "year": 2024,
+   "venue": "NECTAR - Northampton Electronic Collection of Thesis and Research (University of Northampton)",
+   "authors": "Emmanuel Ofori-Attah, Michael Opoku Agyeman, Yinghui Zhang",
+   "url": "https://openalex.org/W7143260917",
+   "centrality": "peripheral",
+   "confidence": "medium",
+   "evidence": "fulltext"
+  },
+  {
    "title": "Evaluating NoC and WiNoC Architectures for Multicore Architecture Performance",
    "function": "exemplifies",
    "split": "passing",
@@ -2308,6 +2733,19 @@
    "centrality": "peripheral",
    "confidence": "high",
    "evidence": "contexts"
+  },
+  {
+   "title": "Learning Design Parameters to Build Application Customizable Network-on-Chips for FPGAs",
+   "function": "exemplifies",
+   "split": "passing",
+   "cited_by": 0,
+   "year": 2024,
+   "venue": "UWSpace (University of Waterloo)",
+   "authors": "Gurshaant Singh Malik",
+   "url": "https://openalex.org/W7235820898",
+   "centrality": "peripheral",
+   "confidence": "high",
+   "evidence": "fulltext"
   },
   {
    "title": "On the Impact of Subnet Clustering in Radio Hub for 100-core Wireless Network-on-Chip Architecture",
@@ -2417,6 +2855,19 @@
    "evidence": "contexts"
   },
   {
+   "title": "New Design Techniques for Dynamic Reconfigurable Architectures",
+   "function": "exemplifies",
+   "split": "passing",
+   "cited_by": 0,
+   "year": 2021,
+   "venue": "PORTO@Iris",
+   "authors": "Ludovica Bozzoli",
+   "url": "https://openalex.org/W7219392441",
+   "centrality": "peripheral",
+   "confidence": "high",
+   "evidence": "fulltext"
+  },
+  {
    "title": "Power efficient network selector placement in control plane of multiple networks-on-chip",
    "function": "exemplifies",
    "split": "passing",
@@ -2469,6 +2920,19 @@
    "evidence": "contexts"
   },
   {
+   "title": "Modeling, Scheduling, Pipelining and Configuration of Synchronous Dataflow Graphs with Throughput Constraints",
+   "function": "exemplifies",
+   "split": "passing",
+   "cited_by": 2,
+   "year": 2020,
+   "venue": "theses.fr (ABES)",
+   "authors": "Alexandre Honorat",
+   "url": "https://doi.org/10.70675/6f1bb95ez3f2fz485fz94f7z7b9e2575e76a",
+   "centrality": "peripheral",
+   "confidence": "medium",
+   "evidence": "fulltext"
+  },
+  {
    "title": "Multiple-NoC Exploration and Customization for Energy Efficient Traffic Distribution",
    "function": "exemplifies",
    "split": "passing",
@@ -2480,6 +2944,48 @@
    "centrality": "peripheral",
    "confidence": "high",
    "evidence": "contexts"
+  },
+  {
+   "title": "Reimagining the role of network-on-chip resources toward improving chip multiprocessor performance",
+   "function": "exemplifies",
+   "split": "passing",
+   "cited_by": 0,
+   "year": 2020,
+   "venue": "iDEA - Drexel University Institutional Repository",
+   "authors": "Karthik Sangaiah, Bar\u0131\u015f Ta\u015fk\u0131n",
+   "url": "https://doi.org/10.17918/00000254",
+   "centrality": "peripheral",
+   "confidence": "high",
+   "evidence": "fulltext"
+  },
+  {
+   "title": "Xdense: A Mesh Grid Sensor Network for Extreme Dense Sensing",
+   "function": "exemplifies",
+   "split": "passing",
+   "cited_by": 0,
+   "year": 2020,
+   "venue": "Portuguese National Funding Agency for Science, Research and Technology (RCAAP Project by FCT)",
+   "authors": "Jo\u00e3o Loureiro",
+   "url": "https://doi.org/10.34626/nbav-1073",
+   "centrality": "peripheral",
+   "confidence": "high",
+   "evidence": "fulltext"
+  },
+  {
+   "title": "A Dataflow Framework For Developing Flexible Embedded Accelerators A Computer Vision Case Study.",
+   "function": "exemplifies",
+   "split": "passing",
+   "cited_by": 1,
+   "year": 2019,
+   "venue": "AMS Dottorato Institutional Doctoral Theses Repository (University of Bologna)",
+   "authors": "Arthur Stoutchinin",
+   "url": "https://doi.org/10.6092/unibo/amsdottorato/9026",
+   "centrality": "peripheral",
+   "confidence": "high",
+   "secondary": [
+    "supports-claim"
+   ],
+   "evidence": "fulltext"
   },
   {
    "title": "Bufferless Network-on-Chips With Bridged Multiple Subnetworks for Deflection Reduction and Energy Savings",
@@ -2584,6 +3090,31 @@
    "evidence": "abstract+contexts"
   },
   {
+   "title": "Design and Implementation of MIMO OFDM IEEE802.11n Receiver Blocks on Heterogeneous Multicore Architecture",
+   "function": "exemplifies",
+   "split": "passing",
+   "cited_by": 0,
+   "year": 2018,
+   "venue": "Tampere University of Technology Institutional Repository",
+   "authors": "Mohammad Hosseinvand",
+   "url": "https://openalex.org/W2906517032",
+   "centrality": "peripheral",
+   "confidence": "medium",
+   "evidence": "fulltext"
+  },
+  {
+   "title": "Hardware-Accelerated Modeling of Large-Scale Networks-on-Chip",
+   "function": "exemplifies",
+   "split": "passing",
+   "cited_by": 0,
+   "year": 2018,
+   "authors": "Van Thiem Chu, Thiem Chu Van",
+   "url": "https://openalex.org/W2889193855",
+   "centrality": "peripheral",
+   "confidence": "low",
+   "evidence": "abstract"
+  },
+  {
    "title": "Liquid Silicon-Monona",
    "function": "exemplifies",
    "split": "passing",
@@ -2626,6 +3157,32 @@
    "evidence": "contexts"
   },
   {
+   "title": "Mod\u00e9lisation syst\u00e8me d'une architecture d'interconnexion RF reconfigurable pour les many-c\u0153urs",
+   "function": "exemplifies",
+   "split": "passing",
+   "cited_by": 3,
+   "year": 2017,
+   "venue": "theses.fr (ABES)",
+   "authors": "Alexandre Bri\u00e8re",
+   "url": "https://doi.org/10.70675/d28db1fdzd393z46f2za0a2z81eb64c6bca9",
+   "centrality": "peripheral",
+   "confidence": "high",
+   "evidence": "fulltext"
+  },
+  {
+   "title": "Native simulation of MPSoC : instrumentation and modeling of non-functional aspects",
+   "function": "exemplifies",
+   "split": "passing",
+   "cited_by": 0,
+   "year": 2017,
+   "venue": "theses.fr (ABES)",
+   "authors": "Oumaima Matoussi",
+   "url": "https://doi.org/10.70675/ca48cc52z6221z47fcza96fzfa02f1729153",
+   "centrality": "peripheral",
+   "confidence": "low",
+   "evidence": "fulltext"
+  },
+  {
    "title": "Power mitigation of a heterogeneous multicore architecture by frequency scaling in an OFDM receiver test case",
    "function": "exemplifies",
    "split": "passing",
@@ -2649,6 +3206,31 @@
    "centrality": "peripheral",
    "confidence": "medium",
    "evidence": "contexts"
+  },
+  {
+   "title": "World's largest Science, Technology & Medicine Open Access book publisher",
+   "function": "exemplifies",
+   "split": "passing",
+   "cited_by": 0,
+   "year": 2017,
+   "authors": "Alberto Ros, M. Acacio, J. \u0301. M. G. \u0301\u0131a",
+   "url": "https://www.semanticscholar.org/paper/43ba762ed82dbaa8fb888273d6cfd89b9117ba5b",
+   "centrality": "peripheral",
+   "confidence": "high",
+   "evidence": "contexts"
+  },
+  {
+   "title": "Dataflow based design suite for the development and management of multi-functional reconfigurable systems",
+   "function": "exemplifies",
+   "split": "passing",
+   "cited_by": 0,
+   "year": 2016,
+   "venue": "VEprints - Universita degli Studi di Cagliari",
+   "authors": "Carlo Sau",
+   "url": "https://openalex.org/W2423559896",
+   "centrality": "peripheral",
+   "confidence": "high",
+   "evidence": "fulltext"
   },
   {
    "title": "HM-Mesh: Energy Efficient Hybrid Multiple Network-on-Chip",
@@ -2687,6 +3269,32 @@
    "centrality": "peripheral",
    "confidence": "high",
    "evidence": "abstract+contexts"
+  },
+  {
+   "title": "MuVArch : une approche de m\u00e9ta-mod\u00e9lisation pour la repr\u00e9sentation multi-vues des architectures h\u00e9t\u00e9rog\u00e8nes embarqu\u00e9s",
+   "function": "exemplifies",
+   "split": "passing",
+   "cited_by": 2,
+   "year": 2016,
+   "venue": "theses.fr (ABES)",
+   "authors": "Amani Khecharem",
+   "url": "https://doi.org/10.70675/9dc49101zf23cz4a55za185z530a4b96da76",
+   "centrality": "peripheral",
+   "confidence": "high",
+   "evidence": "fulltext"
+  },
+  {
+   "title": "Optimizaci\u00f3n de la factorizaci\u00f3n de matrices no negativas en Bioinform\u00e1tica",
+   "function": "exemplifies",
+   "split": "passing",
+   "cited_by": 0,
+   "year": 2016,
+   "venue": "LA Referencia (Red Federada de Repositorios Institucionales de Publicaciones Cient\u00edficas)",
+   "authors": "Edgardo Mej\u00eda-Roa",
+   "url": "https://openalex.org/W2511600700",
+   "centrality": "peripheral",
+   "confidence": "high",
+   "evidence": "fulltext"
   },
   {
    "title": "Software-Based Selective Validation Techniques for Robust CGRAs Against Soft Errors",
@@ -2752,6 +3360,58 @@
    "evidence": "fulltext"
   },
   {
+   "title": "An FPGA implementation of an investigative many-core processor, Fynbos : in support of a Fortran autoparallelising software pipeline",
+   "function": "exemplifies",
+   "split": "passing",
+   "cited_by": 0,
+   "year": 2014,
+   "venue": "Open University of Cape Town (University of Cape Town)",
+   "authors": "Jane Wyngaard",
+   "url": "https://openalex.org/W2899048054",
+   "centrality": "peripheral",
+   "confidence": "high",
+   "evidence": "fulltext"
+  },
+  {
+   "title": "Architecture Design and Compiler Support for Code Size Optimization in Embedded Processors",
+   "function": "exemplifies",
+   "split": "passing",
+   "cited_by": 0,
+   "year": 2014,
+   "venue": "Seoul National University Open Repository (Seoul National University)",
+   "authors": "\uc774\uc885\uc6d0",
+   "url": "https://openalex.org/W3036300788",
+   "centrality": "peripheral",
+   "confidence": "high",
+   "evidence": "fulltext"
+  },
+  {
+   "title": "Architecture mat\u00e9rielle et flot de programmation associ\u00e9 pour la conception de syst\u00e8mes num\u00e9riques tol\u00e9rants aux fautes",
+   "function": "exemplifies",
+   "split": "passing",
+   "cited_by": 1,
+   "year": 2014,
+   "venue": "theses.fr (ABES)",
+   "authors": "Thomas Peyret",
+   "url": "https://doi.org/10.70675/994cc68fz83e8z487bz9b4czfbd6fa1d0757",
+   "centrality": "peripheral",
+   "confidence": "high",
+   "evidence": "fulltext"
+  },
+  {
+   "title": "Design and Development from Single Core Reconfigurable Accelerators to a Heterogeneous Accelerator-Rich Platform",
+   "function": "exemplifies",
+   "split": "passing",
+   "cited_by": 3,
+   "year": 2014,
+   "venue": "Tampere University Institutional Repository (Tampere University)",
+   "authors": "Waqar Hussain",
+   "url": "https://openalex.org/W574750401",
+   "centrality": "peripheral",
+   "confidence": "high",
+   "evidence": "fulltext"
+  },
+  {
    "title": "Flexible reconfigurable architecture for DSP applications",
    "function": "exemplifies",
    "split": "passing",
@@ -2762,6 +3422,22 @@
    "centrality": "peripheral",
    "confidence": "low",
    "evidence": "abstract"
+  },
+  {
+   "title": "HI PROF : Hardware Interface for Pipelined Reconfiguration of FPGAs",
+   "function": "exemplifies",
+   "split": "passing",
+   "cited_by": 0,
+   "year": 2014,
+   "venue": "Figshare",
+   "authors": "Alessandro Vallero",
+   "url": "https://openalex.org/W2729143682",
+   "centrality": "peripheral",
+   "confidence": "low",
+   "secondary": [
+    "supports-claim"
+   ],
+   "evidence": "fulltext"
   },
   {
    "title": "SCORPIO",
@@ -2803,6 +3479,19 @@
    "evidence": "contexts"
   },
   {
+   "title": "Analyse d'Applications Flot de Donn\u00e9es pour la Compilation Multiprocesseur",
+   "function": "exemplifies",
+   "split": "passing",
+   "cited_by": 3,
+   "year": 2013,
+   "venue": "HAL",
+   "authors": "Bruno Bodin",
+   "url": "https://openalex.org/W834990902",
+   "centrality": "peripheral",
+   "confidence": "high",
+   "evidence": "fulltext"
+  },
+  {
    "title": "CAeSaR: Unified cluster-assignment scheduling and communication reuse for clustered VLIW processors",
    "function": "exemplifies",
    "split": "passing",
@@ -2828,6 +3517,32 @@
    "evidence": "abstract+contexts"
   },
   {
+   "title": "Libra: Achieving Efficient Instruction- and Data- Parallel Execution for Mobile Applications.",
+   "function": "exemplifies",
+   "split": "passing",
+   "cited_by": 0,
+   "year": 2013,
+   "venue": "Deep Blue (University of Michigan)",
+   "authors": "Yongjun Park",
+   "url": "https://openalex.org/W4302610665",
+   "centrality": "peripheral",
+   "confidence": "low",
+   "evidence": "abstract"
+  },
+  {
+   "title": "Architecture Support for Customizable Domain-Specific Computing",
+   "function": "exemplifies",
+   "split": "passing",
+   "cited_by": 0,
+   "year": 2012,
+   "venue": "eScholarship (California Digital Library)",
+   "authors": "Chunyue Liu",
+   "url": "https://openalex.org/W290900147",
+   "centrality": "peripheral",
+   "confidence": "high",
+   "evidence": "fulltext"
+  },
+  {
    "title": "Finding near\u2010perfect parameters for hardware and code optimizations with automatic multi\u2010objective design space explorations",
    "function": "exemplifies",
    "split": "passing",
@@ -2839,6 +3554,32 @@
    "centrality": "peripheral",
    "confidence": "high",
    "evidence": "contexts"
+  },
+  {
+   "title": "Online scheduling for real-time multitasking on reconfigurable hardware devices",
+   "function": "exemplifies",
+   "split": "passing",
+   "cited_by": 4,
+   "year": 2012,
+   "venue": "Bucks New University Repository (Bucks New University)",
+   "authors": "Guy Wassi-Leupi",
+   "url": "https://openalex.org/W1502663805",
+   "centrality": "peripheral",
+   "confidence": "high",
+   "evidence": "fulltext"
+  },
+  {
+   "title": "Organizing the Aggregate: Languages for Spatial Computing",
+   "function": "exemplifies",
+   "split": "passing",
+   "cited_by": 83,
+   "year": 2012,
+   "venue": "arXiv",
+   "authors": "Jacob Beal, Stefan Dulman, Kyle Usbeck et al.",
+   "url": "https://doi.org/10.48550/arxiv.1202.5509",
+   "centrality": "peripheral",
+   "confidence": "high",
+   "evidence": "fulltext"
   },
   {
    "title": "Reliable and Variation-Tolerant Interconnection Network for Low Power MPSOCS",
@@ -3063,6 +3804,19 @@
    "evidence": "contexts"
   },
   {
+   "title": "Quarc: an architecture for efficient on-chip communication",
+   "function": "exemplifies",
+   "split": "passing",
+   "cited_by": 2,
+   "year": 2010,
+   "venue": "Enlighten: Theses (The University of Glasgow)",
+   "authors": "Mahmoud Moadeli",
+   "url": "https://openalex.org/W1543662998",
+   "centrality": "peripheral",
+   "confidence": "medium",
+   "evidence": "fulltext"
+  },
+  {
    "title": "Virtual channels vs. multiple physical networks",
    "function": "exemplifies",
    "split": "passing",
@@ -3073,6 +3827,19 @@
    "centrality": "peripheral",
    "confidence": "low",
    "evidence": "abstract"
+  },
+  {
+   "title": "A hardware-software codesign framework for cellular computing",
+   "function": "exemplifies",
+   "split": "passing",
+   "cited_by": 5,
+   "year": 2009,
+   "venue": "Infoscience (Ecole Polytechnique F\u00e9d\u00e9rale de Lausanne)",
+   "authors": "Pierre-Andr\u00e9 Mudry",
+   "url": "https://doi.org/10.5075/epfl-thesis-4354",
+   "centrality": "peripheral",
+   "confidence": "low",
+   "evidence": "fulltext"
   },
   {
    "title": "CGRA express",
@@ -3127,6 +3894,22 @@
     "supports-claim"
    ],
    "evidence": "contexts"
+  },
+  {
+   "title": "Compiler-driven dynamic reconfiguration of architectural variants",
+   "function": "exemplifies",
+   "split": "passing",
+   "cited_by": 1,
+   "year": 2008,
+   "venue": "Habilitation Regulations of the Faculty of Mechanical Engineering (University of Paderborn)",
+   "authors": "Michael Hussmann",
+   "url": "https://openalex.org/W2398673355",
+   "centrality": "peripheral",
+   "confidence": "medium",
+   "secondary": [
+    "detailed-citation"
+   ],
+   "evidence": "fulltext"
   },
   {
    "title": "Edge-centric modulo scheduling for coarse-grained reconfigurable architectures",
@@ -3392,6 +4175,32 @@
    "centrality": "peripheral",
    "confidence": "high",
    "evidence": "contexts"
+  },
+  {
+   "title": "Single event upset hardened embedded domain specific reconfigurable architecture",
+   "function": "exemplifies",
+   "split": "passing",
+   "cited_by": 0,
+   "year": 2007,
+   "venue": "Edinburgh Research Archive (University of Edinburgh)",
+   "authors": "Sajid Baloch",
+   "url": "https://openalex.org/W2337814296",
+   "centrality": "peripheral",
+   "confidence": "medium",
+   "evidence": "fulltext"
+  },
+  {
+   "title": "Software tools or embedded reconfigurable processors",
+   "function": "exemplifies",
+   "split": "passing",
+   "cited_by": 0,
+   "year": 2007,
+   "venue": "AMS Dottorato Institutional Doctoral Theses Repository (University of Bologna)",
+   "authors": "Claudio Mucci",
+   "url": "https://doi.org/10.6092/unibo/amsdottorato/402",
+   "centrality": "peripheral",
+   "confidence": "high",
+   "evidence": "fulltext"
   },
   {
    "title": "Synchronization through Communication in a Massively Parallel Processor Array",
@@ -3855,6 +4664,22 @@
    "evidence": "contexts"
   },
   {
+   "title": "Acceleration Techniques of Sparse Linear Algebra on Emerging Architectures",
+   "function": "detailed-citation",
+   "split": "detailed",
+   "cited_by": 0,
+   "year": 2022,
+   "venue": "Deep Blue (University of Michigan)",
+   "authors": "Siying Feng",
+   "url": "https://doi.org/10.7302/6904",
+   "centrality": "peripheral",
+   "confidence": "high",
+   "secondary": [
+    "passing-citation"
+   ],
+   "evidence": "fulltext"
+  },
+  {
    "title": "Review, Analysis, and Implementation of Path Selection Strategies for 2D NoCs",
    "function": "detailed-citation",
    "split": "detailed",
@@ -3866,6 +4691,36 @@
    "centrality": "peripheral",
    "confidence": "medium",
    "evidence": "contexts"
+  },
+  {
+   "title": "Optimizing Sparse Linear Algebra on Reconfigurable Architecture",
+   "function": "detailed-citation",
+   "split": "detailed",
+   "cited_by": 0,
+   "year": 2021,
+   "venue": "Deep Blue (University of Michigan)",
+   "authors": "Dong-Hyeon Park",
+   "url": "https://doi.org/10.7302/2922",
+   "centrality": "peripheral",
+   "confidence": "high",
+   "evidence": "fulltext"
+  },
+  {
+   "title": "Network-on-Chip -based Multi-Processor System-on-Chip: Towards Mixed-Criticality System Certification",
+   "function": "detailed-citation",
+   "split": "detailed",
+   "cited_by": 0,
+   "year": 2019,
+   "venue": "PORTO@Iris",
+   "authors": "Serhiy Avramenko",
+   "url": "https://openalex.org/W2990475504",
+   "centrality": "peripheral",
+   "confidence": "low",
+   "flags": [
+    "lineage",
+    "polluted-contexts"
+   ],
+   "evidence": "fulltext"
   },
   {
    "title": "Dense and sparse parallel linear algebra algorithms on graphics processing units",
@@ -3920,6 +4775,22 @@
    "evidence": "contexts"
   },
   {
+   "title": "Clock Synchronization for Many-Core Processors",
+   "function": "detailed-citation",
+   "split": "detailed",
+   "cited_by": 0,
+   "year": 2016,
+   "venue": "Portuguese National Funding Agency for Science, Research and Technology (RCAAP Project by FCT)",
+   "authors": "Filipe Miguel Teixeira Monteiro",
+   "url": "https://doi.org/10.34626/20ye-sz73",
+   "centrality": "peripheral",
+   "confidence": "high",
+   "flags": [
+    "lineage"
+   ],
+   "evidence": "fulltext"
+  },
+  {
    "title": "Reducing Wire and Energy Overheads of the SMART NoC Using a Setup Request Network",
    "function": "detailed-citation",
    "split": "detailed",
@@ -3946,6 +4817,38 @@
    "evidence": "abstract+contexts"
   },
   {
+   "title": "\u30a8\u30cd\u30eb\u30ae\u30fc\u4e88\u6e2c\u3068\u30cf\u30fc\u30c9\u30a6\u30a7\u30a2\u306e\u52b9\u7387\u7684\u306a\u5236\u5fa1\u306b\u57fa\u3065\u304f\u8a08\u7b97\u6a5f\u30b7\u30b9\u30c6\u30e0\u306e\u6d88\u8cbb\u96fb\u529b\u524a\u6e1b\u306b\u95a2\u3059\u308b\u7814\u7a76",
+   "function": "detailed-citation",
+   "split": "detailed",
+   "cited_by": 0,
+   "year": 2015,
+   "venue": "Institutional Repositories DataBase (IRDB)",
+   "authors": "Ryuichi Sakamoto",
+   "url": "https://openalex.org/W7207942713",
+   "centrality": "peripheral",
+   "confidence": "high",
+   "flags": [
+    "lineage"
+   ],
+   "evidence": "fulltext"
+  },
+  {
+   "title": "A Scalable and Adaptive Network on Chip for Many-Core Architectures",
+   "function": "detailed-citation",
+   "split": "detailed",
+   "cited_by": 15,
+   "year": 2014,
+   "venue": "Repository KITopen (Karlsruhe Institute of Technology)",
+   "authors": "Jan Hei\u00dfwolf",
+   "url": "https://doi.org/10.5445/ir/1000045305",
+   "centrality": "peripheral",
+   "confidence": "high",
+   "flags": [
+    "lineage"
+   ],
+   "evidence": "fulltext"
+  },
+  {
    "title": "Evaluation of Adaptive Memory Management Techniques on the Tilera TILE-Gx Platform",
    "function": "detailed-citation",
    "split": "detailed",
@@ -3960,6 +4863,19 @@
     "lineage"
    ],
    "evidence": "contexts"
+  },
+  {
+   "title": "A study on power saving and latency reduction methods for wireless 3D Network on Chips(\u672c\u6587)",
+   "function": "detailed-citation",
+   "split": "detailed",
+   "cited_by": 0,
+   "year": 2013,
+   "venue": "KeiO Associated Repository of Academic Resources (Keio University)",
+   "authors": "\u30b3\u30a6 \u30c1\u30e7\u30a6, Hao Helen Zhang, \u6d69 \u5f35",
+   "url": "https://openalex.org/W7139670970",
+   "centrality": "peripheral",
+   "confidence": "high",
+   "evidence": "fulltext"
   },
   {
    "title": "Design of heterogeneous coherence hierarchies using manager-client pairing",
@@ -4004,6 +4920,22 @@
    "evidence": "contexts"
   },
   {
+   "title": "Smart scheduling : optimizing Tilera's process scheduling via reinforcement learning",
+   "function": "detailed-citation",
+   "split": "detailed",
+   "cited_by": 3,
+   "year": 2013,
+   "venue": "DSpace@MIT (Massachusetts Institute of Technology)",
+   "authors": "Deborah Hanus",
+   "url": "https://openalex.org/W2246708603",
+   "centrality": "peripheral",
+   "confidence": "high",
+   "flags": [
+    "lineage"
+   ],
+   "evidence": "fulltext"
+  },
+  {
    "title": "Power and performance evaluation of Memcached on the TILEPro64 architecture",
    "function": "detailed-citation",
    "split": "detailed",
@@ -4032,6 +4964,35 @@
    "evidence": "contexts"
   },
   {
+   "title": "An evaluation framework for massively parallel accelerator processors",
+   "function": "detailed-citation",
+   "split": "detailed",
+   "cited_by": 0,
+   "year": 2011,
+   "venue": "Illinois Digital Environment for Access to Learning and Scholarship (University of Illinois at Urbana-Champaign)",
+   "authors": "Daniel Johnson",
+   "url": "https://openalex.org/W2581288152",
+   "centrality": "peripheral",
+   "confidence": "high",
+   "flags": [
+    "lineage"
+   ],
+   "evidence": "fulltext"
+  },
+  {
+   "title": "Increasing the efficacy of automated instruction set extension",
+   "function": "detailed-citation",
+   "split": "detailed",
+   "cited_by": 0,
+   "year": 2011,
+   "venue": "ERA",
+   "authors": "Richard Vincent Bennett",
+   "url": "https://openalex.org/W847352760",
+   "centrality": "peripheral",
+   "confidence": "high",
+   "evidence": "fulltext"
+  },
+  {
    "title": "Many-core key-value store",
    "function": "detailed-citation",
    "split": "detailed",
@@ -4048,6 +5009,38 @@
    "evidence": "contexts"
   },
   {
+   "title": "Rigel: A 1,024-Core Single-Chip Accelerator Architecture",
+   "function": "detailed-citation",
+   "split": "detailed",
+   "cited_by": 47,
+   "year": 2011,
+   "venue": "IEEE Micro",
+   "authors": "Daniel Johnson, Matthew Johnson, John H. Kelm et al.",
+   "url": "https://doi.org/10.1109/mm.2011.40",
+   "centrality": "peripheral",
+   "confidence": "high",
+   "flags": [
+    "lineage"
+   ],
+   "evidence": "fulltext"
+  },
+  {
+   "title": "Servi\u00e7os de comunica\u00e7\u00e3o diferenciados em sistemas multiprocessados em chip baseados em redes intra-chip",
+   "function": "detailed-citation",
+   "split": "detailed",
+   "cited_by": 4,
+   "year": 2011,
+   "venue": "LA Referencia (Red Federada de Repositorios Institucionales de Publicaciones Cient\u00edficas)",
+   "authors": "Everton Alceu Carara",
+   "url": "https://openalex.org/W179122178",
+   "centrality": "peripheral",
+   "confidence": "high",
+   "flags": [
+    "lineage"
+   ],
+   "evidence": "fulltext"
+  },
+  {
    "title": "How to reduce packet dropping in a bufferless NoC",
    "function": "detailed-citation",
    "split": "detailed",
@@ -4062,6 +5055,22 @@
     "lineage"
    ],
    "evidence": "abstract+contexts"
+  },
+  {
+   "title": "A portable MATLAB front-end for tiled microprocessors",
+   "function": "detailed-citation",
+   "split": "detailed",
+   "cited_by": 0,
+   "year": 2009,
+   "venue": "eScholarship (California Digital Library)",
+   "authors": "Hyojin Sung",
+   "url": "https://openalex.org/W195886811",
+   "centrality": "engaged",
+   "confidence": "high",
+   "secondary": [
+    "exemplifies"
+   ],
+   "evidence": "fulltext"
   },
   {
    "title": "Software Pipelined Execution of Stream Programs on GPUs",
@@ -4116,6 +5125,38 @@
    "evidence": "contexts"
   },
   {
+   "title": "Modeling flexible Networks On-Chip",
+   "function": "detailed-citation",
+   "split": "detailed",
+   "cited_by": 0,
+   "year": 2006,
+   "venue": "HAL",
+   "authors": "Lorenzo Pieralisi",
+   "url": "https://openalex.org/W2794539074",
+   "centrality": "peripheral",
+   "confidence": "high",
+   "secondary": [
+    "exemplifies"
+   ],
+   "evidence": "fulltext"
+  },
+  {
+   "title": "Polymorphous architectures: a unified approach for extracting concurrency of different granularities",
+   "function": "detailed-citation",
+   "split": "detailed",
+   "cited_by": 1,
+   "year": 2006,
+   "venue": "Texas ScholarWorks (Texas Digital Library)",
+   "authors": "Stephen W. Keckler, Karthikeyan Sankaralingam",
+   "url": "https://openalex.org/W1922360259",
+   "centrality": "engaged",
+   "confidence": "medium",
+   "secondary": [
+    "positions"
+   ],
+   "evidence": "fulltext"
+  },
+  {
    "title": "Deep jam: conversion of coarse-grain parallelism to instruction-level and vector parallelism for irregular applications",
    "function": "detailed-citation",
    "split": "detailed",
@@ -4127,6 +5168,19 @@
    "centrality": "peripheral",
    "confidence": "medium",
    "evidence": "abstract"
+  },
+  {
+   "title": "Micronetwork based system-on-FPGA (SOFPGA) architecture",
+   "function": "detailed-citation",
+   "split": "detailed",
+   "cited_by": 0,
+   "year": 2005,
+   "venue": "OhioLink ETD Center (Ohio Library and Information Network)",
+   "authors": "Abdul-Nasser Al-Araje",
+   "url": "https://openalex.org/W2281147765",
+   "centrality": "peripheral",
+   "confidence": "high",
+   "evidence": "fulltext"
   },
   {
    "title": "State of the Art and Future Challenge on General Purpose Computation by Graphics Processing Unit",
@@ -4181,6 +5235,45 @@
    "evidence": "contexts"
   },
   {
+   "title": "Design and Implementation of a Memory-Mapped DMA Controller using ASIC Flow",
+   "function": "passing-citation",
+   "split": "passing",
+   "cited_by": 0,
+   "year": 2026,
+   "venue": "International Conference on Communication and Electronics Systems (ICCES)",
+   "authors": "Pitta Sean Gabriel, Anshul Narbariya, Aryan Gaur et al.",
+   "url": "https://doi.org/10.1109/icces70397.2026.11762648",
+   "centrality": "peripheral",
+   "confidence": "high",
+   "evidence": "fulltext"
+  },
+  {
+   "title": "High performance network-on-chip designs for open manycore systems",
+   "function": "passing-citation",
+   "split": "passing",
+   "cited_by": 0,
+   "year": 2026,
+   "venue": "UPCommons institutional repository (Universitat Polit\u00e8cnica de Catalunya)",
+   "authors": "Neiel Israel Leyva Santes",
+   "url": "https://doi.org/10.5821/dissertation-2117-480525",
+   "centrality": "peripheral",
+   "confidence": "high",
+   "evidence": "fulltext"
+  },
+  {
+   "title": "REPLICATED HARDWARE ARCHITECTURE FOR HIGH END PHONES AND MOBILEDEVICES",
+   "function": "passing-citation",
+   "split": "passing",
+   "cited_by": 2,
+   "year": 2024,
+   "venue": "International journal of engineering science & humanities.",
+   "authors": "Rohit Kumar",
+   "url": "https://doi.org/10.62904/dtvpy251",
+   "centrality": "peripheral",
+   "confidence": "high",
+   "evidence": "fulltext"
+  },
+  {
    "title": "Subnetwork Based Traffic Aware Rerouting for CMesh Bufferless Network-on-Chip",
    "function": "passing-citation",
    "split": "passing",
@@ -4192,6 +5285,32 @@
    "centrality": "peripheral",
    "confidence": "low",
    "evidence": "abstract"
+  },
+  {
+   "title": "Compiler-Hardware Co-Design for Pervasive Parallelization",
+   "function": "passing-citation",
+   "split": "passing",
+   "cited_by": 1,
+   "year": 2023,
+   "venue": "DSpace@MIT (Massachusetts Institute of Technology)",
+   "authors": "Victor A. Ying",
+   "url": "https://openalex.org/W7123382722",
+   "centrality": "peripheral",
+   "confidence": "high",
+   "evidence": "fulltext"
+  },
+  {
+   "title": "Design and Implementation of Domain-Specific Programmable Spatial Accelerators",
+   "function": "passing-citation",
+   "split": "passing",
+   "cited_by": 0,
+   "year": 2023,
+   "venue": "Deep Blue (University of Michigan)",
+   "authors": "Kuan-Yu Chen",
+   "url": "https://doi.org/10.7302/22872",
+   "centrality": "peripheral",
+   "confidence": "medium",
+   "evidence": "fulltext"
   },
   {
    "title": "Improving Utilization of Dataflow Unit for Multi-Batch Processing",
@@ -4233,6 +5352,32 @@
    "evidence": "fulltext"
   },
   {
+   "title": "Towards Free, Open, and Ubiquitous Hardware Design",
+   "function": "passing-citation",
+   "split": "passing",
+   "cited_by": 0,
+   "year": 2022,
+   "venue": "Deep Blue (University of Michigan)",
+   "authors": "Austin Rovinski",
+   "url": "https://doi.org/10.7302/4742",
+   "centrality": "peripheral",
+   "confidence": "medium",
+   "evidence": "fulltext"
+  },
+  {
+   "title": "Emulator- und kostenbasierte Analyse von Network-on-Chip",
+   "function": "passing-citation",
+   "split": "passing",
+   "cited_by": 0,
+   "year": 2019,
+   "venue": "Institutional Repository of Leibniz Universit\u00e4t Hannover (Leibniz Universit\u00e4t Hannover)",
+   "authors": "Martin Neuenhahn",
+   "url": "https://doi.org/10.15488/5150",
+   "centrality": "peripheral",
+   "confidence": "high",
+   "evidence": "fulltext"
+  },
+  {
    "title": "Smart-Hop Arbitration Request Propagation",
    "function": "passing-citation",
    "split": "passing",
@@ -4244,6 +5389,87 @@
    "centrality": "peripheral",
    "confidence": "medium",
    "evidence": "contexts"
+  },
+  {
+   "title": "Energy and latency optimization for networks-on-chip",
+   "function": "passing-citation",
+   "split": "passing",
+   "cited_by": 0,
+   "year": 2017,
+   "venue": "HAL",
+   "authors": "Erwan Mor\u00e9ac",
+   "url": "https://openalex.org/W4393953652",
+   "centrality": "peripheral",
+   "confidence": "high",
+   "evidence": "fulltext"
+  },
+  {
+   "title": "Hi\u00e9rarchie m\u00e9moire dans les syst\u00e8mes int\u00e9gr\u00e9s multiprocesseurs construits autour de r\u00e9seaux sur puce",
+   "function": "passing-citation",
+   "split": "passing",
+   "cited_by": 0,
+   "year": 2017,
+   "venue": "theses.fr (ABES)",
+   "authors": "Hela Belhadj Amor",
+   "url": "https://doi.org/10.70675/bddbc727z0f24z48e0z8536z2ec779ddbf9e",
+   "centrality": "peripheral",
+   "confidence": "high",
+   "evidence": "fulltext"
+  },
+  {
+   "title": "Optimisation de la consommation d\u2019\u00e9nergie et de la latence dans les r\u00e9seaux sur puces",
+   "function": "passing-citation",
+   "split": "passing",
+   "cited_by": 0,
+   "year": 2017,
+   "venue": "theses.fr (ABES)",
+   "authors": "Erwan Mor\u00e9ac",
+   "url": "https://doi.org/10.70675/426788a9z5606z4985zbd4czcaa3ca9b541a",
+   "centrality": "peripheral",
+   "confidence": "high",
+   "evidence": "fulltext"
+  },
+  {
+   "title": "High Efficiency Power Delivery for Chip Multiprocessors Using Voltage Stacking",
+   "function": "passing-citation",
+   "split": "passing",
+   "cited_by": 1,
+   "year": 2016,
+   "venue": "Digital Access to Scholarship at Harvard (DASH) (Harvard University)",
+   "authors": "Sae Kyu Lee",
+   "url": "https://openalex.org/W2757258018",
+   "centrality": "peripheral",
+   "confidence": "high",
+   "evidence": "fulltext"
+  },
+  {
+   "title": "An Efficient Execution Model for Reactive Stream Programs",
+   "function": "passing-citation",
+   "split": "passing",
+   "cited_by": 1,
+   "year": 2015,
+   "venue": "University of Hertfordshire Research Archive (University of Hertfordshire)",
+   "authors": "Vu Thien Nga Nguyen",
+   "url": "https://doi.org/10.18745/th.16361",
+   "centrality": "peripheral",
+   "confidence": "low",
+   "flags": [
+    "polluted-contexts"
+   ],
+   "evidence": "fulltext"
+  },
+  {
+   "title": "Interconnect Fabric Reconfigurability for Network on Chip",
+   "function": "passing-citation",
+   "split": "passing",
+   "cited_by": 0,
+   "year": 2015,
+   "venue": "eScholarship (California Digital Library)",
+   "authors": "Omri Almog",
+   "url": "https://openalex.org/W2522713502",
+   "centrality": "peripheral",
+   "confidence": "high",
+   "evidence": "fulltext"
   },
   {
    "title": "OSCAR Compiler Controlled Multicore Power Reduction on Android Platform",
@@ -4260,6 +5486,18 @@
     "polluted-contexts"
    ],
    "evidence": "contexts"
+  },
+  {
+   "title": "\u039f \u03bd\u03bf\u03b7\u03bc\u03b1\u03c4\u03b9\u03ba\u03cc\u03c2 \u03bc\u03b5\u03c4\u03b1\u03c3\u03c7\u03b7\u03bc\u03b1\u03c4\u03b9\u03c3\u03bc\u03cc\u03c2 \u03c9\u03c2 \u03c4\u03b5\u03c7\u03bd\u03b9\u03ba\u03ae \u03c5\u03bb\u03bf\u03c0\u03bf\u03af\u03b7\u03c3\u03b7\u03c2 \u03c3\u03c5\u03bd\u03b1\u03c1\u03c4\u03b7\u03c3\u03b9\u03b1\u03ba\u03ce\u03bd \u03b3\u03bb\u03c9\u03c3\u03c3\u03ce\u03bd \u03c0\u03c1\u03bf\u03b3\u03c1\u03b1\u03bc\u03bc\u03b1\u03c4\u03b9\u03c3\u03bc\u03bf\u03cd",
+   "function": "passing-citation",
+   "split": "passing",
+   "cited_by": 0,
+   "year": 2014,
+   "authors": "\u0393\u03b5\u03ce\u03c1\u03b3\u03b9\u03bf\u03c2 \u03a6\u03bf\u03c5\u03c1\u03c4\u03bf\u03cd\u03bd\u03b7\u03c2",
+   "url": "https://doi.org/10.12681/eadd/39476",
+   "centrality": "peripheral",
+   "confidence": "high",
+   "evidence": "fulltext"
   },
   {
    "title": "Automatic synthesis and optimization of chip multiprocessors",
@@ -4300,6 +5538,61 @@
    "evidence": "contexts"
   },
   {
+   "title": "FESAS: A Framework for Engineering Self-Adaptive Systems",
+   "function": "passing-citation",
+   "split": "passing",
+   "cited_by": 1,
+   "year": 2013,
+   "venue": "MADOC (University of Mannheim)",
+   "authors": "Christian Krupitzer",
+   "url": "https://openalex.org/W2262910345",
+   "centrality": "peripheral",
+   "confidence": "high",
+   "flags": [
+    "lineage"
+   ],
+   "evidence": "fulltext"
+  },
+  {
+   "title": "SHMACsim: A Cycle-accurate Simulation Infrastructure for the Heterogeneous SHMAC Multi-Core Prototype",
+   "function": "passing-citation",
+   "split": "passing",
+   "cited_by": 1,
+   "year": 2013,
+   "venue": "NVA (Nasjonalt vitenarkiv)",
+   "authors": "Yaman Umuroglu",
+   "url": "https://openalex.org/W634487096",
+   "centrality": "peripheral",
+   "confidence": "high",
+   "evidence": "fulltext"
+  },
+  {
+   "title": "A Link-Level Communication Analysis for Real-Time NoCs",
+   "function": "passing-citation",
+   "split": "passing",
+   "cited_by": 0,
+   "year": 2012,
+   "venue": "UWSpace (University of Waterloo)",
+   "authors": "Sina Gholamian",
+   "url": "https://openalex.org/W2618586442",
+   "centrality": "peripheral",
+   "confidence": "low",
+   "evidence": "fulltext"
+  },
+  {
+   "title": "A Simulation framework for hierarchical Network-on-Chip systems",
+   "function": "passing-citation",
+   "split": "passing",
+   "cited_by": 2,
+   "year": 2012,
+   "venue": "UPCommons institutional repository (Universitat Polit\u00e8cnica de Catalunya)",
+   "authors": "San Pedro Mart\u00edn, J. Zoeten de",
+   "url": "https://openalex.org/W194575871",
+   "centrality": "peripheral",
+   "confidence": "high",
+   "evidence": "fulltext"
+  },
+  {
    "title": "Addressing End-to-End Memory Access Latency in NoC-Based Multicores",
    "function": "passing-citation",
    "split": "passing",
@@ -4338,6 +5631,19 @@
    "evidence": "contexts"
   },
   {
+   "title": "The analysis of methods of increase of capacity of wormhole of Networks-on-Chip",
+   "function": "passing-citation",
+   "split": "passing",
+   "cited_by": 0,
+   "year": 2012,
+   "venue": "Problems of Informatization and Management",
+   "authors": "\u0404. \u0412. \u041a\u043e\u0440\u043e\u0442\u043a\u0438\u0439",
+   "url": "https://doi.org/10.18372/2073-4751.3.7176",
+   "centrality": "peripheral",
+   "confidence": "low",
+   "evidence": "abstract"
+  },
+  {
    "title": "The Distributed Network Processor: a novel off-chip and on-chip interconnection network architecture",
    "function": "passing-citation",
    "split": "passing",
@@ -4364,6 +5670,19 @@
    "evidence": "abstract+contexts"
   },
   {
+   "title": "Adaptive Shared Cache Migration Policy",
+   "function": "passing-citation",
+   "split": "passing",
+   "cited_by": 0,
+   "year": 2010,
+   "venue": "OhioLink ETD Center (Ohio Library and Information Network)",
+   "authors": "Hemsley Bien-aise",
+   "url": "https://openalex.org/W2603392976",
+   "centrality": "peripheral",
+   "confidence": "high",
+   "evidence": "fulltext"
+  },
+  {
    "title": "Dataflow-Style Java Parallel Programming Model and Runtime Optimization",
    "function": "passing-citation",
    "split": "passing",
@@ -4374,6 +5693,19 @@
    "url": "https://doi.org/10.3724/sp.j.1001.2008.02181",
    "centrality": "peripheral",
    "confidence": "low",
+   "evidence": "fulltext"
+  },
+  {
+   "title": "Directed transmission method, a fully asynchronous approach to solve sparse linear systems in parallel",
+   "function": "passing-citation",
+   "split": "passing",
+   "cited_by": 6,
+   "year": 2008,
+   "venue": "ACM Symposium on Parallelism in Algorithms and Architectures (SPAA)",
+   "authors": "Fei Wei, Huazhong Yang",
+   "url": "https://doi.org/10.1145/1378533.1378598",
+   "centrality": "peripheral",
+   "confidence": "high",
    "evidence": "fulltext"
   },
   {
@@ -4398,6 +5730,32 @@
    "url": "https://doi.org/10.1109/ncm.2008.160",
    "centrality": "peripheral",
    "confidence": "low",
+   "evidence": "fulltext"
+  },
+  {
+   "title": "Domain specific high performance reconfigurable architecture for a communication platform",
+   "function": "passing-citation",
+   "split": "passing",
+   "cited_by": 0,
+   "year": 2007,
+   "venue": "ERA",
+   "authors": "Imran Ahmed",
+   "url": "https://openalex.org/W2276685252",
+   "centrality": "peripheral",
+   "confidence": "low",
+   "evidence": "fulltext"
+  },
+  {
+   "title": "On-chip interconnection architecture optimization using a multicommodity flow approach",
+   "function": "passing-citation",
+   "split": "passing",
+   "cited_by": 0,
+   "year": 2007,
+   "venue": "eScholarship (California Digital Library)",
+   "authors": "Yuanfang Hu",
+   "url": "https://openalex.org/W222561736",
+   "centrality": "peripheral",
+   "confidence": "high",
    "evidence": "fulltext"
   },
   {
@@ -4519,6 +5877,19 @@
    "evidence": "contexts"
   },
   {
+   "title": "Measuring high-performance embedded systems",
+   "function": "passing-citation",
+   "split": "passing",
+   "cited_by": 0,
+   "year": 2005,
+   "venue": "DSpace@MIT (Massachusetts Institute of Technology)",
+   "authors": "Steven Gerding",
+   "url": "https://openalex.org/W7139301816",
+   "centrality": "peripheral",
+   "confidence": "high",
+   "evidence": "fulltext"
+  },
+  {
    "title": "Will Networks on Chip Close the Productivity Gap?",
    "function": "passing-citation",
    "split": "passing",
@@ -4545,6 +5916,17 @@
    "evidence": "contexts"
   },
   {
+   "title": "Computer Graphics On A Stream Architecture",
+   "function": "passing-citation",
+   "split": "passing",
+   "cited_by": 19,
+   "authors": "John D. Owens, William J. Dally",
+   "url": "https://openalex.org/W201442221",
+   "centrality": "peripheral",
+   "confidence": "low",
+   "evidence": "abstract"
+  },
+  {
    "title": "Design and Implementation of Lookup Table in Multicast Supported Router",
    "function": "passing-citation",
    "split": "passing",
@@ -4565,15 +5947,6 @@
    "centrality": "peripheral",
    "confidence": "medium",
    "evidence": "contexts"
-  },
-  {
-   "title": "Proceedings of the 21st ACM-IEEE International Conference on Formal Methods and Models for System Design",
-   "function": "unknown",
-   "split": null,
-   "cited_by": 1,
-   "year": 2023,
-   "url": "https://doi.org/10.1145/3610579",
-   "evidence": "abstract"
   },
   {
    "title": "Squaring the circle",
@@ -4643,6 +6016,20 @@
    "authors": "Maryam Sadat Hosseini Omshi, Reza Faghih Mirzaee",
    "url": "https://doi.org/10.1109/dcas51144.2020.9330656",
    "evidence": "abstract"
+  },
+  {
+   "title": "Cross-Stack Co-Design for Efficient and Adaptable Hardware Acceleration",
+   "function": "unknown",
+   "split": null,
+   "cited_by": 0,
+   "year": 2018,
+   "venue": "ResearchWorks at the University of Washington (University of Washington)",
+   "authors": "Thierry Moreau",
+   "url": "https://openalex.org/W2946357667",
+   "flags": [
+    "polluted-contexts"
+   ],
+   "evidence": "fulltext"
   },
   {
    "title": "Errata to \u201cEvaluation of a Heterogeneous Multicore Architecture by Design and Test of an OFDM Receiver\u201d",
@@ -5276,6 +6663,20 @@
    "authors": "Li Wang, Xuejun Yang, Jingling Xue et al.",
    "url": "https://doi.org/10.1145/1375657.1375679",
    "evidence": "abstract"
+  },
+  {
+   "title": "Proceedings fr\u00e5n 1:a Svenska Workshopen om Multi-Core Computing",
+   "function": "unknown",
+   "split": null,
+   "cited_by": 0,
+   "year": 2008,
+   "venue": "DiVA (Blekinge Institute of Technology)",
+   "authors": "Grahn, H\u00e5kan",
+   "url": "https://openalex.org/W7112915982",
+   "flags": [
+    "polluted-contexts"
+   ],
+   "evidence": "fulltext"
   },
   {
    "title": "sFPGA \u2014 A scalable switch based FPGA architecture and design methodology",
@@ -9305,23 +10706,6 @@
    "evidence": "title_only"
   },
   {
-   "title": "Fault-tolerant cache coherence protocols for CMPs: evaluation and trade-offs",
-   "function": "adopts-idea",
-   "split": null,
-   "cited_by": 3,
-   "year": 2008,
-   "venue": "IEEE International Conference on High Performance Computing, Data, and Analytics",
-   "authors": "Ricardo Fern\u00e1ndez\u2010Pascual, Jos\u00e9 M. Garc\u0131\u0301a, Manuel E. Acacio et al.",
-   "url": "https://doi.org/10.5555/1791889.1791946",
-   "evidence": "title_only",
-   "prev_function": "unclassified",
-   "relabel": {
-    "by": "lineage verifier (quoted citing sentence)",
-    "date": "2026-10-12",
-    "evidence": "Para desarrollar y evaluar las propuestas de esta tesis, partimos de una arquitectura basada en tiled CMPs [127,128,14]."
-   }
-  },
-  {
    "title": "HARPE: A Harvard-based processing element tailored for partial dynamic reconfigurable architectures",
    "function": "unclassified",
    "split": null,
@@ -9392,6 +10776,16 @@
    "year": 2008,
    "authors": "Jing Du, Fujiang Ao, Xuejun Yang",
    "url": "https://doi.org/10.1109/icds.2008.16",
+   "evidence": "title_only"
+  },
+  {
+   "title": "Network on Chip Architectures",
+   "function": "unclassified",
+   "split": null,
+   "cited_by": 0,
+   "year": 2008,
+   "authors": "M. Palesi, Shashi Kumar, G. Dimitrakopoulos et al.",
+   "url": "https://www.semanticscholar.org/paper/dd98aef7421855a3f9e2860fe53a0fd79baae3cc",
    "evidence": "title_only"
   },
   {
@@ -10137,6 +11531,16 @@
    "evidence": "title_only"
   },
   {
+   "title": "Reconfigurable and Adaptive Architecture Workshop",
+   "function": "unclassified",
+   "split": null,
+   "cited_by": 0,
+   "year": 2006,
+   "authors": "Aneesh Aggarwal, D. Albonesi, Cornell et al.",
+   "url": "https://www.semanticscholar.org/paper/84c8bb518e644a1af07da21a489accc213691951",
+   "evidence": "title_only"
+  },
+  {
    "title": "Reducing control overhead in dataflow architectures",
    "function": "unclassified",
    "split": null,
@@ -10207,22 +11611,6 @@
    "authors": "John Oliver, Ravishankar Rao, Michael D. Brown et al.",
    "url": "https://doi.org/10.1145/1128022.1128036",
    "evidence": "title_only"
-  },
-  {
-   "title": "Tolerating SEU Faults in the Raw Architecture",
-   "function": "uses-tool",
-   "split": null,
-   "cited_by": 21,
-   "year": 2006,
-   "authors": "Karandeep Singh, A. Agbaria, D. Kang et al.",
-   "url": "https://www.semanticscholar.org/paper/2a88e43033bac447fd5055a25651b66eb831ab5f",
-   "evidence": "title_only",
-   "prev_function": "unclassified",
-   "relabel": {
-    "by": "lineage verifier (quoted citing sentence)",
-    "date": "2026-10-12",
-    "evidence": "Title/abstract: \u201cRaw Architecture\u201d"
-   }
   },
   {
    "title": "A Consistent Design Methodology for Wireless Embedded Systems",
@@ -10654,6 +12042,16 @@
    "evidence": "title_only"
   },
   {
+   "title": "\u7855 \u58eb \u5b66 \u4f4d \u8bba \u6587",
+   "function": "unclassified",
+   "split": null,
+   "cited_by": 1,
+   "year": 2005,
+   "authors": "Zhao-Po Dong",
+   "url": "https://www.semanticscholar.org/paper/4ca0cdf52220ee4aa95ee40db6a5f9d5d8a8e609",
+   "evidence": "title_only"
+  },
+  {
    "title": "A virtual channel router for on-chip networks",
    "function": "unclassified",
    "split": null,
@@ -10910,6 +12308,16 @@
    "evidence": "title_only"
   },
   {
+   "title": "Architectures and Design Methods",
+   "function": "unclassified",
+   "split": null,
+   "cited_by": 0,
+   "year": 2002,
+   "authors": "J. Goodman",
+   "url": "https://www.semanticscholar.org/paper/08329b18e1c5abe617687c24d7e54733844ec4bc",
+   "evidence": "title_only"
+  },
+  {
    "title": "Asynchronous queue machines with explicit forwarding",
    "function": "unclassified",
    "split": null,
@@ -10983,6 +12391,5 @@
    "url": "https://www.semanticscholar.org/paper/57fb66c5a3921a16a745e0b14851d8dc8996ef7b",
    "evidence": "title_only"
   }
- ],
- "reception": "In the wider literature Raw stands as the exemplar of the tiled microprocessor. Much of its influence is routed through descendants \u2014 the tiled-microprocessor line that followed it and the commercial many-core designs it led to \u2014 so a portion of the citing literature engages Raw's ideas through successor machines rather than the original. The fabricated chip also had a working life of its own: a 1020-node microphone-array beamformer, software-based instruction caching, and stream-algorithm studies used the Raw machine as their platform.\n\nA second, quieter pattern runs through the architecture literature: individual measurements from this paper became standing evidence. The fraction of chip resources consumed by the interconnect and the latencies of the scalar operand network are cited across a long line of network-on-chip papers as the motivating numbers for their designs. Beyond that, the paper appears wherever tiled architectures are enumerated \u2014 a fixture of the related-work paragraph that places any spatial architecture in context."
+ ]
 }

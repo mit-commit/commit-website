@@ -1,13 +1,13 @@
 {
  "schema": 1,
  "key": "mendis:pldi:2015",
- "generated": "2026-11-27",
+ "generated": "2026-11-28",
  "codebook": "0.2",
  "counts": {
   "records_raw": 52,
-  "works": 47,
+  "works": 45,
   "commit": 0,
-  "judged": 42,
+  "judged": 41,
   "gscholar": null
  },
  "citations": [
@@ -283,17 +283,6 @@
    "centrality": "peripheral",
    "confidence": "high",
    "evidence": "contexts"
-  },
-  {
-   "title": "Untitled",
-   "function": "exemplifies",
-   "split": "passing",
-   "authors": "Philip Ginsbach, Bruce Collie, Michael O’Boyle",
-   "url": "https://openalex.org/W3099929288",
-   "cited_by": 11,
-   "centrality": "peripheral",
-   "confidence": "low",
-   "evidence": "abstract"
   },
   {
    "title": "Program lifting for acceleration",
@@ -624,15 +613,6 @@
    "flags": [
     "polluted-contexts"
    ],
-   "evidence": "abstract"
-  },
-  {
-   "title": "Untitled",
-   "function": "unknown",
-   "split": null,
-   "authors": "Bruce Collie, Philip Ginsbach, Michael O’Boyle",
-   "url": "https://openalex.org/W2987290330",
-   "cited_by": 5,
    "evidence": "abstract"
   },
   {

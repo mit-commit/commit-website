@@ -1,13 +1,13 @@
 {
  "schema": 1,
  "key": "amarasinghe:lcpc:1993",
- "generated": "2026-11-27",
+ "generated": "2026-11-28",
  "codebook": "0.2",
  "counts": {
   "records_raw": 137,
   "works": 124,
   "commit": 1,
-  "judged": 80,
+  "judged": 81,
   "gscholar": null
  },
  "citations": [
@@ -446,6 +446,19 @@
    "centrality": "peripheral",
    "confidence": "medium",
    "evidence": "contexts"
+  },
+  {
+   "title": "Coarse-grain Task Parallel Processing Using the OpenMP Backend of the OSCAR Multigrain Parallelizing Compiler",
+   "function": "exemplifies",
+   "split": "passing",
+   "year": 2000,
+   "venue": "Lecture notes in computer science",
+   "authors": "Kazuhisa Ishizaka, Motoki Obata, Hironori Kasahara",
+   "url": "https://doi.org/10.1007/3-540-39999-2_43",
+   "cited_by": 7,
+   "centrality": "peripheral",
+   "confidence": "high",
+   "evidence": "fulltext"
   },
   {
    "title": "Causal Distributed Assert Statements",
@@ -1404,17 +1417,6 @@
    "authors": "David K. Lowenthal, Vincent W. Freeh",
    "url": "https://doi.org/10.1016/s0167-8191(00)00038-7",
    "cited_by": 5,
-   "evidence": "title_only"
-  },
-  {
-   "title": "Coarse-grain Task Parallel Processing Using the OpenMP Backend of the OSCAR Multigrain Parallelizing Compiler",
-   "function": "unclassified",
-   "split": null,
-   "year": 2000,
-   "venue": "Lecture notes in computer science",
-   "authors": "Kazuhisa Ishizaka, Motoki Obata, Hironori Kasahara",
-   "url": "https://doi.org/10.1007/3-540-39999-2_43",
-   "cited_by": 7,
    "evidence": "title_only"
   },
   {

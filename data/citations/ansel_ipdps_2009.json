@@ -1,11 +1,11 @@
 {
  "schema": 1,
  "key": "ansel:ipdps:2009",
- "generated": "2026-11-27",
+ "generated": "2026-11-28",
  "codebook": "0.2",
  "counts": {
   "records_raw": 491,
-  "works": 447,
+  "works": 445,
   "commit": 0,
   "judged": 376,
   "gscholar": null
@@ -48,6 +48,66 @@
    "evidence": "contexts"
   },
   {
+   "title": "Adapting the DMTCP Plugin Model for Checkpointing of Hardware Emulation",
+   "function": "extends",
+   "split": "detailed",
+   "year": 2017,
+   "venue": "arXiv.org",
+   "authors": "Rohan Garg, K. Arya, Jiajun Cao et al.",
+   "url": "https://doi.org/10.48550/arxiv.1703.00897",
+   "cited_by": 3,
+   "centrality": "engaged",
+   "confidence": "high",
+   "secondary": [
+    "surveys"
+   ],
+   "flags": [
+    "own-group"
+   ],
+   "evidence": "contexts",
+   "prev_function": "detailed-citation",
+   "relabel": {
+    "by": "lineage verifier (quoted citing sentence)",
+    "date": "2026-10-12",
+    "evidence": "This work concentrates on the DMTCP (Distributed MultiThreaded Checkpointing)"
+   }
+  },
+  {
+   "title": "DMTCP: Fixing the Single Point of Failure of the ROS Master",
+   "function": "extends",
+   "split": "detailed",
+   "year": 2017,
+   "authors": "G. Jain",
+   "url": "https://doi.org/10.36288/roscon2017-900267",
+   "cited_by": 6,
+   "evidence": "title_only",
+   "prev_function": "unclassified",
+   "relabel": {
+    "by": "lineage verifier (quoted citing sentence)",
+    "date": "2026-10-12",
+    "evidence": "DMTCP: Bringing Checkpoint-Restart to Python"
+   }
+  },
+  {
+   "title": "CCNCheck: Enabling Checkpointed Distributed Applications in Content Centric Networks",
+   "function": "extends",
+   "split": "detailed",
+   "year": 2015,
+   "venue": "arXiv.org",
+   "authors": "Nitinder Mohan, Pushpendra Singh",
+   "url": "https://doi.org/10.48550/arxiv.1506.00391",
+   "cited_by": 0,
+   "centrality": "peripheral",
+   "confidence": "medium",
+   "evidence": "contexts",
+   "prev_function": "detailed-citation",
+   "relabel": {
+    "by": "lineage verifier (quoted citing sentence)",
+    "date": "2026-10-12",
+    "evidence": "CCNCheck's checkpointing mechanism is a fork of DMTCP repository"
+   }
+  },
+  {
    "title": "Enabling sender-initiated distributed applications and checkpointing in content centric networks",
    "function": "extends",
    "split": "detailed",
@@ -76,6 +136,28 @@
     "own-group"
    ],
    "evidence": "contexts"
+  },
+  {
+   "title": "DMTCP: Bringing Checkpoint-Restart to Python",
+   "function": "extends",
+   "split": "detailed",
+   "year": 2013,
+   "venue": "Proceedings of the Python in Science Conferences",
+   "authors": "Kapil Arya, Gene Cooperman",
+   "url": "https://doi.org/10.25080/majora-8b375195-001",
+   "cited_by": 1,
+   "centrality": "core",
+   "confidence": "high",
+   "flags": [
+    "own-group"
+   ],
+   "evidence": "abstract",
+   "prev_function": "detailed-citation",
+   "relabel": {
+    "by": "lineage verifier (quoted citing sentence)",
+    "date": "2026-10-12",
+    "evidence": "DMTCP: Bringing Checkpoint-Restart to Python"
+   }
   },
   {
    "title": "URDB",
@@ -134,6 +216,25 @@
    "centrality": "core",
    "confidence": "medium",
    "evidence": "abstract+contexts"
+  },
+  {
+   "title": "Optimizing Checkpoint-Restart Mechanisms for HPC with DMTCP in Containers at NERSC",
+   "function": "uses-tool",
+   "split": "detailed",
+   "year": 2024,
+   "venue": "arXiv.org",
+   "authors": "M. Timalsina, Lisa Gerhardt, N. Tyler et al.",
+   "url": "https://doi.org/10.48550/arxiv.2407.19117",
+   "cited_by": 1,
+   "centrality": "core",
+   "confidence": "medium",
+   "evidence": "contexts",
+   "prev_function": "detailed-citation",
+   "relabel": {
+    "by": "lineage verifier (quoted citing sentence)",
+    "date": "2026-10-12",
+    "evidence": "DMTCP’s robust checkpointing capability is vital for the continuation of long-duration computations, offering resilience against system failures and providing the flexibility to pause, migrate, or resume computations across different machines or environments"
+   }
   },
   {
    "title": "Implementation-Oblivious Transparent Checkpoint-Restart for MPI",
@@ -518,6 +619,18 @@
    "evidence": "contexts"
   },
   {
+   "title": "Deduplication potential of HPC applications' checkpoints",
+   "function": "uses-tool",
+   "split": "detailed",
+   "year": 2019,
+   "authors": "J. Kaiser, Ramy Gad, Tim Süß et al.",
+   "url": "https://www.semanticscholar.org/paper/31ef0086f63d5db09726033cac2fa346a9583c4c",
+   "cited_by": 0,
+   "centrality": "core",
+   "confidence": "high",
+   "evidence": "contexts"
+  },
+  {
    "title": "IaaS Cloud as a virtual environment for experimentation in checkpoint analysis",
    "function": "uses-tool",
    "split": "detailed",
@@ -547,18 +660,6 @@
    "flags": [
     "own-group"
    ],
-   "evidence": "contexts"
-  },
-  {
-   "title": "Loughborough University Institutional Repository Deduplication potential of HPC applications ' checkpoints",
-   "function": "uses-tool",
-   "split": "detailed",
-   "year": 2019,
-   "authors": "J. Kaiser, Ramy Gad, Tim Süß et al.",
-   "url": "https://www.semanticscholar.org/paper/31ef0086f63d5db09726033cac2fa346a9583c4c",
-   "cited_by": 0,
-   "centrality": "core",
-   "confidence": "high",
    "evidence": "contexts"
   },
   {
@@ -790,6 +891,25 @@
    "evidence": "contexts"
   },
   {
+   "title": "Selective Checkpointing for Minimizing Recovery Efforts of Smartphone Apps",
+   "function": "uses-tool",
+   "split": "detailed",
+   "year": 2017,
+   "venue": "International Conference on Automation and Computing",
+   "authors": "Li Li, Yun Bai, Xiaorui Wang et al.",
+   "url": "https://doi.org/10.1109/icac.2017.22",
+   "cited_by": 0,
+   "centrality": "peripheral",
+   "confidence": "high",
+   "evidence": "contexts",
+   "prev_function": "exemplifies",
+   "relabel": {
+    "by": "lineage verifier (quoted citing sentence)",
+    "date": "2026-10-12",
+    "evidence": "we implement our Checkpointer based on DMTCP (Distributed MultiThreaded Checkpointing) [4], a transparent user-level checkpointing package for distributed applications."
+   }
+  },
+  {
    "title": "Selective checkpointing for minimizing recovery energy and efforts of smartphone apps",
    "function": "uses-tool",
    "split": "detailed",
@@ -881,6 +1001,28 @@
     "exemplifies"
    ],
    "evidence": "contexts"
+  },
+  {
+   "title": "Extended Batch Sessions and Three-Phase Debugging",
+   "function": "uses-tool",
+   "split": "detailed",
+   "year": 2016,
+   "venue": "Extreme Science and Engineering Discovery Environment",
+   "authors": "Rohan Garg, Jiajun Cao, Kapil Arya et al.",
+   "url": "https://doi.org/10.1145/2949550.2949645",
+   "cited_by": 0,
+   "centrality": "peripheral",
+   "confidence": "high",
+   "flags": [
+    "own-group"
+   ],
+   "evidence": "contexts",
+   "prev_function": "exemplifies",
+   "relabel": {
+    "by": "lineage verifier (quoted citing sentence)",
+    "date": "2026-10-12",
+    "evidence": "Title/abstract: “take advantage of DMTCP (Distributed MultiThreaded CheckPointing) for system-level check”"
+   }
   },
   {
    "title": "Genetic distinction between contiguous urban and rural multimammate mice in Tanzania despite gene flow",
@@ -1526,6 +1668,23 @@
    "evidence": "abstract+contexts"
   },
   {
+   "title": "Future Generation Computer Systems",
+   "function": "uses-tool",
+   "split": "detailed",
+   "authors": "L. Bautista-Gomez, Anne Benoit, S. Di et al.",
+   "url": "https://www.semanticscholar.org/paper/8e8fe9a50a951cb0b9cf8f01c4e9128890b5e07b",
+   "cited_by": 0,
+   "centrality": "peripheral",
+   "confidence": "medium",
+   "evidence": "contexts",
+   "prev_function": "detailed-citation",
+   "relabel": {
+    "by": "lineage verifier (quoted citing sentence)",
+    "date": "2026-10-12",
+    "evidence": "MANA utilizes DMTCP (Distributed MultiThreaded Check-Pointing, [38]), a process-checkpointing library for Linux to save the current state of the upper-half"
+   }
+  },
+  {
    "title": "Firework: Efficient and Transparent DSM with Hardware-Coherent CXL Shared Memory",
    "function": "adopts-idea",
    "split": "detailed",
@@ -1550,6 +1709,25 @@
    "centrality": "engaged",
    "confidence": "high",
    "evidence": "contexts"
+  },
+  {
+   "title": "Goldilocks: Adaptive Resource Provisioning in Containerized Data Centers",
+   "function": "adopts-idea",
+   "split": "detailed",
+   "year": 2019,
+   "venue": "IEEE International Conference on Distributed Computing Systems",
+   "authors": "Liang Zhou, Laxmi N. Bhuyan, K. K. Ramakrishnan",
+   "url": "https://doi.org/10.1109/icdcs.2019.00072",
+   "cited_by": 16,
+   "centrality": "peripheral",
+   "confidence": "high",
+   "evidence": "contexts",
+   "prev_function": "exemplifies",
+   "relabel": {
+    "by": "lineage verifier (quoted citing sentence)",
+    "date": "2026-10-12",
+    "evidence": "Goldilocks leverages the process checkpoint and restore technique [54], [55] to migrate containers between servers."
+   }
   },
   {
    "title": "NetCP: Consistent, Non-Interruptive and Efficient Checkpointing and Rollback of SDN",
@@ -1578,6 +1756,31 @@
     "detailed-citation"
    ],
    "evidence": "contexts"
+  },
+  {
+   "title": "Design and Implementation for Checkpointing of Distributed Resources Using Process-Level Virtualization",
+   "function": "adopts-idea",
+   "split": "detailed",
+   "year": 2016,
+   "venue": "IEEE International Conference on Cluster Computing",
+   "authors": "Kapil Arya, Rohan Garg, Artem Y. Polyakov et al.",
+   "url": "https://doi.org/10.1109/cluster.2016.55",
+   "cited_by": 20,
+   "centrality": "engaged",
+   "confidence": "high",
+   "secondary": [
+    "detailed-citation"
+   ],
+   "flags": [
+    "own-group"
+   ],
+   "evidence": "contexts",
+   "prev_function": "baseline",
+   "relabel": {
+    "by": "lineage verifier (quoted citing sentence)",
+    "date": "2026-10-12",
+    "evidence": "one needs to save the in-flight network data by draining the network buffers as shown by [1]"
+   }
   },
   {
    "title": "Eliminating State Entanglement with Checkpoint-based Virtualization of Mobile OS Services",
@@ -1670,31 +1873,6 @@
     "positions"
    ],
    "evidence": "contexts"
-  },
-  {
-   "title": "Design and Implementation for Checkpointing of Distributed Resources Using Process-Level Virtualization",
-   "function": "adopts-idea",
-   "split": "detailed",
-   "year": 2016,
-   "venue": "IEEE International Conference on Cluster Computing",
-   "authors": "Kapil Arya, Rohan Garg, Artem Y. Polyakov et al.",
-   "url": "https://doi.org/10.1109/cluster.2016.55",
-   "cited_by": 20,
-   "centrality": "engaged",
-   "confidence": "high",
-   "secondary": [
-    "detailed-citation"
-   ],
-   "flags": [
-    "own-group"
-   ],
-   "evidence": "contexts",
-   "prev_function": "baseline",
-   "relabel": {
-    "by": "lineage verifier (quoted citing sentence)",
-    "date": "2026-10-12",
-    "evidence": "one needs to save the in-flight network data by draining the network buffers as shown by [1]"
-   }
   },
   {
    "title": "Efficient Checkpointing of Multi-threaded Applications as a Tool for Debugging, Performance Tuning, and Resiliency",
@@ -3105,25 +3283,6 @@
    "evidence": "fulltext"
   },
   {
-   "title": "Goldilocks: Adaptive Resource Provisioning in Containerized Data Centers",
-   "function": "adopts-idea",
-   "split": "passing",
-   "year": 2019,
-   "venue": "IEEE International Conference on Distributed Computing Systems",
-   "authors": "Liang Zhou, Laxmi N. Bhuyan, K. K. Ramakrishnan",
-   "url": "https://doi.org/10.1109/icdcs.2019.00072",
-   "cited_by": 16,
-   "centrality": "peripheral",
-   "confidence": "high",
-   "evidence": "contexts",
-   "prev_function": "exemplifies",
-   "relabel": {
-    "by": "lineage verifier (quoted citing sentence)",
-    "date": "2026-10-12",
-    "evidence": "Goldilocks leverages the process checkpoint and restore technique [54], [55] to migrate containers between servers."
-   }
-  },
-  {
    "title": "Optimum Checkpointing for Long-running Programs",
    "function": "exemplifies",
    "split": "passing",
@@ -3353,25 +3512,6 @@
    "evidence": "fulltext"
   },
   {
-   "title": "Selective Checkpointing for Minimizing Recovery Efforts of Smartphone Apps",
-   "function": "uses-tool",
-   "split": "passing",
-   "year": 2017,
-   "venue": "International Conference on Automation and Computing",
-   "authors": "Li Li, Yun Bai, Xiaorui Wang et al.",
-   "url": "https://doi.org/10.1109/icac.2017.22",
-   "cited_by": 0,
-   "centrality": "peripheral",
-   "confidence": "high",
-   "evidence": "contexts",
-   "prev_function": "exemplifies",
-   "relabel": {
-    "by": "lineage verifier (quoted citing sentence)",
-    "date": "2026-10-12",
-    "evidence": "we implement our Checkpointer based on DMTCP (Distributed MultiThreaded Checkpointing) [4], a transparent user-level checkpointing package for distributed applications."
-   }
-  },
-  {
    "title": "Tolerating Faults in Disaggregated Datacenters",
    "function": "exemplifies",
    "split": "passing",
@@ -3450,28 +3590,6 @@
    "centrality": "peripheral",
    "confidence": "high",
    "evidence": "contexts"
-  },
-  {
-   "title": "Extended Batch Sessions and Three-Phase Debugging",
-   "function": "uses-tool",
-   "split": "passing",
-   "year": 2016,
-   "venue": "Extreme Science and Engineering Discovery Environment",
-   "authors": "Rohan Garg, Jiajun Cao, Kapil Arya et al.",
-   "url": "https://doi.org/10.1145/2949550.2949645",
-   "cited_by": 0,
-   "centrality": "peripheral",
-   "confidence": "high",
-   "flags": [
-    "own-group"
-   ],
-   "evidence": "contexts",
-   "prev_function": "exemplifies",
-   "relabel": {
-    "by": "lineage verifier (quoted citing sentence)",
-    "date": "2026-10-12",
-    "evidence": "Title/abstract: “take advantage of DMTCP (Distributed MultiThreaded CheckPointing) for system-level check”"
-   }
   },
   {
    "title": "Fault Tolerant Cloud Software Systems Using Software Configurations",
@@ -3937,25 +4055,6 @@
    "evidence": "contexts"
   },
   {
-   "title": "Optimizing Checkpoint-Restart Mechanisms for HPC with DMTCP in Containers at NERSC",
-   "function": "uses-tool",
-   "split": "detailed",
-   "year": 2024,
-   "venue": "arXiv.org",
-   "authors": "M. Timalsina, Lisa Gerhardt, N. Tyler et al.",
-   "url": "https://doi.org/10.48550/arxiv.2407.19117",
-   "cited_by": 1,
-   "centrality": "core",
-   "confidence": "medium",
-   "evidence": "contexts",
-   "prev_function": "detailed-citation",
-   "relabel": {
-    "by": "lineage verifier (quoted citing sentence)",
-    "date": "2026-10-12",
-    "evidence": "DMTCP’s robust checkpointing capability is vital for the continuation of long-duration computations, offering resilience against system failures and providing the flexibility to pause, migrate, or resume computations across different machines or environments"
-   }
-  },
-  {
    "title": "A design and implementation of user-PC computing system platform using Docker",
    "function": "detailed-citation",
    "split": "detailed",
@@ -4173,31 +4272,6 @@
    "evidence": "contexts"
   },
   {
-   "title": "Adapting the DMTCP Plugin Model for Checkpointing of Hardware Emulation",
-   "function": "extends",
-   "split": "detailed",
-   "year": 2017,
-   "venue": "arXiv.org",
-   "authors": "Rohan Garg, K. Arya, Jiajun Cao et al.",
-   "url": "https://doi.org/10.48550/arxiv.1703.00897",
-   "cited_by": 3,
-   "centrality": "engaged",
-   "confidence": "high",
-   "secondary": [
-    "surveys"
-   ],
-   "flags": [
-    "own-group"
-   ],
-   "evidence": "contexts",
-   "prev_function": "detailed-citation",
-   "relabel": {
-    "by": "lineage verifier (quoted citing sentence)",
-    "date": "2026-10-12",
-    "evidence": "This work concentrates on the DMTCP (Distributed MultiThreaded Checkpointing)"
-   }
-  },
-  {
    "title": "Resilient computing on ROS using adaptive fault tolerance",
    "function": "detailed-citation",
    "split": "detailed",
@@ -4225,25 +4299,6 @@
     "supports-claim"
    ],
    "evidence": "fulltext"
-  },
-  {
-   "title": "CCNCheck: Enabling Checkpointed Distributed Applications in Content Centric Networks",
-   "function": "extends",
-   "split": "detailed",
-   "year": 2015,
-   "venue": "arXiv.org",
-   "authors": "Nitinder Mohan, Pushpendra Singh",
-   "url": "https://doi.org/10.48550/arxiv.1506.00391",
-   "cited_by": 0,
-   "centrality": "peripheral",
-   "confidence": "medium",
-   "evidence": "contexts",
-   "prev_function": "detailed-citation",
-   "relabel": {
-    "by": "lineage verifier (quoted citing sentence)",
-    "date": "2026-10-12",
-    "evidence": "CCNCheck's checkpointing mechanism is a fork of DMTCP repository"
-   }
   },
   {
    "title": "Performance improvement in automata learning Speeding up LearnLib using parallelization and checkpointing",
@@ -4364,40 +4419,6 @@
    "evidence": "contexts"
   },
   {
-   "title": "DMTCP: Bringing Checkpoint-Restart to Python",
-   "function": "extends",
-   "split": "detailed",
-   "year": 2013,
-   "venue": "Proceedings of the Python in Science Conferences",
-   "authors": "Kapil Arya, Gene Cooperman",
-   "url": "https://doi.org/10.25080/majora-8b375195-001",
-   "cited_by": 1,
-   "centrality": "core",
-   "confidence": "high",
-   "flags": [
-    "own-group"
-   ],
-   "evidence": "abstract",
-   "prev_function": "detailed-citation",
-   "relabel": {
-    "by": "lineage verifier (quoted citing sentence)",
-    "date": "2026-10-12",
-    "evidence": "DMTCP: Bringing Checkpoint-Restart to Python"
-   }
-  },
-  {
-   "title": "Proceedings of the 12th Python in Science Conference",
-   "function": "detailed-citation",
-   "split": "detailed",
-   "year": 2013,
-   "venue": "Proceedings of the Python in Science Conferences",
-   "url": "https://doi.org/10.25080/majora-8b375195-011",
-   "cited_by": 0,
-   "centrality": "core",
-   "confidence": "high",
-   "evidence": "abstract"
-  },
-  {
    "title": "Checkpointing in distributed heterogeneous environments",
    "function": "detailed-citation",
    "split": "detailed",
@@ -4489,23 +4510,6 @@
     "own-group"
    ],
    "evidence": "fulltext"
-  },
-  {
-   "title": "Future Generation Computer Systems",
-   "function": "uses-tool",
-   "split": "detailed",
-   "authors": "L. Bautista-Gomez, Anne Benoit, S. Di et al.",
-   "url": "https://www.semanticscholar.org/paper/8e8fe9a50a951cb0b9cf8f01c4e9128890b5e07b",
-   "cited_by": 0,
-   "centrality": "peripheral",
-   "confidence": "medium",
-   "evidence": "contexts",
-   "prev_function": "detailed-citation",
-   "relabel": {
-    "by": "lineage verifier (quoted citing sentence)",
-    "date": "2026-10-12",
-    "evidence": "MANA utilizes DMTCP (Distributed MultiThreaded Check-Pointing, [38]), a process-checkpointing library for Linux to save the current state of the upper-half"
-   }
   },
   {
    "title": "AI Infrastructure in Space: How Far Can We Go?",
@@ -5581,20 +5585,6 @@
    "evidence": "abstract"
   },
   {
-   "title": "Security in Computer and Information Sciences",
-   "function": "unknown",
-   "split": null,
-   "year": 2018,
-   "venue": "Communications in Computer and Information Science",
-   "authors": "E. Gelenbe, S. Katsikas, Ioannis Komnios et al.",
-   "url": "https://doi.org/10.1007/978-3-319-95189-8",
-   "cited_by": 26,
-   "flags": [
-    "polluted-contexts"
-   ],
-   "evidence": "abstract+contexts"
-  },
-  {
    "title": "System software techniques to enhance reliability of modern platforms",
    "function": "unknown",
    "split": null,
@@ -6151,22 +6141,6 @@
    "url": "https://www.semanticscholar.org/paper/cbed479c9650d2a4343ab05eb92964cada52a445",
    "cited_by": 0,
    "evidence": "title_only"
-  },
-  {
-   "title": "DMTCP: Fixing the Single Point of Failure of the ROS Master",
-   "function": "extends",
-   "split": null,
-   "year": 2017,
-   "authors": "G. Jain",
-   "url": "https://doi.org/10.36288/roscon2017-900267",
-   "cited_by": 6,
-   "evidence": "title_only",
-   "prev_function": "unclassified",
-   "relabel": {
-    "by": "lineage verifier (quoted citing sentence)",
-    "date": "2026-10-12",
-    "evidence": "DMTCP: Bringing Checkpoint-Restart to Python"
-   }
   },
   {
    "title": "Performance Analysis: Ubuntu Touch v/s Android OS",

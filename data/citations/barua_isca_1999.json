@@ -1,13 +1,13 @@
 {
  "schema": 1,
  "key": "barua:isca:1999",
- "generated": "2026-11-27",
+ "generated": "2026-11-28",
  "codebook": "0.2",
  "counts": {
   "records_raw": 139,
   "works": 109,
   "commit": 20,
-  "judged": 83,
+  "judged": 85,
   "gscholar": null
  },
  "citations": [
@@ -30,6 +30,69 @@
    ],
    "evidence": "contexts",
    "commit": true
+  },
+  {
+   "title": "Spatial instruction scheduling for raw machines",
+   "function": "extends",
+   "split": "detailed",
+   "year": 2002,
+   "venue": "DSpace@MIT (Massachusetts Institute of Technology)",
+   "authors": "Shane Michael Swenson",
+   "url": "https://openalex.org/W2249794205",
+   "cited_by": 3,
+   "centrality": "engaged",
+   "confidence": "low",
+   "evidence": "abstract",
+   "prev_function": "detailed-citation",
+   "relabel": {
+    "by": "lineage verifier (quoted citing sentence)",
+    "date": "2026-10-12",
+    "evidence": "Title/abstract: “Spatial instruction scheduling for raw machines”"
+   }
+  },
+  {
+   "title": "Hot Pages : Software Caching for Raw Microprocessors Csaba",
+   "function": "extends",
+   "split": "detailed",
+   "year": 1999,
+   "authors": "A. Moritz, M. Frank, Walter Lee et al.",
+   "url": "https://www.semanticscholar.org/paper/2cf0d949a1580868162d268f8898760782723235",
+   "cited_by": 0,
+   "centrality": "peripheral",
+   "confidence": "medium",
+   "flags": [
+    "own-group"
+   ],
+   "evidence": "contexts",
+   "commit": true,
+   "prev_function": "detailed-citation",
+   "relabel": {
+    "by": "lineage verifier (quoted citing sentence)",
+    "date": "2026-10-12",
+    "evidence": "Title/abstract: “Software Caching for Raw Microprocessors”"
+   }
+  },
+  {
+   "title": "Hot Pages: Software Caching for Raw Microprocessors",
+   "function": "extends",
+   "split": "detailed",
+   "year": 1999,
+   "authors": "C. A. Moritz, M. Frank, Walter Lee et al.",
+   "url": "https://openalex.org/W1812749193",
+   "cited_by": 38,
+   "centrality": "engaged",
+   "confidence": "medium",
+   "flags": [
+    "own-group"
+   ],
+   "evidence": "contexts",
+   "commit": true,
+   "prev_function": "detailed-citation",
+   "relabel": {
+    "by": "lineage verifier (quoted citing sentence)",
+    "date": "2026-10-12",
+    "evidence": "Title/abstract: “Software Caching for Raw Microprocessors”"
+   }
   },
   {
    "title": "Parallelizing Applications into Smart Memories",
@@ -64,6 +127,26 @@
     "detailed-citation"
    ],
    "evidence": "contexts"
+  },
+  {
+   "title": "Parallelization of the SSCA#3 Benchmark on the RAW Processor",
+   "function": "uses-tool",
+   "split": "detailed",
+   "year": 2006,
+   "venue": "University Libraries (University of Maryland)",
+   "authors": "Meng-Ju Wu, D. Yeung",
+   "url": "https://openalex.org/W82701650",
+   "cited_by": 0,
+   "flags": [
+    "polluted-contexts"
+   ],
+   "evidence": "contexts",
+   "prev_function": "unknown",
+   "relabel": {
+    "by": "lineage verifier (quoted citing sentence)",
+    "date": "2026-10-12",
+    "evidence": "Title/abstract: “on the RAW Processor”"
+   }
   },
   {
    "title": "Raw fabric hardware implementation and characterization",
@@ -102,6 +185,28 @@
    "commit": true
   },
   {
+   "title": "Scalar Operand Networks: Design, Implementation, and Analysis",
+   "function": "uses-tool",
+   "split": "detailed",
+   "year": 2004,
+   "authors": "M. Taylor, Walter Lee, Saman P. Amarasinghe et al.",
+   "url": "https://openalex.org/W2197261917",
+   "cited_by": 6,
+   "centrality": "peripheral",
+   "confidence": "high",
+   "flags": [
+    "own-group"
+   ],
+   "evidence": "contexts",
+   "commit": true,
+   "prev_function": "detailed-citation",
+   "relabel": {
+    "by": "lineage verifier (quoted citing sentence)",
+    "date": "2026-10-12",
+    "evidence": "The distribution of data to tiles is provided by Maps, Raw's compiler managed memory system [4, 12]."
+   }
+  },
+  {
    "title": "Pointer analysis for structured parallel programs",
    "function": "uses-tool",
    "split": "detailed",
@@ -116,6 +221,29 @@
     "supports-claim"
    ],
    "evidence": "contexts"
+  },
+  {
+   "title": "Scalar operand networks: on-chip interconnect for ILP in partitioned architectures",
+   "function": "uses-tool",
+   "split": "detailed",
+   "year": 2003,
+   "venue": "The Ninth International Symposium on High-Performance Computer Architecture, 2003. HPCA-9 2003. Proceedings.",
+   "authors": "Michael Taylor, W. Lee, Saman Amarasinghe et al.",
+   "url": "https://doi.org/10.1109/hpca.2003.1183551",
+   "cited_by": 146,
+   "centrality": "peripheral",
+   "confidence": "medium",
+   "flags": [
+    "own-group"
+   ],
+   "evidence": "abstract",
+   "commit": true,
+   "prev_function": "passing-citation",
+   "relabel": {
+    "by": "lineage verifier (quoted citing sentence)",
+    "date": "2026-10-12",
+    "evidence": "The distribution of data to tiles is provided by Maps, Raw's compiler managed memory system [4, 12]."
+   }
   },
   {
    "title": "Strength Reduction of Integer Division and Modulo Operations",
@@ -136,6 +264,50 @@
    ],
    "evidence": "contexts",
    "commit": true
+  },
+  {
+   "title": "SUDS: automatic parallelization for raw processors",
+   "function": "uses-tool",
+   "split": "detailed",
+   "year": 2003,
+   "authors": "M. Frank",
+   "url": "https://openalex.org/W1575182384",
+   "cited_by": 10,
+   "centrality": "peripheral",
+   "confidence": "high",
+   "flags": [
+    "own-group"
+   ],
+   "evidence": "contexts",
+   "commit": true,
+   "prev_function": "passing-citation",
+   "relabel": {
+    "by": "lineage verifier (quoted citing sentence)",
+    "date": "2026-10-12",
+    "evidence": "Title/abstract: “automatic parallelization for raw processors”"
+   }
+  },
+  {
+   "title": "The Raw Processor: A Composeable 32-Bit Fabric for Embedded and General Purpose Computing",
+   "function": "uses-tool",
+   "split": "detailed",
+   "year": 2001,
+   "authors": "M. Taylor, J. Kim, Jason E. Miller et al.",
+   "url": "https://openalex.org/W38722360",
+   "cited_by": 26,
+   "centrality": "peripheral",
+   "confidence": "medium",
+   "flags": [
+    "own-group"
+   ],
+   "evidence": "contexts",
+   "commit": true,
+   "prev_function": "detailed-citation",
+   "relabel": {
+    "by": "lineage verifier (quoted citing sentence)",
+    "date": "2026-10-12",
+    "evidence": "Title/abstract: “The Raw Processor: A Composeable 32-Bit Fabric for Embedded and General Purpose Computing”"
+   }
   },
   {
    "title": "Bidwidth analysis with application to silicon compilation",
@@ -166,6 +338,28 @@
    "centrality": "engaged",
    "confidence": "high",
    "evidence": "contexts"
+  },
+  {
+   "title": "Design decision in the implementation of a raw architecture workstation",
+   "function": "uses-tool",
+   "split": "detailed",
+   "year": 1999,
+   "venue": "DSpace@MIT (Massachusetts Institute of Technology)",
+   "authors": "M. Taylor",
+   "url": "https://openalex.org/W2224113243",
+   "cited_by": 22,
+   "centrality": "peripheral",
+   "confidence": "medium",
+   "flags": [
+    "own-group"
+   ],
+   "evidence": "contexts",
+   "prev_function": "detailed-citation",
+   "relabel": {
+    "by": "lineage verifier (quoted citing sentence)",
+    "date": "2026-10-12",
+    "evidence": "Title/abstract: “implementation of a raw architecture workstation”"
+   }
   },
   {
    "title": "Space-time scheduling of instruction-level parallelism on a raw machine",
@@ -303,12 +497,9 @@
    "authors": "Maya Gokhale, Janice M. Stone",
    "url": "https://doi.org/10.1109/fpga.1999.803668",
    "cited_by": 54,
-   "centrality": "peripheral",
-   "confidence": "medium",
-   "flags": [
-    "polluted-contexts"
-   ],
-   "evidence": "contexts"
+   "centrality": "engaged",
+   "confidence": "high",
+   "evidence": "fulltext"
   },
   {
    "title": "A Technique for Compilation to Exposed Memory Hierarchy",
@@ -528,6 +719,23 @@
    "evidence": "contexts"
   },
   {
+   "title": "FlexCache: A Framework for Flexible Compiler Generated Data Caching",
+   "function": "exemplifies",
+   "split": "passing",
+   "year": 2001,
+   "venue": "Lecture notes in computer science",
+   "authors": "Csaba Andras Moritz, Matthew I. Frank, Saman Amarasinghe",
+   "url": "https://doi.org/10.1007/3-540-44570-6_9",
+   "cited_by": 37,
+   "centrality": "peripheral",
+   "confidence": "high",
+   "flags": [
+    "own-group"
+   ],
+   "evidence": "fulltext",
+   "commit": true
+  },
+  {
    "title": "Optimizing Data Layouts for Parallel Computation on Multicores",
    "function": "detailed-citation",
    "split": "detailed",
@@ -658,28 +866,6 @@
    "evidence": "fulltext"
   },
   {
-   "title": "Scalar Operand Networks: Design, Implementation, and Analysis",
-   "function": "uses-tool",
-   "split": "detailed",
-   "year": 2004,
-   "authors": "M. Taylor, Walter Lee, Saman P. Amarasinghe et al.",
-   "url": "https://openalex.org/W2197261917",
-   "cited_by": 6,
-   "centrality": "peripheral",
-   "confidence": "high",
-   "flags": [
-    "own-group"
-   ],
-   "evidence": "contexts",
-   "commit": true,
-   "prev_function": "detailed-citation",
-   "relabel": {
-    "by": "lineage verifier (quoted citing sentence)",
-    "date": "2026-10-12",
-    "evidence": "The distribution of data to tiles is provided by Maps, Raw's compiler managed memory system [4, 12]."
-   }
-  },
-  {
    "title": "Parallelizing applications into silicon",
    "function": "detailed-citation",
    "split": "detailed",
@@ -710,113 +896,6 @@
    "centrality": "peripheral",
    "confidence": "medium",
    "evidence": "contexts"
-  },
-  {
-   "title": "Spatial instruction scheduling for raw machines",
-   "function": "extends",
-   "split": "detailed",
-   "year": 2002,
-   "venue": "DSpace@MIT (Massachusetts Institute of Technology)",
-   "authors": "Shane Michael Swenson",
-   "url": "https://openalex.org/W2249794205",
-   "cited_by": 3,
-   "centrality": "engaged",
-   "confidence": "low",
-   "evidence": "abstract",
-   "prev_function": "detailed-citation",
-   "relabel": {
-    "by": "lineage verifier (quoted citing sentence)",
-    "date": "2026-10-12",
-    "evidence": "Title/abstract: “Spatial instruction scheduling for raw machines”"
-   }
-  },
-  {
-   "title": "The Raw Processor: A Composeable 32-Bit Fabric for Embedded and General Purpose Computing",
-   "function": "uses-tool",
-   "split": "detailed",
-   "year": 2001,
-   "authors": "M. Taylor, J. Kim, Jason E. Miller et al.",
-   "url": "https://openalex.org/W38722360",
-   "cited_by": 26,
-   "centrality": "peripheral",
-   "confidence": "medium",
-   "flags": [
-    "own-group"
-   ],
-   "evidence": "contexts",
-   "commit": true,
-   "prev_function": "detailed-citation",
-   "relabel": {
-    "by": "lineage verifier (quoted citing sentence)",
-    "date": "2026-10-12",
-    "evidence": "Title/abstract: “The Raw Processor: A Composeable 32-Bit Fabric for Embedded and General Purpose Computing”"
-   }
-  },
-  {
-   "title": "Design decision in the implementation of a raw architecture workstation",
-   "function": "uses-tool",
-   "split": "detailed",
-   "year": 1999,
-   "venue": "DSpace@MIT (Massachusetts Institute of Technology)",
-   "authors": "M. Taylor",
-   "url": "https://openalex.org/W2224113243",
-   "cited_by": 22,
-   "centrality": "peripheral",
-   "confidence": "medium",
-   "flags": [
-    "own-group"
-   ],
-   "evidence": "contexts",
-   "prev_function": "detailed-citation",
-   "relabel": {
-    "by": "lineage verifier (quoted citing sentence)",
-    "date": "2026-10-12",
-    "evidence": "Title/abstract: “implementation of a raw architecture workstation”"
-   }
-  },
-  {
-   "title": "Hot Pages : Software Caching for Raw Microprocessors Csaba",
-   "function": "extends",
-   "split": "detailed",
-   "year": 1999,
-   "authors": "A. Moritz, M. Frank, Walter Lee et al.",
-   "url": "https://www.semanticscholar.org/paper/2cf0d949a1580868162d268f8898760782723235",
-   "cited_by": 0,
-   "centrality": "peripheral",
-   "confidence": "medium",
-   "flags": [
-    "own-group"
-   ],
-   "evidence": "contexts",
-   "commit": true,
-   "prev_function": "detailed-citation",
-   "relabel": {
-    "by": "lineage verifier (quoted citing sentence)",
-    "date": "2026-10-12",
-    "evidence": "Title/abstract: “Software Caching for Raw Microprocessors”"
-   }
-  },
-  {
-   "title": "Hot Pages: Software Caching for Raw Microprocessors",
-   "function": "extends",
-   "split": "detailed",
-   "year": 1999,
-   "authors": "C. A. Moritz, M. Frank, Walter Lee et al.",
-   "url": "https://openalex.org/W1812749193",
-   "cited_by": 38,
-   "centrality": "engaged",
-   "confidence": "medium",
-   "flags": [
-    "own-group"
-   ],
-   "evidence": "contexts",
-   "commit": true,
-   "prev_function": "detailed-citation",
-   "relabel": {
-    "by": "lineage verifier (quoted citing sentence)",
-    "date": "2026-10-12",
-    "evidence": "Title/abstract: “Software Caching for Raw Microprocessors”"
-   }
   },
   {
    "title": "QuaMap: A Multi-Backend Benchmark Dataset for Quantum Circuit Mapping and Learning-Based Compiler Evaluation",
@@ -1071,51 +1150,6 @@
    "evidence": "contexts"
   },
   {
-   "title": "Scalar operand networks: on-chip interconnect for ILP in partitioned architectures",
-   "function": "uses-tool",
-   "split": "passing",
-   "year": 2003,
-   "venue": "The Ninth International Symposium on High-Performance Computer Architecture, 2003. HPCA-9 2003. Proceedings.",
-   "authors": "Michael Taylor, W. Lee, Saman Amarasinghe et al.",
-   "url": "https://doi.org/10.1109/hpca.2003.1183551",
-   "cited_by": 146,
-   "centrality": "peripheral",
-   "confidence": "medium",
-   "flags": [
-    "own-group"
-   ],
-   "evidence": "abstract",
-   "commit": true,
-   "prev_function": "passing-citation",
-   "relabel": {
-    "by": "lineage verifier (quoted citing sentence)",
-    "date": "2026-10-12",
-    "evidence": "The distribution of data to tiles is provided by Maps, Raw's compiler managed memory system [4, 12]."
-   }
-  },
-  {
-   "title": "SUDS: automatic parallelization for raw processors",
-   "function": "uses-tool",
-   "split": "passing",
-   "year": 2003,
-   "authors": "M. Frank",
-   "url": "https://openalex.org/W1575182384",
-   "cited_by": 10,
-   "centrality": "peripheral",
-   "confidence": "high",
-   "flags": [
-    "own-group"
-   ],
-   "evidence": "contexts",
-   "commit": true,
-   "prev_function": "passing-citation",
-   "relabel": {
-    "by": "lineage verifier (quoted citing sentence)",
-    "date": "2026-10-12",
-    "evidence": "Title/abstract: “automatic parallelization for raw processors”"
-   }
-  },
-  {
    "title": "A compiler approach to fast hardware design space exploration in FPGA-based systems",
    "function": "passing-citation",
    "split": "passing",
@@ -1285,26 +1319,6 @@
    "evidence": "abstract"
   },
   {
-   "title": "Parallelization of the SSCA#3 Benchmark on the RAW Processor",
-   "function": "uses-tool",
-   "split": null,
-   "year": 2006,
-   "venue": "University Libraries (University of Maryland)",
-   "authors": "Meng-Ju Wu, D. Yeung",
-   "url": "https://openalex.org/W82701650",
-   "cited_by": 0,
-   "flags": [
-    "polluted-contexts"
-   ],
-   "evidence": "contexts",
-   "prev_function": "unknown",
-   "relabel": {
-    "by": "lineage verifier (quoted citing sentence)",
-    "date": "2026-10-12",
-    "evidence": "Title/abstract: “on the RAW Processor”"
-   }
-  },
-  {
    "title": "Spatial computation",
    "function": "unknown",
    "split": null,
@@ -1416,7 +1430,7 @@
    "evidence": "title_only"
   },
   {
-   "title": "Øøøóööøø Blockin Blockinð Òò Ôöö Blockinøø Blockin Blockinð Ôôöóó Øó Ò×øöù Blockinøøóò × Blockinùððòò Óò ×ôôøøøð Ö Blockinøø Blockinøùöö×",
+   "title": "A Theoretical and Practical Approach to Instruction Scheduling on Spatial Architectures",
    "function": "unclassified",
    "split": null,
    "year": 2007,
@@ -1456,18 +1470,6 @@
    "url": "https://doi.org/10.1016/s1383-7621(03)00090-0",
    "cited_by": 5,
    "evidence": "title_only"
-  },
-  {
-   "title": "FlexCache: A Framework for Flexible Compiler Generated Data Caching",
-   "function": "unclassified",
-   "split": null,
-   "year": 2001,
-   "venue": "Lecture notes in computer science",
-   "authors": "Csaba Andras Moritz, Matthew I. Frank, Saman Amarasinghe",
-   "url": "https://doi.org/10.1007/3-540-44570-6_9",
-   "cited_by": 37,
-   "evidence": "title_only",
-   "commit": true
   },
   {
    "title": "FlexCa he : A Framework for FlexibleCompiler Generated Data Ca hingCsaba",

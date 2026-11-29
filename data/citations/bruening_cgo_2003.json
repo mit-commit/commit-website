@@ -1,16 +1,35 @@
 {
  "schema": 1,
  "key": "bruening:cgo:2003",
- "generated": "2026-11-27",
+ "generated": "2026-11-28",
  "codebook": "0.2",
  "counts": {
   "records_raw": 700,
-  "works": 682,
+  "works": 677,
   "commit": 6,
-  "judged": 561,
+  "judged": 559,
   "gscholar": null
  },
  "citations": [
+  {
+   "title": "Design and Engineering of a Dynamic Binary Optimizer",
+   "function": "extends",
+   "split": "detailed",
+   "year": 2005,
+   "venue": "Proceedings of the IEEE",
+   "authors": "Evelyn Duesterwald",
+   "url": "https://doi.org/10.1109/jproc.2004.840302",
+   "cited_by": 16,
+   "centrality": "engaged",
+   "confidence": "high",
+   "evidence": "contexts",
+   "prev_function": "detailed-citation",
+   "relabel": {
+    "by": "lineage verifier (quoted citing sentence)",
+    "date": "2026-10-12",
+    "evidence": "Such a preliminary cache was implemented in DynamoRIO [4]."
+   }
+  },
   {
    "title": "ArchAgent: Agentic AI-driven Computer Architecture Discovery",
    "function": "uses-tool",
@@ -273,6 +292,25 @@
    "centrality": "core",
    "confidence": "high",
    "evidence": "contexts"
+  },
+  {
+   "title": "Practical dynamic reconstruction of control flow graphs",
+   "function": "uses-tool",
+   "split": "detailed",
+   "year": 2020,
+   "venue": "Software, Practice & Experience",
+   "authors": "A. Rimsa, J. N. Amaral, F. Pereira",
+   "url": "https://doi.org/10.1002/spe.2907",
+   "cited_by": 25,
+   "centrality": "peripheral",
+   "confidence": "high",
+   "evidence": "contexts",
+   "prev_function": "exemplifies",
+   "relabel": {
+    "by": "lineage verifier (quoted citing sentence)",
+    "date": "2026-10-12",
+    "evidence": "It uses DynamoRIO [Bruening et al., 2003] to perform binary parallelization while the code is executing."
+   }
   },
   {
    "title": "Revealing DRAM Operating GuardBands Through Workload-Aware Error Predictive Modeling",
@@ -587,6 +625,27 @@
    "evidence": "contexts"
   },
   {
+   "title": "CONCURRENCY AND COMPUTATION : PRACTICE AND EXPERIENCE Concurrency Computat",
+   "function": "uses-tool",
+   "split": "detailed",
+   "year": 2011,
+   "authors": "Walter Binder, Danilo Ansaloni, A. Villazón et al.",
+   "url": "https://www.semanticscholar.org/paper/0b1082fec27ec38f1ba47e0e8b141f3ab92621f9",
+   "cited_by": 15,
+   "centrality": "peripheral",
+   "confidence": "medium",
+   "flags": [
+    "lineage"
+   ],
+   "evidence": "contexts",
+   "prev_function": "detailed-citation",
+   "relabel": {
+    "by": "lineage verifier (quoted citing sentence)",
+    "date": "2026-10-12",
+    "evidence": "PiPA is based on the dynamic binary instrumentation framework DynamoRIO [41]."
+   }
+  },
+  {
    "title": "Runtime automatic speculative parallelization",
    "function": "uses-tool",
    "split": "detailed",
@@ -826,6 +885,24 @@
    "evidence": "contexts"
   },
   {
+   "title": "An API for Dynamic Partial Evaluation under DynamoRIO",
+   "function": "uses-tool",
+   "split": "detailed",
+   "year": 2004,
+   "authors": "Chris Leger",
+   "url": "https://www.semanticscholar.org/paper/d1a0e44ec323cca19811a81acb16ba9bf3086b92",
+   "cited_by": 3,
+   "centrality": "peripheral",
+   "confidence": "medium",
+   "evidence": "contexts",
+   "prev_function": "detailed-citation",
+   "relabel": {
+    "by": "lineage verifier (quoted citing sentence)",
+    "date": "2026-10-12",
+    "evidence": "Title/abstract: “under DynamoRIO”"
+   }
+  },
+  {
    "title": "Code cache management in dynamic optimization systems",
    "function": "uses-tool",
    "split": "detailed",
@@ -855,6 +932,27 @@
    "evidence": "contexts"
   },
   {
+   "title": "Dynamic optimization if IA-32 applications under DynamoRIO",
+   "function": "uses-tool",
+   "split": "detailed",
+   "year": 2003,
+   "authors": "Timothy Garnett",
+   "url": "https://www.semanticscholar.org/paper/57fb481b98a8b08faca4dfcfc40417ec498ccfb7",
+   "cited_by": 11,
+   "centrality": "core",
+   "confidence": "medium",
+   "flags": [
+    "own-group"
+   ],
+   "evidence": "contexts",
+   "prev_function": "detailed-citation",
+   "relabel": {
+    "by": "lineage verifier (quoted citing sentence)",
+    "date": "2026-10-12",
+    "evidence": "Title/abstract: “under DynamoRIO”"
+   }
+  },
+  {
    "title": "Execution Model Enforcement Via Program Shepherding",
    "function": "uses-tool",
    "split": "detailed",
@@ -869,6 +967,24 @@
    ],
    "evidence": "contexts",
    "commit": true
+  },
+  {
+   "title": "Secure execution environment via program shepherding",
+   "function": "uses-tool",
+   "split": "detailed",
+   "year": 2003,
+   "authors": "Vladimir Kiriansky",
+   "url": "https://www.semanticscholar.org/paper/d9ffa4105ff0526506e18ac1433714d37d59f1cc",
+   "cited_by": 17,
+   "centrality": "peripheral",
+   "confidence": "high",
+   "evidence": "contexts",
+   "prev_function": "detailed-citation",
+   "relabel": {
+    "by": "lineage verifier (quoted citing sentence)",
+    "date": "2026-10-12",
+    "evidence": "Our base system infrastructure itself, DynamoRIO [6, 7], is based on an IA-32 port of Dynamo [3]."
+   }
   },
   {
    "title": "Computers and Mathematics with Applications Static Program Analysis Assisted Dynamic Taint Tracking for Software Vulnerability Discovery",
@@ -895,6 +1011,24 @@
    ],
    "evidence": "contexts",
    "commit": true
+  },
+  {
+   "title": "Tracerory - Dynamic Tracematches and Unread Memory Detection for C/C++",
+   "function": "adopts-idea",
+   "split": "detailed",
+   "year": 2011,
+   "authors": "Jon Eyolfson",
+   "url": "https://www.semanticscholar.org/paper/a5e9801d6371b3aec035bb9a8c2ee3dc240f8e09",
+   "cited_by": 0,
+   "centrality": "peripheral",
+   "confidence": "high",
+   "evidence": "contexts",
+   "prev_function": "exemplifies",
+   "relabel": {
+    "by": "lineage verifier (quoted citing sentence)",
+    "date": "2026-10-12",
+    "evidence": "In this work, we use dynamic binary translation [7, 17, 19] to enable runtime monitoring of programs."
+   }
   },
   {
    "title": "A Dynamic Instrumentation Approach to Software Transactional Memory",
@@ -924,6 +1058,27 @@
    "centrality": "core",
    "confidence": "medium",
    "evidence": "abstract"
+  },
+  {
+   "title": "The Performance Potential of Trace-based Dynamic Optimization",
+   "function": "adopts-idea",
+   "split": "detailed",
+   "year": 2004,
+   "authors": "Brian Fahs, Aqeel Mahesri, Francesco Spadini et al.",
+   "url": "https://www.semanticscholar.org/paper/c5acd49ec4d2a4fd3ff3ac1e6325635e1e1755f9",
+   "cited_by": 7,
+   "centrality": "peripheral",
+   "confidence": "medium",
+   "secondary": [
+    "supports-claim"
+   ],
+   "evidence": "contexts",
+   "prev_function": "exemplifies",
+   "relabel": {
+    "by": "lineage verifier (quoted citing sentence)",
+    "date": "2026-10-12",
+    "evidence": "Next-Executing Tail (NET) is a low-overhead algorithm used in the Dynamo [10] and Dynam oRIO [4] dynamic optimizers."
+   }
   },
   {
    "title": "ARM MTE Performance in Practice (Extended Version)",
@@ -2236,18 +2391,6 @@
    "evidence": "contexts"
   },
   {
-   "title": "City, University of London Institutional Repository",
-   "function": "exemplifies",
-   "split": "passing",
-   "year": 2022,
-   "authors": "Javad Zarrin, R. Aguiar, J. P. Barraca",
-   "url": "https://www.semanticscholar.org/paper/72aa99e59d6befa72ad282ac2e3eb0b5e71ce5b7",
-   "cited_by": 0,
-   "centrality": "peripheral",
-   "confidence": "high",
-   "evidence": "contexts"
-  },
-  {
    "title": "DynaPyt: a dynamic analysis framework for Python",
    "function": "exemplifies",
    "split": "passing",
@@ -2527,25 +2670,6 @@
    "centrality": "peripheral",
    "confidence": "high",
    "evidence": "contexts"
-  },
-  {
-   "title": "Practical dynamic reconstruction of control flow graphs",
-   "function": "uses-tool",
-   "split": "passing",
-   "year": 2020,
-   "venue": "Software, Practice & Experience",
-   "authors": "A. Rimsa, J. N. Amaral, F. Pereira",
-   "url": "https://doi.org/10.1002/spe.2907",
-   "cited_by": 25,
-   "centrality": "peripheral",
-   "confidence": "high",
-   "evidence": "contexts",
-   "prev_function": "exemplifies",
-   "relabel": {
-    "by": "lineage verifier (quoted citing sentence)",
-    "date": "2026-10-12",
-    "evidence": "It uses DynamoRIO [Bruening et al., 2003] to perform binary parallelization while the code is executing."
-   }
   },
   {
    "title": "RetroWrite: Statically Instrumenting COTS Binaries for Fuzzing and Sanitization",
@@ -4087,24 +4211,6 @@
    "evidence": "contexts"
   },
   {
-   "title": "Tracerory - Dynamic Tracematches and Unread Memory Detection for C/C++",
-   "function": "adopts-idea",
-   "split": "passing",
-   "year": 2011,
-   "authors": "Jon Eyolfson",
-   "url": "https://www.semanticscholar.org/paper/a5e9801d6371b3aec035bb9a8c2ee3dc240f8e09",
-   "cited_by": 0,
-   "centrality": "peripheral",
-   "confidence": "high",
-   "evidence": "contexts",
-   "prev_function": "exemplifies",
-   "relabel": {
-    "by": "lineage verifier (quoted citing sentence)",
-    "date": "2026-10-12",
-    "evidence": "In this work, we use dynamic binary translation [7, 17, 19] to enable runtime monitoring of programs."
-   }
-  },
-  {
    "title": "An adaptive compilation framework for generic data-parallel array programming",
    "function": "exemplifies",
    "split": "passing",
@@ -4905,27 +5011,6 @@
    "evidence": "abstract"
   },
   {
-   "title": "The Performance Potential of Trace-based Dynamic Optimization",
-   "function": "adopts-idea",
-   "split": "passing",
-   "year": 2004,
-   "authors": "Brian Fahs, Aqeel Mahesri, Francesco Spadini et al.",
-   "url": "https://www.semanticscholar.org/paper/c5acd49ec4d2a4fd3ff3ac1e6325635e1e1755f9",
-   "cited_by": 7,
-   "centrality": "peripheral",
-   "confidence": "medium",
-   "secondary": [
-    "supports-claim"
-   ],
-   "evidence": "contexts",
-   "prev_function": "exemplifies",
-   "relabel": {
-    "by": "lineage verifier (quoted citing sentence)",
-    "date": "2026-10-12",
-    "evidence": "Next-Executing Tail (NET) is a low-overhead algorithm used in the Dynamo [10] and Dynam oRIO [4] dynamic optimizers."
-   }
-  },
-  {
    "title": "Characterizing Inter-Execution and Inter-Application Optimization Persistence",
    "function": "exemplifies",
    "split": "passing",
@@ -5247,27 +5332,6 @@
    "commit": true
   },
   {
-   "title": "CONCURRENCY AND COMPUTATION : PRACTICE AND EXPERIENCE Concurrency Computat",
-   "function": "uses-tool",
-   "split": "detailed",
-   "year": 2011,
-   "authors": "Walter Binder, Danilo Ansaloni, A. Villazón et al.",
-   "url": "https://www.semanticscholar.org/paper/0b1082fec27ec38f1ba47e0e8b141f3ab92621f9",
-   "cited_by": 15,
-   "centrality": "peripheral",
-   "confidence": "medium",
-   "flags": [
-    "lineage"
-   ],
-   "evidence": "contexts",
-   "prev_function": "detailed-citation",
-   "relabel": {
-    "by": "lineage verifier (quoted citing sentence)",
-    "date": "2026-10-12",
-    "evidence": "PiPA is based on the dynamic binary instrumentation framework DynamoRIO [41]."
-   }
-  },
-  {
    "title": "Dynamic Binary Parallelization",
    "function": "detailed-citation",
    "split": "detailed",
@@ -5500,25 +5564,6 @@
    "evidence": "contexts"
   },
   {
-   "title": "Design and Engineering of a Dynamic Binary Optimizer",
-   "function": "extends",
-   "split": "detailed",
-   "year": 2005,
-   "venue": "Proceedings of the IEEE",
-   "authors": "Evelyn Duesterwald",
-   "url": "https://doi.org/10.1109/jproc.2004.840302",
-   "cited_by": 16,
-   "centrality": "engaged",
-   "confidence": "high",
-   "evidence": "contexts",
-   "prev_function": "detailed-citation",
-   "relabel": {
-    "by": "lineage verifier (quoted citing sentence)",
-    "date": "2026-10-12",
-    "evidence": "Such a preliminary cache was implemented in DynamoRIO [4]."
-   }
-  },
-  {
    "title": "Dynamic Optimization in Hardware",
    "function": "detailed-citation",
    "split": "detailed",
@@ -5542,24 +5587,6 @@
    "centrality": "peripheral",
    "confidence": "high",
    "evidence": "contexts"
-  },
-  {
-   "title": "An API for Dynamic Partial Evaluation under DynamoRIO",
-   "function": "uses-tool",
-   "split": "detailed",
-   "year": 2004,
-   "authors": "Chris Leger",
-   "url": "https://www.semanticscholar.org/paper/d1a0e44ec323cca19811a81acb16ba9bf3086b92",
-   "cited_by": 3,
-   "centrality": "peripheral",
-   "confidence": "medium",
-   "evidence": "contexts",
-   "prev_function": "detailed-citation",
-   "relabel": {
-    "by": "lineage verifier (quoted citing sentence)",
-    "date": "2026-10-12",
-    "evidence": "Title/abstract: “under DynamoRIO”"
-   }
   },
   {
    "title": "Design and Implementation of a Lightweight Dynamic Optimization System",
@@ -5592,27 +5619,6 @@
     "passing-citation"
    ],
    "evidence": "contexts"
-  },
-  {
-   "title": "Dynamic optimization if IA-32 applications under DynamoRIO",
-   "function": "uses-tool",
-   "split": "detailed",
-   "year": 2003,
-   "authors": "Timothy Garnett",
-   "url": "https://www.semanticscholar.org/paper/57fb481b98a8b08faca4dfcfc40417ec498ccfb7",
-   "cited_by": 11,
-   "centrality": "core",
-   "confidence": "medium",
-   "flags": [
-    "own-group"
-   ],
-   "evidence": "contexts",
-   "prev_function": "detailed-citation",
-   "relabel": {
-    "by": "lineage verifier (quoted citing sentence)",
-    "date": "2026-10-12",
-    "evidence": "Title/abstract: “under DynamoRIO”"
-   }
   },
   {
    "title": "FIST: A Framework for Instrumentation in Software Dynamic Translators",
@@ -5658,24 +5664,6 @@
     "surveys"
    ],
    "evidence": "fulltext"
-  },
-  {
-   "title": "Secure execution environment via program shepherding",
-   "function": "uses-tool",
-   "split": "detailed",
-   "year": 2003,
-   "authors": "Vladimir Kiriansky",
-   "url": "https://www.semanticscholar.org/paper/d9ffa4105ff0526506e18ac1433714d37d59f1cc",
-   "cited_by": 17,
-   "centrality": "peripheral",
-   "confidence": "high",
-   "evidence": "contexts",
-   "prev_function": "detailed-citation",
-   "relabel": {
-    "by": "lineage verifier (quoted citing sentence)",
-    "date": "2026-10-12",
-    "evidence": "Our base system infrastructure itself, DynamoRIO [6, 7], is based on an IA-32 port of Dynamo [3]."
-   }
   },
   {
    "title": "The performance of runtime data cache prefetching in a dynamic optimization system",
@@ -6337,19 +6325,6 @@
    "centrality": "peripheral",
    "confidence": "low",
    "evidence": "abstract"
-  },
-  {
-   "title": "Innovative Security Solutions for Information Technology and Communications",
-   "function": "passing-citation",
-   "split": "passing",
-   "year": 2018,
-   "venue": "Lecture Notes in Computer Science",
-   "authors": "Jean-Louis Lanet, Cristian Toma",
-   "url": "https://doi.org/10.1007/978-3-030-12942-2",
-   "cited_by": 5,
-   "centrality": "peripheral",
-   "confidence": "medium",
-   "evidence": "fulltext"
   },
   {
    "title": "Introduction to Runtime Verification",
@@ -7016,6 +6991,18 @@
    "evidence": "contexts"
   },
   {
+   "title": "An adaptive compilation framework for generic data-parallel array programming",
+   "function": "passing-citation",
+   "split": "passing",
+   "year": 2010,
+   "authors": "C. Grelck, Tim van Deurzen, S. Herhut et al.",
+   "url": "https://www.semanticscholar.org/paper/59bbf93e0824cc732bb7f5c4082f26b4c428649e",
+   "cited_by": 0,
+   "centrality": "peripheral",
+   "confidence": "high",
+   "evidence": "contexts"
+  },
+  {
    "title": "Application heartbeats: a generic interface for specifying program performance and goals in autonomous computing environments",
    "function": "passing-citation",
    "split": "passing",
@@ -7105,18 +7092,6 @@
    "flags": [
     "polluted-contexts"
    ],
-   "evidence": "contexts"
-  },
-  {
-   "title": "UvA-DARE ( Digital Academic Repository ) An adaptive compilation framework for generic data-parallel array programming",
-   "function": "passing-citation",
-   "split": "passing",
-   "year": 2010,
-   "authors": "C. Grelck, Tim van Deurzen, S. Herhut et al.",
-   "url": "https://www.semanticscholar.org/paper/59bbf93e0824cc732bb7f5c4082f26b4c428649e",
-   "cited_by": 0,
-   "centrality": "peripheral",
-   "confidence": "high",
    "evidence": "contexts"
   },
   {
@@ -7734,20 +7709,6 @@
    "evidence": "abstract"
   },
   {
-   "title": "OpenMP: Portable Multi-Level Parallelism on Modern Systems: 16th International Workshop on OpenMP, IWOMP 2020, Austin, TX, USA, September 22–24, 2020, Proceedings",
-   "function": "unknown",
-   "split": null,
-   "year": 2020,
-   "venue": "International Workshop on OpenMP",
-   "authors": "K. Milfeld, Jannis Klinkenberg, B. Supinski et al.",
-   "url": "https://doi.org/10.1007/978-3-030-58144-2",
-   "cited_by": 2,
-   "flags": [
-    "polluted-contexts"
-   ],
-   "evidence": "abstract"
-  },
-  {
    "title": "Runtime-assisted optimizations in the on-chip memory hierarchy",
    "function": "unknown",
    "split": null,
@@ -7877,20 +7838,6 @@
     "polluted-contexts"
    ],
    "evidence": "abstract"
-  },
-  {
-   "title": "Detection of Intrusions and Malware, and Vulnerability Assessment",
-   "function": "unknown",
-   "split": null,
-   "year": 2015,
-   "venue": "Lecture Notes in Computer Science",
-   "authors": "J. Kittler, J.C. Mitchell, M. Naor",
-   "url": "https://doi.org/10.1007/978-3-319-20550-2",
-   "cited_by": 14,
-   "flags": [
-    "polluted-contexts"
-   ],
-   "evidence": "contexts"
   },
   {
    "title": "Kevlar: Transitioning Helix from Research to Practice",
@@ -8902,16 +8849,6 @@
    "year": 2006,
    "authors": "Jamel Tayeb, S. Niar",
    "url": "https://www.semanticscholar.org/paper/d851165057282a90ad7920a1e600bd980c51a0d5",
-   "cited_by": 0,
-   "evidence": "title_only"
-  },
-  {
-   "title": "Program Committee Contents Refereed Papers Non-refereed Papers Fifteen Years of Forth Publishing with Acm",
-   "function": "unclassified",
-   "split": null,
-   "year": 2006,
-   "authors": "David Gregg",
-   "url": "https://www.semanticscholar.org/paper/cfbd4f0d53e1f2c53f3703e101f8eddee33c4c1f",
    "cited_by": 0,
    "evidence": "title_only"
   },

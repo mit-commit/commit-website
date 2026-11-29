@@ -1,16 +1,57 @@
 {
  "schema": 1,
  "key": "graphit",
- "generated": "2026-11-27",
+ "generated": "2026-11-28",
  "codebook": "0.2",
  "counts": {
   "records_raw": 274,
-  "works": 256,
+  "works": 254,
   "commit": 17,
-  "judged": 235,
+  "judged": 233,
   "gscholar": null
  },
  "citations": [
+  {
+   "title": "A Multi-target, Multi-paradigm DSL Compiler for Algorithmic Graph Processing",
+   "function": "extends",
+   "split": "detailed",
+   "year": 2022,
+   "venue": "Software Language Engineering",
+   "authors": "Houda Boukham, Guido Wachsmuth, Martijn Dwars et al.",
+   "url": "https://doi.org/10.1145/3567512.3567513",
+   "cited_by": 5,
+   "centrality": "engaged",
+   "confidence": "high",
+   "secondary": [
+    "exemplifies"
+   ],
+   "evidence": "contexts",
+   "prev_function": "detailed-citation",
+   "relabel": {
+    "by": "lineage verifier (quoted citing sentence)",
+    "date": "2026-10-12",
+    "evidence": "The Unified GraphIt Compiler (UGC) implements a graph-specific IR targeting four backends ( GraphVMs ) with different hardware architectures"
+   }
+  },
+  {
+   "title": "Formal Semantics for the Halide Language",
+   "function": "extends",
+   "split": "detailed",
+   "year": 2022,
+   "venue": "arXiv.org",
+   "authors": "Alex Reinking, G. Bernstein, Jonathan Ragan-Kelley",
+   "url": "https://doi.org/10.48550/arxiv.2210.15740",
+   "cited_by": 2,
+   "centrality": "peripheral",
+   "confidence": "medium",
+   "evidence": "abstract",
+   "prev_function": "exemplifies",
+   "relabel": {
+    "by": "lineage verifier (quoted citing sentence)",
+    "date": "2026-10-12",
+    "evidence": "Title/abstract: “the widely used array processing language Halide”"
+   }
+  },
   {
    "title": "Compiling Graph Applications for GPU s with GraphIt",
    "function": "extends",
@@ -271,6 +312,25 @@
    "centrality": "engaged",
    "confidence": "medium",
    "evidence": "abstract"
+  },
+  {
+   "title": "Graphitron: A Domain Specific Language for FPGA-based Graph Processing Accelerator Generation",
+   "function": "adopts-idea",
+   "split": "detailed",
+   "year": 2024,
+   "venue": "arXiv.org",
+   "authors": "Xinmiao Zhang, Zheng Feng, Shengwen Liang et al.",
+   "url": "https://doi.org/10.48550/arxiv.2407.12575",
+   "cited_by": 1,
+   "centrality": "peripheral",
+   "confidence": "high",
+   "evidence": "contexts",
+   "prev_function": "exemplifies",
+   "relabel": {
+    "by": "lineage verifier (quoted citing sentence)",
+    "date": "2026-10-12",
+    "evidence": "Inspired by GraphIt [4, 38], a DSL that decouples graph algorithms from their optimization strategies for CPUs and GPUs, we seek to bring this idea to FPGA acceleration"
+   }
   },
   {
    "title": "SilvanForge: A Schedule-Guided Retargetable Compiler for Decision Tree Inference",
@@ -1396,25 +1456,6 @@
    "evidence": "fulltext"
   },
   {
-   "title": "Graphitron: A Domain Specific Language for FPGA-based Graph Processing Accelerator Generation",
-   "function": "adopts-idea",
-   "split": "passing",
-   "year": 2024,
-   "venue": "arXiv.org",
-   "authors": "Xinmiao Zhang, Zheng Feng, Shengwen Liang et al.",
-   "url": "https://doi.org/10.48550/arxiv.2407.12575",
-   "cited_by": 1,
-   "centrality": "peripheral",
-   "confidence": "high",
-   "evidence": "contexts",
-   "prev_function": "exemplifies",
-   "relabel": {
-    "by": "lineage verifier (quoted citing sentence)",
-    "date": "2026-10-12",
-    "evidence": "Inspired by GraphIt [4, 38], a DSL that decouples graph algorithms from their optimization strategies for CPUs and GPUs, we seek to bring this idea to FPGA acceleration"
-   }
-  },
-  {
    "title": "NetBlocks: Staging Layouts for High-Performance Custom Host Network Stacks",
    "function": "exemplifies",
    "split": "passing",
@@ -1727,25 +1768,6 @@
    "centrality": "peripheral",
    "confidence": "low",
    "evidence": "abstract"
-  },
-  {
-   "title": "Formal Semantics for the Halide Language",
-   "function": "extends",
-   "split": "passing",
-   "year": 2022,
-   "venue": "arXiv.org",
-   "authors": "Alex Reinking, G. Bernstein, Jonathan Ragan-Kelley",
-   "url": "https://doi.org/10.48550/arxiv.2210.15740",
-   "cited_by": 2,
-   "centrality": "peripheral",
-   "confidence": "medium",
-   "evidence": "abstract",
-   "prev_function": "exemplifies",
-   "relabel": {
-    "by": "lineage verifier (quoted citing sentence)",
-    "date": "2026-10-12",
-    "evidence": "Title/abstract: “the widely used array processing language Halide”"
-   }
   },
   {
    "title": "MeshTaichi",
@@ -2454,28 +2476,6 @@
    "evidence": "contexts"
   },
   {
-   "title": "A Multi-target, Multi-paradigm DSL Compiler for Algorithmic Graph Processing",
-   "function": "extends",
-   "split": "detailed",
-   "year": 2022,
-   "venue": "Software Language Engineering",
-   "authors": "Houda Boukham, Guido Wachsmuth, Martijn Dwars et al.",
-   "url": "https://doi.org/10.1145/3567512.3567513",
-   "cited_by": 5,
-   "centrality": "engaged",
-   "confidence": "high",
-   "secondary": [
-    "exemplifies"
-   ],
-   "evidence": "contexts",
-   "prev_function": "detailed-citation",
-   "relabel": {
-    "by": "lineage verifier (quoted citing sentence)",
-    "date": "2026-10-12",
-    "evidence": "The Unified GraphIt Compiler (UGC) implements a graph-specific IR targeting four backends ( GraphVMs ) with different hardware architectures"
-   }
-  },
-  {
    "title": "Glign: Taming Misaligned Graph Traversals in Concurrent Graph Processing",
    "function": "detailed-citation",
    "split": "detailed",
@@ -2645,17 +2645,6 @@
    "evidence": "contexts"
   },
   {
-   "title": "Proceedings of the 1st FastCode Programming Challenge",
-   "function": "passing-citation",
-   "split": "passing",
-   "year": 2025,
-   "url": "https://doi.org/10.1145/3711708",
-   "cited_by": 1,
-   "centrality": "peripheral",
-   "confidence": "high",
-   "evidence": "fulltext"
-  },
-  {
    "title": "Rule-Based Graph Cleaning with GPUs on a Single Machine",
    "function": "passing-citation",
    "split": "passing",
@@ -2729,19 +2718,6 @@
    "authors": "Xizhe Yin, Zhijia Zhao, Rajiv Gupta",
    "url": "https://doi.org/10.1145/3698038.3698524",
    "cited_by": 5,
-   "centrality": "peripheral",
-   "confidence": "high",
-   "evidence": "fulltext"
-  },
-  {
-   "title": "Tools and Algorithms for the Construction and Analysis of Systems: 30th International Conference, TACAS 2024, Held as Part of the European Joint Conferences on Theory and Practice of Software, ETAPS 2024, Luxembourg City, Luxembourg, April 6–11, 2024, Proceedings, Part III",
-   "function": "passing-citation",
-   "split": "passing",
-   "year": 2024,
-   "venue": "Lecture notes in computer science",
-   "authors": "Bernd Finkbeiner, Laura Kovács",
-   "url": "https://doi.org/10.1007/978-3-031-57256-2",
-   "cited_by": 14,
    "centrality": "peripheral",
    "confidence": "high",
    "evidence": "fulltext"

@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "key": "Kjolstad:2017:TTG:3155562.3155683",
- "generated": "2026-11-27",
+ "generated": "2026-11-28",
  "codebook": "0.2",
  "counts": {
   "records_raw": 83,
@@ -10,6 +10,7 @@
   "judged": 73,
   "gscholar": null
  },
+ "reception": "Among citing works the tool paper serves as the citation for taco as an artifact, usually alongside the OOPSLA paper that supplies its theory. Its most common substantive role is as the system to measure against: the Capstan accelerator, SMASH, and a sparse tensor algebra compiler in MLIR take taco-generated kernels as their baseline, and SparseCore builds outward from it toward processor specialization for sparse computation. Others run the tool — SparseP, a closeness-centrality-based circuit partitioner for quantum simulations, CATBench as a compiler-autotuning benchmark — and Sparseloop carries its ideas into sparse accelerator modeling. The remainder is list membership among sparse tensor compilers.",
  "citations": [
   {
    "title": "SparseCore: stream ISA and processor specialization for sparse computation",
@@ -26,6 +27,46 @@
     "uses-tool"
    ],
    "evidence": "contexts"
+  },
+  {
+   "title": "A High Performance Sparse Tensor Algebra Compiler in MLIR",
+   "function": "extends",
+   "split": "detailed",
+   "year": 2021,
+   "authors": "Ruiqin Tian, Luanzheng Guo, Jiajia Li et al.",
+   "url": "https://doi.org/10.1109/llvmhpc54804.2021.00009",
+   "cited_by": 33,
+   "centrality": "engaged",
+   "confidence": "high",
+   "secondary": [
+    "positions"
+   ],
+   "evidence": "fulltext",
+   "prev_function": "baseline",
+   "relabel": {
+    "by": "lineage verifier (quoted citing sentence)",
+    "date": "2026-10-12",
+    "evidence": "Title/abstract: “A High Performance Sparse Tensor Algebra Compiler in MLIR”"
+   }
+  },
+  {
+   "title": "A High-Performance Sparse Tensor Algebra Compiler in Multi-Level IR",
+   "function": "extends",
+   "split": "detailed",
+   "year": 2021,
+   "venue": "arXiv.org",
+   "authors": "Ruiqin Tian, Luanzheng Guo, Jiajia Li et al.",
+   "url": "https://doi.org/10.48550/arxiv.2102.05187",
+   "cited_by": 20,
+   "centrality": "engaged",
+   "confidence": "medium",
+   "evidence": "contexts",
+   "prev_function": "positions",
+   "relabel": {
+    "by": "lineage verifier (quoted citing sentence)",
+    "date": "2026-10-12",
+    "evidence": "Title/abstract: “A High Performance Sparse Tensor Algebra Compiler in MLIR”"
+   }
   },
   {
    "title": "A sparse iteration space transformation framework for sparse tensor algebra",
@@ -46,6 +87,29 @@
    ],
    "evidence": "contexts",
    "commit": true
+  },
+  {
+   "title": "Tensor Algebra Compilation with Workspaces",
+   "function": "extends",
+   "split": "detailed",
+   "year": 2019,
+   "venue": "IEEE/ACM International Symposium on Code Generation and Optimization",
+   "authors": "Fredrik Kjølstad, Willow Ahrens, Shoaib Kamil et al.",
+   "url": "https://doi.org/10.1109/cgo.2019.8661185",
+   "cited_by": 52,
+   "centrality": "core",
+   "confidence": "high",
+   "flags": [
+    "own-group"
+   ],
+   "evidence": "contexts",
+   "commit": true,
+   "prev_function": "detailed-citation",
+   "relabel": {
+    "by": "lineage verifier (quoted citing sentence)",
+    "date": "2026-10-12",
+    "evidence": "this paper builds on our recent work on a sparse tensor algebra theory [4], [33] and tool [34] that compiles tensor index notation on sparse and dense tensors, and that we have extended to cover many more sparse tensor formats [5]"
+   }
   },
   {
    "title": "C-3PQ: A Closeness Centrality-based Circuit Partitioner for Quantum Simulations",
@@ -104,6 +168,28 @@
     "positions"
    ],
    "evidence": "fulltext"
+  },
+  {
+   "title": "C2TACO: Lifting Tensor Code to TACO",
+   "function": "uses-tool",
+   "split": "detailed",
+   "year": 2023,
+   "venue": "International Conference on Generative Programming: Concepts and Experiences",
+   "authors": "José Wesley de Souza Magalhães, Jackson Woodruff, Elizabeth Polgreen et al.",
+   "url": "https://doi.org/10.1145/3624007.3624053",
+   "cited_by": 5,
+   "centrality": "engaged",
+   "confidence": "high",
+   "secondary": [
+    "exemplifies"
+   ],
+   "evidence": "fulltext",
+   "prev_function": "detailed-citation",
+   "relabel": {
+    "by": "lineage verifier (quoted citing sentence)",
+    "date": "2026-10-12",
+    "evidence": "Title/abstract: “C2TACO: Lifting Tensor Code to TACO”"
+   }
   },
   {
    "title": "SparseP",
@@ -201,6 +287,26 @@
    ],
    "evidence": "contexts",
    "commit": true
+  },
+  {
+   "title": "C2TACO: Lifting Tensor Code to TACO",
+   "function": "uses-tool",
+   "split": "detailed",
+   "authors": "José Wesley de Souza Magalhães, Jackson Woodruff, Elizabeth Polgreen et al.",
+   "url": "https://www.semanticscholar.org/paper/11296e9b85c887f7e9c5b37ff29d7379fe53e8ef",
+   "cited_by": 0,
+   "centrality": "engaged",
+   "confidence": "medium",
+   "secondary": [
+    "detailed-citation"
+   ],
+   "evidence": "contexts",
+   "prev_function": "exemplifies",
+   "relabel": {
+    "by": "lineage verifier (quoted citing sentence)",
+    "date": "2026-10-12",
+    "evidence": "Title/abstract: “Lifting Tensor Code to TACO”"
+   }
   },
   {
    "title": "Binsparse: A Specification for Cross-Platform Storage of Sparse Matrices and Tensors",
@@ -381,27 +487,6 @@
    "evidence": "contexts"
   },
   {
-   "title": "A High Performance Sparse Tensor Algebra Compiler in MLIR",
-   "function": "extends",
-   "split": "detailed",
-   "year": 2021,
-   "authors": "Ruiqin Tian, Luanzheng Guo, Jiajia Li et al.",
-   "url": "https://doi.org/10.1109/llvmhpc54804.2021.00009",
-   "cited_by": 33,
-   "centrality": "engaged",
-   "confidence": "high",
-   "secondary": [
-    "positions"
-   ],
-   "evidence": "fulltext",
-   "prev_function": "baseline",
-   "relabel": {
-    "by": "lineage verifier (quoted citing sentence)",
-    "date": "2026-10-12",
-    "evidence": "Title/abstract: “A High Performance Sparse Tensor Algebra Compiler in MLIR”"
-   }
-  },
-  {
    "title": "Capstan: A Vector RDA for Sparsity",
    "function": "baseline",
    "split": "detailed",
@@ -496,25 +581,6 @@
    "centrality": "engaged",
    "confidence": "high",
    "evidence": "fulltext"
-  },
-  {
-   "title": "A High-Performance Sparse Tensor Algebra Compiler in Multi-Level IR",
-   "function": "extends",
-   "split": "detailed",
-   "year": 2021,
-   "venue": "arXiv.org",
-   "authors": "Ruiqin Tian, Luanzheng Guo, Jiajia Li et al.",
-   "url": "https://doi.org/10.48550/arxiv.2102.05187",
-   "cited_by": 20,
-   "centrality": "engaged",
-   "confidence": "medium",
-   "evidence": "contexts",
-   "prev_function": "positions",
-   "relabel": {
-    "by": "lineage verifier (quoted citing sentence)",
-    "date": "2026-10-12",
-    "evidence": "Title/abstract: “A High Performance Sparse Tensor Algebra Compiler in MLIR”"
-   }
   },
   {
    "title": "The landscape of software for tensor computations",
@@ -862,48 +928,6 @@
    "commit": true
   },
   {
-   "title": "Edinburgh Research Explorer C2TACO: Lifting Tensor Code to TACO",
-   "function": "uses-tool",
-   "split": "passing",
-   "authors": "José Wesley de, Souza Magalhães, Elizabeth Polgreen et al.",
-   "url": "https://www.semanticscholar.org/paper/11296e9b85c887f7e9c5b37ff29d7379fe53e8ef",
-   "cited_by": 0,
-   "centrality": "engaged",
-   "confidence": "medium",
-   "secondary": [
-    "detailed-citation"
-   ],
-   "evidence": "contexts",
-   "prev_function": "exemplifies",
-   "relabel": {
-    "by": "lineage verifier (quoted citing sentence)",
-    "date": "2026-10-12",
-    "evidence": "Title/abstract: “Lifting Tensor Code to TACO”"
-   }
-  },
-  {
-   "title": "C2TACO: Lifting Tensor Code to TACO",
-   "function": "uses-tool",
-   "split": "detailed",
-   "year": 2023,
-   "venue": "International Conference on Generative Programming: Concepts and Experiences",
-   "authors": "José Wesley de Souza Magalhães, Jackson Woodruff, Elizabeth Polgreen et al.",
-   "url": "https://doi.org/10.1145/3624007.3624053",
-   "cited_by": 5,
-   "centrality": "engaged",
-   "confidence": "high",
-   "secondary": [
-    "exemplifies"
-   ],
-   "evidence": "fulltext",
-   "prev_function": "detailed-citation",
-   "relabel": {
-    "by": "lineage verifier (quoted citing sentence)",
-    "date": "2026-10-12",
-    "evidence": "Title/abstract: “C2TACO: Lifting Tensor Code to TACO”"
-   }
-  },
-  {
    "title": "Symphony: Orchestrating Sparse and Dense Tensors with Hierarchical Heterogeneous Processing",
    "function": "detailed-citation",
    "split": "detailed",
@@ -918,29 +942,6 @@
     "adopts-idea"
    ],
    "evidence": "fulltext"
-  },
-  {
-   "title": "Tensor Algebra Compilation with Workspaces",
-   "function": "extends",
-   "split": "detailed",
-   "year": 2019,
-   "venue": "IEEE/ACM International Symposium on Code Generation and Optimization",
-   "authors": "Fredrik Kjølstad, Willow Ahrens, Shoaib Kamil et al.",
-   "url": "https://doi.org/10.1109/cgo.2019.8661185",
-   "cited_by": 52,
-   "centrality": "core",
-   "confidence": "high",
-   "flags": [
-    "own-group"
-   ],
-   "evidence": "contexts",
-   "commit": true,
-   "prev_function": "detailed-citation",
-   "relabel": {
-    "by": "lineage verifier (quoted citing sentence)",
-    "date": "2026-10-12",
-    "evidence": "this paper builds on our recent work on a sparse tensor algebra theory [4], [33] and tool [34] that compiles tensor index notation on sparse and dense tensors, and that we have extended to cover many more sparse tensor formats [5]"
-   }
   },
   {
    "title": "Fast and Fusiest: An Optimal Fusion-Aware Mapper for Accelerator Modeling and Evaluation",
@@ -1204,6 +1205,5 @@
    "cited_by": 0,
    "evidence": "title_only"
   }
- ],
- "reception": "Among citing works the tool paper serves as the citation for taco as an artifact, usually alongside the OOPSLA paper that supplies its theory. Its most common substantive role is as the system to measure against: the Capstan accelerator, SMASH, and a sparse tensor algebra compiler in MLIR take taco-generated kernels as their baseline, and SparseCore builds outward from it toward processor specialization for sparse computation. Others run the tool — SparseP, a closeness-centrality-based circuit partitioner for quantum simulations, CATBench as a compiler-autotuning benchmark — and Sparseloop carries its ideas into sparse accelerator modeling. The remainder is list membership among sparse tensor compilers."
+ ]
 }

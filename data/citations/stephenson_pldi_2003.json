@@ -1,11 +1,11 @@
 {
  "schema": 1,
  "key": "stephenson:pldi:2003",
- "generated": "2026-11-27",
+ "generated": "2026-11-28",
  "codebook": "0.2",
  "counts": {
   "records_raw": 356,
-  "works": 343,
+  "works": 341,
   "commit": 4,
   "judged": 275,
   "gscholar": null
@@ -384,6 +384,22 @@
     "exemplifies"
    ],
    "evidence": "abstract"
+  },
+  {
+   "title": "Generating new general compiler optimization settings",
+   "function": "positions",
+   "split": "detailed",
+   "year": 2005,
+   "venue": "International Conference on Supercomputing",
+   "authors": "M. Haneda, P.M.W. Knijnenburg, Harry A. G. Wijshoff",
+   "url": "https://doi.org/10.1145/1088149.1088171",
+   "cited_by": 22,
+   "centrality": "engaged",
+   "confidence": "high",
+   "secondary": [
+    "passing-citation"
+   ],
+   "evidence": "fulltext"
   },
   {
    "title": "Rating Compiler Optimizations for Automatic Performance Tuning",
@@ -1292,22 +1308,6 @@
    "evidence": "contexts"
   },
   {
-   "title": "Languages and Compilers for Parallel Computing",
-   "function": "exemplifies",
-   "split": "passing",
-   "year": 2012,
-   "venue": "Lecture Notes in Computer Science",
-   "authors": "H. Kasahara, K. Kimura",
-   "url": "https://doi.org/10.1007/978-3-642-37658-0",
-   "cited_by": 13,
-   "centrality": "peripheral",
-   "confidence": "medium",
-   "secondary": [
-    "supports-claim"
-   ],
-   "evidence": "contexts"
-  },
-  {
    "title": "Mitigating the compiler optimization phase-ordering problem using machine learning",
    "function": "exemplifies",
    "split": "passing",
@@ -2132,7 +2132,7 @@
    "evidence": "contexts"
   },
   {
-   "title": "Edinburgh Research Explorer Revealing Compiler Heuristics through Automated Discovery and Optimization",
+   "title": "Revealing Compiler Heuristics through Automated Discovery and Optimization",
    "function": "detailed-citation",
    "split": "detailed",
    "authors": "Volker Seeker, Chris Cummins, Murray Cole et al.",
@@ -3939,20 +3939,6 @@
    "evidence": "abstract"
   },
   {
-   "title": "Generating new general compiler optimization settings",
-   "function": "unknown",
-   "split": null,
-   "year": 2005,
-   "venue": "International Conference on Supercomputing",
-   "authors": "M. Haneda, P.M.W. Knijnenburg, Harry A. G. Wijshoff",
-   "url": "https://doi.org/10.1145/1088149.1088171",
-   "cited_by": 22,
-   "flags": [
-    "polluted-contexts"
-   ],
-   "evidence": "fulltext"
-  },
-  {
    "title": "Accelerating C/C++ Pointer Analysis via Compiler-Based Offline Simplifications",
    "function": "unclassified",
    "split": null,
@@ -4270,7 +4256,7 @@
    "evidence": "title_only"
   },
   {
-   "title": "Proceedings of the GCC Developers' Summit",
+   "title": "MILEPOST GCC: machine learning based research compiler",
    "function": "unclassified",
    "split": null,
    "year": 2008,
@@ -4297,17 +4283,6 @@
    "authors": "Albert Cohen",
    "url": "https://www.semanticscholar.org/paper/5758289a01a616007b454d343c1be2d034f298a7",
    "cited_by": 0,
-   "evidence": "title_only"
-  },
-  {
-   "title": "High Performance Embedded Architectures and Compilers: Second International Conference, HiPEAC 2007, Ghent, Belgium, January 28-30, 2007. Proceedings",
-   "function": "unclassified",
-   "split": null,
-   "year": 2007,
-   "venue": "Lecture notes in computer science",
-   "authors": "Koen De Bosschere, David B. Whalley, Ungerer, Theo et al.",
-   "url": "https://doi.org/10.1007/978-3-540-69338-3",
-   "cited_by": 5,
    "evidence": "title_only"
   },
   {
@@ -4430,20 +4405,20 @@
    "evidence": "title_only"
   },
   {
-   "title": "Edinburgh Research Explorer Intelligent Heuristic Construction with Active Learning",
-   "function": "unclassified",
-   "split": null,
-   "url": "https://www.semanticscholar.org/paper/f5125b863989f0d6347dcea4f3d6ac24bb5dd6c9",
-   "cited_by": 1,
-   "evidence": "title_only"
-  },
-  {
    "title": "HOT METHOD PREDICTION USING SUPPORT VECTOR MACHINES",
    "function": "unclassified",
    "split": null,
    "authors": "Sandra Johnson, Dr.G.Sushmitha Valli",
    "url": "https://www.semanticscholar.org/paper/5540b65b5a070031f341f4f1680a341cd50fee31",
    "cited_by": 2,
+   "evidence": "title_only"
+  },
+  {
+   "title": "Intelligent Heuristic Construction with Active Learning",
+   "function": "unclassified",
+   "split": null,
+   "url": "https://www.semanticscholar.org/paper/f5125b863989f0d6347dcea4f3d6ac24bb5dd6c9",
+   "cited_by": 1,
    "evidence": "title_only"
   },
   {

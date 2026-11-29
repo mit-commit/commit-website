@@ -1,16 +1,89 @@
 {
  "schema": 1,
  "key": "thies:dna:2006",
- "generated": "2026-08-24",
+ "generated": "2026-11-28",
  "codebook": "0.2",
  "counts": {
   "records_raw": 103,
-  "works": 100,
+  "works": 99,
   "commit": 0,
   "judged": 85,
   "gscholar": null
  },
  "citations": [
+  {
+   "title": "Towards a High-Level Programming Language for Standardizing and Automating Biology Protocols",
+   "function": "extends",
+   "split": "detailed",
+   "year": 2016,
+   "authors": "V. Ananthanarayanan",
+   "url": "https://www.semanticscholar.org/paper/df675cef8ac77bae5f3eaf5b7bde2c96a92b96c3",
+   "cited_by": 1,
+   "centrality": "peripheral",
+   "confidence": "medium",
+   "evidence": "contexts",
+   "prev_function": "detailed-citation",
+   "relabel": {
+    "by": "lineage verifier (quoted citing sentence)",
+    "date": "2026-10-12",
+    "evidence": "we demonstrated that an early version of BioStream could describe simple protocols and automatically execute them on different microfluidic devices [2]"
+   }
+  },
+  {
+   "title": "Transport-Free Placement of Mixers for Realizing Bioprotocol on Programmable Microfluidic Devices",
+   "function": "uses-tool",
+   "split": "detailed",
+   "year": 2023,
+   "venue": "International Conference on VLSI Design",
+   "authors": "Masataka Hirai, Debraj Kundu, Shigeru Yamashita et al.",
+   "url": "https://doi.org/10.1109/vlsid57277.2023.00049",
+   "cited_by": 2,
+   "centrality": "peripheral",
+   "confidence": "high",
+   "evidence": "fulltext",
+   "prev_function": "detailed-citation",
+   "relabel": {
+    "by": "lineage verifier (quoted citing sentence)",
+    "date": "2026-10-12",
+    "evidence": "Title/abstract: “Programmable Microfluidic Device (PMD)”"
+   }
+  },
+  {
+   "title": "Design for Restricted-Area and Fast Dilution using Programmable Microfluidic Device based Lab-on-a-Chip",
+   "function": "uses-tool",
+   "split": "detailed",
+   "year": 2021,
+   "venue": "Euromicro Symposium on Digital Systems Design",
+   "authors": "Shuaijie Ying, Sudip Roy, Juinn-Dar Huang et al.",
+   "url": "https://doi.org/10.1109/dsd53832.2021.00079",
+   "cited_by": 0,
+   "centrality": "peripheral",
+   "confidence": "high",
+   "evidence": "contexts",
+   "prev_function": "exemplifies",
+   "relabel": {
+    "by": "lineage verifier (quoted citing sentence)",
+    "date": "2026-10-12",
+    "evidence": "Title/abstract: “programmable microfluidic device (PMD)”"
+   }
+  },
+  {
+   "title": "Fluid-to-cell assignment and fluid loading on programmable microfluidic devices for bioprotocol execution",
+   "function": "uses-tool",
+   "split": "detailed",
+   "year": 2021,
+   "venue": "Integr.",
+   "authors": "Debraj Kundu, J. Giri, S. Maruyama et al.",
+   "url": "https://doi.org/10.1016/j.vlsi.2020.12.004",
+   "cited_by": 9,
+   "evidence": "title_only",
+   "prev_function": "unclassified",
+   "relabel": {
+    "by": "lineage verifier (quoted citing sentence)",
+    "date": "2026-10-12",
+    "evidence": "Title/abstract: “programmable microfluidic devices”"
+   }
+  },
   {
    "title": "Bio-chemical Assay Locking to Thwart Bio-IP Theft",
    "function": "uses-tool",
@@ -23,6 +96,29 @@
    "centrality": "engaged",
    "confidence": "medium",
    "evidence": "fulltext"
+  },
+  {
+   "title": "Design Automation for Dilution of a Fluid Using Programmable Microfluidic Device--Based Biochips",
+   "function": "uses-tool",
+   "split": "detailed",
+   "year": 2019,
+   "venue": "ACM Trans. Design Autom. Electr. Syst.",
+   "authors": "Ankur Gupta, Juinn-Dar Huang, S. Yamashita et al.",
+   "url": "https://doi.org/10.1145/3306492",
+   "cited_by": 12,
+   "centrality": "engaged",
+   "confidence": "high",
+   "secondary": [
+    "detailed-citation",
+    "supports-claim"
+   ],
+   "evidence": "contexts",
+   "prev_function": "baseline",
+   "relabel": {
+    "by": "lineage verifier (quoted citing sentence)",
+    "date": "2026-10-12",
+    "evidence": "Title/abstract: “programmable microfluidic device (PMD)”"
+   }
   },
   {
    "title": "Fluigi: Microfluidic Device Synthesis for Synthetic Biology",
@@ -181,29 +277,6 @@
     "positions"
    ],
    "evidence": "contexts"
-  },
-  {
-   "title": "Design Automation for Dilution of a Fluid Using Programmable Microfluidic Device--Based Biochips",
-   "function": "uses-tool",
-   "split": "detailed",
-   "year": 2019,
-   "venue": "ACM Trans. Design Autom. Electr. Syst.",
-   "authors": "Ankur Gupta, Juinn-Dar Huang, S. Yamashita et al.",
-   "url": "https://doi.org/10.1145/3306492",
-   "cited_by": 12,
-   "centrality": "engaged",
-   "confidence": "high",
-   "secondary": [
-    "detailed-citation",
-    "supports-claim"
-   ],
-   "evidence": "contexts",
-   "prev_function": "baseline",
-   "relabel": {
-    "by": "lineage verifier (quoted citing sentence)",
-    "date": "2026-10-12",
-    "evidence": "Title/abstract: “programmable microfluidic device (PMD)”"
-   }
   },
   {
    "title": "Reliability Analysis of Mixture Preparation Using Digital Microfluidic Biochips",
@@ -442,25 +515,6 @@
    "evidence": "contexts"
   },
   {
-   "title": "Design for Restricted-Area and Fast Dilution using Programmable Microfluidic Device based Lab-on-a-Chip",
-   "function": "uses-tool",
-   "split": "passing",
-   "year": 2021,
-   "venue": "Euromicro Symposium on Digital Systems Design",
-   "authors": "Shuaijie Ying, Sudip Roy, Juinn-Dar Huang et al.",
-   "url": "https://doi.org/10.1109/dsd53832.2021.00079",
-   "cited_by": 0,
-   "centrality": "peripheral",
-   "confidence": "high",
-   "evidence": "contexts",
-   "prev_function": "exemplifies",
-   "relabel": {
-    "by": "lineage verifier (quoted citing sentence)",
-    "date": "2026-10-12",
-    "evidence": "Title/abstract: “programmable microfluidic device (PMD)”"
-   }
-  },
-  {
    "title": "Sample preparation for multiple-reactant bioassays on micro-electrode-dot-array biochips",
    "function": "exemplifies",
    "split": "passing",
@@ -504,25 +558,6 @@
     "detailed-citation"
    ],
    "evidence": "contexts"
-  },
-  {
-   "title": "Transport-Free Placement of Mixers for Realizing Bioprotocol on Programmable Microfluidic Devices",
-   "function": "uses-tool",
-   "split": "detailed",
-   "year": 2023,
-   "venue": "International Conference on VLSI Design",
-   "authors": "Masataka Hirai, Debraj Kundu, Shigeru Yamashita et al.",
-   "url": "https://doi.org/10.1109/vlsid57277.2023.00049",
-   "cited_by": 2,
-   "centrality": "peripheral",
-   "confidence": "high",
-   "evidence": "fulltext",
-   "prev_function": "detailed-citation",
-   "relabel": {
-    "by": "lineage verifier (quoted citing sentence)",
-    "date": "2026-10-12",
-    "evidence": "Title/abstract: “Programmable Microfluidic Device (PMD)”"
-   }
   },
   {
    "title": "Microfluidic Design for Concentration Gradient Generation Using Artificial Neural Network",
@@ -577,24 +612,6 @@
    "evidence": "contexts"
   },
   {
-   "title": "Towards a High-Level Programming Language for Standardizing and Automating Biology Protocols",
-   "function": "extends",
-   "split": "detailed",
-   "year": 2016,
-   "authors": "V. Ananthanarayanan",
-   "url": "https://www.semanticscholar.org/paper/df675cef8ac77bae5f3eaf5b7bde2c96a92b96c3",
-   "cited_by": 1,
-   "centrality": "peripheral",
-   "confidence": "medium",
-   "evidence": "contexts",
-   "prev_function": "detailed-citation",
-   "relabel": {
-    "by": "lineage verifier (quoted citing sentence)",
-    "date": "2026-10-12",
-    "evidence": "we demonstrated that an early version of BioStream could describe simple protocols and automatically execute them on different microfluidic devices [2]"
-   }
-  },
-  {
    "title": "Simulation of feedback-driven PCR assays on a 2D electrowetting array using a domain-specific high-level biological programming language",
    "function": "detailed-citation",
    "split": "detailed",
@@ -631,22 +648,6 @@
    "centrality": "peripheral",
    "confidence": "high",
    "evidence": "contexts"
-  },
-  {
-   "title": "DNA Computing",
-   "function": "detailed-citation",
-   "split": "detailed",
-   "year": 2006,
-   "venue": "Lecture notes in computer science",
-   "authors": "Chengde Mao, Takashi Yokomori",
-   "url": "https://doi.org/10.1007/11925903",
-   "cited_by": 3,
-   "centrality": "peripheral",
-   "confidence": "high",
-   "flags": [
-    "own-group"
-   ],
-   "evidence": "fulltext"
   },
   {
    "title": "Demand-Driven Multi-Target Sample Preparation on Resource-Constrained Digital Microfluidic Biochips",
@@ -1338,23 +1339,6 @@
    "url": "https://doi.org/10.1016/j.vlsi.2021.09.002",
    "cited_by": 39,
    "evidence": "title_only"
-  },
-  {
-   "title": "Fluid-to-cell assignment and fluid loading on programmable microfluidic devices for bioprotocol execution",
-   "function": "uses-tool",
-   "split": null,
-   "year": 2021,
-   "venue": "Integr.",
-   "authors": "Debraj Kundu, J. Giri, S. Maruyama et al.",
-   "url": "https://doi.org/10.1016/j.vlsi.2020.12.004",
-   "cited_by": 9,
-   "evidence": "title_only",
-   "prev_function": "unclassified",
-   "relabel": {
-    "by": "lineage verifier (quoted citing sentence)",
-    "date": "2026-10-12",
-    "evidence": "Title/abstract: “programmable microfluidic devices”"
-   }
   },
   {
    "title": "Security model for protecting intellectual property of state-of-the-art microfluidic biochips",

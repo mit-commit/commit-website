@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "key": "urbanski:loc:2006",
- "generated": "2026-11-27",
+ "generated": "2026-11-28",
  "codebook": "0.2",
  "counts": {
   "records_raw": 228,
@@ -11,6 +11,31 @@
   "gscholar": null
  },
  "citations": [
+  {
+   "title": "Automatic volume management for programmable microfluidics",
+   "function": "uses-tool",
+   "split": "detailed",
+   "year": 2008,
+   "venue": "ACM-SIGPLAN Symposium on Programming Language Design and Implementation",
+   "authors": "Ahmed M. Amin, Mithuna Thottethodi, T. N. Vijaykumar et al.",
+   "url": "https://doi.org/10.1145/1375581.1375590",
+   "cited_by": 11,
+   "centrality": "engaged",
+   "confidence": "high",
+   "secondary": [
+    "supports-claim"
+   ],
+   "flags": [
+    "own-group"
+   ],
+   "evidence": "fulltext",
+   "prev_function": "detailed-citation",
+   "relabel": {
+    "by": "lineage verifier (quoted citing sentence)",
+    "date": "2026-10-12",
+    "evidence": "Title/abstract: “programmable microfluidics”"
+   }
+  },
   {
    "title": "Noninvasive Metabolic Profiling Using Microfluidics for Analysis of Single Preimplantation Embryos",
    "function": "uses-tool",
@@ -802,31 +827,6 @@
     "own-group"
    ],
    "evidence": "contexts"
-  },
-  {
-   "title": "Automatic volume management for programmable microfluidics",
-   "function": "uses-tool",
-   "split": "detailed",
-   "year": 2008,
-   "venue": "ACM-SIGPLAN Symposium on Programming Language Design and Implementation",
-   "authors": "Ahmed M. Amin, Mithuna Thottethodi, T. N. Vijaykumar et al.",
-   "url": "https://doi.org/10.1145/1375581.1375590",
-   "cited_by": 11,
-   "centrality": "engaged",
-   "confidence": "high",
-   "secondary": [
-    "supports-claim"
-   ],
-   "flags": [
-    "own-group"
-   ],
-   "evidence": "fulltext",
-   "prev_function": "detailed-citation",
-   "relabel": {
-    "by": "lineage verifier (quoted citing sentence)",
-    "date": "2026-10-12",
-    "evidence": "Title/abstract: “programmable microfluidics”"
-   }
   },
   {
    "title": "Abstraction layers for scalable microfluidic biocomputing",

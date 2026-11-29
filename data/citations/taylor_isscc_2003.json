@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "key": "taylor:isscc:2003",
- "generated": "2026-11-27",
+ "generated": "2026-11-28",
  "codebook": "0.2",
  "counts": {
   "records_raw": 90,
@@ -57,6 +57,46 @@
     "own-group"
    ],
    "evidence": "fulltext"
+  },
+  {
+   "title": "SUDS: automatic parallelization for raw processors",
+   "function": "uses-tool",
+   "split": "detailed",
+   "year": 2003,
+   "authors": "M. Frank",
+   "url": "https://www.semanticscholar.org/paper/7ccbc9f9b05f16ca3d766118f615eb354813e261",
+   "cited_by": 10,
+   "centrality": "peripheral",
+   "confidence": "medium",
+   "evidence": "contexts",
+   "prev_function": "supports-claim",
+   "relabel": {
+    "by": "lineage verifier (quoted citing sentence)",
+    "date": "2026-10-12",
+    "evidence": "Title/abstract: “for raw processors”"
+   }
+  },
+  {
+   "title": "Evolve : a preliminary multicore architecture for Introspective Computing",
+   "function": "adopts-idea",
+   "split": "detailed",
+   "year": 2007,
+   "venue": "DSpace@MIT (Massachusetts Institute of Technology)",
+   "authors": "Jonathan M. Eastep",
+   "url": "https://openalex.org/W2241711159",
+   "cited_by": 2,
+   "centrality": "peripheral",
+   "confidence": "high",
+   "flags": [
+    "own-group"
+   ],
+   "evidence": "contexts",
+   "prev_function": "exemplifies",
+   "relabel": {
+    "by": "lineage verifier (quoted citing sentence)",
+    "date": "2026-10-12",
+    "evidence": "Evolve builds upon work in homogeneous tiled architectures [11, 10, 25, 9]"
+   }
   },
   {
    "title": "Novel Signal Processing Architectures for Knowledge-based STAP Algorithms",
@@ -249,24 +289,6 @@
    "centrality": "peripheral",
    "confidence": "medium",
    "evidence": "contexts"
-  },
-  {
-   "title": "SUDS: automatic parallelization for raw processors",
-   "function": "uses-tool",
-   "split": "detailed",
-   "year": 2003,
-   "authors": "M. Frank",
-   "url": "https://www.semanticscholar.org/paper/7ccbc9f9b05f16ca3d766118f615eb354813e261",
-   "cited_by": 10,
-   "centrality": "peripheral",
-   "confidence": "medium",
-   "evidence": "contexts",
-   "prev_function": "supports-claim",
-   "relabel": {
-    "by": "lineage verifier (quoted citing sentence)",
-    "date": "2026-10-12",
-    "evidence": "Title/abstract: “for raw processors”"
-   }
   },
   {
    "title": "Detecting Cache-based Side-Channel Attacks by Leveraging Mesh Interconnect Traffic Monitoring",
@@ -464,28 +486,6 @@
    "centrality": "peripheral",
    "confidence": "low",
    "evidence": "fulltext"
-  },
-  {
-   "title": "Evolve : a preliminary multicore architecture for Introspective Computing",
-   "function": "adopts-idea",
-   "split": "passing",
-   "year": 2007,
-   "venue": "DSpace@MIT (Massachusetts Institute of Technology)",
-   "authors": "Jonathan M. Eastep",
-   "url": "https://openalex.org/W2241711159",
-   "cited_by": 2,
-   "centrality": "peripheral",
-   "confidence": "high",
-   "flags": [
-    "own-group"
-   ],
-   "evidence": "contexts",
-   "prev_function": "exemplifies",
-   "relabel": {
-    "by": "lineage verifier (quoted citing sentence)",
-    "date": "2026-10-12",
-    "evidence": "Evolve builds upon work in homogeneous tiled architectures [11, 10, 25, 9]"
-   }
   },
   {
    "title": "Vector-thread architecture and implementation",

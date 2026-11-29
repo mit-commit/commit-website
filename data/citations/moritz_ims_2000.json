@@ -1,16 +1,38 @@
 {
  "schema": 1,
  "key": "moritz:ims:2000",
- "generated": "2026-11-27",
+ "generated": "2026-11-28",
  "codebook": "0.2",
  "counts": {
   "records_raw": 60,
-  "works": 54,
+  "works": 53,
   "commit": 1,
   "judged": 42,
   "gscholar": null
  },
  "citations": [
+  {
+   "title": "SUDS: automatic parallelization for raw processors",
+   "function": "uses-tool",
+   "split": "detailed",
+   "year": 2003,
+   "authors": "M. Frank",
+   "url": "https://openalex.org/W1575182384",
+   "cited_by": 10,
+   "centrality": "peripheral",
+   "confidence": "high",
+   "flags": [
+    "own-group"
+   ],
+   "evidence": "contexts",
+   "commit": true,
+   "prev_function": "supports-claim",
+   "relabel": {
+    "by": "lineage verifier (quoted citing sentence)",
+    "date": "2026-10-12",
+    "evidence": "Title/abstract: “for raw processors”"
+   }
+  },
   {
    "title": "Cool-Mem",
    "function": "uses-tool",
@@ -155,28 +177,6 @@
    "centrality": "peripheral",
    "confidence": "low",
    "evidence": "abstract"
-  },
-  {
-   "title": "SUDS: automatic parallelization for raw processors",
-   "function": "uses-tool",
-   "split": "detailed",
-   "year": 2003,
-   "authors": "M. Frank",
-   "url": "https://openalex.org/W1575182384",
-   "cited_by": 10,
-   "centrality": "peripheral",
-   "confidence": "high",
-   "flags": [
-    "own-group"
-   ],
-   "evidence": "contexts",
-   "commit": true,
-   "prev_function": "supports-claim",
-   "relabel": {
-    "by": "lineage verifier (quoted citing sentence)",
-    "date": "2026-10-12",
-    "evidence": "Title/abstract: “for raw processors”"
-   }
   },
   {
    "title": "Partitioning and Data Mapping in Reconfigurable Cache and Scratchpad Memory--Based Architectures",
@@ -678,19 +678,6 @@
     "own-group"
    ],
    "evidence": "abstract"
-  },
-  {
-   "title": "Intelligent Memory Systems",
-   "function": "unknown",
-   "split": null,
-   "year": 2001,
-   "venue": "Lecture notes in computer science",
-   "url": "https://doi.org/10.1007/3-540-44570-6",
-   "cited_by": 2,
-   "flags": [
-    "polluted-contexts"
-   ],
-   "evidence": "fulltext"
   },
   {
    "title": "Scratchpad Management in Software Managed Manycore Architectures",

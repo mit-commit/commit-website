@@ -1,13 +1,13 @@
 {
  "schema": 1,
  "key": "og-cgo20",
- "generated": "2026-11-27",
+ "generated": "2026-11-28",
  "codebook": "0.2",
  "counts": {
   "records_raw": 65,
-  "works": 61,
+  "works": 60,
   "commit": 8,
-  "judged": 56,
+  "judged": 55,
   "gscholar": null
  },
  "citations": [
@@ -605,17 +605,6 @@
    "centrality": "peripheral",
    "confidence": "high",
    "evidence": "contexts"
-  },
-  {
-   "title": "Proceedings of the 1st FastCode Programming Challenge",
-   "function": "passing-citation",
-   "split": "passing",
-   "year": 2025,
-   "url": "https://doi.org/10.1145/3711708",
-   "cited_by": 1,
-   "centrality": "peripheral",
-   "confidence": "high",
-   "evidence": "fulltext"
   },
   {
    "title": "Relax and don't Stop: Graph-aware Asynchronous SSSP",

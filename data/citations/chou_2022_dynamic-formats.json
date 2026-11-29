@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "key": "chou:2022:dynamic-formats",
- "generated": "2026-11-27",
+ "generated": "2026-11-28",
  "codebook": "0.2",
  "counts": {
   "records_raw": 19,
@@ -11,6 +11,32 @@
   "gscholar": null
  },
  "citations": [
+  {
+   "title": "Finch: Sparse and Structured Tensor Programming with Control Flow",
+   "function": "extends",
+   "split": "detailed",
+   "year": 2025,
+   "venue": "Proceedings of the ACM on Programming Languages",
+   "authors": "Willow Ahrens, Theadora Fields Collin, Radha Patel et al.",
+   "url": "https://doi.org/10.1145/3720473",
+   "cited_by": 6,
+   "centrality": "peripheral",
+   "confidence": "medium",
+   "secondary": [
+    "detailed-citation"
+   ],
+   "flags": [
+    "own-group"
+   ],
+   "evidence": "fulltext",
+   "commit": true,
+   "prev_function": "exemplifies",
+   "relabel": {
+    "by": "lineage verifier (quoted citing sentence)",
+    "date": "2026-10-12",
+    "evidence": "Title/abstract: “Finch: Sparse and Structured Tensor Programming with Control Flow”"
+   }
+  },
   {
    "title": "Optimizing Deep Neural Network Sparse Kernels on Multi-core CPUs",
    "function": "positions",
@@ -75,32 +101,6 @@
    "centrality": "peripheral",
    "confidence": "high",
    "evidence": "fulltext"
-  },
-  {
-   "title": "Finch: Sparse and Structured Tensor Programming with Control Flow",
-   "function": "extends",
-   "split": "passing",
-   "year": 2025,
-   "venue": "Proceedings of the ACM on Programming Languages",
-   "authors": "Willow Ahrens, Theadora Fields Collin, Radha Patel et al.",
-   "url": "https://doi.org/10.1145/3720473",
-   "cited_by": 6,
-   "centrality": "peripheral",
-   "confidence": "medium",
-   "secondary": [
-    "detailed-citation"
-   ],
-   "flags": [
-    "own-group"
-   ],
-   "evidence": "fulltext",
-   "commit": true,
-   "prev_function": "exemplifies",
-   "relabel": {
-    "by": "lineage verifier (quoted citing sentence)",
-    "date": "2026-10-12",
-    "evidence": "Title/abstract: “Finch: Sparse and Structured Tensor Programming with Control Flow”"
-   }
   },
   {
    "title": "Masked Matrix Multiplication for Emergent Sparsity",

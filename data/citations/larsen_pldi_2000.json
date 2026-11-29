@@ -1,16 +1,57 @@
 {
  "schema": 1,
  "key": "larsen:pldi:2000",
- "generated": "2026-11-27",
+ "generated": "2026-11-28",
  "codebook": "0.2",
  "counts": {
   "records_raw": 590,
   "works": 485,
   "commit": 18,
-  "judged": 427,
+  "judged": 428,
   "gscholar": null
  },
  "citations": [
+  {
+   "title": "Directive-based automatic function-level vectorization for simplified SIMD exploitation",
+   "function": "extends",
+   "split": "detailed",
+   "year": 2026,
+   "venue": "CCF Transactions on High Performance Computing",
+   "authors": "Lili Liu, Bo Zhao, Ying-Ying Li et al.",
+   "url": "https://doi.org/10.1007/s42514-026-00274-1",
+   "cited_by": 0,
+   "centrality": "peripheral",
+   "confidence": "high",
+   "evidence": "contexts",
+   "prev_function": "detailed-citation",
+   "relabel": {
+    "by": "lineage verifier (quoted citing sentence)",
+    "date": "2026-10-12",
+    "evidence": "Title/abstract: “The basic block vectorization, known as Superword Level Parallelism, was first introduced by Larsen and Amarasinghe ( 2000 ).”"
+   }
+  },
+  {
+   "title": "Enhancing SLP Vectorization through Hybrid Slice Selection",
+   "function": "extends",
+   "split": "detailed",
+   "year": 2025,
+   "venue": "ICPP Workshops",
+   "authors": "Chi-Hung Wei, Shih-Wei Liao, Chih‐Cheng Chen et al.",
+   "url": "https://doi.org/10.1145/3750720.3757288",
+   "cited_by": 0,
+   "centrality": "engaged",
+   "confidence": "high",
+   "secondary": [
+    "positions"
+   ],
+   "evidence": "abstract",
+   "prev_function": "detailed-citation",
+   "relabel": {
+    "by": "lineage verifier (quoted citing sentence)",
+    "date": "2026-10-12",
+    "evidence": "Title/abstract: “Enhancing SLP Vectorization through Hybrid Slice Selection”"
+   }
+  },
   {
    "title": "Enhancing Superword-Level Parallelism on RISC-V through Custom Instruction Extensions",
    "function": "extends",
@@ -26,6 +67,176 @@
     "uses-tool"
    ],
    "evidence": "abstract"
+  },
+  {
+   "title": "Superword level parallelism vectorization method for signal processing algorithms oriented to double loops",
+   "function": "extends",
+   "split": "detailed",
+   "year": 2025,
+   "venue": "International Conference on Algorithms, Microchips and Network Applications",
+   "authors": "Linyun Deng, Yonghua Hu, Minghao Qiu et al.",
+   "url": "https://doi.org/10.1117/12.3068620",
+   "cited_by": 0,
+   "centrality": "peripheral",
+   "confidence": "medium",
+   "evidence": "contexts",
+   "prev_function": "detailed-citation",
+   "relabel": {
+    "by": "lineage verifier (quoted citing sentence)",
+    "date": "2026-10-12",
+    "evidence": "Title/abstract: “Superword level parallelism vectorization method for signal processing algorithms oriented to double loops”"
+   }
+  },
+  {
+   "title": "All you need is superword-level parallelism: systematic control-flow vectorization with SLP",
+   "function": "extends",
+   "split": "detailed",
+   "year": 2022,
+   "venue": "ACM-SIGPLAN Symposium on Programming Language Design and Implementation",
+   "authors": "Yishen Chen, Charith Mendis, Saman Amarasinghe",
+   "url": "https://doi.org/10.1145/3519939.3523701",
+   "cited_by": 18,
+   "centrality": "core",
+   "confidence": "high",
+   "secondary": [
+    "surveys",
+    "supports-claim"
+   ],
+   "flags": [
+    "own-group"
+   ],
+   "evidence": "contexts",
+   "commit": true,
+   "prev_function": "detailed-citation",
+   "relabel": {
+    "by": "lineage verifier (quoted citing sentence)",
+    "date": "2026-10-12",
+    "evidence": "Title/abstract: “systematic control-flow vectorization with SLP”"
+   }
+  },
+  {
+   "title": "PostSLP: Cross-Region Vectorization of Fully or Partially Vectorized Code",
+   "function": "extends",
+   "split": "detailed",
+   "year": 2021,
+   "venue": "Lecture notes in computer science",
+   "authors": "Vasileios Porpodas, Pushkar Ratnalikar",
+   "url": "https://doi.org/10.1007/978-3-030-72789-5_2",
+   "cited_by": 2,
+   "centrality": "engaged",
+   "confidence": "low",
+   "secondary": [
+    "positions"
+   ],
+   "evidence": "fulltext",
+   "prev_function": "detailed-citation",
+   "relabel": {
+    "by": "lineage verifier (quoted citing sentence)",
+    "date": "2026-10-12",
+    "evidence": "Title/abstract: “PostSLP: Cross-Region Vectorization of Fully or Partially Vectorized Code”"
+   }
+  },
+  {
+   "title": "Compiler 2.0: Using Machine Learning to Modernize Compiler Technology",
+   "function": "extends",
+   "split": "detailed",
+   "year": 2020,
+   "venue": "ACM SIGPLAN Conference on Languages, Compilers, and Tools for Embedded Systems",
+   "authors": "Saman P. Amarasinghe",
+   "url": "https://doi.org/10.1145/3372799.3397167",
+   "cited_by": 2,
+   "centrality": "peripheral",
+   "confidence": "low",
+   "flags": [
+    "own-group"
+   ],
+   "evidence": "abstract",
+   "commit": true,
+   "prev_function": "detailed-citation",
+   "relabel": {
+    "by": "lineage verifier (quoted citing sentence)",
+    "date": "2026-10-12",
+    "evidence": "Title/abstract: “in 2000, we introduced Superword Level Parallelism (SLP) based vectorization”"
+   }
+  },
+  {
+   "title": "Super-Node SLP: Optimized Vectorization for Code Sequences Containing Operators and Their Inverse Elements",
+   "function": "extends",
+   "split": "detailed",
+   "year": 2019,
+   "venue": "IEEE/ACM International Symposium on Code Generation and Optimization",
+   "authors": "Vasileios Porpodas, Rodrigo C. O. Rocha, Evgueni Brevnov et al.",
+   "url": "https://doi.org/10.1109/cgo.2019.8661192",
+   "cited_by": 16,
+   "centrality": "engaged",
+   "confidence": "high",
+   "secondary": [
+    "surveys"
+   ],
+   "evidence": "contexts",
+   "prev_function": "detailed-citation",
+   "relabel": {
+    "by": "lineage verifier (quoted citing sentence)",
+    "date": "2026-10-12",
+    "evidence": "Title/abstract: “a new SLP-style algorithm, optimized for expressions that include a commutative operator”"
+   }
+  },
+  {
+   "title": "Vectorizing programs with IF-statements for processors with SIMD extensions",
+   "function": "extends",
+   "split": "detailed",
+   "year": 2019,
+   "venue": "The Journal of Supercomputing",
+   "authors": "Huihui Sun, Sergei Gorlatch, Rongcai Zhao",
+   "url": "https://doi.org/10.1007/s11227-019-03057-4",
+   "cited_by": 3,
+   "centrality": "peripheral",
+   "confidence": "high",
+   "evidence": "contexts",
+   "prev_function": "exemplifies",
+   "relabel": {
+    "by": "lineage verifier (quoted citing sentence)",
+    "date": "2026-10-12",
+    "evidence": "Title/abstract: “basic block or superword-level parallelism (SLP) vectorization [14] transforms a group of isomorph”"
+   }
+  },
+  {
+   "title": "A Data Layout Transformation for Vectorizing Compilers",
+   "function": "extends",
+   "split": "detailed",
+   "year": 2018,
+   "venue": "WPMVP@PPoPP",
+   "authors": "Arsène Pérard‐Gayot, Richard Membarth, Philipp Slusallek et al.",
+   "url": "https://doi.org/10.1145/3178433.3178440",
+   "cited_by": 2,
+   "centrality": "peripheral",
+   "confidence": "low",
+   "evidence": "abstract",
+   "prev_function": "passing-citation",
+   "relabel": {
+    "by": "lineage verifier (quoted citing sentence)",
+    "date": "2026-10-12",
+    "evidence": "Title/abstract: “we improve the precision of these analyses by selectively splitting stack-allocated variables”"
+   }
+  },
+  {
+   "title": "Control Flow Vectorization for ARM NEON",
+   "function": "extends",
+   "split": "detailed",
+   "year": 2018,
+   "venue": "Software and Compilers for Embedded Systems",
+   "authors": "Angela Pohl, Biagio Cosenza, Ben Juurlink",
+   "url": "https://doi.org/10.1145/3207719.3207721",
+   "cited_by": 6,
+   "centrality": "peripheral",
+   "confidence": "low",
+   "evidence": "abstract",
+   "prev_function": "passing-citation",
+   "relabel": {
+    "by": "lineage verifier (quoted citing sentence)",
+    "date": "2026-10-12",
+    "evidence": "Title/abstract: “we observed that the presence of control flow poses a major problem for the vectorization on NEON. We consequently propose a set of solutions”"
+   }
   },
   {
    "title": "goSLP: globally optimized superword level parallelism framework",
@@ -46,6 +257,89 @@
    ],
    "evidence": "abstract",
    "commit": true
+  },
+  {
+   "title": "Look-ahead SLP: auto-vectorization in the presence of commutative operations",
+   "function": "extends",
+   "split": "detailed",
+   "year": 2018,
+   "venue": "IEEE/ACM International Symposium on Code Generation and Optimization",
+   "authors": "Vasileios Porpodas, Rodrigo C. O. Rocha, Luís F. W. Góes",
+   "url": "https://doi.org/10.1145/3168807",
+   "cited_by": 16,
+   "centrality": "engaged",
+   "confidence": "high",
+   "secondary": [
+    "supports-claim"
+   ],
+   "evidence": "contexts",
+   "prev_function": "detailed-citation",
+   "relabel": {
+    "by": "lineage verifier (quoted citing sentence)",
+    "date": "2026-10-12",
+    "evidence": "Title/abstract: “Look-ahead SLP: auto-vectorization in the presence of commutative operations”"
+   }
+  },
+  {
+   "title": "A New Improved Algorithm for SLP",
+   "function": "extends",
+   "split": "detailed",
+   "year": 2017,
+   "venue": "International Journal of Performability Engineering",
+   "authors": "Zhanjie Guo",
+   "url": "https://doi.org/10.23940/ijpe.17.07.p11.10871093",
+   "cited_by": 0,
+   "centrality": "engaged",
+   "confidence": "high",
+   "evidence": "contexts",
+   "prev_function": "detailed-citation",
+   "relabel": {
+    "by": "lineage verifier (quoted citing sentence)",
+    "date": "2026-10-12",
+    "evidence": "Title/abstract: “A New Improved Algorithm for SLP”"
+   }
+  },
+  {
+   "title": "Identifying superword level parallelism with directed graph reachability}{Identifying superword level parallelism with directed graph reachability",
+   "function": "extends",
+   "split": "detailed",
+   "year": 2017,
+   "venue": "Scientia Sinica Informationis",
+   "authors": "Jie Zhao, Rongcai Zhao",
+   "url": "https://doi.org/10.1360/n112016-00146",
+   "cited_by": 2,
+   "centrality": "engaged",
+   "confidence": "medium",
+   "evidence": "abstract",
+   "prev_function": "detailed-citation",
+   "relabel": {
+    "by": "lineage verifier (quoted citing sentence)",
+    "date": "2026-10-12",
+    "evidence": "Title/abstract: “Identifying superword level parallelism with directed graph reachability”"
+   }
+  },
+  {
+   "title": "Improving the effectiveness of searching for isomorphic chains in superword level parallelism",
+   "function": "extends",
+   "split": "detailed",
+   "year": 2017,
+   "venue": "Micro",
+   "authors": "Joonmoo Huh, James Tuck",
+   "url": "https://doi.org/10.1145/3123939.3124554",
+   "cited_by": 11,
+   "centrality": "engaged",
+   "confidence": "high",
+   "secondary": [
+    "detailed-citation",
+    "supports-claim"
+   ],
+   "evidence": "contexts",
+   "prev_function": "positions",
+   "relabel": {
+    "by": "lineage verifier (quoted citing sentence)",
+    "date": "2026-10-12",
+    "evidence": "Title/abstract: “Improving the effectiveness of searching for isomorphic chains in superword level parallelism”"
+   }
   },
   {
    "title": "SuperGraph-SLP Auto-Vectorization",
@@ -81,6 +375,46 @@
    "evidence": "fulltext"
   },
   {
+   "title": "Insufficient Vectorization: A New Method to Exploit Superword Level Parallelism",
+   "function": "extends",
+   "split": "detailed",
+   "year": 2016,
+   "venue": "IEICE Transactions on Information and Systems",
+   "authors": "Wei Gao, Lin Han, Rongcai Zhao et al.",
+   "url": "https://doi.org/10.1587/transinf.2016edp7236",
+   "cited_by": 1,
+   "centrality": "engaged",
+   "confidence": "high",
+   "evidence": "contexts",
+   "prev_function": "detailed-citation",
+   "relabel": {
+    "by": "lineage verifier (quoted citing sentence)",
+    "date": "2026-10-12",
+    "evidence": "Title/abstract: “A New Method to Exploit Superword Level Parallelism”"
+   }
+  },
+  {
+   "title": "A Bottom-Up SLP Vectorization Pass Starting from Associative Reduction Chains Implemented in LLVM",
+   "function": "extends",
+   "split": "detailed",
+   "year": 2015,
+   "authors": "Dave Mabe",
+   "url": "https://www.semanticscholar.org/paper/5feca5231c6f876b7824edde3c8b128b3976e6a9",
+   "cited_by": 0,
+   "centrality": "engaged",
+   "confidence": "high",
+   "secondary": [
+    "positions"
+   ],
+   "evidence": "contexts",
+   "prev_function": "detailed-citation",
+   "relabel": {
+    "by": "lineage verifier (quoted citing sentence)",
+    "date": "2026-10-12",
+    "evidence": "Title/abstract: “A Bottom-Up SLP Vectorization Pass Starting from Associative Reduction Chains Implemented in LLVM”"
+   }
+  },
+  {
    "title": "PSLP: padded SLP automatic vectorization",
    "function": "extends",
    "split": "detailed",
@@ -92,6 +426,50 @@
    "centrality": "core",
    "confidence": "high",
    "evidence": "abstract"
+  },
+  {
+   "title": "Throttling Automatic Vectorization: When Less is More",
+   "function": "extends",
+   "split": "detailed",
+   "year": 2015,
+   "venue": "International Conference on Parallel Architectures and Compilation Techniques",
+   "authors": "Vasileios Porpodas, Timothy M. Jones",
+   "url": "https://doi.org/10.1109/pact.2015.32",
+   "cited_by": 36,
+   "centrality": "engaged",
+   "confidence": "high",
+   "secondary": [
+    "exemplifies"
+   ],
+   "evidence": "contexts",
+   "prev_function": "detailed-citation",
+   "relabel": {
+    "by": "lineage verifier (quoted citing sentence)",
+    "date": "2026-10-12",
+    "evidence": "Title/abstract: “The most well-known straight-line code vectorizer is the Superword-Level Parallelism algorithm (SLP [3]).”"
+   }
+  },
+  {
+   "title": "Automatic generation of custom SIMD instructions for Superword Level Parallelism",
+   "function": "extends",
+   "split": "detailed",
+   "year": 2014,
+   "venue": "Design, Automation and Test in Europe",
+   "authors": "Taemin Kim, Y. Hoskote",
+   "url": "https://doi.org/10.7873/date.2014.375",
+   "cited_by": 2,
+   "centrality": "engaged",
+   "confidence": "high",
+   "secondary": [
+    "supports-claim"
+   ],
+   "evidence": "contexts",
+   "prev_function": "detailed-citation",
+   "relabel": {
+    "by": "lineage verifier (quoted citing sentence)",
+    "date": "2026-10-12",
+    "evidence": "Title/abstract: “Superword Level Parallelism”"
+   }
   },
   {
    "title": "A New Algorithm to Exploit Superword Level Parallelism",
@@ -140,6 +518,24 @@
    "evidence": "contexts"
   },
   {
+   "title": "SIMD programming by expansion.",
+   "function": "extends",
+   "split": "detailed",
+   "year": 2007,
+   "authors": "J. Shin",
+   "url": "https://openalex.org/W188074402",
+   "cited_by": 1,
+   "centrality": "peripheral",
+   "confidence": "high",
+   "evidence": "contexts",
+   "prev_function": "passing-citation",
+   "relabel": {
+    "by": "lineage verifier (quoted citing sentence)",
+    "date": "2026-10-12",
+    "evidence": "Title/abstract: “a new technique has been developed to generate SIMD instructions from basic blocks”"
+   }
+  },
+  {
    "title": "Compilation techniques for short-vector instructions",
    "function": "extends",
    "split": "detailed",
@@ -157,6 +553,44 @@
    ],
    "evidence": "contexts",
    "commit": true
+  },
+  {
+   "title": "Pack instruction generation for media pUsing multi-valued decision diagram",
+   "function": "extends",
+   "split": "detailed",
+   "year": 2006,
+   "venue": "International Conference on Hardware/Software Codesign and System Synthesis",
+   "authors": "Tanaka Hiroaki, Yoshinori Takeuchi, Keishi Sakanushi et al.",
+   "url": "https://doi.org/10.1145/1176254.1176292",
+   "cited_by": 0,
+   "centrality": "peripheral",
+   "confidence": "high",
+   "secondary": [
+    "exemplifies"
+   ],
+   "evidence": "contexts",
+   "prev_function": "detailed-citation",
+   "relabel": {
+    "by": "lineage verifier (quoted citing sentence)",
+    "date": "2026-10-12",
+    "evidence": "Title/abstract: “In [7], SIMD instructions are generated by grouping statements in a basic block.”"
+   }
+  },
+  {
+   "title": "Compiler optimizations for architectures supporting superword-level parallelism",
+   "function": "extends",
+   "split": "detailed",
+   "year": 2005,
+   "authors": "Mary W. Hall, Jaewook Shin",
+   "url": "https://www.semanticscholar.org/paper/74694cb0402790213cf970df421f77de9f77143b",
+   "cited_by": 5,
+   "evidence": "title_only",
+   "prev_function": "unclassified",
+   "relabel": {
+    "by": "lineage verifier (quoted citing sentence)",
+    "date": "2026-10-12",
+    "evidence": "Title/abstract: “superword-level parallelism”"
+   }
   },
   {
    "title": "Improving superword level parallelism support in modern compilers",
@@ -183,6 +617,51 @@
    "centrality": "core",
    "confidence": "high",
    "evidence": "contexts"
+  },
+  {
+   "title": "Vectorization for SIMD architectures with alignment constraints",
+   "function": "extends",
+   "split": "detailed",
+   "year": 2004,
+   "venue": "ACM-SIGPLAN Symposium on Programming Language Design and Implementation",
+   "authors": "Alexandre E. Eichenberger, Peng Wu, Kevin O’Brien",
+   "url": "https://doi.org/10.1145/996841.996853",
+   "cited_by": 200,
+   "centrality": "engaged",
+   "confidence": "high",
+   "secondary": [
+    "detailed-citation"
+   ],
+   "evidence": "contexts",
+   "prev_function": "positions",
+   "relabel": {
+    "by": "lineage verifier (quoted citing sentence)",
+    "date": "2026-10-12",
+    "evidence": "Title/abstract: “the unroll-and-pack approach first proposed by Larsen and Amarasinghe”"
+   }
+  },
+  {
+   "title": "Increasing and detecting memory address congruence",
+   "function": "extends",
+   "split": "detailed",
+   "year": 2003,
+   "venue": "Proceedings.International Conference on Parallel Architectures and Compilation Techniques",
+   "authors": "S. Larsen, Emmett Witchel, Saman Amarasinghe",
+   "url": "https://doi.org/10.1109/pact.2002.1105970",
+   "cited_by": 66,
+   "centrality": "core",
+   "confidence": "high",
+   "flags": [
+    "own-group"
+   ],
+   "evidence": "contexts",
+   "commit": true,
+   "prev_function": "detailed-citation",
+   "relabel": {
+    "by": "lineage verifier (quoted citing sentence)",
+    "date": "2026-10-12",
+    "evidence": "Title/abstract: “The SIMD compiler we presented in [13] is completely dependent on congruence information to achieve parallelization.”"
+   }
   },
   {
    "title": "Design and implementation of a PowerPC backend with optimizations for the AltiVec SIMD processor",
@@ -218,6 +697,28 @@
    "evidence": "contexts"
   },
   {
+   "title": "If-Convert as Early as You Must",
+   "function": "uses-tool",
+   "split": "detailed",
+   "year": 2024,
+   "venue": "International Conference on Compiler Construction",
+   "authors": "Dorit Nuzman, Ayal Zaks, Ziv Ben-Zion",
+   "url": "https://doi.org/10.1145/3640537.3641562",
+   "cited_by": 0,
+   "centrality": "peripheral",
+   "confidence": "high",
+   "secondary": [
+    "supports-claim"
+   ],
+   "evidence": "contexts",
+   "prev_function": "exemplifies",
+   "relabel": {
+    "by": "lineage verifier (quoted citing sentence)",
+    "date": "2026-10-12",
+    "evidence": "Title/abstract: “The auto-vectorization passes of LLVM [15], both its Loop Vectorizer (LV) and Superword-Level-Parallelism vectorizer (SLP [13, 25]), process scalar control-flow code and refrain from vectorizing masked operations”"
+   }
+  },
+  {
    "title": "PGZ: automatic zero-value code specialization",
    "function": "uses-tool",
    "split": "detailed",
@@ -248,6 +749,87 @@
     "polluted-contexts"
    ],
    "evidence": "contexts"
+  },
+  {
+   "title": "Vectorization-aware loop unrolling with seed forwarding",
+   "function": "uses-tool",
+   "split": "detailed",
+   "year": 2020,
+   "venue": "International Conference on Compiler Construction",
+   "authors": "Rodrigo C. O. Rocha, Vasileios Porpodas, Pavlos Petoumenos et al.",
+   "url": "https://doi.org/10.1145/3377555.3377890",
+   "cited_by": 20,
+   "centrality": "engaged",
+   "confidence": "high",
+   "secondary": [
+    "supports-claim"
+   ],
+   "evidence": "contexts",
+   "prev_function": "detailed-citation",
+   "relabel": {
+    "by": "lineage verifier (quoted citing sentence)",
+    "date": "2026-10-12",
+    "evidence": "Since unrolling generates repeatead isomorphic instruction sequences, it enables SLP to vectorize more code."
+   }
+  },
+  {
+   "title": "Building Abstractions for Staged DSLs in Performance-Oriented Program Generators",
+   "function": "uses-tool",
+   "split": "detailed",
+   "year": 2019,
+   "authors": "A. Stojanov",
+   "url": "https://doi.org/10.3929/ethz-b-000372536",
+   "cited_by": 0,
+   "centrality": "engaged",
+   "confidence": "high",
+   "secondary": [
+    "positions"
+   ],
+   "evidence": "contexts",
+   "prev_function": "supports-claim",
+   "relabel": {
+    "by": "lineage verifier (quoted citing sentence)",
+    "date": "2026-10-12",
+    "evidence": "Title/abstract: “C2 supports autovectorization, using Superword Level Parallelism (SLP) [34].”"
+   }
+  },
+  {
+   "title": "Superword level parallelism aware word length optimization",
+   "function": "uses-tool",
+   "split": "detailed",
+   "year": 2017,
+   "venue": "Design, Automation and Test in Europe",
+   "authors": "Ali Hassan El Moussawi, Steven Derrien",
+   "url": "https://doi.org/10.23919/date.2017.7927148",
+   "cited_by": 1,
+   "centrality": "peripheral",
+   "confidence": "high",
+   "evidence": "contexts",
+   "prev_function": "detailed-citation",
+   "relabel": {
+    "by": "lineage verifier (quoted citing sentence)",
+    "date": "2026-10-12",
+    "evidence": "Title/abstract: “Superword level parallelism aware word length optimization”"
+   }
+  },
+  {
+   "title": "Demo: SLP-aware word length optimization",
+   "function": "uses-tool",
+   "split": "detailed",
+   "year": 2016,
+   "venue": "2016 Conference on Design and Architectures for Signal and Image Processing (DASIP)",
+   "authors": "Ali Hassan El Moussawi, Steven Derrien",
+   "url": "https://doi.org/10.1109/dasip.2016.7853829",
+   "cited_by": 1,
+   "centrality": "peripheral",
+   "confidence": "high",
+   "evidence": "contexts",
+   "prev_function": "exemplifies",
+   "relabel": {
+    "by": "lineage verifier (quoted citing sentence)",
+    "date": "2026-10-12",
+    "evidence": "Title/abstract: “SLP-aware word length optimization”"
+   }
   },
   {
    "title": "Optimisation de code pour application Java haute-performance. (Code optimization for high-performance Java application)",
@@ -375,6 +957,28 @@
     "positions"
    ],
    "evidence": "contexts"
+  },
+  {
+   "title": "A flexible compilation infrastructure for VLIW and SIMD architectures",
+   "function": "uses-tool",
+   "split": "detailed",
+   "year": 2001,
+   "venue": "DSpace@MIT (Massachusetts Institute of Technology)",
+   "authors": "David Maze",
+   "url": "https://openalex.org/W2247141480",
+   "cited_by": 1,
+   "centrality": "peripheral",
+   "confidence": "medium",
+   "flags": [
+    "own-group"
+   ],
+   "evidence": "contexts",
+   "prev_function": "exemplifies",
+   "relabel": {
+    "by": "lineage verifier (quoted citing sentence)",
+    "date": "2026-10-12",
+    "evidence": "Title/abstract: “Several useful passes, including a pass to detect superword-level parallelism in code[10], already exist in SUIF 1; there is a straightforward path to convert code from SUIF 1 to SUIF 2, and from there to Machine SUIF.”"
+   }
   },
   {
    "title": "ARMOR: Accelerating RTL Simulation by Mitigating the Front-End Bottleneck Using Node Compression",
@@ -631,6 +1235,24 @@
    "evidence": "contexts"
   },
   {
+   "title": "M Compiler Vectorization For Architecture",
+   "function": "adopts-idea",
+   "split": "detailed",
+   "year": 2014,
+   "authors": "Himanshu Kapoor, Amrita Sharan",
+   "url": "https://www.semanticscholar.org/paper/6bdae580f67206d3141e593f4b19c8182c685bd1",
+   "cited_by": 0,
+   "centrality": "engaged",
+   "confidence": "medium",
+   "evidence": "contexts",
+   "prev_function": "detailed-citation",
+   "relabel": {
+    "by": "lineage verifier (quoted citing sentence)",
+    "date": "2026-10-12",
+    "evidence": "The algorithm, using simple greedy heuristic [16], locates groups of isomorphic expressions and replaces them with vector op-codes."
+   }
+  },
+  {
    "title": "Single instruction multiple data code auto generation for a very long instruction words digital signal processor in sensor‐based systems",
    "function": "adopts-idea",
    "split": "detailed",
@@ -658,6 +1280,25 @@
    "centrality": "engaged",
    "confidence": "medium",
    "evidence": "abstract"
+  },
+  {
+   "title": "The Research on SLP Optimization Technique towards DSP",
+   "function": "adopts-idea",
+   "split": "detailed",
+   "year": 2012,
+   "venue": "2012 11th International Symposium on Distributed Computing and Applications to Business, Engineering & Science",
+   "authors": "Wei-yi SUO, Rongcai Zhao, Yuan Yao et al.",
+   "url": "https://doi.org/10.1109/dcabes.2012.22",
+   "cited_by": 0,
+   "centrality": "engaged",
+   "confidence": "medium",
+   "evidence": "contexts",
+   "prev_function": "detailed-citation",
+   "relabel": {
+    "by": "lineage verifier (quoted citing sentence)",
+    "date": "2026-10-12",
+    "evidence": "The Superword Level Parallelism SLP optimization strategy was put forward towards DSP, so it can preferably match the DSP special functions and play the best effect."
+   }
   },
   {
    "title": "Automatic Vectorization by Runtime Binary Translation",
@@ -877,6 +1518,25 @@
    "evidence": "abstract"
   },
   {
+   "title": "A Prototype Processing-In-Memory (PIM) Chip for the Data-Intensive Architecture (DIVA) System",
+   "function": "adopts-idea",
+   "split": "detailed",
+   "year": 2005,
+   "venue": "The Journal of VLSI Signal Processing Systems for Signal Image and Video Technology",
+   "authors": "Jaffrey Draper, J. Tim Barrett, J. Sondeen et al.",
+   "url": "https://doi.org/10.1007/s11265-005-4939-1",
+   "cited_by": 13,
+   "centrality": "peripheral",
+   "confidence": "medium",
+   "evidence": "fulltext",
+   "prev_function": "supports-claim",
+   "relabel": {
+    "by": "lineage verifier (quoted citing sentence)",
+    "date": "2026-10-12",
+    "evidence": "Title/abstract: “The WideWord datapath enables superword-level parallelism on wide words of 256 bits, similar to multimedia extensions such as MMX and AltiVec.”"
+   }
+  },
+  {
    "title": "Design and exploitation of a high-performance SIMD floating-point unit for Blue Gene/L",
    "function": "adopts-idea",
    "split": "detailed",
@@ -952,6 +1612,23 @@
     "polluted-contexts"
    ],
    "evidence": "abstract+contexts"
+  },
+  {
+   "title": "Biscotti: An Approach to Parallel Scheduling for Vectorized Encrypted Arithmetic Circuits",
+   "function": "adopts-idea",
+   "split": "detailed",
+   "authors": "S. Sreekanth, Dulani Wijayarathne, Raghav Malik et al.",
+   "url": "https://www.semanticscholar.org/paper/c31baf63af0689ca55c89fb688aa38ee1a935f33",
+   "cited_by": 0,
+   "centrality": "peripheral",
+   "confidence": "high",
+   "evidence": "contexts",
+   "prev_function": "exemplifies",
+   "relabel": {
+    "by": "lineage verifier (quoted citing sentence)",
+    "date": "2026-10-12",
+    "evidence": "Title/abstract: “SLP iterates over sets of isomorphic scalar instructions and packs them into vectors [10].”"
+   }
   },
   {
    "title": "Libra: Achieving Efficient Instruction- and Data- Parallel Execution for Mobile Applications.",
@@ -1095,29 +1772,6 @@
     "supports-claim"
    ],
    "evidence": "contexts"
-  },
-  {
-   "title": "Improving the effectiveness of searching for isomorphic chains in superword level parallelism",
-   "function": "extends",
-   "split": "detailed",
-   "year": 2017,
-   "venue": "Micro",
-   "authors": "Joonmoo Huh, James Tuck",
-   "url": "https://doi.org/10.1145/3123939.3124554",
-   "cited_by": 11,
-   "centrality": "engaged",
-   "confidence": "high",
-   "secondary": [
-    "detailed-citation",
-    "supports-claim"
-   ],
-   "evidence": "contexts",
-   "prev_function": "positions",
-   "relabel": {
-    "by": "lineage verifier (quoted citing sentence)",
-    "date": "2026-10-12",
-    "evidence": "Title/abstract: “Improving the effectiveness of searching for isomorphic chains in superword level parallelism”"
-   }
   },
   {
    "title": "A Compiler Approach for Exploiting Partial SIMD Parallelism",
@@ -1458,6 +2112,22 @@
    "evidence": "contexts"
   },
   {
+   "title": "Compiler optimizations for processors with SIMD instructions",
+   "function": "positions",
+   "split": "detailed",
+   "year": 2006,
+   "venue": "Software Practice and Experience",
+   "authors": "I. Pryanishnikov, A. Krall, N. Horspool",
+   "url": "https://doi.org/10.1002/spe.v37:1",
+   "cited_by": 62,
+   "centrality": "engaged",
+   "confidence": "medium",
+   "secondary": [
+    "adopts-idea"
+   ],
+   "evidence": "abstract"
+  },
+  {
    "title": "Compiler Technology for Blue Gene Systems",
    "function": "positions",
    "split": "detailed",
@@ -1513,22 +2183,6 @@
    "centrality": "peripheral",
    "confidence": "medium",
    "evidence": "fulltext"
-  },
-  {
-   "title": "Untitled",
-   "function": "positions",
-   "split": "detailed",
-   "year": 2006,
-   "venue": "Software Practice and Experience",
-   "authors": "I. Pryanishnikov, A. Krall, N. Horspool",
-   "url": "https://doi.org/10.1002/spe.v37:1",
-   "cited_by": 62,
-   "centrality": "engaged",
-   "confidence": "medium",
-   "secondary": [
-    "adopts-idea"
-   ],
-   "evidence": "abstract"
   },
   {
    "title": "Vectorization Techniques for BlueGene / L ’ s Double FPU",
@@ -1684,28 +2338,6 @@
     "detailed-citation"
    ],
    "evidence": "abstract"
-  },
-  {
-   "title": "Vectorization for SIMD architectures with alignment constraints",
-   "function": "extends",
-   "split": "detailed",
-   "year": 2004,
-   "venue": "ACM-SIGPLAN Symposium on Programming Language Design and Implementation",
-   "authors": "Alexandre E. Eichenberger, Peng Wu, Kevin O’Brien",
-   "url": "https://doi.org/10.1145/996841.996853",
-   "cited_by": 200,
-   "centrality": "engaged",
-   "confidence": "high",
-   "secondary": [
-    "detailed-citation"
-   ],
-   "evidence": "contexts",
-   "prev_function": "positions",
-   "relabel": {
-    "by": "lineage verifier (quoted citing sentence)",
-    "date": "2026-10-12",
-    "evidence": "Title/abstract: “the unroll-and-pack approach first proposed by Larsen and Amarasinghe”"
-   }
   },
   {
    "title": "Cg",
@@ -2096,27 +2728,6 @@
    "evidence": "contexts"
   },
   {
-   "title": "Building Abstractions for Staged DSLs in Performance-Oriented Program Generators",
-   "function": "uses-tool",
-   "split": "detailed",
-   "year": 2019,
-   "authors": "A. Stojanov",
-   "url": "https://doi.org/10.3929/ethz-b-000372536",
-   "cited_by": 0,
-   "centrality": "engaged",
-   "confidence": "high",
-   "secondary": [
-    "positions"
-   ],
-   "evidence": "contexts",
-   "prev_function": "supports-claim",
-   "relabel": {
-    "by": "lineage verifier (quoted citing sentence)",
-    "date": "2026-10-12",
-    "evidence": "Title/abstract: “C2 supports autovectorization, using Superword Level Parallelism (SLP) [34].”"
-   }
-  },
-  {
    "title": "Principles, Techniques, and Tools for Explicit and Automatic Parallelization",
    "function": "supports-claim",
    "split": "detailed",
@@ -2370,25 +2981,6 @@
    "centrality": "peripheral",
    "confidence": "high",
    "evidence": "contexts"
-  },
-  {
-   "title": "A Prototype Processing-In-Memory (PIM) Chip for the Data-Intensive Architecture (DIVA) System",
-   "function": "adopts-idea",
-   "split": "detailed",
-   "year": 2005,
-   "venue": "The Journal of VLSI Signal Processing Systems for Signal Image and Video Technology",
-   "authors": "Jaffrey Draper, J. Tim Barrett, J. Sondeen et al.",
-   "url": "https://doi.org/10.1007/s11265-005-4939-1",
-   "cited_by": 13,
-   "centrality": "peripheral",
-   "confidence": "medium",
-   "evidence": "fulltext",
-   "prev_function": "supports-claim",
-   "relabel": {
-    "by": "lineage verifier (quoted citing sentence)",
-    "date": "2026-10-12",
-    "evidence": "Title/abstract: “The WideWord datapath enables superword-level parallelism on wide words of 256 bits, similar to multimedia extensions such as MMX and AltiVec.”"
-   }
   },
   {
    "title": "On the Scalability of 1- and 2-Dimensional SIMD Extensions for Multimedia Applications",
@@ -2696,28 +3288,6 @@
    "evidence": "fulltext"
   },
   {
-   "title": "If-Convert as Early as You Must",
-   "function": "uses-tool",
-   "split": "passing",
-   "year": 2024,
-   "venue": "International Conference on Compiler Construction",
-   "authors": "Dorit Nuzman, Ayal Zaks, Ziv Ben-Zion",
-   "url": "https://doi.org/10.1145/3640537.3641562",
-   "cited_by": 0,
-   "centrality": "peripheral",
-   "confidence": "high",
-   "secondary": [
-    "supports-claim"
-   ],
-   "evidence": "contexts",
-   "prev_function": "exemplifies",
-   "relabel": {
-    "by": "lineage verifier (quoted citing sentence)",
-    "date": "2026-10-12",
-    "evidence": "Title/abstract: “The auto-vectorization passes of LLVM [15], both its Loop Vectorizer (LV) and Superword-Level-Parallelism vectorizer (SLP [13, 25]), process scalar control-flow code and refrain from vectorizing masked operations”"
-   }
-  },
-  {
    "title": "Optimizing Irregular Computations on Parallel Processors",
    "function": "exemplifies",
    "split": "passing",
@@ -2938,25 +3508,6 @@
    "evidence": "contexts"
   },
   {
-   "title": "Vectorizing programs with IF-statements for processors with SIMD extensions",
-   "function": "extends",
-   "split": "passing",
-   "year": 2019,
-   "venue": "The Journal of Supercomputing",
-   "authors": "Huihui Sun, Sergei Gorlatch, Rongcai Zhao",
-   "url": "https://doi.org/10.1007/s11227-019-03057-4",
-   "cited_by": 3,
-   "centrality": "peripheral",
-   "confidence": "high",
-   "evidence": "contexts",
-   "prev_function": "exemplifies",
-   "relabel": {
-    "by": "lineage verifier (quoted citing sentence)",
-    "date": "2026-10-12",
-    "evidence": "Title/abstract: “basic block or superword-level parallelism (SLP) vectorization [14] transforms a group of isomorph”"
-   }
-  },
-  {
    "title": "WCCV",
    "function": "exemplifies",
    "split": "passing",
@@ -3165,25 +3716,6 @@
    "centrality": "peripheral",
    "confidence": "high",
    "evidence": "contexts"
-  },
-  {
-   "title": "Demo: SLP-aware word length optimization",
-   "function": "uses-tool",
-   "split": "passing",
-   "year": 2016,
-   "venue": "2016 Conference on Design and Architectures for Signal and Image Processing (DASIP)",
-   "authors": "Ali Hassan El Moussawi, Steven Derrien",
-   "url": "https://doi.org/10.1109/dasip.2016.7853829",
-   "cited_by": 1,
-   "centrality": "peripheral",
-   "confidence": "high",
-   "evidence": "contexts",
-   "prev_function": "exemplifies",
-   "relabel": {
-    "by": "lineage verifier (quoted citing sentence)",
-    "date": "2026-10-12",
-    "evidence": "Title/abstract: “SLP-aware word length optimization”"
-   }
   },
   {
    "title": "Specialized Macro-Instructions for Von-Neumann Accelerators",
@@ -3574,64 +4106,6 @@
    "evidence": "contexts"
   },
   {
-   "title": "A flexible compilation infrastructure for VLIW and SIMD architectures",
-   "function": "uses-tool",
-   "split": "passing",
-   "year": 2001,
-   "venue": "DSpace@MIT (Massachusetts Institute of Technology)",
-   "authors": "David Maze",
-   "url": "https://openalex.org/W2247141480",
-   "cited_by": 1,
-   "centrality": "peripheral",
-   "confidence": "medium",
-   "flags": [
-    "own-group"
-   ],
-   "evidence": "contexts",
-   "prev_function": "exemplifies",
-   "relabel": {
-    "by": "lineage verifier (quoted citing sentence)",
-    "date": "2026-10-12",
-    "evidence": "Title/abstract: “Several useful passes, including a pass to detect superword-level parallelism in code[10], already exist in SUIF 1; there is a straightforward path to convert code from SUIF 1 to SUIF 2, and from there to Machine SUIF.”"
-   }
-  },
-  {
-   "title": "Biscotti: An Approach to Parallel Scheduling for Vectorized Encrypted Arithmetic Circuits",
-   "function": "adopts-idea",
-   "split": "passing",
-   "authors": "S. Sreekanth, Dulani Wijayarathne, Raghav Malik et al.",
-   "url": "https://www.semanticscholar.org/paper/c31baf63af0689ca55c89fb688aa38ee1a935f33",
-   "cited_by": 0,
-   "centrality": "peripheral",
-   "confidence": "high",
-   "evidence": "contexts",
-   "prev_function": "exemplifies",
-   "relabel": {
-    "by": "lineage verifier (quoted citing sentence)",
-    "date": "2026-10-12",
-    "evidence": "Title/abstract: “SLP iterates over sets of isomorphic scalar instructions and packs them into vectors [10].”"
-   }
-  },
-  {
-   "title": "Directive-based automatic function-level vectorization for simplified SIMD exploitation",
-   "function": "extends",
-   "split": "detailed",
-   "year": 2026,
-   "venue": "CCF Transactions on High Performance Computing",
-   "authors": "Lili Liu, Bo Zhao, Ying-Ying Li et al.",
-   "url": "https://doi.org/10.1007/s42514-026-00274-1",
-   "cited_by": 0,
-   "centrality": "peripheral",
-   "confidence": "high",
-   "evidence": "contexts",
-   "prev_function": "detailed-citation",
-   "relabel": {
-    "by": "lineage verifier (quoted citing sentence)",
-    "date": "2026-10-12",
-    "evidence": "Title/abstract: “The basic block vectorization, known as Superword Level Parallelism, was first introduced by Larsen and Amarasinghe ( 2000 ).”"
-   }
-  },
-  {
    "title": "Guiding Polyhedral Scheduling for Vectorization through Constraints Generated from an SLP Algorithm",
    "function": "detailed-citation",
    "split": "detailed",
@@ -3646,28 +4120,6 @@
     "exemplifies"
    ],
    "evidence": "fulltext"
-  },
-  {
-   "title": "Enhancing SLP Vectorization through Hybrid Slice Selection",
-   "function": "extends",
-   "split": "detailed",
-   "year": 2025,
-   "venue": "ICPP Workshops",
-   "authors": "Chi-Hung Wei, Shih-Wei Liao, Chih‐Cheng Chen et al.",
-   "url": "https://doi.org/10.1145/3750720.3757288",
-   "cited_by": 0,
-   "centrality": "engaged",
-   "confidence": "high",
-   "secondary": [
-    "positions"
-   ],
-   "evidence": "abstract",
-   "prev_function": "detailed-citation",
-   "relabel": {
-    "by": "lineage verifier (quoted citing sentence)",
-    "date": "2026-10-12",
-    "evidence": "Title/abstract: “Enhancing SLP Vectorization through Hybrid Slice Selection”"
-   }
   },
   {
    "title": "Parallel optimization techniques for ultra-large scale refined numerical simulations on Chinese supercomputers",
@@ -3697,25 +4149,6 @@
     "supports-claim"
    ],
    "evidence": "contexts"
-  },
-  {
-   "title": "Superword level parallelism vectorization method for signal processing algorithms oriented to double loops",
-   "function": "extends",
-   "split": "detailed",
-   "year": 2025,
-   "venue": "International Conference on Algorithms, Microchips and Network Applications",
-   "authors": "Linyun Deng, Yonghua Hu, Minghao Qiu et al.",
-   "url": "https://doi.org/10.1117/12.3068620",
-   "cited_by": 0,
-   "centrality": "peripheral",
-   "confidence": "medium",
-   "evidence": "contexts",
-   "prev_function": "detailed-citation",
-   "relabel": {
-    "by": "lineage verifier (quoted citing sentence)",
-    "date": "2026-10-12",
-    "evidence": "Title/abstract: “Superword level parallelism vectorization method for signal processing algorithms oriented to double loops”"
-   }
   },
   {
    "title": "A Framework for Fine-Grained Program Versioning",
@@ -3771,33 +4204,6 @@
    "centrality": "peripheral",
    "confidence": "high",
    "evidence": "contexts"
-  },
-  {
-   "title": "All you need is superword-level parallelism: systematic control-flow vectorization with SLP",
-   "function": "extends",
-   "split": "detailed",
-   "year": 2022,
-   "venue": "ACM-SIGPLAN Symposium on Programming Language Design and Implementation",
-   "authors": "Yishen Chen, Charith Mendis, Saman Amarasinghe",
-   "url": "https://doi.org/10.1145/3519939.3523701",
-   "cited_by": 18,
-   "centrality": "core",
-   "confidence": "high",
-   "secondary": [
-    "surveys",
-    "supports-claim"
-   ],
-   "flags": [
-    "own-group"
-   ],
-   "evidence": "contexts",
-   "commit": true,
-   "prev_function": "detailed-citation",
-   "relabel": {
-    "by": "lineage verifier (quoted citing sentence)",
-    "date": "2026-10-12",
-    "evidence": "Title/abstract: “systematic control-flow vectorization with SLP”"
-   }
   },
   {
    "title": "An SLP Vectorization Method Based on Equivalent Extended Transformation",
@@ -3862,28 +4268,6 @@
    "evidence": "contexts"
   },
   {
-   "title": "PostSLP: Cross-Region Vectorization of Fully or Partially Vectorized Code",
-   "function": "extends",
-   "split": "detailed",
-   "year": 2021,
-   "venue": "Lecture notes in computer science",
-   "authors": "Vasileios Porpodas, Pushkar Ratnalikar",
-   "url": "https://doi.org/10.1007/978-3-030-72789-5_2",
-   "cited_by": 2,
-   "centrality": "engaged",
-   "confidence": "low",
-   "secondary": [
-    "positions"
-   ],
-   "evidence": "fulltext",
-   "prev_function": "detailed-citation",
-   "relabel": {
-    "by": "lineage verifier (quoted citing sentence)",
-    "date": "2026-10-12",
-    "evidence": "Title/abstract: “PostSLP: Cross-Region Vectorization of Fully or Partially Vectorized Code”"
-   }
-  },
-  {
    "title": "Speculative Vectorisation with Selective Replay",
    "function": "detailed-citation",
    "split": "detailed",
@@ -3910,29 +4294,6 @@
    "evidence": "fulltext"
   },
   {
-   "title": "Compiler 2.0: Using Machine Learning to Modernize Compiler Technology",
-   "function": "extends",
-   "split": "detailed",
-   "year": 2020,
-   "venue": "ACM SIGPLAN Conference on Languages, Compilers, and Tools for Embedded Systems",
-   "authors": "Saman P. Amarasinghe",
-   "url": "https://doi.org/10.1145/3372799.3397167",
-   "cited_by": 2,
-   "centrality": "peripheral",
-   "confidence": "low",
-   "flags": [
-    "own-group"
-   ],
-   "evidence": "abstract",
-   "commit": true,
-   "prev_function": "detailed-citation",
-   "relabel": {
-    "by": "lineage verifier (quoted citing sentence)",
-    "date": "2026-10-12",
-    "evidence": "Title/abstract: “in 2000, we introduced Superword Level Parallelism (SLP) based vectorization”"
-   }
-  },
-  {
    "title": "Efficient utilization of vector extensions in microprocessors",
    "function": "detailed-citation",
    "split": "detailed",
@@ -3947,28 +4308,6 @@
     "surveys"
    ],
    "evidence": "fulltext"
-  },
-  {
-   "title": "Vectorization-aware loop unrolling with seed forwarding",
-   "function": "uses-tool",
-   "split": "detailed",
-   "year": 2020,
-   "venue": "International Conference on Compiler Construction",
-   "authors": "Rodrigo C. O. Rocha, Vasileios Porpodas, Pavlos Petoumenos et al.",
-   "url": "https://doi.org/10.1145/3377555.3377890",
-   "cited_by": 20,
-   "centrality": "engaged",
-   "confidence": "high",
-   "secondary": [
-    "supports-claim"
-   ],
-   "evidence": "contexts",
-   "prev_function": "detailed-citation",
-   "relabel": {
-    "by": "lineage verifier (quoted citing sentence)",
-    "date": "2026-10-12",
-    "evidence": "Since unrolling generates repeatead isomorphic instruction sequences, it enables SLP to vectorize more code."
-   }
   },
   {
    "title": "Compiler Auto-Vectorization with Imitation Learning",
@@ -3989,28 +4328,6 @@
    ],
    "evidence": "contexts",
    "commit": true
-  },
-  {
-   "title": "Super-Node SLP: Optimized Vectorization for Code Sequences Containing Operators and Their Inverse Elements",
-   "function": "extends",
-   "split": "detailed",
-   "year": 2019,
-   "venue": "IEEE/ACM International Symposium on Code Generation and Optimization",
-   "authors": "Vasileios Porpodas, Rodrigo C. O. Rocha, Evgueni Brevnov et al.",
-   "url": "https://doi.org/10.1109/cgo.2019.8661192",
-   "cited_by": 16,
-   "centrality": "engaged",
-   "confidence": "high",
-   "secondary": [
-    "surveys"
-   ],
-   "evidence": "contexts",
-   "prev_function": "detailed-citation",
-   "relabel": {
-    "by": "lineage verifier (quoted citing sentence)",
-    "date": "2026-10-12",
-    "evidence": "Title/abstract: “a new SLP-style algorithm, optimized for expressions that include a commutative operator”"
-   }
   },
   {
    "title": "An empirical study of the effect of source-level loop transformations on compiler stability",
@@ -4061,28 +4378,6 @@
    "centrality": "peripheral",
    "confidence": "high",
    "evidence": "contexts"
-  },
-  {
-   "title": "Look-ahead SLP: auto-vectorization in the presence of commutative operations",
-   "function": "extends",
-   "split": "detailed",
-   "year": 2018,
-   "venue": "IEEE/ACM International Symposium on Code Generation and Optimization",
-   "authors": "Vasileios Porpodas, Rodrigo C. O. Rocha, Luís F. W. Góes",
-   "url": "https://doi.org/10.1145/3168807",
-   "cited_by": 16,
-   "centrality": "engaged",
-   "confidence": "high",
-   "secondary": [
-    "supports-claim"
-   ],
-   "evidence": "contexts",
-   "prev_function": "detailed-citation",
-   "relabel": {
-    "by": "lineage verifier (quoted citing sentence)",
-    "date": "2026-10-12",
-    "evidence": "Title/abstract: “Look-ahead SLP: auto-vectorization in the presence of commutative operations”"
-   }
   },
   {
    "title": "Loop-Oriented Pointer Analysis for Automatic SIMD Vectorization",
@@ -4144,25 +4439,6 @@
    "evidence": "fulltext"
   },
   {
-   "title": "A New Improved Algorithm for SLP",
-   "function": "extends",
-   "split": "detailed",
-   "year": 2017,
-   "venue": "International Journal of Performability Engineering",
-   "authors": "Zhanjie Guo",
-   "url": "https://doi.org/10.23940/ijpe.17.07.p11.10871093",
-   "cited_by": 0,
-   "centrality": "engaged",
-   "confidence": "high",
-   "evidence": "contexts",
-   "prev_function": "detailed-citation",
-   "relabel": {
-    "by": "lineage verifier (quoted citing sentence)",
-    "date": "2026-10-12",
-    "evidence": "Title/abstract: “A New Improved Algorithm for SLP”"
-   }
-  },
-  {
    "title": "An Algorithm for the Optimization of Finite Element Integration Loops",
    "function": "detailed-citation",
    "split": "detailed",
@@ -4207,25 +4483,6 @@
    "evidence": "contexts"
   },
   {
-   "title": "Identifying superword level parallelism with directed graph reachability}{Identifying superword level parallelism with directed graph reachability",
-   "function": "extends",
-   "split": "detailed",
-   "year": 2017,
-   "venue": "Scientia Sinica Informationis",
-   "authors": "Jie Zhao, Rongcai Zhao",
-   "url": "https://doi.org/10.1360/n112016-00146",
-   "cited_by": 2,
-   "centrality": "engaged",
-   "confidence": "medium",
-   "evidence": "abstract",
-   "prev_function": "detailed-citation",
-   "relabel": {
-    "by": "lineage verifier (quoted citing sentence)",
-    "date": "2026-10-12",
-    "evidence": "Title/abstract: “Identifying superword level parallelism with directed graph reachability”"
-   }
-  },
-  {
    "title": "Improving Loop Dependence Analysis",
    "function": "detailed-citation",
    "split": "detailed",
@@ -4237,44 +4494,6 @@
    "centrality": "peripheral",
    "confidence": "high",
    "evidence": "fulltext"
-  },
-  {
-   "title": "Superword level parallelism aware word length optimization",
-   "function": "uses-tool",
-   "split": "detailed",
-   "year": 2017,
-   "venue": "Design, Automation and Test in Europe",
-   "authors": "Ali Hassan El Moussawi, Steven Derrien",
-   "url": "https://doi.org/10.23919/date.2017.7927148",
-   "cited_by": 1,
-   "centrality": "peripheral",
-   "confidence": "high",
-   "evidence": "contexts",
-   "prev_function": "detailed-citation",
-   "relabel": {
-    "by": "lineage verifier (quoted citing sentence)",
-    "date": "2026-10-12",
-    "evidence": "Title/abstract: “Superword level parallelism aware word length optimization”"
-   }
-  },
-  {
-   "title": "Insufficient Vectorization: A New Method to Exploit Superword Level Parallelism",
-   "function": "extends",
-   "split": "detailed",
-   "year": 2016,
-   "venue": "IEICE Transactions on Information and Systems",
-   "authors": "Wei Gao, Lin Han, Rongcai Zhao et al.",
-   "url": "https://doi.org/10.1587/transinf.2016edp7236",
-   "cited_by": 1,
-   "centrality": "engaged",
-   "confidence": "high",
-   "evidence": "contexts",
-   "prev_function": "detailed-citation",
-   "relabel": {
-    "by": "lineage verifier (quoted citing sentence)",
-    "date": "2026-10-12",
-    "evidence": "Title/abstract: “A New Method to Exploit Superword Level Parallelism”"
-   }
   },
   {
    "title": "Optimisation de code pour application Java haute-performance",
@@ -4320,27 +4539,6 @@
    "evidence": "contexts"
   },
   {
-   "title": "A Bottom-Up SLP Vectorization Pass Starting from Associative Reduction Chains Implemented in LLVM",
-   "function": "extends",
-   "split": "detailed",
-   "year": 2015,
-   "authors": "Dave Mabe",
-   "url": "https://www.semanticscholar.org/paper/5feca5231c6f876b7824edde3c8b128b3976e6a9",
-   "cited_by": 0,
-   "centrality": "engaged",
-   "confidence": "high",
-   "secondary": [
-    "positions"
-   ],
-   "evidence": "contexts",
-   "prev_function": "detailed-citation",
-   "relabel": {
-    "by": "lineage verifier (quoted citing sentence)",
-    "date": "2026-10-12",
-    "evidence": "Title/abstract: “A Bottom-Up SLP Vectorization Pass Starting from Associative Reduction Chains Implemented in LLVM”"
-   }
-  },
-  {
    "title": "Exploring and Evaluating Array Layout Restructuring for SIMDization",
    "function": "detailed-citation",
    "split": "detailed",
@@ -4383,28 +4581,6 @@
    "evidence": "contexts"
   },
   {
-   "title": "Throttling Automatic Vectorization: When Less is More",
-   "function": "extends",
-   "split": "detailed",
-   "year": 2015,
-   "venue": "International Conference on Parallel Architectures and Compilation Techniques",
-   "authors": "Vasileios Porpodas, Timothy M. Jones",
-   "url": "https://doi.org/10.1109/pact.2015.32",
-   "cited_by": 36,
-   "centrality": "engaged",
-   "confidence": "high",
-   "secondary": [
-    "exemplifies"
-   ],
-   "evidence": "contexts",
-   "prev_function": "detailed-citation",
-   "relabel": {
-    "by": "lineage verifier (quoted citing sentence)",
-    "date": "2026-10-12",
-    "evidence": "Title/abstract: “The most well-known straight-line code vectorizer is the Superword-Level Parallelism algorithm (SLP [3]).”"
-   }
-  },
-  {
    "title": "Vector data flow analysis for SIMD optimizations on OpenCL programs",
    "function": "detailed-citation",
    "split": "detailed",
@@ -4418,28 +4594,6 @@
    "evidence": "contexts"
   },
   {
-   "title": "Automatic generation of custom SIMD instructions for Superword Level Parallelism",
-   "function": "extends",
-   "split": "detailed",
-   "year": 2014,
-   "venue": "Design, Automation and Test in Europe",
-   "authors": "Taemin Kim, Y. Hoskote",
-   "url": "https://doi.org/10.7873/date.2014.375",
-   "cited_by": 2,
-   "centrality": "engaged",
-   "confidence": "high",
-   "secondary": [
-    "supports-claim"
-   ],
-   "evidence": "contexts",
-   "prev_function": "detailed-citation",
-   "relabel": {
-    "by": "lineage verifier (quoted citing sentence)",
-    "date": "2026-10-12",
-    "evidence": "Title/abstract: “Superword Level Parallelism”"
-   }
-  },
-  {
    "title": "Exploring the vectorization of python constructs using pythran and boost SIMD",
    "function": "detailed-citation",
    "split": "detailed",
@@ -4451,24 +4605,6 @@
    "centrality": "peripheral",
    "confidence": "high",
    "evidence": "contexts"
-  },
-  {
-   "title": "M Compiler Vectorization For Architecture",
-   "function": "adopts-idea",
-   "split": "detailed",
-   "year": 2014,
-   "authors": "Himanshu Kapoor, Amrita Sharan",
-   "url": "https://www.semanticscholar.org/paper/6bdae580f67206d3141e593f4b19c8182c685bd1",
-   "cited_by": 0,
-   "centrality": "engaged",
-   "confidence": "medium",
-   "evidence": "contexts",
-   "prev_function": "detailed-citation",
-   "relabel": {
-    "by": "lineage verifier (quoted citing sentence)",
-    "date": "2026-10-12",
-    "evidence": "The algorithm, using simple greedy heuristic [16], locates groups of isomorphic expressions and replaces them with vector op-codes."
-   }
   },
   {
    "title": "Optimizing SIMD execution in HW/SW co-designed processors",
@@ -4511,25 +4647,6 @@
    "centrality": "peripheral",
    "confidence": "high",
    "evidence": "contexts"
-  },
-  {
-   "title": "The Research on SLP Optimization Technique towards DSP",
-   "function": "adopts-idea",
-   "split": "detailed",
-   "year": 2012,
-   "venue": "2012 11th International Symposium on Distributed Computing and Applications to Business, Engineering & Science",
-   "authors": "Wei-yi SUO, Rongcai Zhao, Yuan Yao et al.",
-   "url": "https://doi.org/10.1109/dcabes.2012.22",
-   "cited_by": 0,
-   "centrality": "engaged",
-   "confidence": "medium",
-   "evidence": "contexts",
-   "prev_function": "detailed-citation",
-   "relabel": {
-    "by": "lineage verifier (quoted citing sentence)",
-    "date": "2026-10-12",
-    "evidence": "The Superword Level Parallelism SLP optimization strategy was put forward towards DSP, so it can preferably match the DSP special functions and play the best effect."
-   }
   },
   {
    "title": "IDISA+: A portable model for high performance SIMD programming",
@@ -4646,28 +4763,6 @@
    "evidence": "contexts"
   },
   {
-   "title": "Pack instruction generation for media pUsing multi-valued decision diagram",
-   "function": "extends",
-   "split": "detailed",
-   "year": 2006,
-   "venue": "International Conference on Hardware/Software Codesign and System Synthesis",
-   "authors": "Tanaka Hiroaki, Yoshinori Takeuchi, Keishi Sakanushi et al.",
-   "url": "https://doi.org/10.1145/1176254.1176292",
-   "cited_by": 0,
-   "centrality": "peripheral",
-   "confidence": "high",
-   "secondary": [
-    "exemplifies"
-   ],
-   "evidence": "contexts",
-   "prev_function": "detailed-citation",
-   "relabel": {
-    "by": "lineage verifier (quoted citing sentence)",
-    "date": "2026-10-12",
-    "evidence": "Title/abstract: “In [7], SIMD instructions are generated by grouping statements in a basic block.”"
-   }
-  },
-  {
    "title": "Efficient SIMD Code Generation for Runtime Alignment and Length Conversion",
    "function": "detailed-citation",
    "split": "detailed",
@@ -4718,29 +4813,6 @@
    "centrality": "peripheral",
    "confidence": "high",
    "evidence": "contexts"
-  },
-  {
-   "title": "Increasing and detecting memory address congruence",
-   "function": "extends",
-   "split": "detailed",
-   "year": 2003,
-   "venue": "Proceedings.International Conference on Parallel Architectures and Compilation Techniques",
-   "authors": "S. Larsen, Emmett Witchel, Saman Amarasinghe",
-   "url": "https://doi.org/10.1109/pact.2002.1105970",
-   "cited_by": 66,
-   "centrality": "core",
-   "confidence": "high",
-   "flags": [
-    "own-group"
-   ],
-   "evidence": "contexts",
-   "commit": true,
-   "prev_function": "detailed-citation",
-   "relabel": {
-    "by": "lineage verifier (quoted citing sentence)",
-    "date": "2026-10-12",
-    "evidence": "Title/abstract: “The SIMD compiler we presented in [13] is completely dependent on congruence information to achieve parallelization.”"
-   }
   },
   {
    "title": "Optimization and code parallelization for processors with multimedia SIMD instructions",
@@ -5165,25 +5237,6 @@
    "evidence": "contexts"
   },
   {
-   "title": "A Data Layout Transformation for Vectorizing Compilers",
-   "function": "extends",
-   "split": "passing",
-   "year": 2018,
-   "venue": "WPMVP@PPoPP",
-   "authors": "Arsène Pérard‐Gayot, Richard Membarth, Philipp Slusallek et al.",
-   "url": "https://doi.org/10.1145/3178433.3178440",
-   "cited_by": 2,
-   "centrality": "peripheral",
-   "confidence": "low",
-   "evidence": "abstract",
-   "prev_function": "passing-citation",
-   "relabel": {
-    "by": "lineage verifier (quoted citing sentence)",
-    "date": "2026-10-12",
-    "evidence": "Title/abstract: “we improve the precision of these analyses by selectively splitting stack-allocated variables”"
-   }
-  },
-  {
    "title": "Cimple: instruction and memory level parallelism: a DSL for uncovering ILP and MLP",
    "function": "passing-citation",
    "split": "passing",
@@ -5199,25 +5252,6 @@
    ],
    "evidence": "abstract",
    "commit": true
-  },
-  {
-   "title": "Control Flow Vectorization for ARM NEON",
-   "function": "extends",
-   "split": "passing",
-   "year": 2018,
-   "venue": "Software and Compilers for Embedded Systems",
-   "authors": "Angela Pohl, Biagio Cosenza, Ben Juurlink",
-   "url": "https://doi.org/10.1145/3207719.3207721",
-   "cited_by": 6,
-   "centrality": "peripheral",
-   "confidence": "low",
-   "evidence": "abstract",
-   "prev_function": "passing-citation",
-   "relabel": {
-    "by": "lineage verifier (quoted citing sentence)",
-    "date": "2026-10-12",
-    "evidence": "Title/abstract: “we observed that the presence of control flow poses a major problem for the vectorization on NEON. We consequently propose a set of solutions”"
-   }
   },
   {
    "title": "Improving Dynamically-Generated Code Performance on Dynamic Binary Translators",
@@ -5855,24 +5889,6 @@
    "centrality": "peripheral",
    "confidence": "medium",
    "evidence": "contexts"
-  },
-  {
-   "title": "SIMD programming by expansion.",
-   "function": "extends",
-   "split": "passing",
-   "year": 2007,
-   "authors": "J. Shin",
-   "url": "https://openalex.org/W188074402",
-   "cited_by": 1,
-   "centrality": "peripheral",
-   "confidence": "high",
-   "evidence": "contexts",
-   "prev_function": "passing-citation",
-   "relabel": {
-    "by": "lineage verifier (quoted citing sentence)",
-    "date": "2026-10-12",
-    "evidence": "Title/abstract: “a new technique has been developed to generate SIMD instructions from basic blocks”"
-   }
   },
   {
    "title": "Compiling for Increasing On-chip Parallelism",
@@ -6804,7 +6820,7 @@
    "evidence": "title_only"
   },
   {
-   "title": "Proceedings of the GCC Developers' Summit",
+   "title": "MILEPOST GCC: machine learning based research compiler",
    "function": "unclassified",
    "split": null,
    "year": 2008,
@@ -6843,22 +6859,6 @@
    "url": "https://www.semanticscholar.org/paper/d3c1df999b8e8062ce6821b1458aeb6240b5b2eb",
    "cited_by": 13,
    "evidence": "title_only"
-  },
-  {
-   "title": "Compiler optimizations for architectures supporting superword-level parallelism",
-   "function": "extends",
-   "split": null,
-   "year": 2005,
-   "authors": "Mary W. Hall, Jaewook Shin",
-   "url": "https://www.semanticscholar.org/paper/74694cb0402790213cf970df421f77de9f77143b",
-   "cited_by": 5,
-   "evidence": "title_only",
-   "prev_function": "unclassified",
-   "relabel": {
-    "by": "lineage verifier (quoted citing sentence)",
-    "date": "2026-10-12",
-    "evidence": "Title/abstract: “superword-level parallelism”"
-   }
   },
   {
    "title": "Orthogonal parallel processing in vector Pascal",

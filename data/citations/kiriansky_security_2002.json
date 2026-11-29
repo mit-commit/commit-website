@@ -1,13 +1,13 @@
 {
  "schema": 1,
  "key": "kiriansky:security:2002",
- "generated": "2026-11-27",
+ "generated": "2026-11-28",
  "codebook": "0.2",
  "counts": {
   "records_raw": 574,
-  "works": 545,
+  "works": 542,
   "commit": 4,
-  "judged": 400,
+  "judged": 398,
   "gscholar": null
  },
  "citations": [
@@ -246,6 +246,27 @@
    "evidence": "abstract"
   },
   {
+   "title": "ROPdefender",
+   "function": "adopts-idea",
+   "split": "detailed",
+   "year": 2011,
+   "authors": "Lucas Davi, Ahmad‐Reza Sadeghi, Marcel Winandy",
+   "url": "https://doi.org/10.1145/1966913.1966920",
+   "cited_by": 245,
+   "centrality": "engaged",
+   "confidence": "high",
+   "secondary": [
+    "detailed-citation"
+   ],
+   "evidence": "fulltext",
+   "prev_function": "positions",
+   "relabel": {
+    "by": "lineage verifier (quoted citing sentence)",
+    "date": "2026-10-12",
+    "evidence": "we aimed to adopt already existing techniques such as shadow stack [15, 59, 26] for return addresses, and the concept of binary instrumentation as used in taint tracking [47, 17] or return address protection [29, 16, 37]"
+   }
+  },
+  {
    "title": "Securing The Kernel via Static Binary Rewriting and Program Shepherding",
    "function": "adopts-idea",
    "split": "detailed",
@@ -260,6 +281,27 @@
     "detailed-citation"
    ],
    "evidence": "abstract"
+  },
+  {
+   "title": "Efficient Validation of Control Flow Integrity for Enhancing Computer System Security",
+   "function": "adopts-idea",
+   "split": "detailed",
+   "year": 2010,
+   "authors": "Yong-joon Park",
+   "url": "https://doi.org/10.31274/etd-180810-1470",
+   "cited_by": 3,
+   "centrality": "peripheral",
+   "confidence": "low",
+   "secondary": [
+    "positions"
+   ],
+   "evidence": "abstract",
+   "prev_function": "exemplifies",
+   "relabel": {
+    "by": "lineage verifier (quoted citing sentence)",
+    "date": "2026-10-12",
+    "evidence": "similar to the one used in Program Shepherding [44], used in the prototype"
+   }
   },
   {
    "title": "Hardware Assisted Address Monitoring System",
@@ -292,6 +334,22 @@
    "evidence": "abstract"
   },
   {
+   "title": "ROPdefender: A Detection Tool to Defend Against Return-Oriented Programming Attacks",
+   "function": "adopts-idea",
+   "split": "detailed",
+   "year": 2010,
+   "authors": "At Bochum",
+   "url": "https://openalex.org/W3146301262",
+   "cited_by": 31,
+   "evidence": "title_only",
+   "prev_function": "unclassified",
+   "relabel": {
+    "by": "lineage verifier (quoted citing sentence)",
+    "date": "2026-10-12",
+    "evidence": "we aimed to adopt already existing techniques such as shadow stack [15, 59, 26] for return addresses, and the concept of binary instrumentation as used in taint tracking [47, 17] or return address protection [29, 16, 37]"
+   }
+  },
+  {
    "title": "The LAIDS/LIDS Framework for Systematic IPS Design",
    "function": "adopts-idea",
    "split": "detailed",
@@ -305,6 +363,28 @@
     "positions"
    ],
    "evidence": "abstract"
+  },
+  {
+   "title": "Randomized instruction set emulation",
+   "function": "adopts-idea",
+   "split": "detailed",
+   "year": 2005,
+   "venue": "ACM Transactions on Information and System Security",
+   "authors": "Elena Gabriela Barrantes, David H. Ackley, Stephanie Forrest et al.",
+   "url": "https://doi.org/10.1145/1053283.1053286",
+   "cited_by": 147,
+   "centrality": "peripheral",
+   "confidence": "low",
+   "secondary": [
+    "exemplifies"
+   ],
+   "evidence": "abstract",
+   "prev_function": "positions",
+   "relabel": {
+    "by": "lineage verifier (quoted citing sentence)",
+    "date": "2026-10-12",
+    "evidence": "we borrow the solution used in [Kiriansky et al. 2002], monitoring all calls to the mprotect system call by checking their source and destination"
+   }
   },
   {
    "title": "Secure Embedded Processing through Hardware-Assisted Run-Time Monitoring",
@@ -351,6 +431,27 @@
     "positions"
    ],
    "evidence": "abstract"
+  },
+  {
+   "title": "Randomized instruction set emulation to disrupt binary code injection attacks",
+   "function": "adopts-idea",
+   "split": "detailed",
+   "year": 2003,
+   "authors": "Elena Gabriela Barrantes, David H. Ackley, Stephanie Forrest et al.",
+   "url": "https://doi.org/10.1145/948109.948147",
+   "cited_by": 373,
+   "centrality": "engaged",
+   "confidence": "high",
+   "secondary": [
+    "detailed-citation"
+   ],
+   "evidence": "fulltext",
+   "prev_function": "positions",
+   "relabel": {
+    "by": "lineage verifier (quoted citing sentence)",
+    "date": "2026-10-12",
+    "evidence": "we borrow the solution used in [Kiriansky et al. 2002], monitoring all calls to the mprotect system call by checking their source and destination"
+   }
   },
   {
    "title": "RL-Bin, Robust Low-overhead Binary Rewriter",
@@ -748,22 +849,6 @@
    "evidence": "abstract"
   },
   {
-   "title": "Detection of Intrusions and Malware, and Vulnerability Assessment",
-   "function": "positions",
-   "split": "detailed",
-   "year": 2011,
-   "venue": "Lecture notes in computer science",
-   "authors": "Pieter Philippaerts, Yves Younan, Stijn Muylle et al.",
-   "url": "https://doi.org/10.1007/978-3-642-22424-9",
-   "cited_by": 25,
-   "centrality": "engaged",
-   "confidence": "high",
-   "secondary": [
-    "detailed-citation"
-   ],
-   "evidence": "fulltext"
-  },
-  {
    "title": "Fine-grained user-space security through virtualization",
    "function": "positions",
    "split": "detailed",
@@ -802,27 +887,6 @@
    "centrality": "engaged",
    "confidence": "high",
    "evidence": "fulltext"
-  },
-  {
-   "title": "ROPdefender",
-   "function": "adopts-idea",
-   "split": "detailed",
-   "year": 2011,
-   "authors": "Lucas Davi, Ahmad‐Reza Sadeghi, Marcel Winandy",
-   "url": "https://doi.org/10.1145/1966913.1966920",
-   "cited_by": 245,
-   "centrality": "engaged",
-   "confidence": "high",
-   "secondary": [
-    "detailed-citation"
-   ],
-   "evidence": "fulltext",
-   "prev_function": "positions",
-   "relabel": {
-    "by": "lineage verifier (quoted citing sentence)",
-    "date": "2026-10-12",
-    "evidence": "we aimed to adopt already existing techniques such as shadow stack [15, 59, 26] for return addresses, and the concept of binary instrumentation as used in taint tracking [47, 17] or return address protection [29, 16, 37]"
-   }
   },
   {
    "title": "G-Free",
@@ -1294,28 +1358,6 @@
    "evidence": "abstract"
   },
   {
-   "title": "Randomized instruction set emulation",
-   "function": "adopts-idea",
-   "split": "detailed",
-   "year": 2005,
-   "venue": "ACM Transactions on Information and System Security",
-   "authors": "Elena Gabriela Barrantes, David H. Ackley, Stephanie Forrest et al.",
-   "url": "https://doi.org/10.1145/1053283.1053286",
-   "cited_by": 147,
-   "centrality": "peripheral",
-   "confidence": "low",
-   "secondary": [
-    "exemplifies"
-   ],
-   "evidence": "abstract",
-   "prev_function": "positions",
-   "relabel": {
-    "by": "lineage verifier (quoted citing sentence)",
-    "date": "2026-10-12",
-    "evidence": "we borrow the solution used in [Kiriansky et al. 2002], monitoring all calls to the mprotect system call by checking their source and destination"
-   }
-  },
-  {
    "title": "Secure Embedded Processing through Hardware-assisted",
    "function": "positions",
    "split": "detailed",
@@ -1372,27 +1414,6 @@
    "centrality": "engaged",
    "confidence": "high",
    "evidence": "fulltext"
-  },
-  {
-   "title": "Randomized instruction set emulation to disrupt binary code injection attacks",
-   "function": "adopts-idea",
-   "split": "detailed",
-   "year": 2003,
-   "authors": "Elena Gabriela Barrantes, David H. Ackley, Stephanie Forrest et al.",
-   "url": "https://doi.org/10.1145/948109.948147",
-   "cited_by": 373,
-   "centrality": "engaged",
-   "confidence": "high",
-   "secondary": [
-    "detailed-citation"
-   ],
-   "evidence": "fulltext",
-   "prev_function": "positions",
-   "relabel": {
-    "by": "lineage verifier (quoted citing sentence)",
-    "date": "2026-10-12",
-    "evidence": "we borrow the solution used in [Kiriansky et al. 2002], monitoring all calls to the mprotect system call by checking their source and destination"
-   }
   },
   {
    "title": "From Hack to Elaborate Technique—A Survey on Binary Rewriting",
@@ -2256,27 +2277,6 @@
    "centrality": "peripheral",
    "confidence": "high",
    "evidence": "abstract"
-  },
-  {
-   "title": "Efficient Validation of Control Flow Integrity for Enhancing Computer System Security",
-   "function": "adopts-idea",
-   "split": "passing",
-   "year": 2010,
-   "authors": "Yong-joon Park",
-   "url": "https://doi.org/10.31274/etd-180810-1470",
-   "cited_by": 3,
-   "centrality": "peripheral",
-   "confidence": "low",
-   "secondary": [
-    "positions"
-   ],
-   "evidence": "abstract",
-   "prev_function": "exemplifies",
-   "relabel": {
-    "by": "lineage verifier (quoted citing sentence)",
-    "date": "2026-10-12",
-    "evidence": "similar to the one used in Program Shepherding [44], used in the prototype"
-   }
   },
   {
    "title": "Improving dynamic analysis with data flow analysis",
@@ -3757,17 +3757,6 @@
    "evidence": "fulltext"
   },
   {
-   "title": "Proceedings of the Twenty-Fourth ACM Symposium on Operating Systems Principles",
-   "function": "passing-citation",
-   "split": "passing",
-   "year": 2013,
-   "url": "https://doi.org/10.1145/2517349",
-   "cited_by": 82,
-   "centrality": "peripheral",
-   "confidence": "high",
-   "evidence": "fulltext"
-  },
-  {
    "title": "Security challenges in embedded systems",
    "function": "passing-citation",
    "split": "passing",
@@ -3939,19 +3928,6 @@
    "authors": "Shuo Tian, He Yeping, Baozeng Ding",
    "url": "https://doi.org/10.1007/978-3-642-29101-2_20",
    "cited_by": 5,
-   "centrality": "peripheral",
-   "confidence": "high",
-   "evidence": "fulltext"
-  },
-  {
-   "title": "Principles of Security and Trust: First International Conference, POST 2012, Held as Part of the European Joint Conferences on Theory and Practice of Software, ETAPS 2012, Tallinn, Estonia, March 24 - April 1, 2012, Proceedings",
-   "function": "passing-citation",
-   "split": "passing",
-   "year": 2012,
-   "venue": "Lecture notes in computer science",
-   "authors": "Philippe Darondeau, Eike Best",
-   "url": "https://doi.org/10.1007/978-3-642-28641-4",
-   "cited_by": 15,
    "centrality": "peripheral",
    "confidence": "high",
    "evidence": "fulltext"
@@ -7002,22 +6978,6 @@
    "url": "https://openalex.org/W2340917023",
    "cited_by": 0,
    "evidence": "title_only"
-  },
-  {
-   "title": "ROPdefender: A Detection Tool to Defend Against Return-Oriented Programming Attacks",
-   "function": "adopts-idea",
-   "split": null,
-   "year": 2010,
-   "authors": "At Bochum",
-   "url": "https://openalex.org/W3146301262",
-   "cited_by": 31,
-   "evidence": "title_only",
-   "prev_function": "unclassified",
-   "relabel": {
-    "by": "lineage verifier (quoted citing sentence)",
-    "date": "2026-10-12",
-    "evidence": "we aimed to adopt already existing techniques such as shadow stack [15, 59, 26] for return addresses, and the concept of binary instrumentation as used in taint tracking [47, 17] or return address protection [29, 16, 37]"
-   }
   },
   {
    "title": "Security of Software on Mobile Devices",

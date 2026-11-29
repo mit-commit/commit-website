@@ -1,16 +1,93 @@
 {
  "schema": 1,
  "key": "babb:fccm:1999",
- "generated": "2026-11-27",
+ "generated": "2026-11-28",
  "codebook": "0.2",
  "counts": {
   "records_raw": 167,
   "works": 132,
   "commit": 3,
-  "judged": 101,
+  "judged": 102,
   "gscholar": null
  },
  "citations": [
+  {
+   "title": "Making HLS a Bit Wiser: From Standard High-Level Datatypes to Arbitrary Low-Level Bitwidths",
+   "function": "extends",
+   "split": "detailed",
+   "year": 2017,
+   "venue": "TSpace (University of Toronto)",
+   "authors": "Hsuan Hsiao",
+   "url": "https://openalex.org/W2766806672",
+   "cited_by": 0,
+   "centrality": "peripheral",
+   "confidence": "medium",
+   "flags": [
+    "polluted-contexts"
+   ],
+   "evidence": "contexts",
+   "prev_function": "supports-claim",
+   "relabel": {
+    "by": "lineage verifier (quoted citing sentence)",
+    "date": "2026-10-12",
+    "evidence": "Title/abstract: “From Standard High-Level Datatypes to Arbitrary Low-Level Bitwidths”"
+   }
+  },
+  {
+   "title": "BitValue Inference: Detecting and Exploiting Narrow Bitwidth Computations",
+   "function": "extends",
+   "split": "detailed",
+   "year": 2000,
+   "venue": "Lecture notes in computer science",
+   "authors": "Mihai Budiu, Majd Sakr, K. S. Walker et al.",
+   "url": "https://doi.org/10.1007/3-540-44520-x_137",
+   "cited_by": 80,
+   "centrality": "peripheral",
+   "confidence": "medium",
+   "evidence": "contexts",
+   "prev_function": "passing-citation",
+   "relabel": {
+    "by": "lineage verifier (quoted citing sentence)",
+    "date": "2026-10-12",
+    "evidence": "Title/abstract: “BitValue Inference: Detecting and Exploiting Narrow Bitwidth Computations”"
+   }
+  },
+  {
+   "title": "Detecting and Exploiting Narrow Bitwidth Computations",
+   "function": "extends",
+   "split": "detailed",
+   "year": 1999,
+   "authors": "M. Budiu, S. Goldstein",
+   "url": "https://www.semanticscholar.org/paper/bab6e214d3d101a6d8efcc37c74212c2e13e8fe9",
+   "cited_by": 5,
+   "centrality": "peripheral",
+   "confidence": "medium",
+   "evidence": "contexts",
+   "prev_function": "supports-claim",
+   "relabel": {
+    "by": "lineage verifier (quoted citing sentence)",
+    "date": "2026-10-12",
+    "evidence": "Title/abstract: “Detecting and Exploiting Narrow Bitwidth Computations”"
+   }
+  },
+  {
+   "title": "Variable precision analysis for fpga synthesis",
+   "function": "uses-tool",
+   "split": "detailed",
+   "year": 2004,
+   "authors": "Mark L. Chang, S. Hauck",
+   "url": "https://www.semanticscholar.org/paper/b45cde6619accf90b5521416c4243fb0932d5d07",
+   "cited_by": 5,
+   "centrality": "peripheral",
+   "confidence": "medium",
+   "evidence": "contexts",
+   "prev_function": "detailed-citation",
+   "relabel": {
+    "by": "lineage verifier (quoted citing sentence)",
+    "date": "2026-10-12",
+    "evidence": "Integration with the DeepC Silicon Compiler [5] to apply Bitwise to hardware designs."
+   }
+  },
   {
    "title": "Pointer analysis for structured parallel programs",
    "function": "uses-tool",
@@ -324,28 +401,6 @@
    "evidence": "abstract"
   },
   {
-   "title": "Making HLS a Bit Wiser: From Standard High-Level Datatypes to Arbitrary Low-Level Bitwidths",
-   "function": "extends",
-   "split": "detailed",
-   "year": 2017,
-   "venue": "TSpace (University of Toronto)",
-   "authors": "Hsuan Hsiao",
-   "url": "https://openalex.org/W2766806672",
-   "cited_by": 0,
-   "centrality": "peripheral",
-   "confidence": "medium",
-   "flags": [
-    "polluted-contexts"
-   ],
-   "evidence": "contexts",
-   "prev_function": "supports-claim",
-   "relabel": {
-    "by": "lineage verifier (quoted citing sentence)",
-    "date": "2026-10-12",
-    "evidence": "Title/abstract: “From Standard High-Level Datatypes to Arbitrary Low-Level Bitwidths”"
-   }
-  },
-  {
    "title": "An architecture and compiler for scalable on-chip communication",
    "function": "supports-claim",
    "split": "detailed",
@@ -414,24 +469,6 @@
     "polluted-contexts"
    ],
    "evidence": "contexts"
-  },
-  {
-   "title": "Detecting and Exploiting Narrow Bitwidth Computations",
-   "function": "extends",
-   "split": "detailed",
-   "year": 1999,
-   "authors": "M. Budiu, S. Goldstein",
-   "url": "https://www.semanticscholar.org/paper/bab6e214d3d101a6d8efcc37c74212c2e13e8fe9",
-   "cited_by": 5,
-   "centrality": "peripheral",
-   "confidence": "medium",
-   "evidence": "contexts",
-   "prev_function": "supports-claim",
-   "relabel": {
-    "by": "lineage verifier (quoted citing sentence)",
-    "date": "2026-10-12",
-    "evidence": "Title/abstract: “Detecting and Exploiting Narrow Bitwidth Computations”"
-   }
   },
   {
    "title": "Programming FPGAs for Economics: An Introduction to Electrical Engineering Economics",
@@ -563,6 +600,23 @@
    "evidence": "contexts"
   },
   {
+   "title": "FlexCache: A Framework for Flexible Compiler Generated Data Caching",
+   "function": "exemplifies",
+   "split": "passing",
+   "year": 2001,
+   "venue": "Lecture notes in computer science",
+   "authors": "Csaba Andras Moritz, Matthew I. Frank, Saman Amarasinghe",
+   "url": "https://doi.org/10.1007/3-540-44570-6_9",
+   "cited_by": 37,
+   "centrality": "peripheral",
+   "confidence": "high",
+   "flags": [
+    "own-group"
+   ],
+   "evidence": "fulltext",
+   "commit": true
+  },
+  {
    "title": "Greendroid: Exploring the next evolution in smartphone application processors",
    "function": "detailed-citation",
    "split": "detailed",
@@ -626,24 +680,6 @@
    "centrality": "peripheral",
    "confidence": "high",
    "evidence": "fulltext"
-  },
-  {
-   "title": "Variable precision analysis for fpga synthesis",
-   "function": "uses-tool",
-   "split": "detailed",
-   "year": 2004,
-   "authors": "Mark L. Chang, S. Hauck",
-   "url": "https://www.semanticscholar.org/paper/b45cde6619accf90b5521416c4243fb0932d5d07",
-   "cited_by": 5,
-   "centrality": "peripheral",
-   "confidence": "medium",
-   "evidence": "contexts",
-   "prev_function": "detailed-citation",
-   "relabel": {
-    "by": "lineage verifier (quoted citing sentence)",
-    "date": "2026-10-12",
-    "evidence": "Integration with the DeepC Silicon Compiler [5] to apply Bitwise to hardware designs."
-   }
   },
   {
    "title": "Bridging the Gap between Compilation and Synthesis in the DEFACTO System",
@@ -1342,25 +1378,6 @@
    "evidence": "contexts"
   },
   {
-   "title": "BitValue Inference: Detecting and Exploiting Narrow Bitwidth Computations",
-   "function": "extends",
-   "split": "passing",
-   "year": 2000,
-   "venue": "Lecture notes in computer science",
-   "authors": "Mihai Budiu, Majd Sakr, K. S. Walker et al.",
-   "url": "https://doi.org/10.1007/3-540-44520-x_137",
-   "cited_by": 80,
-   "centrality": "peripheral",
-   "confidence": "medium",
-   "evidence": "contexts",
-   "prev_function": "passing-citation",
-   "relabel": {
-    "by": "lineage verifier (quoted citing sentence)",
-    "date": "2026-10-12",
-    "evidence": "Title/abstract: “BitValue Inference: Detecting and Exploiting Narrow Bitwidth Computations”"
-   }
-  },
-  {
    "title": "On Availability of Bit-Narrow Operations in General-Purpose Applications",
    "function": "passing-citation",
    "split": "passing",
@@ -1530,24 +1547,6 @@
     "polluted-contexts"
    ],
    "evidence": "abstract"
-  },
-  {
-   "title": "FlexCache: A Framework for Flexible Compiler Generated Data Caching",
-   "function": "unknown",
-   "split": null,
-   "year": 2001,
-   "venue": "Lecture notes in computer science",
-   "authors": "Csaba Andras Moritz, Matthew I. Frank, Saman Amarasinghe",
-   "url": "https://doi.org/10.1007/3-540-44570-6_9",
-   "cited_by": 37,
-   "secondary": [
-    "passing-citation"
-   ],
-   "flags": [
-    "own-group"
-   ],
-   "evidence": "fulltext",
-   "commit": true
   },
   {
    "title": "Parallelization of MATLAB Applications for a Multi-FPGA System",

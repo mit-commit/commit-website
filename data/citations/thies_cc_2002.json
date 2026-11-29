@@ -1,15 +1,16 @@
 {
  "schema": 1,
  "key": "thies:cc:2002",
- "generated": "2026-08-24",
+ "generated": "2026-11-28",
  "codebook": "0.2",
  "counts": {
-  "records_raw": 1652,
-  "works": 1361,
-  "commit": 39,
-  "judged": 883,
+  "records_raw": 1753,
+  "works": 1452,
+  "commit": 38,
+  "judged": 980,
   "gscholar": null
  },
+ "reception": "Beyond the project, the citing literature engaged both halves of the work. The compiler and its programs served as infrastructure across the field: sketching-based synthesis took bit-streaming StreamIt programs as its input domain, and a line of mapping work \u2014 partitioning streaming parallelism for multicores, software-pipelined execution on GPUs, Flextream's adaptive compilation, Sponge, and Optimus's synthesis to FPGAs \u2014 compiled or scheduled StreamIt programs onto nearly every parallel substrate of its era. Several manycore projects adopted the language outright as their input format.\n\nThe paper's most distinctive afterlife belongs to its benchmark suite. Dozens of evaluations across compilers and architectures run on the StreamIt benchmarks \u2014 often through the STR2RTS refactoring, itself a paper about the suite \u2014 so the workloads outlived the compiler as the streaming community's shared reference set. In the surrounding literature the language appears as the canonical member of lists of streaming languages, alongside the dataflow work it descends from.",
  "citations": [
   {
    "title": "Extending dataflow programs for guaranteed throughput.",
@@ -298,6 +299,24 @@
     "polluted-contexts"
    ],
    "evidence": "contexts"
+  },
+  {
+   "title": "Integrated Software Synthesis for Signal Processing Applications",
+   "function": "extends",
+   "split": "detailed",
+   "cited_by": 1,
+   "year": 2006,
+   "authors": "Ming-Yung Ko",
+   "url": "https://openalex.org/W763565936",
+   "centrality": "peripheral",
+   "confidence": "medium",
+   "evidence": "contexts",
+   "prev_function": "detailed-citation",
+   "relabel": {
+    "by": "lineage verifier (quoted citing sentence)",
+    "date": "2026-10-12",
+    "evidence": "This work is part of the StreamIt language [55] for developing streaming applications."
+   }
   },
   {
    "title": "A Productive Programming Environment for Stream Computing",
@@ -688,6 +707,19 @@
    "evidence": "contexts"
   },
   {
+   "title": "On-Chip-Netzwerk-Architekturen f\u00fcr eingebettete hierarchische Multiprozessoren",
+   "function": "uses-tool",
+   "split": "detailed",
+   "cited_by": 0,
+   "year": 2019,
+   "venue": "PUB \u2013 Publications at Bielefeld University (Bielefeld University)",
+   "authors": "Johannes Ax",
+   "url": "https://doi.org/10.4119/unibi/2937273",
+   "centrality": "engaged",
+   "confidence": "high",
+   "evidence": "fulltext"
+  },
+  {
    "title": "Development of Energy Models for Design Space Exploration of Embedded Many-Core Systems",
    "function": "uses-tool",
    "split": "detailed",
@@ -781,6 +813,22 @@
    "evidence": "fulltext"
   },
   {
+   "title": "Entwurfsraumexploration eng gekoppelter paralleler Rechnerarchitekturen",
+   "function": "uses-tool",
+   "split": "detailed",
+   "cited_by": 1,
+   "year": 2016,
+   "venue": "PUB \u2013 Publications at Bielefeld University (Bielefeld University)",
+   "authors": "Gregor Sievers",
+   "url": "https://doi.org/10.13140/rg.2.2.17032.01282",
+   "centrality": "core",
+   "confidence": "high",
+   "secondary": [
+    "detailed-citation"
+   ],
+   "evidence": "fulltext"
+  },
+  {
    "title": "Generalized cache tiling for dataflow programs",
    "function": "uses-tool",
    "split": "detailed",
@@ -870,6 +918,22 @@
     "uses-benchmark"
    ],
    "evidence": "contexts"
+  },
+  {
+   "title": "Hybrid scheduling of streaming applications to account for interprocessor communication in embedded manycores",
+   "function": "uses-tool",
+   "split": "detailed",
+   "cited_by": 0,
+   "year": 2015,
+   "venue": "theses.fr (ABES)",
+   "authors": "Amira Dkhil",
+   "url": "https://doi.org/10.70675/e18232bcz43c6z4d1fz8260ze5b76657ee33",
+   "centrality": "engaged",
+   "confidence": "high",
+   "secondary": [
+    "detailed-citation"
+   ],
+   "evidence": "fulltext"
   },
   {
    "title": "LaminarIR: compile-time queues for structured streams",
@@ -1035,6 +1099,41 @@
    "centrality": "core",
    "confidence": "high",
    "evidence": "contexts"
+  },
+  {
+   "title": "Compiling high throughput network processors",
+   "function": "uses-tool",
+   "split": "detailed",
+   "cited_by": 12,
+   "year": 2012,
+   "venue": "Symposium on Field Programmable Gate Arrays",
+   "authors": "Maysam Lavasani, Larry Dennison, Derek Chiou",
+   "url": "https://doi.org/10.1145/2145694.2145709",
+   "centrality": "peripheral",
+   "confidence": "high",
+   "evidence": "contexts",
+   "prev_function": "detailed-citation",
+   "relabel": {
+    "by": "lineage verifier (quoted citing sentence)",
+    "date": "2026-10-12",
+    "evidence": "Optimus maps StreamIt [35] applications, that are described using streaming graph and filter kernels, to FPGAs."
+   }
+  },
+  {
+   "title": "Sponge: portable stream programming on graphics engines",
+   "function": "uses-tool",
+   "split": "detailed",
+   "cited_by": 0,
+   "year": 2012,
+   "venue": "ACM SIGPLAN Notices",
+   "authors": "Amir H. Hormati, Mehrzad Samadi, Mark Woh et al.",
+   "url": "https://doi.org/10.1145/2248487.1950409",
+   "centrality": "core",
+   "confidence": "high",
+   "secondary": [
+    "positions"
+   ],
+   "evidence": "fulltext"
   },
   {
    "title": "Unrolling and retiming of stream applications onto embedded multicore processors",
@@ -1473,6 +1572,25 @@
    "evidence": "contexts"
   },
   {
+   "title": "SongC: A Compiler for Hybrid Near-Memory and In-Memory Many-Core Architecture",
+   "function": "adopts-idea",
+   "split": "detailed",
+   "cited_by": 8,
+   "year": 2023,
+   "venue": "IEEE Transactions on Computers",
+   "authors": "Junfeng Lin, Huanyu Qu, Songchen Ma et al.",
+   "url": "https://doi.org/10.1109/tc.2023.3311948",
+   "centrality": "engaged",
+   "confidence": "high",
+   "evidence": "contexts",
+   "prev_function": "positions",
+   "relabel": {
+    "by": "lineage verifier (quoted citing sentence)",
+    "date": "2026-10-12",
+    "evidence": "The compiler [38] for StreaMIT [39] includes partitioning to adjust the granularity of stream graphs and layout to assign graph nodes to hardware computation units (by our arranger), and scheduling to generate static communication patterns (by our orchestrator)"
+   }
+  },
+  {
    "title": "Domain-Specific Language Abstractions for Compression",
    "function": "adopts-idea",
    "split": "detailed",
@@ -1486,6 +1604,21 @@
    "confidence": "high",
    "secondary": [
     "exemplifies"
+   ],
+   "evidence": "contexts"
+  },
+  {
+   "title": "PReGO: a generative methodology for satisfying real-time requirements on COTS-based systems",
+   "function": "adopts-idea",
+   "split": "detailed",
+   "cited_by": 0,
+   "year": 2020,
+   "authors": "Benjamin Rouxel, B. \u00c5kesson",
+   "url": "https://www.semanticscholar.org/paper/aa147b1a3f7a69c6241b984bd18420a23cf822df",
+   "centrality": "engaged",
+   "confidence": "high",
+   "secondary": [
+    "detailed-citation"
    ],
    "evidence": "contexts"
   },
@@ -1517,6 +1650,23 @@
     "positions"
    ],
    "evidence": "contexts"
+  },
+  {
+   "title": "A Fine-grain Parallel Execution Model for Homogeneous/Heterogeneous Many-core Systems",
+   "function": "adopts-idea",
+   "split": "detailed",
+   "cited_by": 0,
+   "year": 2018,
+   "venue": "eScholarship (California Digital Library)",
+   "authors": "Tongsheng Geng",
+   "url": "https://openalex.org/W2933178321",
+   "centrality": "engaged",
+   "confidence": "high",
+   "secondary": [
+    "positions",
+    "detailed-citation"
+   ],
+   "evidence": "fulltext"
   },
   {
    "title": "Scanner",
@@ -1644,6 +1794,24 @@
     "positions"
    ],
    "evidence": "contexts"
+  },
+  {
+   "title": "Libra: Achieving Efficient Instruction- and Data- Parallel Execution for Mobile Applications.",
+   "function": "adopts-idea",
+   "split": "detailed",
+   "cited_by": 0,
+   "year": 2013,
+   "authors": "Yongjun Park",
+   "url": "https://www.semanticscholar.org/paper/d1ea39ba7719d02d32806f1dcad6b4851e30c9fa",
+   "centrality": "peripheral",
+   "confidence": "high",
+   "evidence": "contexts",
+   "prev_function": "positions",
+   "relabel": {
+    "by": "lineage verifier (quoted citing sentence)",
+    "date": "2026-10-12",
+    "evidence": "we focus on stream-style C code where a program is represented as a set of autonomous actors (also called filters) that operate on data and communicate through first-in first-out data channels [87]"
+   }
   },
   {
    "title": "MOMA: Mapping of memory-intensive software-pipelined applications for systems with multiple memory controllers",
@@ -1798,6 +1966,25 @@
    "centrality": "peripheral",
    "confidence": "medium",
    "evidence": "contexts"
+  },
+  {
+   "title": "Minimizing expected energy consumption for streaming applications with linear dependencies on chip multiprocessors",
+   "function": "adopts-idea",
+   "split": "detailed",
+   "cited_by": 2,
+   "year": 2009,
+   "venue": "2009 IEEE International Symposium on Industrial Embedded Systems",
+   "authors": "Ahmed Abousamra, Rami Melhem, Daniel Moss\u00e9",
+   "url": "https://doi.org/10.1109/sies.2009.5196201",
+   "centrality": "peripheral",
+   "confidence": "medium",
+   "evidence": "contexts",
+   "prev_function": "detailed-citation",
+   "relabel": {
+    "by": "lineage verifier (quoted citing sentence)",
+    "date": "2026-10-12",
+    "evidence": "We assume the program for each task follows stream programming style [18]"
+   }
   },
   {
    "title": "Stream Compilation for Real-Time Embedded Multicore Systems",
@@ -2021,6 +2208,49 @@
    "evidence": "contexts"
   },
   {
+   "title": "Deployment of loop-intensive applications on heterogeneous multiprocessor architectures",
+   "function": "uses-benchmark",
+   "split": "detailed",
+   "cited_by": 0,
+   "year": 2020,
+   "venue": "theses.fr (ABES)",
+   "authors": "Philippe Glanon",
+   "url": "https://doi.org/10.70675/a54daae5z5f73z4642zb7b6z977855f1da8d",
+   "centrality": "engaged",
+   "confidence": "high",
+   "evidence": "fulltext"
+  },
+  {
+   "title": "Energy-Constrained Real-Time Systems and Their Worst-Case Analyses",
+   "function": "uses-benchmark",
+   "split": "detailed",
+   "cited_by": 6,
+   "year": 2020,
+   "venue": "OPUS FAU (Kooperativer Bibliotheksverbund Berlin-Brandenburg (KOBV), on behalf of the Universit\u00e4tsbibliothek Erlangen-N\u00fcrnberg)",
+   "authors": "Peter W\u00e4gemann",
+   "url": "https://openalex.org/W3136942658",
+   "centrality": "peripheral",
+   "confidence": "medium",
+   "evidence": "fulltext"
+  },
+  {
+   "title": "Modeling, Scheduling, Pipelining and Configuration of Synchronous Dataflow Graphs with Throughput Constraints",
+   "function": "uses-benchmark",
+   "split": "detailed",
+   "cited_by": 2,
+   "year": 2020,
+   "venue": "theses.fr (ABES)",
+   "authors": "Alexandre Honorat",
+   "url": "https://doi.org/10.70675/6f1bb95ez3f2fz485fz94f7z7b9e2575e76a",
+   "centrality": "engaged",
+   "confidence": "high",
+   "secondary": [
+    "exemplifies",
+    "supports-claim"
+   ],
+   "evidence": "fulltext"
+  },
+  {
    "title": "Scheduling of Synchronous Dataflow Graphs with Partially Periodic Real-Time Constraints",
    "function": "uses-benchmark",
    "split": "detailed",
@@ -2060,6 +2290,19 @@
    "secondary": [
     "positions"
    ],
+   "evidence": "fulltext"
+  },
+  {
+   "title": "MPVUE - plataforma multiprocessador em chip para vis\u00e3o computacional",
+   "function": "uses-benchmark",
+   "split": "detailed",
+   "cited_by": 1,
+   "year": 2019,
+   "venue": "LA Referencia (Red Federada de Repositorios Institucionales de Publicaciones Cient\u00edficas)",
+   "authors": "Gustavo Ilha",
+   "url": "https://openalex.org/W3000258588",
+   "centrality": "engaged",
+   "confidence": "high",
    "evidence": "fulltext"
   },
   {
@@ -2129,6 +2372,38 @@
     "lineage"
    ],
    "evidence": "contexts"
+  },
+  {
+   "title": "Minimising communication costs impact when scheduling real-time applications on multi-core architectures",
+   "function": "uses-benchmark",
+   "split": "detailed",
+   "cited_by": 3,
+   "year": 2018,
+   "venue": "HAL",
+   "authors": "Benjamin Rouxel",
+   "url": "https://openalex.org/W2908326617",
+   "centrality": "engaged",
+   "confidence": "high",
+   "secondary": [
+    "exemplifies"
+   ],
+   "evidence": "fulltext"
+  },
+  {
+   "title": "Minimising shared resource contention when scheduling real-time applications on multi-core architectures",
+   "function": "uses-benchmark",
+   "split": "detailed",
+   "cited_by": 0,
+   "year": 2018,
+   "venue": "theses.fr (ABES)",
+   "authors": "Benjamin Rouxel",
+   "url": "https://doi.org/10.70675/714cfccfz5715z4059zacfbzdf7c8d93a2d1",
+   "centrality": "engaged",
+   "confidence": "high",
+   "secondary": [
+    "exemplifies"
+   ],
+   "evidence": "fulltext"
   },
   {
    "title": "On the Design of Minimal-Cost Pipeline Systems Satisfying Hard/Soft Real-Time Constraints",
@@ -2542,6 +2817,19 @@
    "evidence": "contexts"
   },
   {
+   "title": "\ub9e4\ub2c8\ucf54\uc5b4 \uac00\uc18d\uae30\uc758 \uacb0\ud568\uc744 \uace0\ub824\ud55c \ud0dc\uc2a4\ud06c \ub9e4\ud551 \ubc0f \uc790\uc6d0 \uad00\ub9ac \uae30\ubc95",
+   "function": "uses-benchmark",
+   "split": "detailed",
+   "cited_by": 0,
+   "year": 2014,
+   "venue": "Seoul National University Open Repository (Seoul National University)",
+   "authors": "\uc774\ucc2c\ud76c",
+   "url": "https://openalex.org/W7169964115",
+   "centrality": "peripheral",
+   "confidence": "high",
+   "evidence": "fulltext"
+  },
+  {
    "title": "Automatic Mapping of Stream Programs on Multicore Architectures",
    "function": "uses-benchmark",
    "split": "detailed",
@@ -2710,6 +2998,23 @@
     "polluted-contexts"
    ],
    "evidence": "abstract+contexts"
+  },
+  {
+   "title": "Orchestration by approximation: mapping stream programs onto multicore architectures",
+   "function": "uses-benchmark",
+   "split": "detailed",
+   "cited_by": 2,
+   "year": 2012,
+   "venue": "ACM SIGPLAN Notices",
+   "authors": "Sardar M. Farhad, Yousun Ko, Bernd Burgstaller et al.",
+   "url": "https://doi.org/10.1145/2248487.1950406",
+   "centrality": "core",
+   "confidence": "high",
+   "secondary": [
+    "uses-tool",
+    "positions"
+   ],
+   "evidence": "fulltext"
   },
   {
    "title": "Reusable Software Infrastructure for Stream Processing",
@@ -2948,6 +3253,24 @@
    "evidence": "contexts"
   },
   {
+   "title": "Streamflex: high-throughput stream programming in java",
+   "function": "uses-benchmark",
+   "split": "detailed",
+   "cited_by": 34,
+   "year": 2007,
+   "venue": "ACM SIGPLAN Notices",
+   "authors": "Jesper Honig Spring, Jean Privat, Rachid Guerraoui et al.",
+   "url": "https://doi.org/10.1145/1297105.1297043",
+   "centrality": "engaged",
+   "confidence": "high",
+   "secondary": [
+    "adopts-idea",
+    "positions",
+    "detailed-citation"
+   ],
+   "evidence": "fulltext"
+  },
+  {
    "title": "Increasing hardware efficiency with multifunction loop accelerators",
    "function": "uses-benchmark",
    "split": "detailed",
@@ -3034,6 +3357,22 @@
    "evidence": "contexts"
   },
   {
+   "title": "A Compilation Model for Divergent Parallel Workloads",
+   "function": "positions",
+   "split": "detailed",
+   "cited_by": 0,
+   "year": 2026,
+   "venue": "arXiv",
+   "authors": "Alexander J Root, Christophe Gyurgyik, Devanshu Ladsaria et al.",
+   "url": "https://doi.org/10.48550/arxiv.2611.22183",
+   "centrality": "engaged",
+   "confidence": "high",
+   "secondary": [
+    "detailed-citation"
+   ],
+   "evidence": "fulltext"
+  },
+  {
    "title": "Automating Transformation Strategy via Attributed Graphs for Process Network Parallelization",
    "function": "positions",
    "split": "detailed",
@@ -3045,6 +3384,22 @@
    "centrality": "peripheral",
    "confidence": "high",
    "evidence": "abstract+contexts"
+  },
+  {
+   "title": "Modeling and dynamic optimization of software defined radio chains on heterogeneous architectures",
+   "function": "positions",
+   "split": "detailed",
+   "cited_by": 0,
+   "year": 2025,
+   "venue": "theses.fr (ABES)",
+   "authors": "Diane Orhan",
+   "url": "https://doi.org/10.70675/8a75edf1zd382z4f2czb94bz90318a5aa334",
+   "centrality": "engaged",
+   "confidence": "high",
+   "secondary": [
+    "exemplifies"
+   ],
+   "evidence": "fulltext"
   },
   {
    "title": "Streaming Tensor Program: A streaming abstraction for dynamic parallelism",
@@ -3079,6 +3434,21 @@
    "evidence": "contexts"
   },
   {
+   "title": "Tagungsband des 23. Kolloquium Programmiersprachen und Grundlagen der Programmierung",
+   "function": "positions",
+   "split": "detailed",
+   "cited_by": 1,
+   "year": 2025,
+   "authors": "Stefan Brunthaler",
+   "url": "https://doi.org/10.18726/154170",
+   "centrality": "engaged",
+   "confidence": "high",
+   "secondary": [
+    "detailed-citation"
+   ],
+   "evidence": "fulltext"
+  },
+  {
    "title": "Hardware-Accelerator Design by Composition: Dataflow Component Interfaces With Tydi-Chisel",
    "function": "positions",
    "split": "detailed",
@@ -3092,6 +3462,19 @@
    "evidence": "contexts"
   },
   {
+   "title": "Enabling domain platform design for streaming applications: a holistic approach",
+   "function": "positions",
+   "split": "detailed",
+   "cited_by": 0,
+   "year": 2023,
+   "venue": "Digital Repository Service (Northeastern University)",
+   "authors": "Bruno Morais",
+   "url": "https://doi.org/10.17760/d20621558",
+   "centrality": "peripheral",
+   "confidence": "high",
+   "evidence": "fulltext"
+  },
+  {
    "title": "Phloem: Automatic Acceleration of Irregular Applications with Fine-Grain Pipeline Parallelism",
    "function": "positions",
    "split": "detailed",
@@ -3103,25 +3486,6 @@
    "centrality": "peripheral",
    "confidence": "high",
    "evidence": "contexts"
-  },
-  {
-   "title": "SongC: A Compiler for Hybrid Near-Memory and In-Memory Many-Core Architecture",
-   "function": "adopts-idea",
-   "split": "detailed",
-   "cited_by": 8,
-   "year": 2023,
-   "venue": "IEEE Transactions on Computers",
-   "authors": "Junfeng Lin, Huanyu Qu, Songchen Ma et al.",
-   "url": "https://doi.org/10.1109/tc.2023.3311948",
-   "centrality": "engaged",
-   "confidence": "high",
-   "evidence": "contexts",
-   "prev_function": "positions",
-   "relabel": {
-    "by": "lineage verifier (quoted citing sentence)",
-    "date": "2026-10-12",
-    "evidence": "The compiler [38] for StreaMIT [39] includes partitioning to adjust the granularity of stream graphs and layout to assign graph nodes to hardware computation units (by our arranger), and scheduling to generate static communication patterns (by our orchestrator)"
-   }
   },
   {
    "title": "Tydi-Chisel: Collaborative and Interface-Driven Data-Streaming Accelerators",
@@ -3322,6 +3686,22 @@
    "evidence": "contexts"
   },
   {
+   "title": "Proposta de Suporte ao Paralelismo de GPU na SPar",
+   "function": "positions",
+   "split": "detailed",
+   "cited_by": 1,
+   "year": 2019,
+   "venue": "Anais da Escola Regional de Alto Desempenho da Regi\u00e3o Sul (ERAD-RS)",
+   "authors": "Dalvan Griebler, Luiz Gustavo Fernandes, Dinei A. Rockenbach",
+   "url": "https://openalex.org/W3211627196",
+   "centrality": "engaged",
+   "confidence": "high",
+   "secondary": [
+    "exemplifies"
+   ],
+   "evidence": "fulltext"
+  },
+  {
    "title": "Verifying parallel dataflow transformations with model checking and its application to FPGAs",
    "function": "positions",
    "split": "detailed",
@@ -3372,6 +3752,19 @@
    "centrality": "peripheral",
    "confidence": "high",
    "evidence": "contexts"
+  },
+  {
+   "title": "HPVM: heterogeneous parallel virtual machine",
+   "function": "positions",
+   "split": "detailed",
+   "cited_by": 15,
+   "year": 2018,
+   "venue": "ACM SIGPLAN Notices",
+   "authors": "Maria Kotsifakou, Prakalp Srivastava, Matthew D. Sinclair et al.",
+   "url": "https://doi.org/10.1145/3200691.3178493",
+   "centrality": "engaged",
+   "confidence": "high",
+   "evidence": "fulltext"
   },
   {
    "title": "Portable Programming with RAPID",
@@ -3576,6 +3969,39 @@
    "evidence": "contexts"
   },
   {
+   "title": "Designing for the simple case in a parallel scripting language",
+   "function": "positions",
+   "split": "detailed",
+   "cited_by": 0,
+   "year": 2015,
+   "venue": "UR Research (University of Rochester)",
+   "authors": "Lu, Li, Michael L. Scott",
+   "url": "https://openalex.org/W2520071046",
+   "centrality": "engaged",
+   "confidence": "high",
+   "secondary": [
+    "detailed-citation"
+   ],
+   "evidence": "fulltext"
+  },
+  {
+   "title": "Generating irregular data-stream accelerators : methodology and applications",
+   "function": "positions",
+   "split": "detailed",
+   "cited_by": 3,
+   "year": 2015,
+   "venue": "Texas ScholarWorks (Texas Digital Library)",
+   "authors": "Maysam Lavasani",
+   "url": "https://doi.org/10.15781/t25k5c",
+   "centrality": "engaged",
+   "confidence": "high",
+   "secondary": [
+    "detailed-citation",
+    "adopts-idea"
+   ],
+   "evidence": "fulltext"
+  },
+  {
    "title": "Ohua",
    "function": "positions",
    "split": "detailed",
@@ -3598,6 +4024,22 @@
    "url": "https://doi.org/10.7936/k7w37tkj",
    "centrality": "peripheral",
    "confidence": "high",
+   "evidence": "contexts"
+  },
+  {
+   "title": "Open Archive TOULOUSE Archive Ouverte (OATAO)",
+   "function": "positions",
+   "split": "detailed",
+   "cited_by": 0,
+   "year": 2015,
+   "authors": "Amira Dkhil, XuanKhanh Do, Paul Dubrulle et al.",
+   "url": "https://www.semanticscholar.org/paper/c2064067c9d101c48efdcbcc937445fbbe612841",
+   "centrality": "engaged",
+   "confidence": "high",
+   "secondary": [
+    "uses-benchmark",
+    "detailed-citation"
+   ],
    "evidence": "contexts"
   },
   {
@@ -3651,6 +4093,34 @@
    "centrality": "peripheral",
    "confidence": "high",
    "evidence": "contexts"
+  },
+  {
+   "title": "An Extensible Parallel Computing Framework for Ultra-Fast X-Ray Imaging",
+   "function": "positions",
+   "split": "detailed",
+   "cited_by": 0,
+   "year": 2014,
+   "venue": "Repository KITopen (Karlsruhe Institute of Technology)",
+   "authors": "Matthias Vogelgesang",
+   "url": "https://doi.org/10.5445/ir/1000048019",
+   "centrality": "engaged",
+   "confidence": "high",
+   "evidence": "fulltext"
+  },
+  {
+   "title": "Compilation of SDR data-flow applications for dedicated MPSoC",
+   "function": "positions",
+   "split": "detailed",
+   "cited_by": 0,
+   "year": 2014,
+   "authors": "Micka\u00ebl Dardaillon",
+   "url": "https://openalex.org/W4400164027",
+   "centrality": "engaged",
+   "confidence": "high",
+   "secondary": [
+    "detailed-citation"
+   ],
+   "evidence": "fulltext"
   },
   {
    "title": "Deterministic galois",
@@ -3759,6 +4229,19 @@
    "evidence": "contexts"
   },
   {
+   "title": "Communication inter-c\u0153urs optimis\u00e9e pour le parall\u00e9lisme de flux.",
+   "function": "positions",
+   "split": "detailed",
+   "cited_by": 0,
+   "year": 2013,
+   "venue": "HAL",
+   "authors": "Thomas Preud'Homme",
+   "url": "https://openalex.org/W831826939",
+   "centrality": "peripheral",
+   "confidence": "high",
+   "evidence": "fulltext"
+  },
+  {
    "title": "CSense : A Stream-Processing Toolkit for Robust and High-rate Mobile Health Systems",
    "function": "positions",
    "split": "detailed",
@@ -3812,24 +4295,6 @@
    "evidence": "abstract+contexts"
   },
   {
-   "title": "Libra: Achieving Efficient Instruction- and Data- Parallel Execution for Mobile Applications.",
-   "function": "adopts-idea",
-   "split": "detailed",
-   "cited_by": 0,
-   "year": 2013,
-   "authors": "Yongjun Park",
-   "url": "https://www.semanticscholar.org/paper/d1ea39ba7719d02d32806f1dcad6b4851e30c9fa",
-   "centrality": "peripheral",
-   "confidence": "high",
-   "evidence": "contexts",
-   "prev_function": "positions",
-   "relabel": {
-    "by": "lineage verifier (quoted citing sentence)",
-    "date": "2026-10-12",
-    "evidence": "we focus on stream-style C code where a program is represented as a set of autonomous actors (also called filters) that operate on data and communicate through first-in first-out data channels [87]"
-   }
-  },
-  {
    "title": "Supporting Iteration in a Heterogeneous Data Flow Engine",
    "function": "positions",
    "split": "detailed",
@@ -3853,6 +4318,22 @@
    "centrality": "peripheral",
    "confidence": "high",
    "evidence": "contexts"
+  },
+  {
+   "title": "Deterministic execution for arbitrary multithreaded programs",
+   "function": "positions",
+   "split": "detailed",
+   "cited_by": 2,
+   "year": 2012,
+   "venue": "ResearchWorks at the University of Washington (University of Washington)",
+   "authors": "Lu\u00eds Ceze, Joseph L. Devietti",
+   "url": "https://openalex.org/W2284756213",
+   "centrality": "engaged",
+   "confidence": "high",
+   "secondary": [
+    "exemplifies"
+   ],
+   "evidence": "fulltext"
   },
   {
    "title": "Parallelism Reduction Based on Pattern Substitution in Dataflow Oriented Programming Languages",
@@ -3959,6 +4440,22 @@
    "centrality": "engaged",
    "confidence": "high",
    "evidence": "contexts"
+  },
+  {
+   "title": "Program generation for Intel AES new instructions",
+   "function": "positions",
+   "split": "detailed",
+   "cited_by": 0,
+   "year": 2011,
+   "venue": "Trinity's Access to Research Output (TARA) (Trinity College Dublin)",
+   "authors": "Raymond Manley",
+   "url": "https://openalex.org/W2835520238",
+   "centrality": "engaged",
+   "confidence": "high",
+   "secondary": [
+    "exemplifies"
+   ],
+   "evidence": "fulltext"
   },
   {
    "title": "SAPPHIRE middleware and software development kit for medical video analysis",
@@ -4237,6 +4734,21 @@
    "evidence": "contexts"
   },
   {
+   "title": "Exploiting reconfigurable heterogenous parallel architectures in a multitasking context",
+   "function": "positions",
+   "split": "detailed",
+   "cited_by": 0,
+   "year": 2009,
+   "authors": "\u0394\u03b7\u03bc\u03ae\u03c4\u03c1\u03b9\u03bf\u03c2 \u03a3\u03c5\u03c1\u03af\u03b2\u03b5\u03bb\u03b7\u03c2",
+   "url": "https://doi.org/10.12681/eadd/17425",
+   "centrality": "engaged",
+   "confidence": "high",
+   "secondary": [
+    "exemplifies"
+   ],
+   "evidence": "fulltext"
+  },
+  {
    "title": "Extracting Coarse-Grained Pipelined Parallelism Out of Sequential Applications for Parallel Processor Arrays",
    "function": "positions",
    "split": "detailed",
@@ -4404,6 +4916,22 @@
    "centrality": "peripheral",
    "confidence": "high",
    "evidence": "contexts"
+  },
+  {
+   "title": "Contributions to the Design of Reliable and Programmable High-Performance Systems: Principles, Interfaces, Algorithms and Tools",
+   "function": "positions",
+   "split": "detailed",
+   "cited_by": 0,
+   "year": 2007,
+   "venue": "HAL",
+   "authors": "Albert Cohen",
+   "url": "https://openalex.org/W2294869366",
+   "centrality": "engaged",
+   "confidence": "high",
+   "secondary": [
+    "detailed-citation"
+   ],
+   "evidence": "fulltext"
   },
   {
    "title": "DirectFlow: A Domain-Specific Language for Information-Flow Systems",
@@ -4682,6 +5210,22 @@
    "evidence": "contexts"
   },
   {
+   "title": "Eine Compiler-Infrastruktur f\u00fcr eingebettete Multicore-SoCs",
+   "function": "surveys",
+   "split": "detailed",
+   "cited_by": 0,
+   "year": 2019,
+   "venue": "RWTH Publications (RWTH Aachen)",
+   "authors": "Weihua, Sheng",
+   "url": "https://doi.org/10.18154/rwth-2019-11475",
+   "centrality": "engaged",
+   "confidence": "high",
+   "secondary": [
+    "exemplifies"
+   ],
+   "evidence": "fulltext"
+  },
+  {
    "title": "Analysis and coordination of mixed-criticality cyber-physical systems",
    "function": "surveys",
    "split": "detailed",
@@ -4893,6 +5437,19 @@
    "evidence": "contexts"
   },
   {
+   "title": "Multi-Core Embedded Systems",
+   "function": "surveys",
+   "split": "detailed",
+   "cited_by": 1,
+   "year": 2013,
+   "venue": "IGI Global eBooks",
+   "authors": "Ricardo Chessini Bose, Georgios Fourtounis, Naim Harb et al.",
+   "url": "https://doi.org/10.4018/978-1-4666-3922-5.ch019",
+   "centrality": "peripheral",
+   "confidence": "low",
+   "evidence": "abstract"
+  },
+  {
    "title": "Multi-GPU support on the marrow algorithmic skeleton framework",
    "function": "surveys",
    "split": "detailed",
@@ -4967,6 +5524,19 @@
    "evidence": "contexts"
   },
   {
+   "title": "Hardware/Software Partitioning of Dataflow Programs : Rapid Prototyping of Computer Systems in the CAL Actor Language",
+   "function": "surveys",
+   "split": "detailed",
+   "cited_by": 2,
+   "year": 2011,
+   "venue": "KTH Publication Database DiVA (KTH Royal Institute of Technology)",
+   "authors": "Boris Traskov",
+   "url": "https://openalex.org/W402229947",
+   "centrality": "engaged",
+   "confidence": "high",
+   "evidence": "fulltext"
+  },
+  {
    "title": "Array-OL with delays, a domain specific specification language for multidimensional intensive signal processing",
    "function": "surveys",
    "split": "detailed",
@@ -5019,6 +5589,22 @@
    "evidence": "contexts"
   },
   {
+   "title": "Optimisation des applications de traitement syst\u00e9matique intensives sur Systems-on-Chip",
+   "function": "surveys",
+   "split": "detailed",
+   "cited_by": 6,
+   "year": 2009,
+   "venue": "theses.fr (ABES)",
+   "authors": "Calin Glitia",
+   "url": "https://doi.org/10.70675/edb82c86zade8z4d53zac70z397eb9c83d97",
+   "centrality": "engaged",
+   "confidence": "high",
+   "secondary": [
+    "detailed-citation"
+   ],
+   "evidence": "fulltext"
+  },
+  {
    "title": "Block parallel programming for real-time applications on multi-core processors",
    "function": "surveys",
    "split": "detailed",
@@ -5047,6 +5633,19 @@
    "evidence": "contexts"
   },
   {
+   "title": "Acceleration of streaming applications on FPGAs: architectures, performance strategies and models",
+   "function": "supports-claim",
+   "split": "detailed",
+   "cited_by": 1,
+   "year": 2019,
+   "venue": "Ghent University Academic Bibliography (Ghent University)",
+   "authors": "Bruno da Silva",
+   "url": "https://openalex.org/W2973554569",
+   "centrality": "peripheral",
+   "confidence": "medium",
+   "evidence": "fulltext"
+  },
+  {
    "title": "Hardware Multithreaded Transactions",
    "function": "supports-claim",
    "split": "detailed",
@@ -5058,6 +5657,19 @@
    "centrality": "peripheral",
    "confidence": "medium",
    "evidence": "contexts"
+  },
+  {
+   "title": "Profile-guided memory layout: theory and practice",
+   "function": "supports-claim",
+   "split": "detailed",
+   "cited_by": 3,
+   "year": 2018,
+   "venue": "UR Research (University of Rochester)",
+   "authors": "Rahman Lavaee, Chen Ding",
+   "url": "https://openalex.org/W7134611536",
+   "centrality": "peripheral",
+   "confidence": "high",
+   "evidence": "fulltext"
   },
   {
    "title": "On resilient task allocation and scheduling with uncertain quality checkers",
@@ -5084,6 +5696,19 @@
    "centrality": "peripheral",
    "confidence": "high",
    "evidence": "abstract+contexts"
+  },
+  {
+   "title": "A methodology for hardware-software codesign",
+   "function": "supports-claim",
+   "split": "detailed",
+   "cited_by": 4,
+   "year": 2013,
+   "venue": "DSpace@MIT (Massachusetts Institute of Technology)",
+   "authors": "Arvind Johnson, Myron Decker King",
+   "url": "https://openalex.org/W2230006956",
+   "centrality": "peripheral",
+   "confidence": "medium",
+   "evidence": "fulltext"
   },
   {
    "title": "Automatic generation of hardware/software interfaces",
@@ -5125,6 +5750,60 @@
    "evidence": "contexts"
   },
   {
+   "title": "Programming & Implementation of Streaming Applications",
+   "function": "supports-claim",
+   "split": "detailed",
+   "cited_by": 1,
+   "year": 2005,
+   "venue": "Hogskolan Ihalmstad (Halmstad University)",
+   "authors": "Johnsson, Ola, Stenemo, Magnus, Zain-ul-Abdin,",
+   "url": "https://openalex.org/W7113033559",
+   "centrality": "peripheral",
+   "confidence": "medium",
+   "evidence": "fulltext"
+  },
+  {
+   "title": "KARate: An Algebraic Theory of Stream Rates",
+   "function": "exemplifies",
+   "split": "passing",
+   "cited_by": 0,
+   "year": 2026,
+   "venue": "eScholarship (California Digital Library)",
+   "authors": "Lucas Zou Du",
+   "url": "https://openalex.org/W7221489170",
+   "centrality": "peripheral",
+   "confidence": "high",
+   "secondary": [
+    "supports-claim"
+   ],
+   "evidence": "fulltext"
+  },
+  {
+   "title": "Practical State-Machine Replication for Small-Scale Systems",
+   "function": "exemplifies",
+   "split": "passing",
+   "cited_by": 0,
+   "year": 2026,
+   "authors": "Laura Lawniczak",
+   "url": "https://doi.org/10.25593/open-fau-2861",
+   "centrality": "peripheral",
+   "confidence": "high",
+   "evidence": "fulltext"
+  },
+  {
+   "title": "Integrity over Streams",
+   "function": "exemplifies",
+   "split": "passing",
+   "cited_by": 0,
+   "year": 2025,
+   "venue": "theses.fr (ABES)",
+   "authors": "Samuele Langhi",
+   "url": "https://doi.org/10.70675/a7362c47zf5fez4778z87b9za1d31ac51a8b",
+   "centrality": "peripheral",
+   "confidence": "high",
+   "evidence": "fulltext"
+  },
+  {
    "title": "Enhancing self-adaptation for efficient decision-making at run-time in streaming applications on multicores",
    "function": "exemplifies",
    "split": "passing",
@@ -5138,6 +5817,22 @@
    "evidence": "contexts"
   },
   {
+   "title": "Fearless and Zero-Cost Parallelism: Rust Promises and Performance Across Various Types of Parallelism",
+   "function": "exemplifies",
+   "split": "passing",
+   "cited_by": 1,
+   "year": 2024,
+   "venue": "TSpace (University of Toronto)",
+   "authors": "MohammadJavad Abdi",
+   "url": "https://openalex.org/W7133014333",
+   "centrality": "peripheral",
+   "confidence": "high",
+   "secondary": [
+    "uses-benchmark"
+   ],
+   "evidence": "fulltext"
+  },
+  {
    "title": "Revet: A Language and Compiler for Dataflow Threads",
    "function": "exemplifies",
    "split": "passing",
@@ -5149,6 +5844,19 @@
    "centrality": "peripheral",
    "confidence": "high",
    "evidence": "contexts"
+  },
+  {
+   "title": "$$Bimpactos Da Programa\u00e7\u00e3o Paralela Em Dispositivos Com Recursos Limitados",
+   "function": "exemplifies",
+   "split": "passing",
+   "cited_by": 1,
+   "year": 2023,
+   "venue": "LA Referencia (Red Federada de Repositorios Institucionales de Publicaciones Cient\u00edficas)",
+   "authors": "Renato Barreto Hoffmann Filho",
+   "url": "https://openalex.org/W7120462706",
+   "centrality": "peripheral",
+   "confidence": "high",
+   "evidence": "fulltext"
   },
   {
    "title": "Modular Hardware Design with Timeline Types",
@@ -5215,6 +5923,19 @@
    "evidence": "contexts"
   },
   {
+   "title": "Ordonnancement automatique et parall\u00e8le du flux de donn\u00e9es appliqu\u00e9 \u00e0 la radio logicielle et notamment au logiciel AFF3CT",
+   "function": "exemplifies",
+   "split": "passing",
+   "cited_by": 2,
+   "year": 2022,
+   "venue": "HAL",
+   "authors": "Diane Orhan",
+   "url": "https://openalex.org/W4294337868",
+   "centrality": "peripheral",
+   "confidence": "high",
+   "evidence": "fulltext"
+  },
+  {
    "title": "Stream processing with dependency-guided synchronization",
    "function": "exemplifies",
    "split": "passing",
@@ -5223,6 +5944,19 @@
    "venue": "ACM SIGPLAN Symposium on Principles & Practice of Parallel Programming",
    "authors": "\u039a\u03c9\u03bd\u03c3\u03c4\u03b1\u03bd\u03c4\u03af\u03bd\u03bf\u03c2 \u039a\u03b1\u03bb\u03bb\u03ac\u03c2, Filip Niksic, Caleb Stanford et al.",
    "url": "https://doi.org/10.1145/3503221.3508413",
+   "centrality": "peripheral",
+   "confidence": "high",
+   "evidence": "fulltext"
+  },
+  {
+   "title": "Towards Free, Open, and Ubiquitous Hardware Design",
+   "function": "exemplifies",
+   "split": "passing",
+   "cited_by": 0,
+   "year": 2022,
+   "venue": "Deep Blue (University of Michigan)",
+   "authors": "Austin Rovinski",
+   "url": "https://doi.org/10.7302/4742",
    "centrality": "peripheral",
    "confidence": "high",
    "evidence": "fulltext"
@@ -5239,6 +5973,19 @@
    "centrality": "peripheral",
    "confidence": "high",
    "evidence": "contexts"
+  },
+  {
+   "title": "RDF : A Reconfigurable Dataflow Models of Computation",
+   "function": "exemplifies",
+   "split": "passing",
+   "cited_by": 1,
+   "year": 2021,
+   "venue": "theses.fr (ABES)",
+   "authors": "Arash Shafiei",
+   "url": "https://doi.org/10.70675/ebf4440bze270z4ca7z82ccz50ad84472bed",
+   "centrality": "peripheral",
+   "confidence": "medium",
+   "evidence": "abstract"
   },
   {
    "title": "A survey of dataflow programming models and tools for big data processing",
@@ -5341,6 +6088,22 @@
    "centrality": "peripheral",
    "confidence": "high",
    "evidence": "contexts"
+  },
+  {
+   "title": "A Dataflow Framework For Developing Flexible Embedded Accelerators A Computer Vision Case Study.",
+   "function": "exemplifies",
+   "split": "passing",
+   "cited_by": 1,
+   "year": 2019,
+   "venue": "AMS Dottorato Institutional Doctoral Theses Repository (University of Bologna)",
+   "authors": "Arthur Stoutchinin",
+   "url": "https://doi.org/10.6092/unibo/amsdottorato/9026",
+   "centrality": "peripheral",
+   "confidence": "medium",
+   "secondary": [
+    "detailed-citation"
+   ],
+   "evidence": "fulltext"
   },
   {
    "title": "Actors Revisited for Time-Critical Systems",
@@ -5818,6 +6581,22 @@
    "evidence": "contexts"
   },
   {
+   "title": "Fluxional compiler : Seamless shift from development productivity to performance efficiency, in the case of real-time web applications",
+   "function": "exemplifies",
+   "split": "passing",
+   "cited_by": 0,
+   "year": 2016,
+   "venue": "theses.fr (ABES)",
+   "authors": "Etienne Brodu",
+   "url": "https://doi.org/10.70675/32ffd6f6z30a8z4cbfz8d12ze5720400216a",
+   "centrality": "peripheral",
+   "confidence": "low",
+   "flags": [
+    "polluted-contexts"
+   ],
+   "evidence": "fulltext"
+  },
+  {
    "title": "Increasing the Throughput of Pipe-and-Filter Architectures by Integrating the Task Farm Parallelization Pattern",
    "function": "exemplifies",
    "split": "passing",
@@ -5829,6 +6608,22 @@
    "centrality": "peripheral",
    "confidence": "high",
    "evidence": "contexts"
+  },
+  {
+   "title": "Kahn process networks as concurrent data structures : lock freedom, parallelism, relaxation in shared memory",
+   "function": "exemplifies",
+   "split": "passing",
+   "cited_by": 1,
+   "year": 2016,
+   "venue": "theses.fr (ABES)",
+   "authors": "Nhat Minh L\u00ea",
+   "url": "https://doi.org/10.70675/a6e60f4cz2d90z460czb54dz3c47e787e403",
+   "centrality": "peripheral",
+   "confidence": "high",
+   "secondary": [
+    "supports-claim"
+   ],
+   "evidence": "fulltext"
   },
   {
    "title": "Mobile Ultrasound Imaging on Heterogeneous Multi-Core Platforms",
@@ -5882,6 +6677,22 @@
    "evidence": "contexts"
   },
   {
+   "title": "Resource and Data Management in Accelerator-Rich Architectures",
+   "function": "exemplifies",
+   "split": "passing",
+   "cited_by": 0,
+   "year": 2016,
+   "venue": "eScholarship (California Digital Library)",
+   "authors": "Muhuan Huang",
+   "url": "https://openalex.org/W2904857996",
+   "centrality": "peripheral",
+   "confidence": "high",
+   "secondary": [
+    "passing-citation"
+   ],
+   "evidence": "fulltext"
+  },
+  {
    "title": "SafeGPU: Contract- and library-based GPGPU for object-oriented languages",
    "function": "exemplifies",
    "split": "passing",
@@ -5905,6 +6716,19 @@
    "centrality": "peripheral",
    "confidence": "high",
    "evidence": "contexts"
+  },
+  {
+   "title": "System-Level Hardwa Synthesis of Dataflow Programs with HEVC as Study Use Case",
+   "function": "exemplifies",
+   "split": "passing",
+   "cited_by": 1,
+   "year": 2016,
+   "venue": "theses.fr (ABES)",
+   "authors": "Mariem Abid",
+   "url": "https://doi.org/10.70675/3f669007zdd26z4f72z910az73bf7bb12f42",
+   "centrality": "peripheral",
+   "confidence": "high",
+   "evidence": "fulltext"
   },
   {
    "title": "Towards improving programmability of heterogeneous parallel architectures",
@@ -6060,6 +6884,19 @@
    "evidence": "contexts"
   },
   {
+   "title": "CommGuard: Mitigating Communication Errors in Error-Prone Parallel Execution",
+   "function": "exemplifies",
+   "split": "passing",
+   "cited_by": 1,
+   "year": 2015,
+   "venue": "ACM SIGPLAN Notices",
+   "authors": "Yavuz Yetim, Sharad Malik, Margaret Martonosi",
+   "url": "https://doi.org/10.1145/2775054.2694354",
+   "centrality": "peripheral",
+   "confidence": "high",
+   "evidence": "fulltext"
+  },
+  {
    "title": "Contract-based general-purpose GPU programming",
    "function": "exemplifies",
    "split": "passing",
@@ -6073,6 +6910,19 @@
    "evidence": "contexts"
   },
   {
+   "title": "Deterministic execution of multithreaded applications for reliability of multicore systems",
+   "function": "exemplifies",
+   "split": "passing",
+   "cited_by": 0,
+   "year": 2015,
+   "venue": "Research Repository (Delft University of Technology)",
+   "authors": "Hamid Mushtaq",
+   "url": "https://doi.org/10.4233/uuid:2b48115c-19b0-4301-bcbe-b3e8ce6aacba",
+   "centrality": "peripheral",
+   "confidence": "high",
+   "evidence": "fulltext"
+  },
+  {
    "title": "DSL-based Design Space Exploration for Temporal and Spatial Parallelism of Custom Stream Computing",
    "function": "exemplifies",
    "split": "passing",
@@ -6084,6 +6934,19 @@
    "centrality": "peripheral",
    "confidence": "high",
    "evidence": "contexts"
+  },
+  {
+   "title": "Galois : a system for parallel execution of irregular algorithms",
+   "function": "exemplifies",
+   "split": "passing",
+   "cited_by": 2,
+   "year": 2015,
+   "venue": "Texas ScholarWorks (Texas Digital Library)",
+   "authors": "Donald D. Nguyen",
+   "url": "https://openalex.org/W2403525913",
+   "centrality": "peripheral",
+   "confidence": "high",
+   "evidence": "fulltext"
   },
   {
    "title": "Generating performance portable code using rewrite rules: from high-level functional expressions to high-performance OpenCL code",
@@ -6151,6 +7014,19 @@
    "evidence": "abstract+contexts"
   },
   {
+   "title": "Methoden und Werkzeuge zum Einsatz von rekonfigurierbaren Akzeleratoren in Mehrkernsystemen",
+   "function": "exemplifies",
+   "split": "passing",
+   "cited_by": 0,
+   "year": 2015,
+   "venue": "Repository KITopen (Karlsruhe Institute of Technology)",
+   "authors": "Fabian Nowak",
+   "url": "https://doi.org/10.5445/ir/1000048026",
+   "centrality": "peripheral",
+   "confidence": "high",
+   "evidence": "fulltext"
+  },
+  {
    "title": "Number : WUCSE-2013-2 2013 Simple Analytic Performance Models for Streaming Data Applications Deployed on Diverse Architectures",
    "function": "exemplifies",
    "split": "passing",
@@ -6205,6 +7081,19 @@
    "evidence": "contexts"
   },
   {
+   "title": "Section based program analysis to reduce overhead of detecting unsynchronized thread communication",
+   "function": "exemplifies",
+   "split": "passing",
+   "cited_by": 6,
+   "year": 2015,
+   "venue": "ACM SIGPLAN Symposium on Principles and Practice of Parallel Programming",
+   "authors": "Madan Das, Gabriel Southern, Jose Renau",
+   "url": "https://doi.org/10.1145/2688500.2688552",
+   "centrality": "peripheral",
+   "confidence": "high",
+   "evidence": "fulltext"
+  },
+  {
    "title": "Superoptimized Memory Subsystems for Streaming Applications",
    "function": "exemplifies",
    "split": "passing",
@@ -6242,6 +7131,19 @@
    "centrality": "peripheral",
    "confidence": "high",
    "evidence": "contexts"
+  },
+  {
+   "title": "A Compute Capable SSD Architecture for Next-Generation Non-volatile Memories",
+   "function": "exemplifies",
+   "split": "passing",
+   "cited_by": 0,
+   "year": 2014,
+   "venue": "OSTI OAI (U.S. Department of Energy Office of Scientific and Technical Information)",
+   "authors": "Lawrence Livermore National Lab. (LLNL), Livermore, CA (United States), Arup De, USDOE",
+   "url": "https://doi.org/10.2172/1136169",
+   "centrality": "peripheral",
+   "confidence": "high",
+   "evidence": "fulltext"
   },
   {
    "title": "A Minimalistic Dataflow Programming Library for Python",
@@ -6480,6 +7382,21 @@
    "evidence": "contexts"
   },
   {
+   "title": "Automatic Tuning and Software Modularization Techniques for Optimized Large Scale Data Analytics",
+   "function": "exemplifies",
+   "split": "passing",
+   "cited_by": 0,
+   "year": 2013,
+   "authors": "Miyuru Dayarathna",
+   "url": "https://openalex.org/W2512578715",
+   "centrality": "peripheral",
+   "confidence": "medium",
+   "secondary": [
+    "surveys"
+   ],
+   "evidence": "abstract"
+  },
+  {
    "title": "Bobolang - jazyk pro syst\u00e9m Bobox",
    "function": "exemplifies",
    "split": "passing",
@@ -6706,6 +7623,19 @@
    "centrality": "peripheral",
    "confidence": "high",
    "evidence": "contexts"
+  },
+  {
+   "title": "A Modular Approach to Adaptive Reactive Streaming Systems",
+   "function": "exemplifies",
+   "split": "passing",
+   "cited_by": 1,
+   "year": 2012,
+   "venue": "Scholar Commons (Santa Clara University)",
+   "authors": "Christopher E. Neely",
+   "url": "https://openalex.org/W2972413092",
+   "centrality": "peripheral",
+   "confidence": "high",
+   "evidence": "fulltext"
   },
   {
    "title": "Accelerator compiler for the VENICE vector processor",
@@ -7195,6 +8125,19 @@
    "evidence": "contexts"
   },
   {
+   "title": "Extraktion und Identifikation von Entit\u00e4ten in Textdaten im Umfeld der Enterprise Search",
+   "function": "exemplifies",
+   "split": "passing",
+   "cited_by": 0,
+   "year": 2011,
+   "venue": "publish.UP (University of Potsdam)",
+   "authors": "Falk Brauer",
+   "url": "https://openalex.org/W2406824262",
+   "centrality": "peripheral",
+   "confidence": "high",
+   "evidence": "fulltext"
+  },
+  {
    "title": "FastFlow: high-level and ecient streaming on multi-core (A FastFlow short tutorial)",
    "function": "exemplifies",
    "split": "passing",
@@ -7306,6 +8249,32 @@
    "centrality": "peripheral",
    "confidence": "high",
    "evidence": "contexts"
+  },
+  {
+   "title": "RCDC: a relaxed consistency deterministic computer",
+   "function": "exemplifies",
+   "split": "passing",
+   "cited_by": 38,
+   "year": 2011,
+   "venue": "ACM SIGPLAN Notices",
+   "authors": "Joseph L. Devietti, Jacob Nelson, Tom Bergan et al.",
+   "url": "https://doi.org/10.1145/1961296.1950376",
+   "centrality": "peripheral",
+   "confidence": "high",
+   "evidence": "fulltext"
+  },
+  {
+   "title": "Running parallel applications on a heterogeneous environment with accessible development practices and automatic scalability",
+   "function": "exemplifies",
+   "split": "passing",
+   "cited_by": 5,
+   "year": 2011,
+   "venue": "NC Digital Online Collection of Knowledge and Scholarship (The University of North Carolina at Greensboro)",
+   "authors": "Barry Wilkinson, Jeremy F. Villalobos",
+   "url": "https://openalex.org/W2337491902",
+   "centrality": "peripheral",
+   "confidence": "high",
+   "evidence": "fulltext"
   },
   {
    "title": "Survey of fault tolerance techniques for shared memory multicore/multiprocessor systems",
@@ -7597,6 +8566,22 @@
    "centrality": "peripheral",
    "confidence": "high",
    "evidence": "contexts"
+  },
+  {
+   "title": "MARTE based model driven design methodology for targeting dynamically reconfigurable FPGA based SoCs",
+   "function": "exemplifies",
+   "split": "passing",
+   "cited_by": 13,
+   "year": 2010,
+   "venue": "theses.fr (ABES)",
+   "authors": "Imran Rafiq Quadri",
+   "url": "https://doi.org/10.70675/96345abcz0d7fz422czaf42z1f1af50ba713",
+   "centrality": "peripheral",
+   "confidence": "low",
+   "flags": [
+    "polluted-contexts"
+   ],
+   "evidence": "fulltext"
   },
   {
    "title": "Offload \u2013 Automating Code Migration to Heterogeneous Multicore Systems",
@@ -8008,6 +8993,22 @@
    "evidence": "contexts"
   },
   {
+   "title": "A MARTE-Based Reactive Model for Data-Parallel Intensive Processing: Transformation Toward the Synchronous Model",
+   "function": "exemplifies",
+   "split": "passing",
+   "cited_by": 16,
+   "year": 2008,
+   "venue": "HAL",
+   "authors": "Huafeng Yu",
+   "url": "https://openalex.org/W562958176",
+   "centrality": "peripheral",
+   "confidence": "medium",
+   "secondary": [
+    "positions"
+   ],
+   "evidence": "fulltext"
+  },
+  {
    "title": "A Model Driven Design Framework for High Performance Embedded Systems",
    "function": "exemplifies",
    "split": "passing",
@@ -8019,6 +9020,19 @@
    "centrality": "peripheral",
    "confidence": "high",
    "evidence": "contexts"
+  },
+  {
+   "title": "A Model for the Mixed-Design of Data-Intensive and Control-Oriented Embedded Systems",
+   "function": "exemplifies",
+   "split": "passing",
+   "cited_by": 14,
+   "year": 2008,
+   "venue": "HAL",
+   "authors": "Abdoulaye Gamati\u00e9, \u00c9ric Rutten, Huafeng Yu",
+   "url": "https://openalex.org/W109702998",
+   "centrality": "peripheral",
+   "confidence": "high",
+   "evidence": "fulltext"
   },
   {
    "title": "Architecture and Task Scheduling of Video Streaming on Multi-core Platform",
@@ -8249,6 +9263,19 @@
    "evidence": "contexts"
   },
   {
+   "title": "EXOCHI: architecture and programming environment for a heterogeneous multi-core multithreaded system",
+   "function": "exemplifies",
+   "split": "passing",
+   "cited_by": 32,
+   "year": 2007,
+   "venue": "ACM SIGPLAN Notices",
+   "authors": "Perry H. Wang, Jamison D. Collins, Gautham N. Chinya et al.",
+   "url": "https://doi.org/10.1145/1273442.1250753",
+   "centrality": "peripheral",
+   "confidence": "high",
+   "evidence": "fulltext"
+  },
+  {
    "title": "Operating System Interfaces to Reconfigurable Systems",
    "function": "exemplifies",
    "split": "passing",
@@ -8310,6 +9337,22 @@
    "centrality": "peripheral",
    "confidence": "high",
    "evidence": "contexts"
+  },
+  {
+   "title": "Compact Procedural Synthesis of DSP Software Through Recursive Graph Decomposition",
+   "function": "exemplifies",
+   "split": "passing",
+   "cited_by": 1,
+   "year": 2006,
+   "venue": "University Libraries (University of Maryland)",
+   "authors": "Ming-Jian Ko, Praveen K. Murthy, Shuvra S. Bhattacharyya",
+   "url": "https://openalex.org/W249458288",
+   "centrality": "peripheral",
+   "confidence": "medium",
+   "secondary": [
+    "detailed-citation"
+   ],
+   "evidence": "fulltext"
   },
   {
    "title": "Configuration and Representation of Large-Scale Dataflow Graphs using the Dataflow Interchange Format",
@@ -8540,7 +9583,7 @@
    "evidence": "fulltext"
   },
   {
-   "title": "Edinburgh Research Explorer Generating Performance Portable Code using Rewrite Rules: From High-Level Functional Expressions to High-Performance OpenCL Code",
+   "title": "Generating Performance Portable Code using Rewrite Rules: From High-Level Functional Expressions to High-Performance OpenCL Code",
    "function": "exemplifies",
    "split": "passing",
    "cited_by": 0,
@@ -8581,6 +9624,20 @@
    "url": "https://www.semanticscholar.org/paper/9c4f67147a3bb121218604bfb4f66ac6083c22ea",
    "centrality": "peripheral",
    "confidence": "medium",
+   "evidence": "contexts"
+  },
+  {
+   "title": "Symmetry Breaking for Multi-criteria Mapping and Scheduling on Multicores Symmetry Breaking for Multi-criteria Mapping and Scheduling on Multicores @techreport {tr-2013-3, Title = {symmetry Breaking for Multi-criteria Mapping and Scheduling on Multicores}, Author =",
+   "function": "exemplifies",
+   "split": "passing",
+   "cited_by": 1,
+   "authors": "Pranav Tendulkar, P. Poplavko, O. Maler et al.",
+   "url": "https://www.semanticscholar.org/paper/960fe9d626ee0afd2f55c52591d2419fc6dd8b0e",
+   "centrality": "peripheral",
+   "confidence": "high",
+   "secondary": [
+    "supports-claim"
+   ],
    "evidence": "contexts"
   },
   {
@@ -8662,6 +9719,22 @@
    "evidence": "contexts"
   },
   {
+   "title": "Simple, Safe and Efficient Abstractions for Communication and Streaming in Parallel Computing",
+   "function": "detailed-citation",
+   "split": "detailed",
+   "cited_by": 0,
+   "year": 2023,
+   "venue": "theses.fr (ABES)",
+   "authors": "Amaury Maill\u00e9",
+   "url": "https://doi.org/10.70675/1fee7259z417az4362z9745z718efadc68e9",
+   "centrality": "peripheral",
+   "confidence": "high",
+   "secondary": [
+    "exemplifies"
+   ],
+   "evidence": "fulltext"
+  },
+  {
    "title": "Soft real-time data processing solutions in measurement systems on example of small-scale GEM based x-ray spectrometer",
    "function": "detailed-citation",
    "split": "detailed",
@@ -8686,6 +9759,22 @@
    "centrality": "peripheral",
    "confidence": "high",
    "evidence": "contexts"
+  },
+  {
+   "title": "Combining active object and BSP programs",
+   "function": "detailed-citation",
+   "split": "detailed",
+   "cited_by": 0,
+   "year": 2020,
+   "venue": "theses.fr (ABES)",
+   "authors": "Pierre Leca",
+   "url": "https://doi.org/10.70675/ee0b611cz9b27z4b0eza6cez5ff275ab0fec",
+   "centrality": "peripheral",
+   "confidence": "high",
+   "secondary": [
+    "exemplifies"
+   ],
+   "evidence": "fulltext"
   },
   {
    "title": "Generating Robust Parallel Programs via Model Driven Prediction of Compiler Optimizations for Non-determinism",
@@ -8904,6 +9993,19 @@
    "evidence": "contexts"
   },
   {
+   "title": "Symbolic Methods for Transducers and Testing",
+   "function": "detailed-citation",
+   "split": "detailed",
+   "cited_by": 0,
+   "year": 2017,
+   "venue": "Aaltodoc (Aalto University)",
+   "authors": "Olli Saarikivi",
+   "url": "https://openalex.org/W2782813868",
+   "centrality": "peripheral",
+   "confidence": "high",
+   "evidence": "fulltext"
+  },
+  {
    "title": "Synchronization and Coordination in Heterogeneous Processors",
    "function": "detailed-citation",
    "split": "detailed",
@@ -9092,6 +10194,19 @@
    "evidence": "contexts"
   },
   {
+   "title": "\u30a8\u30cd\u30eb\u30ae\u30fc\u4e88\u6e2c\u3068\u30cf\u30fc\u30c9\u30a6\u30a7\u30a2\u306e\u52b9\u7387\u7684\u306a\u5236\u5fa1\u306b\u57fa\u3065\u304f\u8a08\u7b97\u6a5f\u30b7\u30b9\u30c6\u30e0\u306e\u6d88\u8cbb\u96fb\u529b\u524a\u6e1b\u306b\u95a2\u3059\u308b\u7814\u7a76",
+   "function": "detailed-citation",
+   "split": "detailed",
+   "cited_by": 0,
+   "year": 2015,
+   "venue": "Institutional Repositories DataBase (IRDB)",
+   "authors": "Ryuichi Sakamoto",
+   "url": "https://openalex.org/W7207942713",
+   "centrality": "peripheral",
+   "confidence": "medium",
+   "evidence": "fulltext"
+  },
+  {
    "title": "A distributed framework for situation awareness on camera networks",
    "function": "detailed-citation",
    "split": "detailed",
@@ -9103,6 +10218,23 @@
    "centrality": "peripheral",
    "confidence": "medium",
    "evidence": "contexts"
+  },
+  {
+   "title": "Curracurrong: a stream processing system for distributed environments",
+   "function": "detailed-citation",
+   "split": "detailed",
+   "cited_by": 1,
+   "year": 2014,
+   "venue": "The Sydney eScholarship Repository (The University of Sydney)",
+   "authors": "Vasvi Kakkad",
+   "url": "https://openalex.org/W3617666",
+   "centrality": "engaged",
+   "confidence": "high",
+   "secondary": [
+    "exemplifies",
+    "supports-claim"
+   ],
+   "evidence": "fulltext"
   },
   {
    "title": "DeSTM",
@@ -9118,6 +10250,19 @@
    "evidence": "contexts"
   },
   {
+   "title": "Evaluation of Energy-Optimizing Scheduling Algorithms for Streaming Computations on Massively Parallel Multicore Architectures",
+   "function": "detailed-citation",
+   "split": "detailed",
+   "cited_by": 2,
+   "year": 2014,
+   "venue": "DiVA (Linkoping University)",
+   "authors": "Johan Janz\u00e9n",
+   "url": "https://openalex.org/W378403606",
+   "centrality": "peripheral",
+   "confidence": "high",
+   "evidence": "fulltext"
+  },
+  {
    "title": "Locality-Aware Mapping of Nested Parallel Patterns on GPUs",
    "function": "detailed-citation",
    "split": "detailed",
@@ -9131,6 +10276,22 @@
    "evidence": "contexts"
   },
   {
+   "title": "Mapping parallel programs to heterogeneous multi-core systems",
+   "function": "detailed-citation",
+   "split": "detailed",
+   "cited_by": 2,
+   "year": 2014,
+   "venue": "ERA",
+   "authors": "Dominik Grewe",
+   "url": "https://openalex.org/W782017735",
+   "centrality": "engaged",
+   "confidence": "high",
+   "secondary": [
+    "surveys"
+   ],
+   "evidence": "fulltext"
+  },
+  {
    "title": "NOVA",
    "function": "detailed-citation",
    "split": "detailed",
@@ -9142,6 +10303,22 @@
    "centrality": "peripheral",
    "confidence": "high",
    "evidence": "contexts"
+  },
+  {
+   "title": "Parallelize streaming applications on Microgrid CPUs: A novel application on a scalable, multicore architecture.",
+   "function": "detailed-citation",
+   "split": "detailed",
+   "cited_by": 0,
+   "year": 2014,
+   "venue": "OhioLink ETD Center (Ohio Library and Information Network)",
+   "authors": "Abhishek Kumar Mishra",
+   "url": "https://openalex.org/W2625866550",
+   "centrality": "engaged",
+   "confidence": "high",
+   "secondary": [
+    "exemplifies"
+   ],
+   "evidence": "fulltext"
   },
   {
    "title": "Programming frameworks for performance driven speculative parallelization",
@@ -9192,6 +10369,19 @@
    "centrality": "peripheral",
    "confidence": "medium",
    "evidence": "contexts"
+  },
+  {
+   "title": "A QoS Monitoring System for Dataflow Programs",
+   "function": "detailed-citation",
+   "split": "detailed",
+   "cited_by": 1,
+   "year": 2013,
+   "venue": "HAL",
+   "authors": "Manuel Selva, Lionel Morel, K\u00e9vin Marquet et al.",
+   "url": "https://openalex.org/W2618585605",
+   "centrality": "peripheral",
+   "confidence": "high",
+   "evidence": "fulltext"
   },
   {
    "title": "An Efficient Scalable Runtime System for Macro Data Flow Processing Using S-Net",
@@ -9269,6 +10459,19 @@
    "centrality": "peripheral",
    "confidence": "high",
    "evidence": "abstract+contexts"
+  },
+  {
+   "title": "GPUDet: a deterministic GPU architecture",
+   "function": "detailed-citation",
+   "split": "detailed",
+   "cited_by": 9,
+   "year": 2013,
+   "venue": "ACM SIGPLAN Notices",
+   "authors": "Hadi Jooybar, Wilson Wai Lun Fung, Mike O\u2019Connor et al.",
+   "url": "https://doi.org/10.1145/2499368.2451118",
+   "centrality": "peripheral",
+   "confidence": "high",
+   "evidence": "fulltext"
   },
   {
    "title": "Green Streams for data-intensive software",
@@ -9413,25 +10616,6 @@
    "evidence": "abstract+contexts"
   },
   {
-   "title": "Compiling high throughput network processors",
-   "function": "uses-tool",
-   "split": "detailed",
-   "cited_by": 12,
-   "year": 2012,
-   "venue": "Symposium on Field Programmable Gate Arrays",
-   "authors": "Maysam Lavasani, Larry Dennison, Derek Chiou",
-   "url": "https://doi.org/10.1145/2145694.2145709",
-   "centrality": "peripheral",
-   "confidence": "high",
-   "evidence": "contexts",
-   "prev_function": "detailed-citation",
-   "relabel": {
-    "by": "lineage verifier (quoted citing sentence)",
-    "date": "2026-10-12",
-    "evidence": "Optimus maps StreamIt [35] applications, that are described using streaming graph and filter kernels, to FPGAs."
-   }
-  },
-  {
    "title": "High-Level Support for Pipeline Parallelism on Many-Core Architectures",
    "function": "detailed-citation",
    "split": "detailed",
@@ -9543,6 +10727,19 @@
    "centrality": "peripheral",
    "confidence": "high",
    "evidence": "contexts"
+  },
+  {
+   "title": "Conception de SoC \u00e0 base d\u2019horloges abstraites : vers l\u2019exploration d\u2019architectures en MARTE",
+   "function": "detailed-citation",
+   "split": "detailed",
+   "cited_by": 6,
+   "year": 2011,
+   "venue": "theses.fr (ABES)",
+   "authors": "Amina Serir Abdallah",
+   "url": "https://doi.org/10.70675/88636f3dza56cz4a24zbd0ez245cacef4473",
+   "centrality": "peripheral",
+   "confidence": "high",
+   "evidence": "fulltext"
   },
   {
    "title": "Profile-driven parallelisation of sequential programs",
@@ -9713,25 +10910,6 @@
    "evidence": "contexts"
   },
   {
-   "title": "Minimizing expected energy consumption for streaming applications with linear dependencies on chip multiprocessors",
-   "function": "adopts-idea",
-   "split": "detailed",
-   "cited_by": 2,
-   "year": 2009,
-   "venue": "2009 IEEE International Symposium on Industrial Embedded Systems",
-   "authors": "Ahmed Abousamra, Rami Melhem, Daniel Moss\u00e9",
-   "url": "https://doi.org/10.1109/sies.2009.5196201",
-   "centrality": "peripheral",
-   "confidence": "medium",
-   "evidence": "contexts",
-   "prev_function": "detailed-citation",
-   "relabel": {
-    "by": "lineage verifier (quoted citing sentence)",
-    "date": "2026-10-12",
-    "evidence": "We assume the program for each task follows stream programming style [18]"
-   }
-  },
-  {
    "title": "Persistent Temporal Streams",
    "function": "detailed-citation",
    "split": "detailed",
@@ -9870,6 +11048,35 @@
    "evidence": "contexts"
   },
   {
+   "title": "Tecniche per il controllo dinamico del consumo di potenza per piattaforme system-on-chip",
+   "function": "detailed-citation",
+   "split": "detailed",
+   "cited_by": 0,
+   "year": 2008,
+   "venue": "AMS Dottorato Institutional Doctoral Theses Repository (University of Bologna)",
+   "authors": "Martino Ruggiero",
+   "url": "https://doi.org/10.6092/unibo/amsdottorato/921",
+   "centrality": "peripheral",
+   "confidence": "high",
+   "evidence": "fulltext"
+  },
+  {
+   "title": "Conception et implantation d\u2019un environnement de d\u00e9veloppement de logiciels \u00e0 base de composants, applications aux syst\u00e8mes multiprocesseurs sur puce",
+   "function": "detailed-citation",
+   "split": "detailed",
+   "cited_by": 4,
+   "year": 2007,
+   "venue": "HAL",
+   "authors": "Ali \u00d6zcan",
+   "url": "https://openalex.org/W370255536",
+   "centrality": "engaged",
+   "confidence": "high",
+   "secondary": [
+    "positions"
+   ],
+   "evidence": "fulltext"
+  },
+  {
    "title": "Distributed active element in 10 Gbps network",
    "function": "detailed-citation",
    "split": "detailed",
@@ -10002,24 +11209,6 @@
    "evidence": "abstract+contexts"
   },
   {
-   "title": "Integrated Software Synthesis for Signal Processing Applications",
-   "function": "extends",
-   "split": "detailed",
-   "cited_by": 1,
-   "year": 2006,
-   "authors": "Ming-Yung Ko",
-   "url": "https://openalex.org/W763565936",
-   "centrality": "peripheral",
-   "confidence": "medium",
-   "evidence": "contexts",
-   "prev_function": "detailed-citation",
-   "relabel": {
-    "by": "lineage verifier (quoted citing sentence)",
-    "date": "2026-10-12",
-    "evidence": "This work is part of the StreamIt language [55] for developing streaming applications."
-   }
-  },
-  {
    "title": "Sketching with Partial Programs",
    "function": "detailed-citation",
    "split": "detailed",
@@ -10130,6 +11319,45 @@
    "evidence": "contexts"
   },
   {
+   "title": "Design and Implementation of Domain-Specific Programmable Spatial Accelerators",
+   "function": "passing-citation",
+   "split": "passing",
+   "cited_by": 0,
+   "year": 2023,
+   "venue": "Deep Blue (University of Michigan)",
+   "authors": "Kuan-Yu Chen",
+   "url": "https://doi.org/10.7302/22872",
+   "centrality": "peripheral",
+   "confidence": "high",
+   "evidence": "fulltext"
+  },
+  {
+   "title": "Parall\u00e9lisation automatique de cha\u00eenes de t\u00e2ches pour la Radio Logicielle",
+   "function": "passing-citation",
+   "split": "passing",
+   "cited_by": 1,
+   "year": 2023,
+   "venue": "HAL",
+   "authors": "Diane Orhan",
+   "url": "https://openalex.org/W4391078785",
+   "centrality": "peripheral",
+   "confidence": "high",
+   "evidence": "fulltext"
+  },
+  {
+   "title": "A domain-extensible compiler with controllable automation of optimisations",
+   "function": "passing-citation",
+   "split": "passing",
+   "cited_by": 4,
+   "year": 2022,
+   "venue": "arXiv",
+   "authors": "Thomas K\u0153hler",
+   "url": "https://doi.org/10.5525/gla.thesis.83323",
+   "centrality": "peripheral",
+   "confidence": "high",
+   "evidence": "fulltext"
+  },
+  {
    "title": "Correct Compilation of Semiring Contractions",
    "function": "passing-citation",
    "split": "passing",
@@ -10180,6 +11408,19 @@
    "centrality": "peripheral",
    "confidence": "medium",
    "evidence": "contexts"
+  },
+  {
+   "title": "Stream Processing With Dependency-Guided Synchronization (Extended Version)",
+   "function": "passing-citation",
+   "split": "passing",
+   "cited_by": 2,
+   "year": 2021,
+   "venue": "arXiv",
+   "authors": "\u039a\u03c9\u03bd\u03c3\u03c4\u03b1\u03bd\u03c4\u03af\u03bd\u03bf\u03c2 \u039a\u03b1\u03bb\u03bb\u03ac\u03c2, Filip Niksic, Caleb Stanford et al.",
+   "url": "https://doi.org/10.48550/arxiv.2104.04512",
+   "centrality": "peripheral",
+   "confidence": "high",
+   "evidence": "fulltext"
   },
   {
    "title": "AIR: A Light-Weight Yet High-Performance Dataflow Engine based on Asynchronous Iterative Routing",
@@ -10272,6 +11513,32 @@
    "evidence": "contexts"
   },
   {
+   "title": "Enhancing Stream Processing and Complex Event Processing Systems",
+   "function": "passing-citation",
+   "split": "passing",
+   "cited_by": 1,
+   "year": 2019,
+   "venue": "theses.fr (ABES)",
+   "authors": "Abderrahmen Kammoun",
+   "url": "https://doi.org/10.70675/9f0ff085zcc38z40a7zb91dz4d51ef846bcd",
+   "centrality": "peripheral",
+   "confidence": "high",
+   "evidence": "fulltext"
+  },
+  {
+   "title": "Formal Foundations of Continuous Graph Processing",
+   "function": "passing-citation",
+   "split": "passing",
+   "cited_by": 1,
+   "year": 2019,
+   "venue": "arXiv",
+   "authors": "Philip Dexter, Yu David Liu, Kenneth Chiu",
+   "url": "https://doi.org/10.48550/arxiv.1911.10982",
+   "centrality": "peripheral",
+   "confidence": "high",
+   "evidence": "fulltext"
+  },
+  {
    "title": "Should PARSEC Benchmarks be More Parametric? A Case Study with Dedup",
    "function": "passing-citation",
    "split": "passing",
@@ -10346,6 +11613,19 @@
    "centrality": "peripheral",
    "confidence": "low",
    "evidence": "contexts"
+  },
+  {
+   "title": "Parametriza\u00e7\u00e3o do paralelismo de stream em Benchmarks da su\u00edte Parsec",
+   "function": "passing-citation",
+   "split": "passing",
+   "cited_by": 0,
+   "year": 2018,
+   "venue": "Americanae (AECID Library)",
+   "authors": "Carlos Alberto Franco Maron",
+   "url": "https://openalex.org/W2944173050",
+   "centrality": "peripheral",
+   "confidence": "high",
+   "evidence": "fulltext"
   },
   {
    "title": "Reducing Code Size in Scheduling Synchronous Dataflow Graphs on Multicore Systems",
@@ -10447,6 +11727,19 @@
    "centrality": "peripheral",
    "confidence": "medium",
    "evidence": "contexts"
+  },
+  {
+   "title": "Utilizing Heterogeneity in Manycore Architectures for Streaming Applications",
+   "function": "passing-citation",
+   "split": "passing",
+   "cited_by": 3,
+   "year": 2017,
+   "venue": "Hogskolan Ihalmstad (Halmstad University)",
+   "authors": "S\u00fcleyman Sava\u015f",
+   "url": "https://openalex.org/W2612124730",
+   "centrality": "peripheral",
+   "confidence": "high",
+   "evidence": "fulltext"
   },
   {
    "title": "A formal approach to the mapping of tasks on an heterogenous multicore, energy-aware architecture",
@@ -10574,6 +11867,19 @@
    "centrality": "peripheral",
    "confidence": "low",
    "evidence": "contexts"
+  },
+  {
+   "title": "Generating computer programs from natural language descriptions",
+   "function": "passing-citation",
+   "split": "passing",
+   "cited_by": 2,
+   "year": 2015,
+   "venue": "DSpace@MIT (Massachusetts Institute of Technology)",
+   "authors": "Nate Kushman",
+   "url": "https://openalex.org/W2304045855",
+   "centrality": "peripheral",
+   "confidence": "high",
+   "evidence": "fulltext"
   },
   {
    "title": "GPU Computing Pipeline Inefficiencies and Optimization Opportunities in Heterogeneous CPU-GPU Processors",
@@ -10859,6 +12165,19 @@
    "centrality": "peripheral",
    "confidence": "medium",
    "evidence": "contexts"
+  },
+  {
+   "title": "Runtime library for parallel programming in MPPA-256 manycore processor",
+   "function": "passing-citation",
+   "split": "passing",
+   "cited_by": 0,
+   "year": 2013,
+   "venue": "Lume (Universidade Federal do Rio Grande do Sul)",
+   "authors": "Rafael Leites Luchese",
+   "url": "https://openalex.org/W2271037564",
+   "centrality": "peripheral",
+   "confidence": "high",
+   "evidence": "fulltext"
   },
   {
    "title": "The Glasgow Parallel Reduction Machine: Programming Shared-memory Many-core Systems using Parallel Task Composition",
@@ -11165,6 +12484,18 @@
    "evidence": "contexts"
   },
   {
+   "title": "Advanced Compilation Techniques for Logic Programming = T\u00e9cnicas Avanzadas de Compilaci\u00f3n para Programaci\u00f3n L\u00f3gica",
+   "function": "passing-citation",
+   "split": "passing",
+   "cited_by": 0,
+   "year": 2010,
+   "authors": "Jos\u00e9 Francisco Morales Caballero",
+   "url": "https://doi.org/10.20868/upm.thesis.7778",
+   "centrality": "peripheral",
+   "confidence": "low",
+   "evidence": "fulltext"
+  },
+  {
    "title": "An analytical model to exploit memory task scheduling",
    "function": "passing-citation",
    "split": "passing",
@@ -11429,6 +12760,18 @@
    "evidence": "contexts"
   },
   {
+   "title": "\u03a4\u03b5\u03c7\u03bd\u03b9\u03ba\u03ad\u03c2 \u03bc\u03b5\u03c4\u03b1\u03b3\u03bb\u03c9\u03c4\u03c4\u03b9\u03c3\u03c4\u03ce\u03bd \u03ba\u03b1\u03b9 \u03b1\u03c1\u03c7\u03b9\u03c4\u03b5\u03ba\u03c4\u03bf\u03bd\u03b9\u03ba\u03ad\u03c2 \u03b5\u03c0\u03b5\u03be\u03b5\u03c1\u03b3\u03b1\u03c3\u03c4\u03ce\u03bd \u03b3\u03b9\u03b1 \u03c3\u03c4\u03b1\u03c4\u03b9\u03c3\u03c4\u03b9\u03ba\u03ad\u03c2 \u03ba\u03b1\u03b9 \u03b4\u03c5\u03bd\u03b1\u03bc\u03b9\u03ba\u03ad\u03c2 \u03b5\u03c6\u03b1\u03c1\u03bc\u03bf\u03b3\u03ad\u03c2",
+   "function": "passing-citation",
+   "split": "passing",
+   "cited_by": 0,
+   "year": 2009,
+   "authors": "\u039d\u03b9\u03ba\u03cc\u03bb\u03b1\u03bf\u03c2 \u0391\u03bb\u03b1\u03c7\u03b9\u03ce\u03c4\u03b7\u03c2",
+   "url": "https://doi.org/10.12681/eadd/27970",
+   "centrality": "peripheral",
+   "confidence": "high",
+   "evidence": "fulltext"
+  },
+  {
    "title": "Cache-aware timing analysis of streaming applications",
    "function": "passing-citation",
    "split": "passing",
@@ -11440,6 +12783,19 @@
    "centrality": "peripheral",
    "confidence": "medium",
    "evidence": "contexts"
+  },
+  {
+   "title": "Code-Optimierung im Polyedermodell - Effizienzsteigerung von parallelen Schleifens\u00e4tzen",
+   "function": "passing-citation",
+   "split": "passing",
+   "cited_by": 0,
+   "year": 2008,
+   "venue": "OPUS (University of Passau)",
+   "authors": "Faber, Peter",
+   "url": "https://openalex.org/W7112331464",
+   "centrality": "peripheral",
+   "confidence": "high",
+   "evidence": "fulltext"
   },
   {
    "title": "FastForward for efficient pipeline parallelism",
@@ -11584,6 +12940,18 @@
    "evidence": "contexts"
   },
   {
+   "title": "High-Level Languages for Small Devices : A Case Study",
+   "function": "passing-citation",
+   "split": "passing",
+   "cited_by": 1,
+   "year": 2006,
+   "authors": "M. Carro, Delhi Madrid, J. Morales et al.",
+   "url": "https://www.semanticscholar.org/paper/fc9492c222a05eb3e6c5a333e67004fd185663fa",
+   "centrality": "peripheral",
+   "confidence": "high",
+   "evidence": "contexts"
+  },
+  {
    "title": "Modeling instruction placement on a spatial architecture",
    "function": "passing-citation",
    "split": "passing",
@@ -11721,6 +13089,17 @@
    "evidence": "contexts"
   },
   {
+   "title": "Kent Academic Repository",
+   "function": "passing-citation",
+   "split": "passing",
+   "cited_by": 0,
+   "authors": "B. Joel",
+   "url": "https://www.semanticscholar.org/paper/12d8de5e75febccbf9f393f492212f7d98717327",
+   "centrality": "peripheral",
+   "confidence": "high",
+   "evidence": "contexts"
+  },
+  {
    "title": "Shannon meets Cray From circuits complexity to SIMD-programs",
    "function": "passing-citation",
    "split": "passing",
@@ -11845,20 +13224,6 @@
    "evidence": "abstract"
   },
   {
-   "title": "Transactions on High-Performance Embedded Architectures and Compilers V",
-   "function": "unknown",
-   "split": null,
-   "cited_by": 0,
-   "year": 2019,
-   "venue": "Lecture Notes in Computer Science",
-   "authors": "P. Stenstr\u00f6m, C. Silvano",
-   "url": "https://doi.org/10.1007/978-3-662-58834-5",
-   "flags": [
-    "polluted-contexts"
-   ],
-   "evidence": "contexts"
-  },
-  {
    "title": "A Simple Methodology for Computing Families of Algorithms",
    "function": "unknown",
    "split": null,
@@ -11871,6 +13236,20 @@
     "polluted-contexts"
    ],
    "evidence": "contexts"
+  },
+  {
+   "title": "Methods for GPU Acceleration of Big Data Applications",
+   "function": "unknown",
+   "split": null,
+   "cited_by": 0,
+   "year": 2017,
+   "venue": "TSpace (University of Toronto)",
+   "authors": "Reza Mokhtari",
+   "url": "https://openalex.org/W2775711297",
+   "flags": [
+    "polluted-contexts"
+   ],
+   "evidence": "fulltext"
   },
   {
    "title": "Exploiting Parallelism of Imperfect Nested Loops on Coarse-Grained Reconfigurable Architectures",
@@ -12357,6 +13736,20 @@
    "evidence": "contexts"
   },
   {
+   "title": "Accelerating Component-Based Dataflow Middleware with Adaptivity and Heterogeneity",
+   "function": "unknown",
+   "split": null,
+   "cited_by": 0,
+   "year": 2011,
+   "venue": "OhioLink ETD Center (Ohio Library and Information Network)",
+   "authors": "Timothy D. R. Hartley",
+   "url": "https://openalex.org/W2612304275",
+   "flags": [
+    "polluted-contexts"
+   ],
+   "evidence": "fulltext"
+  },
+  {
    "title": "Data Parallel Programming Model for Many-Core Architectures",
    "function": "unknown",
    "split": null,
@@ -12394,6 +13787,20 @@
     "polluted-contexts"
    ],
    "evidence": "contexts"
+  },
+  {
+   "title": "Machine virtuelle universelle pour codage vid\u00e9o reconfigurable",
+   "function": "unknown",
+   "split": null,
+   "cited_by": 1,
+   "year": 2011,
+   "venue": "theses.fr (ABES)",
+   "authors": "J\u00e9r\u00f4me Gorin",
+   "url": "https://doi.org/10.70675/6bb7af7cz1e90z4116zaeefz4d702821da0d",
+   "flags": [
+    "polluted-contexts"
+   ],
+   "evidence": "fulltext"
   },
   {
    "title": "MPOpt-Cell",
@@ -13304,17 +14711,6 @@
    "venue": "arXiv (Cornell University)",
    "authors": "Shivam Handa, \u039a\u03c9\u03bd\u03c3\u03c4\u03b1\u03bd\u03c4\u03af\u03bd\u03bf\u03c2 \u039a\u03b1\u03bb\u03bb\u03ac\u03c2, Nikos Vasilakis et al.",
    "url": "https://doi.org/10.48550/arxiv.2012.15422",
-   "evidence": "title_only"
-  },
-  {
-   "title": "Coordination Models and Languages: 22nd IFIP WG 6.1 International Conference, COORDINATION 2020, Held as Part of the 15th International Federated Conference on Distributed Computing Techniques, DisCoTec 2020, Valletta, Malta, June 15\u201319, 2020, Proceedings",
-   "function": "unclassified",
-   "split": null,
-   "cited_by": 3,
-   "year": 2020,
-   "venue": "International Conference on Coordination Models and Languages",
-   "authors": "G. Goos, J. Hartmanis, Elisa Bertino et al.",
-   "url": "https://doi.org/10.1007/978-3-030-50029-0",
    "evidence": "title_only"
   },
   {
@@ -14537,16 +15933,6 @@
    "evidence": "title_only"
   },
   {
-   "title": "Untitled",
-   "function": "unclassified",
-   "split": null,
-   "cited_by": 0,
-   "year": 2014,
-   "venue": "Queue",
-   "url": "https://doi.org/10.1145/2611429",
-   "evidence": "title_only"
-  },
-  {
    "title": "What brought us here?",
    "function": "unclassified",
    "split": null,
@@ -14926,17 +16312,6 @@
    "year": 2013,
    "authors": "Nicholas Chen",
    "url": "https://www.semanticscholar.org/paper/3931defbde0d2a9d1eb72316c139c8635bb81431",
-   "evidence": "title_only"
-  },
-  {
-   "title": "Proceedings of the Twenty-Fourth ACM Symposium on Operating Systems Principles",
-   "function": "unclassified",
-   "split": null,
-   "cited_by": 82,
-   "year": 2013,
-   "venue": "Symposium on Operating Systems Principles",
-   "authors": "M. Kaminsky, M. Dahlin",
-   "url": "https://doi.org/10.1145/2517349",
    "evidence": "title_only"
   },
   {
@@ -15408,17 +16783,6 @@
    "year": 2011,
    "authors": "Mohammed Fellahi",
    "url": "https://doi.org/10.70675/7aef2368z3e6cz4ce2z9827z502a3dd630d6",
-   "evidence": "title_only"
-  },
-  {
-   "title": "Implementation and Application of Functional Languages",
-   "function": "unclassified",
-   "split": null,
-   "cited_by": 3,
-   "year": 2011,
-   "venue": "Lecture notes in computer science",
-   "authors": "Sven\u2010Bodo Scholz, IFL 2008 Hatfield",
-   "url": "https://doi.org/10.1007/978-3-642-24452-0",
    "evidence": "title_only"
   },
   {
@@ -16114,17 +17478,6 @@
    "evidence": "title_only"
   },
   {
-   "title": "Untitled",
-   "function": "unclassified",
-   "split": null,
-   "cited_by": 14,
-   "year": 2009,
-   "venue": "Software Practice and Experience",
-   "authors": "B. Gedik, H. Andrade, A. Frenkiel et al.",
-   "url": "https://doi.org/10.1002/spe.v39:16",
-   "evidence": "title_only"
-  },
-  {
    "title": "A hierarchical component model for large parallel interactive applications",
    "function": "unclassified",
    "split": null,
@@ -16390,16 +17743,6 @@
    "evidence": "title_only"
   },
   {
-   "title": "\u00c0\u00f6\u00f6 Blockin Blockin Blockin\u00f0 \u00d3\u00f1\u00f4\u00f3\u00f2\u00f2\u00f2\u00f8 \u00c5\u00f3\u00f0 \u00d3\u00f6 \u00c4\u00e4\u00f6 \u00c8\u00f6\u00f6\u00f0\u00f0\u00f0\u00f0 \u00c1\u00f2\u00f8\u00f8\u00f6\u00f6 Blockin\u00f8\u00f8\u00fa \u00d4\u00f4\u00f0\u00f0 Blockin Blockin\u00f8\u00f8\u00f3\u00f2\u00d7 \u00c2\u00f2\u00b9\u00f2\u00d7 \u00c4\u00e4\u00d7\u00d7 \u00d2 \u00d6\u00f9\u00f2\u00f3 \u00ca\u00ea\u00f2",
-   "function": "unclassified",
-   "split": null,
-   "cited_by": 0,
-   "year": 2008,
-   "authors": "Jean-Denis Lesage",
-   "url": "https://www.semanticscholar.org/paper/6bc31083e315643fbdbada9939fcad4de1291873",
-   "evidence": "title_only"
-  },
-  {
    "title": "A 64-bit stream processor architecture for scientific applications",
    "function": "unclassified",
    "split": null,
@@ -16527,7 +17870,7 @@
    "evidence": "title_only"
   },
   {
-   "title": "Memory and Control Organizations of Stream Processors a Dissertation Submitted to the Department of Electrical Engineering and the Committee on Graduate Studies of Stanford University in Partial Fulfillment of the Requirements for the Degree of Doctor of Philosophy",
+   "title": "Memory and Control Organizations of Stream Processors",
    "function": "unclassified",
    "split": null,
    "cited_by": 0,
@@ -16748,7 +18091,7 @@
    "evidence": "title_only"
   },
   {
-   "title": "A STREAM VIRTUAL MACHINE A DISSERTATION SUBMITTED TO THE DEPARTMENT OF ELECTRICAL ENGINEERING AND THE COMMITTEE ON GRADUATE STUDIES OF STANFORD UNIVERSITY IN PARTIAL FULFILLMENT OF THE REQUIREMENTS FOR THE DEGREE OF DOCTOR OF PHILOSOPHY",
+   "title": "A Stream Virtual Machine",
    "function": "unclassified",
    "split": null,
    "cited_by": 0,
@@ -16959,17 +18302,6 @@
    "evidence": "title_only"
   },
   {
-   "title": "\u00cb\u00f8\u00f6\u00f6\u00f6\u00f1\u00e1\u00f8\u00f8 \u00c4\u00e4\u00f2\u00f2\u00f9\u00f9\u00f9\u00f9 \u00d3\u00f6 \u00cb\u00f8\u00f6\u00f6\u00f6\u00f1\u00f1\u00f2\u00f2 \u00d4\u00f4\u00f0\u00f0 Blockin Blockin\u00f8\u00f8\u00f3\u00f2\u00d7 \u00cf\u00ef\u00f0\u00f0\u00f0\u00f0\u00f1 \u00cc\u00ec\u00ec\u00ec\u00d7\u00b8\u00e5\u00e5 Blockin\u00f0 \u00c3\u00e3\u00f6 Blockin\u00fe\u00f1\u00f1\u00f6\u00f6\u00f6\u00b8\u00f2\u00f2 \u00cb\u00eb\u00f1\u00f1\u00f2 \u00d1\u00f1\u00f6\u00f6\u00d7\u00d7\u00f2\u00f2\u00f2\u00f2",
-   "function": "unclassified",
-   "split": null,
-   "cited_by": 0,
-   "commit": true,
-   "year": 2001,
-   "authors": "Saman AmarasingheLaboratory",
-   "url": "https://www.semanticscholar.org/paper/fde65cbfa325cac56001828ea61641dbf30aa742",
-   "evidence": "title_only"
-  },
-  {
    "title": "Dean of Graduate Studies",
    "function": "unclassified",
    "split": null,
@@ -16977,15 +18309,6 @@
    "year": 2000,
    "authors": "Sami K. M. Qasem",
    "url": "https://www.semanticscholar.org/paper/df09c9d0be69a798dea606330f511f9600a02812",
-   "evidence": "title_only"
-  },
-  {
-   "title": "Comparison of Shared and Private L1 Data Memories for an Embedded Mpsoc in 28 Nm Fd-soi 2015 Ieee 9th International Symposium on Embedded Multicore/many-core Systems-on-chip",
-   "function": "unclassified",
-   "split": null,
-   "cited_by": 32,
-   "authors": "Gregor Sievers, Julian Daberkow, J. Ax et al.",
-   "url": "https://doi.org/10.1109/mcsoc35816.2015",
    "evidence": "title_only"
   },
   {
@@ -17016,6 +18339,5 @@
    "url": "https://www.semanticscholar.org/paper/cc24eab217f6df1b815a97435ae0e5d867121578",
    "evidence": "title_only"
   }
- ],
- "reception": "Beyond the project, the citing literature engaged both halves of the work. The compiler and its programs served as infrastructure across the field: sketching-based synthesis took bit-streaming StreamIt programs as its input domain, and a line of mapping work \u2014 partitioning streaming parallelism for multicores, software-pipelined execution on GPUs, Flextream's adaptive compilation, Sponge, and Optimus's synthesis to FPGAs \u2014 compiled or scheduled StreamIt programs onto nearly every parallel substrate of its era. Several manycore projects adopted the language outright as their input format.\n\nThe paper's most distinctive afterlife belongs to its benchmark suite. Dozens of evaluations across compilers and architectures run on the StreamIt benchmarks \u2014 often through the STR2RTS refactoring, itself a paper about the suite \u2014 so the workloads outlived the compiler as the streaming community's shared reference set. In the surrounding literature the language appears as the canonical member of lists of streaming languages, alongside the dataflow work it descends from."
+ ]
 }

@@ -1,16 +1,54 @@
 {
  "schema": 1,
  "key": "larsen:micro:2005",
- "generated": "2026-11-27",
+ "generated": "2026-11-28",
  "codebook": "0.2",
  "counts": {
   "records_raw": 38,
   "works": 28,
   "commit": 0,
-  "judged": 22,
+  "judged": 23,
   "gscholar": null
  },
  "citations": [
+  {
+   "title": "Efficient Selection of Vector Instructions Using Dynamic Programming",
+   "function": "extends",
+   "split": "detailed",
+   "year": 2010,
+   "venue": "Micro",
+   "authors": "Rajkishore Barik, Jisheng Zhao, Vivek Sarkar",
+   "url": "https://doi.org/10.1109/micro.2010.38",
+   "cited_by": 51,
+   "centrality": "engaged",
+   "confidence": "high",
+   "secondary": [
+    "detailed-citation"
+   ],
+   "evidence": "fulltext",
+   "prev_function": "baseline",
+   "relabel": {
+    "by": "lineage verifier (quoted citing sentence)",
+    "date": "2026-10-12",
+    "evidence": "Title/abstract: “initiates the vectorization process by identifying memory operations that operate on contiguous addresses, forms groups, and then packs the relevant instructions”"
+   }
+  },
+  {
+   "title": "An Automatic Superword Vectorization in LLVM",
+   "function": "uses-tool",
+   "split": "detailed",
+   "year": 2010,
+   "authors": "KuangLun Chen, Bor-Yeh Shen, Wuu Yang",
+   "url": "https://openalex.org/W2895087378",
+   "cited_by": 8,
+   "evidence": "title_only",
+   "prev_function": "unclassified",
+   "relabel": {
+    "by": "lineage verifier (quoted citing sentence)",
+    "date": "2026-10-12",
+    "evidence": "Title/abstract: “An Automatic Superword Vectorization in LLVM”"
+   }
+  },
   {
    "title": "Implementing virtual memory in a vector processor with software restart markers",
    "function": "uses-tool",
@@ -51,28 +89,6 @@
    "centrality": "peripheral",
    "confidence": "high",
    "evidence": "fulltext"
-  },
-  {
-   "title": "Efficient Selection of Vector Instructions Using Dynamic Programming",
-   "function": "extends",
-   "split": "detailed",
-   "year": 2010,
-   "venue": "Micro",
-   "authors": "Rajkishore Barik, Jisheng Zhao, Vivek Sarkar",
-   "url": "https://doi.org/10.1109/micro.2010.38",
-   "cited_by": 51,
-   "centrality": "engaged",
-   "confidence": "high",
-   "secondary": [
-    "detailed-citation"
-   ],
-   "evidence": "fulltext",
-   "prev_function": "baseline",
-   "relabel": {
-    "by": "lineage verifier (quoted citing sentence)",
-    "date": "2026-10-12",
-    "evidence": "Title/abstract: “initiates the vectorization process by identifying memory operations that operate on contiguous addresses, forms groups, and then packs the relevant instructions”"
-   }
   },
   {
    "title": "Efficient SIMD code generation for irregular kernels",
@@ -361,23 +377,7 @@
    "evidence": "abstract"
   },
   {
-   "title": "An Automatic Superword Vectorization in LLVM",
-   "function": "uses-tool",
-   "split": null,
-   "year": 2010,
-   "authors": "KuangLun Chen, Bor-Yeh Shen, Wuu Yang",
-   "url": "https://openalex.org/W2895087378",
-   "cited_by": 8,
-   "evidence": "title_only",
-   "prev_function": "unclassified",
-   "relabel": {
-    "by": "lineage verifier (quoted citing sentence)",
-    "date": "2026-10-12",
-    "evidence": "Title/abstract: “An Automatic Superword Vectorization in LLVM”"
-   }
-  },
-  {
-   "title": "Proceedings of the GCC Developers' Summit",
+   "title": "MILEPOST GCC: machine learning based research compiler",
    "function": "unclassified",
    "split": null,
    "year": 2008,

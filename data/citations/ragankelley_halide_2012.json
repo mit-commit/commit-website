@@ -1,13 +1,13 @@
 {
  "schema": 1,
  "key": "ragankelley:halide:2012",
- "generated": "2026-11-27",
+ "generated": "2026-11-28",
  "codebook": "0.2",
  "counts": {
   "records_raw": 379,
-  "works": 329,
+  "works": 328,
   "commit": 17,
-  "judged": 288,
+  "judged": 289,
   "gscholar": null
  },
  "citations": [
@@ -29,6 +29,108 @@
    "evidence": "contexts"
   },
   {
+   "title": "Formal Semantics for the Halide Language",
+   "function": "extends",
+   "split": "detailed",
+   "year": 2022,
+   "venue": "arXiv.org",
+   "authors": "Alex Reinking, G. Bernstein, Jonathan Ragan-Kelley",
+   "url": "https://doi.org/10.48550/arxiv.2210.15740",
+   "cited_by": 2,
+   "centrality": "core",
+   "confidence": "high",
+   "flags": [
+    "own-group"
+   ],
+   "evidence": "abstract",
+   "prev_function": "detailed-citation",
+   "relabel": {
+    "by": "lineage verifier (quoted citing sentence)",
+    "date": "2026-10-12",
+    "evidence": "Title/abstract: “We present the first formalization and metatheory of language soundness for a user-schedulable language, the widely used array processing language Halide”"
+   }
+  },
+  {
+   "title": "An instrumentation framework for performance analysis of Halide schedules",
+   "function": "extends",
+   "split": "detailed",
+   "year": 2021,
+   "venue": "Journal of Computer Languages",
+   "authors": "Rafael Ravedutti Lucio Machado, Jan Eitzinger, André Murbach Maidl et al.",
+   "url": "https://doi.org/10.1016/j.cola.2021.101065",
+   "cited_by": 0,
+   "evidence": "title_only",
+   "prev_function": "unclassified",
+   "relabel": {
+    "by": "lineage verifier (quoted citing sentence)",
+    "date": "2026-10-12",
+    "evidence": "Title/abstract: “An instrumentation framework for performance analysis of Halide schedules”"
+   }
+  },
+  {
+   "title": "Towards a Domain-Extensible Compiler: Optimizing an Image Processing Pipeline on Mobile CPUs",
+   "function": "extends",
+   "split": "detailed",
+   "year": 2021,
+   "venue": "IEEE/ACM International Symposium on Code Generation and Optimization",
+   "authors": "Thomas Kœhler, Michel Steuwer",
+   "url": "https://doi.org/10.1109/cgo51591.2021.9370337",
+   "cited_by": 6,
+   "centrality": "engaged",
+   "confidence": "high",
+   "secondary": [
+    "detailed-citation"
+   ],
+   "evidence": "contexts",
+   "prev_function": "positions",
+   "relabel": {
+    "by": "lineage verifier (quoted citing sentence)",
+    "date": "2026-10-12",
+    "evidence": "Title/abstract: “Halide and many similar projects have demonstrated the great potential of domain specific optimizing compilers”"
+   }
+  },
+  {
+   "title": "Learning to Schedule Halide Pipelines for the GPU",
+   "function": "extends",
+   "split": "detailed",
+   "year": 2020,
+   "venue": "arXiv.org",
+   "authors": "Luke Anderson, Andrew Adams, Karima Ma et al.",
+   "url": "https://openalex.org/W3111464264",
+   "cited_by": 8,
+   "centrality": "peripheral",
+   "confidence": "medium",
+   "flags": [
+    "own-group"
+   ],
+   "evidence": "contexts",
+   "prev_function": "detailed-citation",
+   "relabel": {
+    "by": "lineage verifier (quoted citing sentence)",
+    "date": "2026-10-12",
+    "evidence": "Title/abstract: “Learning to Schedule Halide Pipelines for the GPU”"
+   }
+  },
+  {
+   "title": "Optimizing Halide for Digital Signal Processors",
+   "function": "extends",
+   "split": "detailed",
+   "year": 2020,
+   "venue": "IEEE Workshop on Signal Processing Systems",
+   "authors": "John A. Stratton, Jyothi Krishna Viswakaran Sreelatha, Rajiv Ravindran et al.",
+   "url": "https://doi.org/10.1109/sips50750.2020.9195237",
+   "cited_by": 1,
+   "centrality": "peripheral",
+   "confidence": "high",
+   "evidence": "contexts",
+   "prev_function": "detailed-citation",
+   "relabel": {
+    "by": "lineage verifier (quoted citing sentence)",
+    "date": "2026-10-12",
+    "evidence": "Title/abstract: “Optimizing Halide for Digital Signal Processors”"
+   }
+  },
+  {
    "title": "Differentiable Visual Computing",
    "function": "extends",
    "split": "detailed",
@@ -44,6 +146,25 @@
     "detailed-citation"
    ],
    "evidence": "contexts"
+  },
+  {
+   "title": "Profiling Halide DSL with CPU Performance Events for Schedule Optimization",
+   "function": "extends",
+   "split": "detailed",
+   "year": 2019,
+   "venue": "Brazilian Symposium on Programming Languages",
+   "authors": "Rafael Ravedutti Lucio Machado, André Murbach Maidl, Daniel Weingaertner",
+   "url": "https://doi.org/10.1145/3355378.3355381",
+   "cited_by": 3,
+   "centrality": "peripheral",
+   "confidence": "high",
+   "evidence": "contexts",
+   "prev_function": "detailed-citation",
+   "relabel": {
+    "by": "lineage verifier (quoted citing sentence)",
+    "date": "2026-10-12",
+    "evidence": "Title/abstract: “our work extends the Halide DSL by adding a profiling API”"
+   }
   },
   {
    "title": "The Visual Computing Database : A Platform for Visual Data Processing and Analysis at Internet Scale 1 Introduction",
@@ -106,6 +227,28 @@
    "evidence": "contexts"
   },
   {
+   "title": "Performance evaluation of halide auto-scheduler with directional cubic convolution interpolation",
+   "function": "uses-tool",
+   "split": "detailed",
+   "year": 2023,
+   "venue": "Other Conferences",
+   "authors": "Haruki Nogami, Sou Oishi, Tomohiro Sasaki et al.",
+   "url": "https://doi.org/10.1117/12.2666979",
+   "cited_by": 2,
+   "centrality": "engaged",
+   "confidence": "medium",
+   "secondary": [
+    "exemplifies"
+   ],
+   "evidence": "contexts",
+   "prev_function": "detailed-citation",
+   "relabel": {
+    "by": "lineage verifier (quoted citing sentence)",
+    "date": "2026-10-12",
+    "evidence": "Title/abstract: “Its auto-scheduler is a helpful tool for solving this problem”"
+   }
+  },
+  {
    "title": "SlidingConv: Domain-Specific Description of Sliding Discrete Cosine Transform Convolution for Halide",
    "function": "uses-tool",
    "split": "detailed",
@@ -120,6 +263,25 @@
     "detailed-citation"
    ],
    "evidence": "contexts"
+  },
+  {
+   "title": "Accelerating AI Applications with Sparse Matrix Compression in Halide",
+   "function": "uses-tool",
+   "split": "detailed",
+   "year": 2022,
+   "venue": "Journal of Signal Processing Systems",
+   "authors": "Chao-Lin Lee, Chen-Ting Chao, Wei-Hsu Chu et al.",
+   "url": "https://doi.org/10.1007/s11265-022-01821-z",
+   "cited_by": 8,
+   "centrality": "peripheral",
+   "confidence": "medium",
+   "evidence": "contexts",
+   "prev_function": "detailed-citation",
+   "relabel": {
+    "by": "lineage verifier (quoted citing sentence)",
+    "date": "2026-10-12",
+    "evidence": "Title/abstract: “Accelerating AI Applications with Sparse Matrix Compression in Halide”"
+   }
   },
   {
    "title": "Better Fixed-Point Filtering with Averaging Trees",
@@ -152,6 +314,25 @@
     "own-group"
    ],
    "evidence": "contexts"
+  },
+  {
+   "title": "Domain Specific Description in Halide for Randomized Image Convolution",
+   "function": "uses-tool",
+   "split": "detailed",
+   "year": 2021,
+   "venue": "Asia-Pacific Signal and Information Processing Association Annual Summit and Conference",
+   "authors": "Hiroyasu Takagi, Norishige Fukushima",
+   "url": "https://www.semanticscholar.org/paper/4ed7bb8568ffef3805532934a4b340c80a754842",
+   "cited_by": 1,
+   "centrality": "peripheral",
+   "confidence": "high",
+   "evidence": "contexts",
+   "prev_function": "exemplifies",
+   "relabel": {
+    "by": "lineage verifier (quoted citing sentence)",
+    "date": "2026-10-12",
+    "evidence": "Title/abstract: “Domain Specific Description in Halide for Randomized Image Convolution”"
+   }
   },
   {
    "title": "Efficient automatic scheduling of imaging and vision pipelines for the GPU",
@@ -219,6 +400,25 @@
    "centrality": "peripheral",
    "confidence": "high",
    "evidence": "contexts"
+  },
+  {
+   "title": "An Efficient Description with Halide for IIR Gaussian Filter",
+   "function": "uses-tool",
+   "split": "detailed",
+   "year": 2020,
+   "venue": "Asia-Pacific Signal and Information Processing Association Annual Summit and Conference",
+   "authors": "Hiroyasu Takagi, Norishige Fukushima",
+   "url": "https://openalex.org/W3129375836",
+   "cited_by": 6,
+   "centrality": "peripheral",
+   "confidence": "high",
+   "evidence": "contexts",
+   "prev_function": "detailed-citation",
+   "relabel": {
+    "by": "lineage verifier (quoted citing sentence)",
+    "date": "2026-10-12",
+    "evidence": "Title/abstract: “An Efficient Description with Halide for IIR Gaussian Filter”"
+   }
   },
   {
    "title": "Devise Sparse Compression Schedulers to Enhance FastText Methods",
@@ -344,6 +544,28 @@
    "evidence": "contexts"
   },
   {
+   "title": "Halide and GENESIS for Generating Domain-Specific Architecture of Guided Image Filtering",
+   "function": "uses-tool",
+   "split": "detailed",
+   "year": 2019,
+   "venue": "International Symposium on Circuits and Systems",
+   "authors": "Akari Ishikawa, Norishige Fukushima, Akira Maruoka et al.",
+   "url": "https://doi.org/10.1109/iscas.2019.8702260",
+   "cited_by": 11,
+   "centrality": "peripheral",
+   "confidence": "medium",
+   "secondary": [
+    "detailed-citation"
+   ],
+   "evidence": "contexts",
+   "prev_function": "exemplifies",
+   "relabel": {
+    "by": "lineage verifier (quoted citing sentence)",
+    "date": "2026-10-12",
+    "evidence": "Title/abstract: “Halide is a domain-specific language for image processing on CPUs and GPUs”"
+   }
+  },
+  {
    "title": "Hyperparameter Optimization in Black-box Image Processing using Differentiable Proxies",
    "function": "uses-tool",
    "split": "detailed",
@@ -386,6 +608,25 @@
     "own-group"
    ],
    "evidence": "contexts"
+  },
+  {
+   "title": "Sparse-Matrix Compression Primitives with OpenCL Framework to Support Halide",
+   "function": "uses-tool",
+   "split": "detailed",
+   "year": 2019,
+   "venue": "International Workshop on OpenCL",
+   "authors": "Chao-Lin Lee, Chen-Ting Chao, Jenq‐Kuen Lee et al.",
+   "url": "https://doi.org/10.1145/3318170.3318179",
+   "cited_by": 3,
+   "centrality": "peripheral",
+   "confidence": "high",
+   "evidence": "fulltext",
+   "prev_function": "exemplifies",
+   "relabel": {
+    "by": "lineage verifier (quoted citing sentence)",
+    "date": "2026-10-12",
+    "evidence": "Title/abstract: “OpenCL plays a supporting role for Halide environments”"
+   }
   },
   {
    "title": "BLADE: Filter learning for general purpose computational photography",
@@ -469,6 +710,23 @@
    ],
    "evidence": "contexts",
    "commit": true
+  },
+  {
+   "title": "A profile-guided synergistic computation framework for Halide",
+   "function": "uses-tool",
+   "split": "detailed",
+   "year": 2017,
+   "venue": "Journal of Systems Architecture",
+   "authors": "Shih-Wei Liao, Chia‐Lung Kao, Yuki Shimizu",
+   "url": "https://doi.org/10.1016/j.sysarc.2017.10.005",
+   "cited_by": 0,
+   "evidence": "title_only",
+   "prev_function": "unclassified",
+   "relabel": {
+    "by": "lineage verifier (quoted citing sentence)",
+    "date": "2026-10-12",
+    "evidence": "Title/abstract: “A profile-guided synergistic computation framework for Halide”"
+   }
   },
   {
    "title": "BLADE: Filter Learning for General Purpose Image Processing",
@@ -916,6 +1174,28 @@
    "evidence": "fulltext"
   },
   {
+   "title": "Exocompilation for productive programming of hardware accelerators",
+   "function": "adopts-idea",
+   "split": "detailed",
+   "year": 2022,
+   "venue": "ACM-SIGPLAN Symposium on Programming Language Design and Implementation",
+   "authors": "Yuka Ikarashi, Gilbert Bernstein, Alex Reinking et al.",
+   "url": "https://doi.org/10.1145/3519939.3523446",
+   "cited_by": 56,
+   "centrality": "peripheral",
+   "confidence": "high",
+   "flags": [
+    "own-group"
+   ],
+   "evidence": "contexts",
+   "prev_function": "exemplifies",
+   "relabel": {
+    "by": "lineage verifier (quoted citing sentence)",
+    "date": "2026-10-12",
+    "evidence": "Exo builds on the idea of programmer-visible scheduling languages, popularized in part by Halide and TVM"
+   }
+  },
+  {
    "title": "Stardust: Compiling Sparse Tensor Algebra to a Reconfigurable Dataflow Architecture",
    "function": "adopts-idea",
    "split": "detailed",
@@ -1160,6 +1440,25 @@
    "evidence": "abstract"
   },
   {
+   "title": "A system for rapid exploration of shader optimization choices",
+   "function": "adopts-idea",
+   "split": "detailed",
+   "year": 2016,
+   "venue": "ACM Transactions on Graphics",
+   "authors": "Yong He, Tim Foley, Kayvon Fatahalian",
+   "url": "https://doi.org/10.1145/2897824.2925923",
+   "cited_by": 14,
+   "centrality": "peripheral",
+   "confidence": "high",
+   "evidence": "contexts",
+   "prev_function": "exemplifies",
+   "relabel": {
+    "by": "lineage verifier (quoted citing sentence)",
+    "date": "2026-10-12",
+    "evidence": "This design echoes the separation of algorithm from schedule enforced by programming languages for high-performance computing...and image processing[Ragan-Kelley et al. 2012]."
+   }
+  },
+  {
    "title": "Representing and scheduling procedural generation using operator graphs",
    "function": "adopts-idea",
    "split": "detailed",
@@ -1214,6 +1513,28 @@
    "centrality": "engaged",
    "confidence": "medium",
    "evidence": "contexts"
+  },
+  {
+   "title": "Code Refinement of Stencil Codes",
+   "function": "adopts-idea",
+   "split": "detailed",
+   "year": 2014,
+   "venue": "Parallel Processing Letters",
+   "authors": "Marcel Köster, Roland Leißa, Sebastian Hack et al.",
+   "url": "https://doi.org/10.1142/s0129626414410035",
+   "cited_by": 8,
+   "centrality": "engaged",
+   "confidence": "medium",
+   "secondary": [
+    "exemplifies"
+   ],
+   "evidence": "contexts",
+   "prev_function": "positions",
+   "relabel": {
+    "by": "lineage verifier (quoted citing sentence)",
+    "date": "2026-10-12",
+    "evidence": "We follow the direction of DSLs in our work, but we give the programmer additional opportunities to control the optimization process."
+   }
   },
   {
    "title": "Piko: A Design Framework for Programmable Graphics Pipelines",
@@ -1611,28 +1932,6 @@
    "evidence": "contexts"
   },
   {
-   "title": "Towards a Domain-Extensible Compiler: Optimizing an Image Processing Pipeline on Mobile CPUs",
-   "function": "extends",
-   "split": "detailed",
-   "year": 2021,
-   "venue": "IEEE/ACM International Symposium on Code Generation and Optimization",
-   "authors": "Thomas Kœhler, Michel Steuwer",
-   "url": "https://doi.org/10.1109/cgo51591.2021.9370337",
-   "cited_by": 6,
-   "centrality": "engaged",
-   "confidence": "high",
-   "secondary": [
-    "detailed-citation"
-   ],
-   "evidence": "contexts",
-   "prev_function": "positions",
-   "relabel": {
-    "by": "lineage verifier (quoted citing sentence)",
-    "date": "2026-10-12",
-    "evidence": "Title/abstract: “Halide and many similar projects have demonstrated the great potential of domain specific optimizing compilers”"
-   }
-  },
-  {
    "title": "Fireiron",
    "function": "positions",
    "split": "detailed",
@@ -1781,28 +2080,6 @@
     "detailed-citation"
    ],
    "evidence": "contexts"
-  },
-  {
-   "title": "Code Refinement of Stencil Codes",
-   "function": "adopts-idea",
-   "split": "detailed",
-   "year": 2014,
-   "venue": "Parallel Processing Letters",
-   "authors": "Marcel Köster, Roland Leißa, Sebastian Hack et al.",
-   "url": "https://doi.org/10.1142/s0129626414410035",
-   "cited_by": 8,
-   "centrality": "engaged",
-   "confidence": "medium",
-   "secondary": [
-    "exemplifies"
-   ],
-   "evidence": "contexts",
-   "prev_function": "positions",
-   "relabel": {
-    "by": "lineage verifier (quoted citing sentence)",
-    "date": "2026-10-12",
-    "evidence": "We follow the direction of DSLs in our work, but we give the programmer additional opportunities to control the optimization process."
-   }
   },
   {
    "title": "Darkroom",
@@ -2306,28 +2583,6 @@
    "evidence": "fulltext"
   },
   {
-   "title": "Exocompilation for productive programming of hardware accelerators",
-   "function": "adopts-idea",
-   "split": "passing",
-   "year": 2022,
-   "venue": "ACM-SIGPLAN Symposium on Programming Language Design and Implementation",
-   "authors": "Yuka Ikarashi, Gilbert Bernstein, Alex Reinking et al.",
-   "url": "https://doi.org/10.1145/3519939.3523446",
-   "cited_by": 56,
-   "centrality": "peripheral",
-   "confidence": "high",
-   "flags": [
-    "own-group"
-   ],
-   "evidence": "contexts",
-   "prev_function": "exemplifies",
-   "relabel": {
-    "by": "lineage verifier (quoted citing sentence)",
-    "date": "2026-10-12",
-    "evidence": "Exo builds on the idea of programmer-visible scheduling languages, popularized in part by Halide and TVM"
-   }
-  },
-  {
    "title": "LuisaRender",
    "function": "exemplifies",
    "split": "passing",
@@ -2471,25 +2726,6 @@
    "centrality": "peripheral",
    "confidence": "high",
    "evidence": "contexts"
-  },
-  {
-   "title": "Domain Specific Description in Halide for Randomized Image Convolution",
-   "function": "uses-tool",
-   "split": "passing",
-   "year": 2021,
-   "venue": "Asia-Pacific Signal and Information Processing Association Annual Summit and Conference",
-   "authors": "Hiroyasu Takagi, Norishige Fukushima",
-   "url": "https://www.semanticscholar.org/paper/4ed7bb8568ffef3805532934a4b340c80a754842",
-   "cited_by": 1,
-   "centrality": "peripheral",
-   "confidence": "high",
-   "evidence": "contexts",
-   "prev_function": "exemplifies",
-   "relabel": {
-    "by": "lineage verifier (quoted citing sentence)",
-    "date": "2026-10-12",
-    "evidence": "Title/abstract: “Domain Specific Description in Halide for Randomized Image Convolution”"
-   }
   },
   {
    "title": "Enhancing High-Level Synthesis Using a Meta-Programming Approach",
@@ -2701,19 +2937,6 @@
    "evidence": "contexts"
   },
   {
-   "title": "Trends in Functional Programming: 21st International Symposium, TFP 2020, Krakow, Poland, February 13–14, 2020, Revised Selected Papers",
-   "function": "exemplifies",
-   "split": "passing",
-   "year": 2020,
-   "venue": "Symposium on Trends in Functional Programming",
-   "authors": "A. Byrski, John Hughes",
-   "url": "https://doi.org/10.1007/978-3-030-57761-2",
-   "cited_by": null,
-   "centrality": "peripheral",
-   "confidence": "high",
-   "evidence": "fulltext"
-  },
-  {
    "title": "Unveiling kernel concurrency in multiresolution filters on GPUs with an image processing DSL",
    "function": "exemplifies",
    "split": "passing",
@@ -2793,28 +3016,6 @@
    "evidence": "contexts"
   },
   {
-   "title": "Halide and GENESIS for Generating Domain-Specific Architecture of Guided Image Filtering",
-   "function": "uses-tool",
-   "split": "passing",
-   "year": 2019,
-   "venue": "International Symposium on Circuits and Systems",
-   "authors": "Akari Ishikawa, Norishige Fukushima, Akira Maruoka et al.",
-   "url": "https://doi.org/10.1109/iscas.2019.8702260",
-   "cited_by": 11,
-   "centrality": "peripheral",
-   "confidence": "medium",
-   "secondary": [
-    "detailed-citation"
-   ],
-   "evidence": "contexts",
-   "prev_function": "exemplifies",
-   "relabel": {
-    "by": "lineage verifier (quoted citing sentence)",
-    "date": "2026-10-12",
-    "evidence": "Title/abstract: “Halide is a domain-specific language for image processing on CPUs and GPUs”"
-   }
-  },
-  {
    "title": "On the Representation of Partially Specified Implementations and its Application to the Optimization of Linear Algebra Kernels on GPU",
    "function": "exemplifies",
    "split": "passing",
@@ -2826,25 +3027,6 @@
    "centrality": "peripheral",
    "confidence": "high",
    "evidence": "contexts"
-  },
-  {
-   "title": "Sparse-Matrix Compression Primitives with OpenCL Framework to Support Halide",
-   "function": "uses-tool",
-   "split": "passing",
-   "year": 2019,
-   "venue": "International Workshop on OpenCL",
-   "authors": "Chao-Lin Lee, Chen-Ting Chao, Jenq‐Kuen Lee et al.",
-   "url": "https://doi.org/10.1145/3318170.3318179",
-   "cited_by": 3,
-   "centrality": "peripheral",
-   "confidence": "high",
-   "evidence": "fulltext",
-   "prev_function": "exemplifies",
-   "relabel": {
-    "by": "lineage verifier (quoted citing sentence)",
-    "date": "2026-10-12",
-    "evidence": "Title/abstract: “OpenCL plays a supporting role for Halide environments”"
-   }
   },
   {
    "title": "A combined language and polyhedral approach to heterogeneous parallelism",
@@ -3038,25 +3220,6 @@
    "centrality": "peripheral",
    "confidence": "high",
    "evidence": "fulltext"
-  },
-  {
-   "title": "A system for rapid exploration of shader optimization choices",
-   "function": "adopts-idea",
-   "split": "passing",
-   "year": 2016,
-   "venue": "ACM Transactions on Graphics",
-   "authors": "Yong He, Tim Foley, Kayvon Fatahalian",
-   "url": "https://doi.org/10.1145/2897824.2925923",
-   "cited_by": 14,
-   "centrality": "peripheral",
-   "confidence": "high",
-   "evidence": "contexts",
-   "prev_function": "exemplifies",
-   "relabel": {
-    "by": "lineage verifier (quoted citing sentence)",
-    "date": "2026-10-12",
-    "evidence": "This design echoes the separation of algorithm from schedule enforced by programming languages for high-performance computing...and image processing[Ragan-Kelley et al. 2012]."
-   }
   },
   {
    "title": "Analysis and Synthesis of Rope Rosettes",
@@ -3500,47 +3663,6 @@
    "evidence": "fulltext"
   },
   {
-   "title": "Performance evaluation of halide auto-scheduler with directional cubic convolution interpolation",
-   "function": "uses-tool",
-   "split": "detailed",
-   "year": 2023,
-   "venue": "Other Conferences",
-   "authors": "Haruki Nogami, Sou Oishi, Tomohiro Sasaki et al.",
-   "url": "https://doi.org/10.1117/12.2666979",
-   "cited_by": 2,
-   "centrality": "engaged",
-   "confidence": "medium",
-   "secondary": [
-    "exemplifies"
-   ],
-   "evidence": "contexts",
-   "prev_function": "detailed-citation",
-   "relabel": {
-    "by": "lineage verifier (quoted citing sentence)",
-    "date": "2026-10-12",
-    "evidence": "Title/abstract: “Its auto-scheduler is a helpful tool for solving this problem”"
-   }
-  },
-  {
-   "title": "Accelerating AI Applications with Sparse Matrix Compression in Halide",
-   "function": "uses-tool",
-   "split": "detailed",
-   "year": 2022,
-   "venue": "Journal of Signal Processing Systems",
-   "authors": "Chao-Lin Lee, Chen-Ting Chao, Wei-Hsu Chu et al.",
-   "url": "https://doi.org/10.1007/s11265-022-01821-z",
-   "cited_by": 8,
-   "centrality": "peripheral",
-   "confidence": "medium",
-   "evidence": "contexts",
-   "prev_function": "detailed-citation",
-   "relabel": {
-    "by": "lineage verifier (quoted citing sentence)",
-    "date": "2026-10-12",
-    "evidence": "Title/abstract: “Accelerating AI Applications with Sparse Matrix Compression in Halide”"
-   }
-  },
-  {
    "title": "End-to-end translation validation for the halide language",
    "function": "detailed-citation",
    "split": "detailed",
@@ -3555,28 +3677,6 @@
     "uses-tool"
    ],
    "evidence": "abstract"
-  },
-  {
-   "title": "Formal Semantics for the Halide Language",
-   "function": "extends",
-   "split": "detailed",
-   "year": 2022,
-   "venue": "arXiv.org",
-   "authors": "Alex Reinking, G. Bernstein, Jonathan Ragan-Kelley",
-   "url": "https://doi.org/10.48550/arxiv.2210.15740",
-   "cited_by": 2,
-   "centrality": "core",
-   "confidence": "high",
-   "flags": [
-    "own-group"
-   ],
-   "evidence": "abstract",
-   "prev_function": "detailed-citation",
-   "relabel": {
-    "by": "lineage verifier (quoted citing sentence)",
-    "date": "2026-10-12",
-    "evidence": "Title/abstract: “We present the first formalization and metatheory of language soundness for a user-schedulable language, the widely used array processing language Halide”"
-   }
   },
   {
    "title": "P3 problem and Magnolia language: Specializing array computations for emerging architectures",
@@ -3679,25 +3779,6 @@
    "evidence": "contexts"
   },
   {
-   "title": "An Efficient Description with Halide for IIR Gaussian Filter",
-   "function": "uses-tool",
-   "split": "detailed",
-   "year": 2020,
-   "venue": "Asia-Pacific Signal and Information Processing Association Annual Summit and Conference",
-   "authors": "Hiroyasu Takagi, Norishige Fukushima",
-   "url": "https://openalex.org/W3129375836",
-   "cited_by": 6,
-   "centrality": "peripheral",
-   "confidence": "high",
-   "evidence": "contexts",
-   "prev_function": "detailed-citation",
-   "relabel": {
-    "by": "lineage verifier (quoted citing sentence)",
-    "date": "2026-10-12",
-    "evidence": "Title/abstract: “An Efficient Description with Halide for IIR Gaussian Filter”"
-   }
-  },
-  {
    "title": "Differentiating a Tensor Language",
    "function": "detailed-citation",
    "split": "detailed",
@@ -3728,47 +3809,6 @@
     "surveys"
    ],
    "evidence": "fulltext"
-  },
-  {
-   "title": "Learning to Schedule Halide Pipelines for the GPU",
-   "function": "extends",
-   "split": "detailed",
-   "year": 2020,
-   "venue": "arXiv.org",
-   "authors": "Luke Anderson, Andrew Adams, Karima Ma et al.",
-   "url": "https://openalex.org/W3111464264",
-   "cited_by": 8,
-   "centrality": "peripheral",
-   "confidence": "medium",
-   "flags": [
-    "own-group"
-   ],
-   "evidence": "contexts",
-   "prev_function": "detailed-citation",
-   "relabel": {
-    "by": "lineage verifier (quoted citing sentence)",
-    "date": "2026-10-12",
-    "evidence": "Title/abstract: “Learning to Schedule Halide Pipelines for the GPU”"
-   }
-  },
-  {
-   "title": "Optimizing Halide for Digital Signal Processors",
-   "function": "extends",
-   "split": "detailed",
-   "year": 2020,
-   "venue": "IEEE Workshop on Signal Processing Systems",
-   "authors": "John A. Stratton, Jyothi Krishna Viswakaran Sreelatha, Rajiv Ravindran et al.",
-   "url": "https://doi.org/10.1109/sips50750.2020.9195237",
-   "cited_by": 1,
-   "centrality": "peripheral",
-   "confidence": "high",
-   "evidence": "contexts",
-   "prev_function": "detailed-citation",
-   "relabel": {
-    "by": "lineage verifier (quoted citing sentence)",
-    "date": "2026-10-12",
-    "evidence": "Title/abstract: “Optimizing Halide for Digital Signal Processors”"
-   }
   },
   {
    "title": "Fast Schedule Tensor Computation on GPU with High Data Reuse and Device Utilization",
@@ -3807,25 +3847,6 @@
     "own-group"
    ],
    "evidence": "contexts"
-  },
-  {
-   "title": "Profiling Halide DSL with CPU Performance Events for Schedule Optimization",
-   "function": "extends",
-   "split": "detailed",
-   "year": 2019,
-   "venue": "Brazilian Symposium on Programming Languages",
-   "authors": "Rafael Ravedutti Lucio Machado, André Murbach Maidl, Daniel Weingaertner",
-   "url": "https://doi.org/10.1145/3355378.3355381",
-   "cited_by": 3,
-   "centrality": "peripheral",
-   "confidence": "high",
-   "evidence": "contexts",
-   "prev_function": "detailed-citation",
-   "relabel": {
-    "by": "lineage verifier (quoted citing sentence)",
-    "date": "2026-10-12",
-    "evidence": "Title/abstract: “our work extends the Halide DSL by adding a profiling API”"
-   }
   },
   {
    "title": "Rapid software prototyping for heterogeneous and distributed platforms",
@@ -4728,23 +4749,6 @@
    "evidence": "title_only"
   },
   {
-   "title": "An instrumentation framework for performance analysis of Halide schedules",
-   "function": "extends",
-   "split": null,
-   "year": 2021,
-   "venue": "Journal of Computer Languages",
-   "authors": "Rafael Ravedutti Lucio Machado, Jan Eitzinger, André Murbach Maidl et al.",
-   "url": "https://doi.org/10.1016/j.cola.2021.101065",
-   "cited_by": 0,
-   "evidence": "title_only",
-   "prev_function": "unclassified",
-   "relabel": {
-    "by": "lineage verifier (quoted citing sentence)",
-    "date": "2026-10-12",
-    "evidence": "Title/abstract: “An instrumentation framework for performance analysis of Halide schedules”"
-   }
-  },
-  {
    "title": "Enhanced Beetle Antennae Search with Zeroing Neural Network for online solution of constrained optimization",
    "function": "unclassified",
    "split": null,
@@ -4784,23 +4788,6 @@
    "url": "https://www.semanticscholar.org/paper/a0c156a3885fb7c5b1918f6956d4f9ac9a145564",
    "cited_by": 0,
    "evidence": "title_only"
-  },
-  {
-   "title": "A profile-guided synergistic computation framework for Halide",
-   "function": "uses-tool",
-   "split": null,
-   "year": 2017,
-   "venue": "Journal of Systems Architecture",
-   "authors": "Shih-Wei Liao, Chia‐Lung Kao, Yuki Shimizu",
-   "url": "https://doi.org/10.1016/j.sysarc.2017.10.005",
-   "cited_by": 0,
-   "evidence": "title_only",
-   "prev_function": "unclassified",
-   "relabel": {
-    "by": "lineage verifier (quoted citing sentence)",
-    "date": "2026-10-12",
-    "evidence": "Title/abstract: “A profile-guided synergistic computation framework for Halide”"
-   }
   },
   {
    "title": "GPU Array Access Auto-Tuning",

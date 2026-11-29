@@ -1,16 +1,121 @@
 {
  "schema": 1,
  "key": "thies:nc:2007",
- "generated": "2026-11-27",
+ "generated": "2026-11-28",
  "codebook": "0.2",
  "counts": {
   "records_raw": 194,
   "works": 185,
   "commit": 1,
-  "judged": 135,
+  "judged": 137,
   "gscholar": null
  },
  "citations": [
+  {
+   "title": "BioCoder: A programming language for standardizing and automating biology protocols",
+   "function": "extends",
+   "split": "detailed",
+   "year": 2010,
+   "venue": "Journal of Biological Engineering",
+   "authors": "Vaishnavi Ananthanarayanan, William Thies",
+   "url": "https://doi.org/10.1186/1754-1611-4-13",
+   "cited_by": 81,
+   "centrality": "engaged",
+   "confidence": "high",
+   "secondary": [
+    "positions"
+   ],
+   "flags": [
+    "own-group"
+   ],
+   "evidence": "contexts",
+   "prev_function": "detailed-citation",
+   "relabel": {
+    "by": "lineage verifier (quoted citing sentence)",
+    "date": "2026-10-12",
+    "evidence": "We showed that such automation is tractable in prior work, where we defined a simpler language (BioStream) and executed it automatically on diverse microfluidic chips [14]"
+   }
+  },
+  {
+   "title": "Automatic volume management for programmable microfluidics",
+   "function": "extends",
+   "split": "detailed",
+   "year": 2008,
+   "venue": "ACM-SIGPLAN Symposium on Programming Language Design and Implementation",
+   "authors": "Ahmed M. Amin, Mithuna Thottethodi, T. N. Vijaykumar et al.",
+   "url": "https://doi.org/10.1145/1375581.1375590",
+   "cited_by": 11,
+   "centrality": "engaged",
+   "confidence": "high",
+   "secondary": [
+    "detailed-citation"
+   ],
+   "flags": [
+    "own-group"
+   ],
+   "evidence": "fulltext",
+   "prev_function": "positions",
+   "relabel": {
+    "by": "lineage verifier (quoted citing sentence)",
+    "date": "2026-10-12",
+    "evidence": "Title/abstract: “programmable microfluidics”"
+   }
+  },
+  {
+   "title": "Loading-Aware Mixing-Efficient Sample Preparation on Programmable Microfluidic Device",
+   "function": "uses-tool",
+   "split": "detailed",
+   "year": 2025,
+   "venue": "Design, Automation and Test in Europe",
+   "authors": "Debraj Kundu, Tsun‐Ming Tseng, Shigeru Yamashita et al.",
+   "url": "https://doi.org/10.23919/date64628.2025.10992733",
+   "cited_by": 1,
+   "centrality": "peripheral",
+   "confidence": "low",
+   "evidence": "abstract",
+   "prev_function": "passing-citation",
+   "relabel": {
+    "by": "lineage verifier (quoted citing sentence)",
+    "date": "2026-10-12",
+    "evidence": "Title/abstract: “Programmable Microfluidic Device”"
+   }
+  },
+  {
+   "title": "Design for Restricted-Area and Fast Dilution using Programmable Microfluidic Device based Lab-on-a-Chip",
+   "function": "uses-tool",
+   "split": "detailed",
+   "year": 2021,
+   "authors": "Shuaijie Ying, Sudip Roy, Juinn-Dar Huang et al.",
+   "url": "https://doi.org/10.1109/dsd53832.2021.00079",
+   "cited_by": 0,
+   "flags": [
+    "polluted-contexts"
+   ],
+   "evidence": "abstract",
+   "prev_function": "unknown",
+   "relabel": {
+    "by": "lineage verifier (quoted citing sentence)",
+    "date": "2026-10-12",
+    "evidence": "Title/abstract: “Programmable Microfluidic Device based Lab-on-a-Chip”"
+   }
+  },
+  {
+   "title": "Fluid-to-cell assignment and fluid loading on programmable microfluidic devices for bioprotocol execution",
+   "function": "uses-tool",
+   "split": "detailed",
+   "year": 2021,
+   "venue": "Integration",
+   "authors": "Debraj Kundu, Jitendra Giri, Sataru Maruyama et al.",
+   "url": "https://doi.org/10.1016/j.vlsi.2020.12.004",
+   "cited_by": 9,
+   "evidence": "title_only",
+   "prev_function": "unclassified",
+   "relabel": {
+    "by": "lineage verifier (quoted citing sentence)",
+    "date": "2026-10-12",
+    "evidence": "Title/abstract: “programmable microfluidic devices for bioprotocol execution”"
+   }
+  },
   {
    "title": "Bio-Protocol Watermarking on Digital Microfluidic Biochips",
    "function": "uses-tool",
@@ -23,6 +128,25 @@
    "centrality": "engaged",
    "confidence": "high",
    "evidence": "contexts"
+  },
+  {
+   "title": "Design Automation for Dilution of a Fluid Using Programmable Microfluidic Device--Based Biochips",
+   "function": "uses-tool",
+   "split": "detailed",
+   "year": 2019,
+   "venue": "ACM Transactions on Design Automation of Electronic Systems",
+   "authors": "Ankur Gupta, Juinn-Dar Huang, Shigeru Yamashita et al.",
+   "url": "https://doi.org/10.1145/3306492",
+   "cited_by": 12,
+   "centrality": "peripheral",
+   "confidence": "low",
+   "evidence": "abstract",
+   "prev_function": "passing-citation",
+   "relabel": {
+    "by": "lineage verifier (quoted citing sentence)",
+    "date": "2026-10-12",
+    "evidence": "Title/abstract: “Programmable Microfluidic Device--Based Biochips”"
+   }
   },
   {
    "title": "Optimization of Multi-Target Sample Preparation On-Demand With Digital Microfluidic Biochips",
@@ -440,31 +564,6 @@
    "evidence": "fulltext"
   },
   {
-   "title": "Automatic volume management for programmable microfluidics",
-   "function": "extends",
-   "split": "detailed",
-   "year": 2008,
-   "venue": "ACM-SIGPLAN Symposium on Programming Language Design and Implementation",
-   "authors": "Ahmed M. Amin, Mithuna Thottethodi, T. N. Vijaykumar et al.",
-   "url": "https://doi.org/10.1145/1375581.1375590",
-   "cited_by": 11,
-   "centrality": "engaged",
-   "confidence": "high",
-   "secondary": [
-    "detailed-citation"
-   ],
-   "flags": [
-    "own-group"
-   ],
-   "evidence": "fulltext",
-   "prev_function": "positions",
-   "relabel": {
-    "by": "lineage verifier (quoted citing sentence)",
-    "date": "2026-10-12",
-    "evidence": "Title/abstract: “programmable microfluidics”"
-   }
-  },
-  {
    "title": "An open-source compiler and PCB synthesis tool for digital microfluidic biochips",
    "function": "surveys",
    "split": "detailed",
@@ -803,31 +902,6 @@
    "evidence": "contexts"
   },
   {
-   "title": "BioCoder: A programming language for standardizing and automating biology protocols",
-   "function": "extends",
-   "split": "detailed",
-   "year": 2010,
-   "venue": "Journal of Biological Engineering",
-   "authors": "Vaishnavi Ananthanarayanan, William Thies",
-   "url": "https://doi.org/10.1186/1754-1611-4-13",
-   "cited_by": 81,
-   "centrality": "engaged",
-   "confidence": "high",
-   "secondary": [
-    "positions"
-   ],
-   "flags": [
-    "own-group"
-   ],
-   "evidence": "contexts",
-   "prev_function": "detailed-citation",
-   "relabel": {
-    "by": "lineage verifier (quoted citing sentence)",
-    "date": "2026-10-12",
-    "evidence": "We showed that such automation is tractable in prior work, where we defined a simpler language (BioStream) and executed it automatically on diverse microfluidic chips [14]"
-   }
-  },
-  {
    "title": "Computer-aided design for microfluidic chips based on multilayer soft lithography",
    "function": "detailed-citation",
    "split": "detailed",
@@ -966,25 +1040,6 @@
    "centrality": "peripheral",
    "confidence": "low",
    "evidence": "abstract"
-  },
-  {
-   "title": "Loading-Aware Mixing-Efficient Sample Preparation on Programmable Microfluidic Device",
-   "function": "uses-tool",
-   "split": "passing",
-   "year": 2025,
-   "venue": "Design, Automation and Test in Europe",
-   "authors": "Debraj Kundu, Tsun‐Ming Tseng, Shigeru Yamashita et al.",
-   "url": "https://doi.org/10.23919/date64628.2025.10992733",
-   "cited_by": 1,
-   "centrality": "peripheral",
-   "confidence": "low",
-   "evidence": "abstract",
-   "prev_function": "passing-citation",
-   "relabel": {
-    "by": "lineage verifier (quoted citing sentence)",
-    "date": "2026-10-12",
-    "evidence": "Title/abstract: “Programmable Microfluidic Device”"
-   }
   },
   {
    "title": "Online Synthesis of MEDA Biochips with Area and Reliability-Aware Module Placement using Chamber-Less Virtual Topology",
@@ -1343,25 +1398,6 @@
    "centrality": "peripheral",
    "confidence": "high",
    "evidence": "fulltext"
-  },
-  {
-   "title": "Design Automation for Dilution of a Fluid Using Programmable Microfluidic Device--Based Biochips",
-   "function": "uses-tool",
-   "split": "passing",
-   "year": 2019,
-   "venue": "ACM Transactions on Design Automation of Electronic Systems",
-   "authors": "Ankur Gupta, Juinn-Dar Huang, Shigeru Yamashita et al.",
-   "url": "https://doi.org/10.1145/3306492",
-   "cited_by": 12,
-   "centrality": "peripheral",
-   "confidence": "low",
-   "evidence": "abstract",
-   "prev_function": "passing-citation",
-   "relabel": {
-    "by": "lineage verifier (quoted citing sentence)",
-    "date": "2026-10-12",
-    "evidence": "Title/abstract: “Programmable Microfluidic Device--Based Biochips”"
-   }
   },
   {
    "title": "Effect of Volumetric Split-Errors on Reactant-Concentration During Sample Preparation with Microfluidic Biochips",
@@ -1916,25 +1952,6 @@
    "evidence": "abstract"
   },
   {
-   "title": "Design for Restricted-Area and Fast Dilution using Programmable Microfluidic Device based Lab-on-a-Chip",
-   "function": "uses-tool",
-   "split": null,
-   "year": 2021,
-   "authors": "Shuaijie Ying, Sudip Roy, Juinn-Dar Huang et al.",
-   "url": "https://doi.org/10.1109/dsd53832.2021.00079",
-   "cited_by": 0,
-   "flags": [
-    "polluted-contexts"
-   ],
-   "evidence": "abstract",
-   "prev_function": "unknown",
-   "relabel": {
-    "by": "lineage verifier (quoted citing sentence)",
-    "date": "2026-10-12",
-    "evidence": "Title/abstract: “Programmable Microfluidic Device based Lab-on-a-Chip”"
-   }
-  },
-  {
    "title": "Generic Sample Preparation for Different Microfluidic Platforms",
    "function": "unknown",
    "split": null,
@@ -2406,23 +2423,6 @@
    "url": "https://doi.org/10.1016/j.vlsi.2021.09.002",
    "cited_by": 39,
    "evidence": "title_only"
-  },
-  {
-   "title": "Fluid-to-cell assignment and fluid loading on programmable microfluidic devices for bioprotocol execution",
-   "function": "uses-tool",
-   "split": null,
-   "year": 2021,
-   "venue": "Integration",
-   "authors": "Debraj Kundu, Jitendra Giri, Sataru Maruyama et al.",
-   "url": "https://doi.org/10.1016/j.vlsi.2020.12.004",
-   "cited_by": 9,
-   "evidence": "title_only",
-   "prev_function": "unclassified",
-   "relabel": {
-    "by": "lineage verifier (quoted citing sentence)",
-    "date": "2026-10-12",
-    "evidence": "Title/abstract: “programmable microfluidic devices for bioprotocol execution”"
-   }
   },
   {
    "title": "Security model for protecting intellectual property of state-of-the-art microfluidic biochips",

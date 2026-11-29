@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "key": "ansel:phd-thesis:2014",
- "generated": "2026-11-27",
+ "generated": "2026-11-28",
  "codebook": "0.2",
  "counts": {
   "records_raw": 11,
@@ -11,6 +11,25 @@
   "gscholar": null
  },
  "citations": [
+  {
+   "title": "Online-Autotuning in the Presence of Algorithmic Choice",
+   "function": "adopts-idea",
+   "split": "detailed",
+   "year": 2017,
+   "venue": "IEEE International Symposium on Parallel & Distributed Processing, Workshops and Phd Forum",
+   "authors": "Philip Pfaffe, Martin Tillmann, Sigmar Walter et al.",
+   "url": "https://doi.org/10.1109/ipdpsw.2017.28",
+   "cited_by": 13,
+   "centrality": "engaged",
+   "confidence": "medium",
+   "evidence": "contexts",
+   "prev_function": "detailed-citation",
+   "relabel": {
+    "by": "lineage verifier (quoted citing sentence)",
+    "date": "2026-10-12",
+    "evidence": "Title/abstract: “Online-Autotuning in the Presence of Algorithmic Choice”"
+   }
+  },
   {
    "title": "A Parameter Selection Process by Data Analysis for Tuning Multi-threaded Time-Stepping Algorithms",
    "function": "exemplifies",
@@ -49,25 +68,6 @@
    "centrality": "peripheral",
    "confidence": "high",
    "evidence": "fulltext"
-  },
-  {
-   "title": "Online-Autotuning in the Presence of Algorithmic Choice",
-   "function": "adopts-idea",
-   "split": "detailed",
-   "year": 2017,
-   "venue": "IEEE International Symposium on Parallel & Distributed Processing, Workshops and Phd Forum",
-   "authors": "Philip Pfaffe, Martin Tillmann, Sigmar Walter et al.",
-   "url": "https://doi.org/10.1109/ipdpsw.2017.28",
-   "cited_by": 13,
-   "centrality": "engaged",
-   "confidence": "medium",
-   "evidence": "contexts",
-   "prev_function": "detailed-citation",
-   "relabel": {
-    "by": "lineage verifier (quoted citing sentence)",
-    "date": "2026-10-12",
-    "evidence": "Title/abstract: “Online-Autotuning in the Presence of Algorithmic Choice”"
-   }
   },
   {
    "title": "A Framework for Faster Porting of Scientific Applications Between Heterogeneous Clouds",

@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated": "2026-11-27",
+ "generated": "2026-11-28",
  "people": [
   {
    "name": "ASSERT-KTH",
@@ -800,6 +800,27 @@
    "viaUses": 0
   },
   {
+   "name": "Alexander J Root",
+   "count": 13,
+   "papers": [
+    "Ragan-Kelley:2017:HDA:3176926.3150211",
+    "ahrens_autoscheduling_2022",
+    "chen:asplos:2021",
+    "chou:2018:formats",
+    "halide:pldi:2013",
+    "jrk:phd-thesis:2014",
+    "kjolstad:2018:workspaces",
+    "kjolstad:oopsla:2017",
+    "looplets-cgo23",
+    "ragankelley:halide:2012",
+    "rawn:oopsla:2021",
+    "senanayake2020sparse",
+    "thies:cc:2002"
+   ],
+   "viaCites": 11,
+   "viaUses": 4
+  },
+  {
    "name": "Mahmut Kandemir",
    "count": 13,
    "papers": [
@@ -821,24 +842,23 @@
    "viaUses": 0
   },
   {
-   "name": "Alexander J Root",
-   "count": 12,
+   "name": "Albert Cohen",
+   "count": 11,
    "papers": [
     "Ragan-Kelley:2017:HDA:3176926.3150211",
-    "ahrens_autoscheduling_2022",
-    "chen:asplos:2021",
-    "chou:2018:formats",
+    "gordon:asplos:2006",
     "halide:pldi:2013",
-    "jrk:phd-thesis:2014",
-    "kjolstad:2018:workspaces",
+    "hall:computer:1996",
     "kjolstad:oopsla:2017",
-    "looplets-cgo23",
+    "maydan:popl:1993",
     "ragankelley:halide:2012",
-    "rawn:oopsla:2021",
-    "senanayake2020sparse"
+    "thies:cc:2002",
+    "thies:pact:2010",
+    "thies:pldi:2001",
+    "thies:toplas:2007"
    ],
-   "viaCites": 10,
-   "viaUses": 4
+   "viaCites": 11,
+   "viaUses": 0
   },
   {
    "name": "Bobby Yan",
@@ -860,21 +880,22 @@
    "viaUses": 4
   },
   {
-   "name": "Albert Cohen",
-   "count": 10,
+   "name": "Scott Mahlke",
+   "count": 11,
    "papers": [
-    "Ragan-Kelley:2017:HDA:3176926.3150211",
+    "frank:phd-thesis:2003",
+    "gordon:asplos:2002",
     "gordon:asplos:2006",
-    "halide:pldi:2013",
     "hall:computer:1996",
-    "kjolstad:oopsla:2017",
-    "maydan:popl:1993",
-    "ragankelley:halide:2012",
-    "thies:pact:2010",
-    "thies:pldi:2001",
-    "thies:toplas:2007"
+    "larsen:pldi:2000",
+    "lee:asplos:1998",
+    "stephenson:pldi:2000",
+    "taylor:isca:2004",
+    "thies:cc:2002",
+    "wilson:sigplan:1994",
+    "zhang:dascmp:2007"
    ],
-   "viaCites": 10,
+   "viaCites": 11,
    "viaUses": 0
   },
   {
@@ -932,24 +953,6 @@
    "viaUses": 0
   },
   {
-   "name": "Scott Mahlke",
-   "count": 10,
-   "papers": [
-    "gordon:asplos:2002",
-    "gordon:asplos:2006",
-    "hall:computer:1996",
-    "larsen:pldi:2000",
-    "lee:asplos:1998",
-    "stephenson:pldi:2000",
-    "taylor:isca:2004",
-    "thies:cc:2002",
-    "wilson:sigplan:1994",
-    "zhang:dascmp:2007"
-   ],
-   "viaCites": 10,
-   "viaUses": 0
-  },
-  {
    "name": "Michael O’Boyle",
    "count": 9,
    "papers": [
@@ -979,23 +982,6 @@
     "hall:toplas:2005",
     "saman:phd-thesis:1997",
     "taylor:micro:2002"
-   ],
-   "viaCites": 9,
-   "viaUses": 0
-  },
-  {
-   "name": "W. Dally",
-   "count": 9,
-   "papers": [
-    "drake:ipdps:2006",
-    "gordon:asplos:2002",
-    "gordon:asplos:2006",
-    "hall:computer:1996",
-    "hall:sc:1995",
-    "thies:cc:2002",
-    "thies:ppopp:2005",
-    "waingold:computer:1997",
-    "zhang:dascmp:2007"
    ],
    "viaCites": 9,
    "viaUses": 0
@@ -1473,6 +1459,21 @@
     "rawn:oopsla:2021",
     "senanayake2020sparse",
     "thies:toplas:2007"
+   ],
+   "viaCites": 7,
+   "viaUses": 0
+  },
+  {
+   "name": "W. Dally",
+   "count": 7,
+   "papers": [
+    "drake:ipdps:2006",
+    "gordon:asplos:2002",
+    "gordon:asplos:2006",
+    "thies:cc:2002",
+    "thies:ppopp:2005",
+    "waingold:computer:1997",
+    "zhang:dascmp:2007"
    ],
    "viaCites": 7,
    "viaUses": 0
@@ -2378,6 +2379,20 @@
    "viaUses": 0
   },
   {
+   "name": "Peter Ahrens",
+   "count": 6,
+   "papers": [
+    "Kjolstad:2017:TTG:3155562.3155683",
+    "ansel:pact:2014",
+    "chou:2018:formats",
+    "kjolstad:2018:workspaces",
+    "kjolstad:oopsla:2017",
+    "senanayake2020sparse"
+   ],
+   "viaCites": 6,
+   "viaUses": 0
+  },
+  {
    "name": "Programming Languages Research Group",
    "count": 6,
    "papers": [
@@ -2474,6 +2489,20 @@
    ],
    "viaCites": 1,
    "viaUses": 6
+  },
+  {
+   "name": "Sardar M. Farhad",
+   "count": 6,
+   "papers": [
+    "gordon:asplos:2006",
+    "karczmarek:lctes:2003",
+    "thies:cc:2002",
+    "thies:pact:2010",
+    "thies:phd-thesis:2009",
+    "zhang:dascmp:2007"
+   ],
+   "viaCites": 6,
+   "viaUses": 0
   },
   {
    "name": "Spack",
@@ -2807,6 +2836,19 @@
     "taylor:isca:2004",
     "taylor:micro:2002",
     "waingold:computer:1997"
+   ],
+   "viaCites": 5,
+   "viaUses": 0
+  },
+  {
+   "name": "Christophe Gyurgyik",
+   "count": 5,
+   "papers": [
+    "chou:2018:formats",
+    "graphit",
+    "halide:pldi:2013",
+    "ragankelley:halide:2012",
+    "thies:cc:2002"
    ],
    "viaCites": 5,
    "viaUses": 0
@@ -3189,6 +3231,19 @@
    "viaUses": 0
   },
   {
+   "name": "Maria Kotsifakou",
+   "count": 5,
+   "papers": [
+    "ansel:cgo:2011",
+    "ansel:pact:2014",
+    "ansel:pldi:2009",
+    "ding:pldi:2015",
+    "thies:cc:2002"
+   ],
+   "viaCites": 5,
+   "viaUses": 0
+  },
+  {
    "name": "Matthew J. Thazhuthaveetil",
    "count": 5,
    "papers": [
@@ -3330,19 +3385,6 @@
    ],
    "viaCites": 0,
    "viaUses": 5
-  },
-  {
-   "name": "Sardar M. Farhad",
-   "count": 5,
-   "papers": [
-    "gordon:asplos:2006",
-    "karczmarek:lctes:2003",
-    "thies:pact:2010",
-    "thies:phd-thesis:2009",
-    "zhang:dascmp:2007"
-   ],
-   "viaCites": 5,
-   "viaUses": 0
   },
   {
    "name": "Saturnino Garcia",
@@ -4812,18 +4854,6 @@
    ],
    "viaCites": 0,
    "viaUses": 4
-  },
-  {
-   "name": "Christophe Gyurgyik",
-   "count": 4,
-   "papers": [
-    "chou:2018:formats",
-    "graphit",
-    "halide:pldi:2013",
-    "ragankelley:halide:2012"
-   ],
-   "viaCites": 4,
-   "viaUses": 0
   },
   {
    "name": "Chuhao Chen",
@@ -6302,6 +6332,18 @@
    "viaUses": 0
   },
   {
+   "name": "Hyojin Sung",
+   "count": 4,
+   "papers": [
+    "lee:asplos:1998",
+    "taylor:isca:2004",
+    "taylor:micro:2002",
+    "tiramisu-auto"
+   ],
+   "viaCites": 4,
+   "viaUses": 0
+  },
+  {
    "name": "I. Kolcu",
    "count": 4,
    "papers": [
@@ -6842,6 +6884,18 @@
    "viaUses": 4
   },
   {
+   "name": "Karthikeyan Sankaralingam",
+   "count": 4,
+   "papers": [
+    "taylor:hpca:2003",
+    "taylor:isca:2004",
+    "taylor:micro:2002",
+    "waingold:computer:1997"
+   ],
+   "viaCites": 4,
+   "viaUses": 0
+  },
+  {
    "name": "Katie Siegel",
    "count": 4,
    "papers": [
@@ -7298,6 +7352,18 @@
    "viaUses": 4
   },
   {
+   "name": "Loïc Cudennec",
+   "count": 4,
+   "papers": [
+    "amarasinghe:ijpp:2005",
+    "gordon:asplos:2002",
+    "gordon:asplos:2006",
+    "thies:cc:2002"
+   ],
+   "viaCites": 4,
+   "viaUses": 0
+  },
+  {
    "name": "Lubas569",
    "count": 4,
    "papers": [
@@ -7500,18 +7566,6 @@
    ],
    "viaCites": 0,
    "viaUses": 4
-  },
-  {
-   "name": "Maria Kotsifakou",
-   "count": 4,
-   "papers": [
-    "ansel:cgo:2011",
-    "ansel:pact:2014",
-    "ansel:pldi:2009",
-    "ding:pldi:2015"
-   ],
-   "viaCites": 4,
-   "viaUses": 0
   },
   {
    "name": "Mark Buckler",
@@ -9602,6 +9656,18 @@
    "viaUses": 0
   },
   {
+   "name": "Shuvra S. Bhattacharyya",
+   "count": 4,
+   "papers": [
+    "barua:toc:2001",
+    "gordon:asplos:2006",
+    "karczmarek:lctes:2003",
+    "thies:cc:2002"
+   ],
+   "viaCites": 4,
+   "viaUses": 0
+  },
+  {
    "name": "Shweta Shinde",
    "count": 4,
    "papers": [
@@ -11102,18 +11168,6 @@
    "viaUses": 4
   },
   {
-   "name": "Yuan Lin",
-   "count": 4,
-   "papers": [
-    "gordon:asplos:2006",
-    "hall:computer:1996",
-    "maydan:popl:1993",
-    "thies:cc:2002"
-   ],
-   "viaCites": 4,
-   "viaUses": 0
-  },
-  {
    "name": "Yue Peng",
    "count": 4,
    "papers": [
@@ -11578,17 +11632,6 @@
    "viaUses": 0
   },
   {
-   "name": "Amirali Kaboli",
-   "count": 3,
-   "papers": [
-    "chou:2018:formats",
-    "kjolstad:oopsla:2017",
-    "palkar:vldb:2018"
-   ],
-   "viaCites": 3,
-   "viaUses": 0
-  },
-  {
    "name": "Amit Sabne",
    "count": 3,
    "papers": [
@@ -11661,6 +11704,17 @@
     "chou:2018:formats",
     "jaeyeon:asplos:2023",
     "kjolstad:oopsla:2017"
+   ],
+   "viaCites": 3,
+   "viaUses": 0
+  },
+  {
+   "name": "Anthony Degangi",
+   "count": 3,
+   "papers": [
+    "chuvpilo:icpp:2003",
+    "taylor:isca:2004",
+    "waingold:computer:1997"
    ],
    "viaCites": 3,
    "viaUses": 0
@@ -11831,17 +11885,6 @@
    "viaUses": 0
   },
   {
-   "name": "Bruno Bodin",
-   "count": 3,
-   "papers": [
-    "ansel:pact:2014",
-    "ansel:pldi:2009",
-    "thies:cc:2002"
-   ],
-   "viaCites": 3,
-   "viaUses": 0
-  },
-  {
    "name": "Byron Hawkins",
    "count": 3,
    "papers": [
@@ -11985,17 +12028,6 @@
    "viaUses": 0
   },
   {
-   "name": "D. Vyukov",
-   "count": 3,
-   "papers": [
-    "bruening:cgo:2011",
-    "zhao:cgo:2010",
-    "zhao:ismm:2010"
-   ],
-   "viaCites": 3,
-   "viaUses": 0
-  },
-  {
    "name": "Daeho Seo",
    "count": 3,
    "papers": [
@@ -12128,12 +12160,34 @@
    "viaUses": 0
   },
   {
+   "name": "Devanshu Ladsaria",
+   "count": 3,
+   "papers": [
+    "halide:pldi:2013",
+    "ragankelley:halide:2012",
+    "thies:cc:2002"
+   ],
+   "viaCites": 3,
+   "viaUses": 0
+  },
+  {
    "name": "Djamel Rassem Lamouri",
    "count": 3,
    "papers": [
     "arxiv:2005.04091",
     "tiramisu",
     "tiramisu-auto"
+   ],
+   "viaCites": 3,
+   "viaUses": 0
+  },
+  {
+   "name": "Dmitry Vyukov",
+   "count": 3,
+   "papers": [
+    "bruening:cgo:2011",
+    "zhao:cgo:2010",
+    "zhao:ismm:2010"
    ],
    "viaCites": 3,
    "viaUses": 0
@@ -12513,17 +12567,6 @@
    "viaUses": 0
   },
   {
-   "name": "Hyojin Sung",
-   "count": 3,
-   "papers": [
-    "lee:asplos:1998",
-    "taylor:isca:2004",
-    "tiramisu-auto"
-   ],
-   "viaCites": 3,
-   "viaUses": 0
-  },
-  {
    "name": "Igor Čavrak",
    "count": 3,
    "papers": [
@@ -12563,17 +12606,6 @@
     "arxiv:2005.04091",
     "tiramisu",
     "tiramisu-auto"
-   ],
-   "viaCites": 3,
-   "viaUses": 0
-  },
-  {
-   "name": "J. Gregory Steffan",
-   "count": 3,
-   "papers": [
-    "frank:lcs-tm:1999",
-    "hall:computer:1996",
-    "wilson:sigplan:1994"
    ],
    "viaCites": 3,
    "viaUses": 0
@@ -12755,7 +12787,7 @@
    "viaUses": 0
   },
   {
-   "name": "Jonathan Eastep",
+   "name": "Jonathan M. Eastep",
    "count": 3,
    "papers": [
     "taylor:hpca:2003",
@@ -12898,17 +12930,6 @@
    "viaUses": 0
   },
   {
-   "name": "Karthikeyan Sankaralingam",
-   "count": 3,
-   "papers": [
-    "taylor:hpca:2003",
-    "taylor:isca:2004",
-    "waingold:computer:1997"
-   ],
-   "viaCites": 3,
-   "viaUses": 0
-  },
-  {
    "name": "Katherine E. Coons",
    "count": 3,
    "papers": [
@@ -12931,7 +12952,7 @@
    "viaUses": 0
   },
   {
-   "name": "Kostya Serebryany",
+   "name": "Konstantin Serebryany",
    "count": 3,
    "papers": [
     "bruening:cgo:2011",
@@ -13041,17 +13062,6 @@
    "viaUses": 0
   },
   {
-   "name": "Loïc Cudennec",
-   "count": 3,
-   "papers": [
-    "gordon:asplos:2002",
-    "gordon:asplos:2006",
-    "thies:cc:2002"
-   ],
-   "viaCites": 3,
-   "viaUses": 0
-  },
-  {
    "name": "Lu Li",
    "count": 3,
    "papers": [
@@ -13080,6 +13090,17 @@
     "Kjolstad:2017:TTG:3155562.3155683",
     "ansel:pact:2014",
     "ansel:pldi:2009"
+   ],
+   "viaCites": 3,
+   "viaUses": 0
+  },
+  {
+   "name": "Luís Ceze",
+   "count": 3,
+   "papers": [
+    "halide:pldi:2013",
+    "olszewski:asplos:2009",
+    "thies:cc:2002"
    ],
    "viaCites": 3,
    "viaUses": 0
@@ -13470,17 +13491,6 @@
    "viaUses": 0
   },
   {
-   "name": "N. Mahajan",
-   "count": 3,
-   "papers": [
-    "gordon:asplos:2006",
-    "thies:pact:2010",
-    "thies:phd-thesis:2009"
-   ],
-   "viaCites": 3,
-   "viaUses": 0
-  },
-  {
    "name": "Naijie Gu",
    "count": 3,
    "papers": [
@@ -13542,6 +13552,17 @@
     "Ragan-Kelley:2017:HDA:3176926.3150211",
     "graphit",
     "halide:pldi:2013"
+   ],
+   "viaCites": 3,
+   "viaUses": 0
+  },
+  {
+   "name": "Nilesh Mahajan",
+   "count": 3,
+   "papers": [
+    "gordon:asplos:2006",
+    "thies:pact:2010",
+    "thies:phd-thesis:2009"
    ],
    "viaCites": 3,
    "viaUses": 0
@@ -13679,17 +13700,6 @@
    "viaUses": 0
   },
   {
-   "name": "Peter Ahrens",
-   "count": 3,
-   "papers": [
-    "Kjolstad:2017:TTG:3155562.3155683",
-    "ansel:pact:2014",
-    "kjolstad:oopsla:2017"
-   ],
-   "viaCites": 3,
-   "viaUses": 0
-  },
-  {
    "name": "Peter Kilpatrick",
    "count": 3,
    "papers": [
@@ -13743,17 +13753,6 @@
    ],
    "viaCites": 3,
    "viaUses": 1
-  },
-  {
-   "name": "R. Tessier",
-   "count": 3,
-   "papers": [
-    "lee:asplos:1998",
-    "waingold:computer:1997",
-    "waingold:lcs-tr:1997"
-   ],
-   "viaCites": 3,
-   "viaUses": 0
   },
   {
    "name": "Radu Rugina",
@@ -13877,17 +13876,6 @@
    "viaUses": 0
   },
   {
-   "name": "S. Muralidharan",
-   "count": 3,
-   "papers": [
-    "ansel:pldi:2009",
-    "halide:pldi:2013",
-    "thies:cc:2002"
-   ],
-   "viaCites": 3,
-   "viaUses": 0
-  },
-  {
    "name": "Sam Lindley",
    "count": 3,
    "papers": [
@@ -13949,17 +13937,6 @@
     "bruening:fddo:2001",
     "bruening:vee:2012",
     "kiriansky:security:2002"
-   ],
-   "viaCites": 3,
-   "viaUses": 0
-  },
-  {
-   "name": "Scott A. Mahlke",
-   "count": 3,
-   "papers": [
-    "bruening:phd-thesis:2004",
-    "frank:phd-thesis:2003",
-    "thies:cc:2002"
    ],
    "viaCites": 3,
    "viaUses": 0
@@ -14053,17 +14030,6 @@
    "viaUses": 0
   },
   {
-   "name": "Shuvra S. Bhattacharyya",
-   "count": 3,
-   "papers": [
-    "gordon:asplos:2006",
-    "karczmarek:lctes:2003",
-    "thies:cc:2002"
-   ],
-   "viaCites": 3,
-   "viaUses": 0
-  },
-  {
    "name": "Simon McIntosh‐Smith",
    "count": 3,
    "papers": [
@@ -14125,6 +14091,17 @@
     "ariya:cc:2002",
     "seq-nature-biotech",
     "shajii:oopsla:2019"
+   ],
+   "viaCites": 3,
+   "viaUses": 0
+  },
+  {
+   "name": "Stefan Brunthaler",
+   "count": 3,
+   "papers": [
+    "bruening:cgo:2003",
+    "kiriansky:security:2002",
+    "thies:cc:2002"
    ],
    "viaCites": 3,
    "viaUses": 0
@@ -14691,6 +14668,17 @@
    "viaUses": 0
   },
   {
+   "name": "Yuan Lin",
+   "count": 3,
+   "papers": [
+    "gordon:asplos:2006",
+    "hall:computer:1996",
+    "thies:cc:2002"
+   ],
+   "viaCites": 3,
+   "viaUses": 0
+  },
+  {
    "name": "Yuanming Hu",
    "count": 3,
    "papers": [
@@ -14984,6 +14972,16 @@
    "viaUses": 2
   },
   {
+   "name": "Abhishek Kumar Mishra",
+   "count": 2,
+   "papers": [
+    "gordon:asplos:2006",
+    "thies:cc:2002"
+   ],
+   "viaCites": 2,
+   "viaUses": 0
+  },
+  {
    "name": "Abraham Addisie",
    "count": 2,
    "papers": [
@@ -15144,16 +15142,6 @@
    "viaUses": 0
   },
   {
-   "name": "Alberto Ros",
-   "count": 2,
-   "papers": [
-    "urbanski:loc:2006",
-    "vemal-neurips"
-   ],
-   "viaCites": 2,
-   "viaUses": 0
-  },
-  {
    "name": "Alenkruth Krishnan Murali",
    "count": 2,
    "papers": [
@@ -15172,16 +15160,6 @@
    ],
    "viaCites": 0,
    "viaUses": 2
-  },
-  {
-   "name": "Alex Mascolo",
-   "count": 2,
-   "papers": [
-    "chou:2018:formats",
-    "kjolstad:oopsla:2017"
-   ],
-   "viaCites": 2,
-   "viaUses": 0
   },
   {
    "name": "Alex Skaletsky",
@@ -15289,6 +15267,16 @@
    "papers": [
     "ansel:pldi:2009",
     "stephenson:cgo:2005"
+   ],
+   "viaCites": 2,
+   "viaUses": 0
+  },
+  {
+   "name": "Amir H. Hormati",
+   "count": 2,
+   "papers": [
+    "gordon:asplos:2002",
+    "thies:cc:2002"
    ],
    "viaCites": 2,
    "viaUses": 0
@@ -15514,26 +15502,6 @@
    "viaUses": 0
   },
   {
-   "name": "Anthony Degangi",
-   "count": 2,
-   "papers": [
-    "chuvpilo:icpp:2003",
-    "taylor:isca:2004"
-   ],
-   "viaCites": 2,
-   "viaUses": 0
-  },
-  {
-   "name": "Anthony M DeGangi",
-   "count": 2,
-   "papers": [
-    "taylor:isca:2004",
-    "waingold:computer:1997"
-   ],
-   "viaCites": 2,
-   "viaUses": 0
-  },
-  {
    "name": "Anton Wijs",
    "count": 2,
    "papers": [
@@ -15674,16 +15642,6 @@
    "viaUses": 0
   },
   {
-   "name": "Asma Balamane",
-   "count": 2,
-   "papers": [
-    "ithemal-icml",
-    "tiramisu"
-   ],
-   "viaCites": 2,
-   "viaUses": 0
-  },
-  {
    "name": "Ayal Zaks",
    "count": 2,
    "papers": [
@@ -15698,16 +15656,6 @@
    "count": 2,
    "papers": [
     "Ragan-Kelley:2017:HDA:3176926.3150211",
-    "halide:pldi:2013"
-   ],
-   "viaCites": 2,
-   "viaUses": 0
-  },
-  {
-   "name": "B. Joel",
-   "count": 2,
-   "papers": [
-    "bruening:vee:2012",
     "halide:pldi:2013"
    ],
    "viaCites": 2,
@@ -15779,6 +15727,16 @@
    "papers": [
     "ansel:pldi:2011",
     "kiriansky:security:2002"
+   ],
+   "viaCites": 2,
+   "viaUses": 0
+  },
+  {
+   "name": "Benjamin Brock",
+   "count": 2,
+   "papers": [
+    "Kjolstad:2017:TTG:3155562.3155683",
+    "halide:pldi:2013"
    ],
    "viaCites": 2,
    "viaUses": 0
@@ -15939,6 +15897,16 @@
    "papers": [
     "ansel:pact:2014",
     "halide:pldi:2013"
+   ],
+   "viaCites": 2,
+   "viaUses": 0
+  },
+  {
+   "name": "Bruno Bodin",
+   "count": 2,
+   "papers": [
+    "ansel:pact:2014",
+    "ansel:pldi:2009"
    ],
    "viaCites": 2,
    "viaUses": 0
@@ -16474,16 +16442,6 @@
    "viaUses": 0
   },
   {
-   "name": "D. Yeung",
-   "count": 2,
-   "papers": [
-    "hall:computer:1996",
-    "taylor:micro:2002"
-   ],
-   "viaCites": 2,
-   "viaUses": 0
-  },
-  {
    "name": "DaeGon Kim",
    "count": 2,
    "papers": [
@@ -16508,16 +16466,6 @@
    "count": 2,
    "papers": [
     "graphit",
-    "kjolstad:oopsla:2017"
-   ],
-   "viaCites": 2,
-   "viaUses": 0
-  },
-  {
-   "name": "Dan Olteanu",
-   "count": 2,
-   "papers": [
-    "chou:2018:formats",
     "kjolstad:oopsla:2017"
    ],
    "viaCites": 2,
@@ -16784,21 +16732,21 @@
    "viaUses": 0
   },
   {
-   "name": "Devanshu Ladsaria",
-   "count": 2,
-   "papers": [
-    "halide:pldi:2013",
-    "ragankelley:halide:2012"
-   ],
-   "viaCites": 2,
-   "viaUses": 0
-  },
-  {
    "name": "Dhruv Baronia",
    "count": 2,
    "papers": [
     "Ragan-Kelley:2017:HDA:3176926.3150211",
     "halide:pldi:2013"
+   ],
+   "viaCites": 2,
+   "viaUses": 0
+  },
+  {
+   "name": "Diane Orhan",
+   "count": 2,
+   "papers": [
+    "gordon:asplos:2002",
+    "thies:cc:2002"
    ],
    "viaCites": 2,
    "viaUses": 0
@@ -16834,11 +16782,31 @@
    "viaUses": 0
   },
   {
+   "name": "Dominik Grewe",
+   "count": 2,
+   "papers": [
+    "stephenson:cgo:2005",
+    "thies:cc:2002"
+   ],
+   "viaCites": 2,
+   "viaUses": 0
+  },
+  {
    "name": "Donald S. Fussell",
    "count": 2,
    "papers": [
     "ansel:pldi:2009",
     "ding:pldi:2015"
+   ],
+   "viaCites": 2,
+   "viaUses": 0
+  },
+  {
+   "name": "Donald Yeung",
+   "count": 2,
+   "papers": [
+    "taylor:micro:2002",
+    "waingold:computer:1997"
    ],
    "viaCites": 2,
    "viaUses": 0
@@ -17104,6 +17072,16 @@
    "viaUses": 0
   },
   {
+   "name": "Enrico Martinelli",
+   "count": 2,
+   "papers": [
+    "taylor:isca:2004",
+    "taylor:micro:2002"
+   ],
+   "viaCites": 2,
+   "viaUses": 0
+  },
+  {
    "name": "Eric Battenberg",
    "count": 2,
    "papers": [
@@ -17209,16 +17187,6 @@
    "papers": [
     "halide:pldi:2013",
     "kjolstad:oopsla:2017"
-   ],
-   "viaCites": 2,
-   "viaUses": 0
-  },
-  {
-   "name": "Fengwei Zhang",
-   "count": 2,
-   "papers": [
-    "bruening:cgo:2003",
-    "bruening:vee:2012"
    ],
    "viaCites": 2,
    "viaUses": 0
@@ -18074,11 +18042,31 @@
    "viaUses": 0
   },
   {
+   "name": "J. Buhler",
+   "count": 2,
+   "papers": [
+    "gordon:asplos:2006",
+    "thies:cc:2002"
+   ],
+   "viaCites": 2,
+   "viaUses": 0
+  },
+  {
    "name": "J. Davidson",
    "count": 2,
    "papers": [
     "bruening:cgo:2011",
     "larsen:pldi:2000"
+   ],
+   "viaCites": 2,
+   "viaUses": 0
+  },
+  {
+   "name": "J. Gregory Steffan",
+   "count": 2,
+   "papers": [
+    "frank:lcs-tm:1999",
+    "wilson:sigplan:1994"
    ],
    "viaCites": 2,
    "viaUses": 0
@@ -18704,6 +18692,16 @@
    "viaUses": 0
   },
   {
+   "name": "Joseph L. Devietti",
+   "count": 2,
+   "papers": [
+    "olszewski:asplos:2009",
+    "thies:cc:2002"
+   ],
+   "viaCites": 2,
+   "viaUses": 0
+  },
+  {
    "name": "Josh Auerbach",
    "count": 2,
    "papers": [
@@ -18729,16 +18727,6 @@
    "papers": [
     "kjolstad:oopsla:2017",
     "patel_systec_2025"
-   ],
-   "viaCites": 2,
-   "viaUses": 0
-  },
-  {
-   "name": "José Wesley de",
-   "count": 2,
-   "papers": [
-    "Kjolstad:2017:TTG:3155562.3155683",
-    "kjolstad:oopsla:2017"
    ],
    "viaCites": 2,
    "viaUses": 0
@@ -18914,6 +18902,16 @@
    "viaUses": 0
   },
   {
+   "name": "Kangjie Lu",
+   "count": 2,
+   "papers": [
+    "bruening:cgo:2003",
+    "olszewski:asplos:2009"
+   ],
+   "viaCites": 2,
+   "viaUses": 0
+  },
+  {
    "name": "Kapil Anand",
    "count": 2,
    "papers": [
@@ -18939,6 +18937,16 @@
    "papers": [
     "thies:cc:2002",
     "thies:pact:2010"
+   ],
+   "viaCites": 2,
+   "viaUses": 0
+  },
+  {
+   "name": "Karthik Ramani",
+   "count": 2,
+   "papers": [
+    "gordon:asplos:2006",
+    "lee:asplos:1998"
    ],
    "viaCites": 2,
    "viaUses": 0
@@ -19514,6 +19522,16 @@
    "viaUses": 0
   },
   {
+   "name": "Lu, Li",
+   "count": 2,
+   "papers": [
+    "olszewski:asplos:2009",
+    "thies:cc:2002"
+   ],
+   "viaCites": 2,
+   "viaUses": 0
+  },
+  {
    "name": "Luca P. Carloni",
    "count": 2,
    "papers": [
@@ -19584,16 +19602,6 @@
    "viaUses": 0
   },
   {
-   "name": "Luís Ceze",
-   "count": 2,
-   "papers": [
-    "halide:pldi:2013",
-    "olszewski:asplos:2009"
-   ],
-   "viaCites": 2,
-   "viaUses": 0
-  },
-  {
    "name": "M. Akif Özkan",
    "count": 2,
    "papers": [
@@ -19609,6 +19617,16 @@
    "papers": [
     "Kjolstad:2017:TTG:3155562.3155683",
     "chou:2018:formats"
+   ],
+   "viaCites": 2,
+   "viaUses": 0
+  },
+  {
+   "name": "M. Duvall",
+   "count": 2,
+   "papers": [
+    "taylor:isca:2004",
+    "wilson:sigplan:1994"
    ],
    "viaCites": 2,
    "viaUses": 0
@@ -20034,16 +20052,6 @@
    "viaUses": 0
   },
   {
-   "name": "Michael F. P. O'Boyle",
-   "count": 2,
-   "papers": [
-    "Kjolstad:2017:TTG:3155562.3155683",
-    "kjolstad:oopsla:2017"
-   ],
-   "viaCites": 2,
-   "viaUses": 0
-  },
-  {
    "name": "Michael F. P. O’boyle",
    "count": 2,
    "papers": [
@@ -20094,6 +20102,16 @@
    "viaUses": 0
   },
   {
+   "name": "Michael L. Scott",
+   "count": 2,
+   "papers": [
+    "olszewski:asplos:2009",
+    "thies:cc:2002"
+   ],
+   "viaCites": 2,
+   "viaUses": 0
+  },
+  {
    "name": "Michael Lui",
    "count": 2,
    "papers": [
@@ -20139,16 +20157,6 @@
    "papers": [
     "amarasinghe:ijpp:2005",
     "gordon:asplos:2002"
-   ],
-   "viaCites": 2,
-   "viaUses": 0
-  },
-  {
-   "name": "Michelle Duvall",
-   "count": 2,
-   "papers": [
-    "taylor:isca:2004",
-    "wilson:sigplan:1994"
    ],
    "viaCites": 2,
    "viaUses": 0
@@ -20219,16 +20227,6 @@
    "papers": [
     "bruening:phd-thesis:2004",
     "halide:pldi:2013"
-   ],
-   "viaCites": 2,
-   "viaUses": 0
-  },
-  {
-   "name": "Milos Nikolic",
-   "count": 2,
-   "papers": [
-    "chou:2018:formats",
-    "kjolstad:oopsla:2017"
    ],
    "viaCites": 2,
    "viaUses": 0
@@ -20529,6 +20527,16 @@
    "papers": [
     "gordon:asplos:2006",
     "thies:cc:2002"
+   ],
+   "viaCites": 2,
+   "viaUses": 0
+  },
+  {
+   "name": "Niemann, Jörg-Christian",
+   "count": 2,
+   "papers": [
+    "taylor:micro:2002",
+    "waingold:computer:1997"
    ],
    "viaCites": 2,
    "viaUses": 0
@@ -20839,6 +20847,16 @@
    "papers": [
     "hall:sc:1995",
     "wilson:sigplan:1994"
+   ],
+   "viaCites": 2,
+   "viaUses": 0
+  },
+  {
+   "name": "P. Pop",
+   "count": 2,
+   "papers": [
+    "amin:iccd:2009",
+    "thies:nc:2007"
    ],
    "viaCites": 2,
    "viaUses": 0
@@ -21164,6 +21182,16 @@
    "viaUses": 0
   },
   {
+   "name": "Prakalp Srivastava",
+   "count": 2,
+   "papers": [
+    "ansel:pact:2014",
+    "thies:cc:2002"
+   ],
+   "viaCites": 2,
+   "viaUses": 0
+  },
+  {
    "name": "Prasad A. Kulkarni",
    "count": 2,
    "papers": [
@@ -21354,6 +21382,16 @@
    "viaUses": 0
   },
   {
+   "name": "R. Jahr",
+   "count": 2,
+   "papers": [
+    "taylor:isca:2004",
+    "taylor:micro:2002"
+   ],
+   "viaCites": 2,
+   "viaUses": 0
+  },
+  {
    "name": "R. Kastner",
    "count": 2,
    "papers": [
@@ -21389,6 +21427,16 @@
    "papers": [
     "bruening:vee:2012",
     "olszewski:asplos:2009"
+   ],
+   "viaCites": 2,
+   "viaUses": 0
+  },
+  {
+   "name": "R. Tessier",
+   "count": 2,
+   "papers": [
+    "lee:asplos:1998",
+    "waingold:computer:1997"
    ],
    "viaCites": 2,
    "viaUses": 0
@@ -21484,16 +21532,6 @@
    "viaUses": 0
   },
   {
-   "name": "Ralf Jahr",
-   "count": 2,
-   "papers": [
-    "taylor:isca:2004",
-    "taylor:micro:2002"
-   ],
-   "viaCites": 2,
-   "viaUses": 0
-  },
-  {
    "name": "Ram Rangan",
    "count": 2,
    "papers": [
@@ -21549,6 +21587,16 @@
    "papers": [
     "taylor:isca:2004",
     "taylor:micro:2002"
+   ],
+   "viaCites": 2,
+   "viaUses": 0
+  },
+  {
+   "name": "Raymond Manley",
+   "count": 2,
+   "papers": [
+    "ansel:pldi:2009",
+    "thies:cc:2002"
    ],
    "viaCites": 2,
    "viaUses": 0
@@ -21634,6 +21682,16 @@
    "viaUses": 0
   },
   {
+   "name": "Robert de Simone",
+   "count": 2,
+   "papers": [
+    "mgordon:phd-thesis:2010",
+    "waingold:computer:1997"
+   ],
+   "viaCites": 2,
+   "viaUses": 0
+  },
+  {
    "name": "Robert Hochgraf",
    "count": 2,
    "papers": [
@@ -21659,6 +21717,16 @@
    "papers": [
     "goslp",
     "larsen:pldi:2000"
+   ],
+   "viaCites": 2,
+   "viaUses": 0
+  },
+  {
+   "name": "Roger D. Chamberlain",
+   "count": 2,
+   "papers": [
+    "gordon:asplos:2006",
+    "thies:cc:2002"
    ],
    "viaCites": 2,
    "viaUses": 0
@@ -21699,6 +21767,16 @@
    "papers": [
     "amarasinghe:pldi:1993",
     "anderson:ppopp:1995"
+   ],
+   "viaCites": 2,
+   "viaUses": 0
+  },
+  {
+   "name": "Russell Tessier",
+   "count": 2,
+   "papers": [
+    "gordon:asplos:2006",
+    "waingold:lcs-tr:1997"
    ],
    "viaCites": 2,
    "viaUses": 0
@@ -21774,6 +21852,16 @@
    "viaUses": 0
   },
   {
+   "name": "S. Hauck",
+   "count": 2,
+   "papers": [
+    "stephenson:pldi:2000",
+    "stephenson:sm-thesis:2000"
+   ],
+   "viaCites": 2,
+   "viaUses": 0
+  },
+  {
    "name": "S. K. Aggarwal",
    "count": 2,
    "papers": [
@@ -21809,6 +21897,16 @@
    "papers": [
     "hall:computer:1996",
     "wilson:sigplan:1994"
+   ],
+   "viaCites": 2,
+   "viaUses": 0
+  },
+  {
+   "name": "S. Muralidharan",
+   "count": 2,
+   "papers": [
+    "ansel:pldi:2009",
+    "halide:pldi:2013"
    ],
    "viaCites": 2,
    "viaUses": 0
@@ -22004,6 +22102,16 @@
    "viaUses": 0
   },
   {
+   "name": "Sandro Bartolini",
+   "count": 2,
+   "papers": [
+    "taylor:isca:2004",
+    "taylor:micro:2002"
+   ],
+   "viaCites": 2,
+   "viaUses": 0
+  },
+  {
    "name": "Sanjay Rajopadhye",
    "count": 2,
    "papers": [
@@ -22129,6 +22237,16 @@
    "papers": [
     "amarasinghe:ijpp:2005",
     "gordon:asplos:2002"
+   ],
+   "viaCites": 2,
+   "viaUses": 0
+  },
+  {
+   "name": "Servesh Muralidharan",
+   "count": 2,
+   "papers": [
+    "gordon:asplos:2006",
+    "thies:cc:2002"
    ],
    "viaCites": 2,
    "viaUses": 0
@@ -22304,16 +22422,6 @@
    "viaUses": 0
   },
   {
-   "name": "Souza Magalhães",
-   "count": 2,
-   "papers": [
-    "Kjolstad:2017:TTG:3155562.3155683",
-    "kjolstad:oopsla:2017"
-   ],
-   "viaCites": 2,
-   "viaUses": 0
-  },
-  {
    "name": "Spyros Lalis",
    "count": 2,
    "papers": [
@@ -22369,16 +22477,6 @@
    "papers": [
     "kiriansky:security:2002",
     "wilson:sigplan:1994"
-   ],
-   "viaCites": 2,
-   "viaUses": 0
-  },
-  {
-   "name": "Stefan Brunthaler",
-   "count": 2,
-   "papers": [
-    "bruening:cgo:2003",
-    "kiriansky:security:2002"
    ],
    "viaCites": 2,
    "viaUses": 0
@@ -22514,16 +22612,6 @@
    "viaUses": 0
   },
   {
-   "name": "Sue Altmeyer",
-   "count": 2,
-   "papers": [
-    "mgordon:phd-thesis:2010",
-    "thies:pact:2010"
-   ],
-   "viaCites": 2,
-   "viaUses": 0
-  },
-  {
    "name": "Sukanta Bhattacharjee",
    "count": 2,
    "papers": [
@@ -22599,16 +22687,6 @@
    "papers": [
     "kjolstad:oopsla:2017",
     "senanayake2020sparse"
-   ],
-   "viaCites": 2,
-   "viaUses": 0
-  },
-  {
-   "name": "T. Gross",
-   "count": 2,
-   "papers": [
-    "bruening:cgo:2003",
-    "zhao:cc:2008"
    ],
    "viaCites": 2,
    "viaUses": 0
@@ -22834,6 +22912,16 @@
    "viaUses": 2
   },
   {
+   "name": "Thomas Groß",
+   "count": 2,
+   "papers": [
+    "kiriansky:security:2002",
+    "zhao:cc:2008"
+   ],
+   "viaCites": 2,
+   "viaUses": 0
+  },
+  {
    "name": "Thomas Raoux",
    "count": 2,
    "papers": [
@@ -22892,6 +22980,16 @@
    ],
    "viaCites": 0,
    "viaUses": 2
+  },
+  {
+   "name": "Timothy A. Davis",
+   "count": 2,
+   "papers": [
+    "Kjolstad:2017:TTG:3155562.3155683",
+    "graphit"
+   ],
+   "viaCites": 2,
+   "viaUses": 0
   },
   {
    "name": "Timothy M. Pinkston",
@@ -22959,6 +23057,16 @@
    "papers": [
     "kjolstad:oopsla:2017",
     "senanayake2020sparse"
+   ],
+   "viaCites": 2,
+   "viaUses": 0
+  },
+  {
+   "name": "Tongsheng Geng",
+   "count": 2,
+   "papers": [
+    "gordon:asplos:2002",
+    "thies:cc:2002"
    ],
    "viaCites": 2,
    "viaUses": 0
@@ -23734,16 +23842,6 @@
    "viaUses": 0
   },
   {
-   "name": "Yiming Zhang",
-   "count": 2,
-   "papers": [
-    "bruening:cgo:2003",
-    "graphit"
-   ],
-   "viaCites": 2,
-   "viaUses": 0
-  },
-  {
    "name": "Yining Zhang",
    "count": 2,
    "papers": [
@@ -24224,15 +24322,6 @@
    "viaUses": 0
   },
   {
-   "name": "A. Brinkmann",
-   "count": 1,
-   "papers": [
-    "ansel:ipdps:2009"
-   ],
-   "viaCites": 1,
-   "viaUses": 0
-  },
-  {
    "name": "A. Calotoiu",
    "count": 1,
    "papers": [
@@ -24467,6 +24556,15 @@
    "viaUses": 0
   },
   {
+   "name": "A. L. Davis",
+   "count": 1,
+   "papers": [
+    "gordon:asplos:2006"
+   ],
+   "viaCites": 1,
+   "viaUses": 0
+  },
+  {
    "name": "A. Magni",
    "count": 1,
    "papers": [
@@ -24674,6 +24772,15 @@
    "viaUses": 0
   },
   {
+   "name": "A. Villazón",
+   "count": 1,
+   "papers": [
+    "zhao:cgo:2008"
+   ],
+   "viaCites": 1,
+   "viaUses": 0
+  },
+  {
    "name": "A. Vinay",
    "count": 1,
    "papers": [
@@ -24732,15 +24839,6 @@
    "count": 1,
    "papers": [
     "halide:pldi:2013"
-   ],
-   "viaCites": 1,
-   "viaUses": 0
-  },
-  {
-   "name": "A. Şima Uyar",
-   "count": 1,
-   "papers": [
-    "pacula:evoapps:2012"
    ],
    "viaCites": 1,
    "viaUses": 0
@@ -24975,15 +25073,6 @@
    "count": 1,
    "papers": [
     "kiriansky:security:2002"
-   ],
-   "viaCites": 1,
-   "viaUses": 0
-  },
-  {
-   "name": "Abhishek Kumar Mishra",
-   "count": 1,
-   "papers": [
-    "gordon:asplos:2006"
    ],
    "viaCites": 1,
    "viaUses": 0
@@ -25497,6 +25586,15 @@
    "count": 1,
    "papers": [
     "ansel:pact:2014"
+   ],
+   "viaCites": 1,
+   "viaUses": 0
+  },
+  {
+   "name": "Alberto Ros",
+   "count": 1,
+   "papers": [
+    "vemal-neurips"
    ],
    "viaCites": 1,
    "viaUses": 0
@@ -26123,19 +26221,19 @@
    "viaUses": 0
   },
   {
-   "name": "Amir H. Hormati",
+   "name": "Amir Yazdanbakhsh",
    "count": 1,
    "papers": [
-    "gordon:asplos:2002"
+    "ithemal-icml"
    ],
    "viaCites": 1,
    "viaUses": 0
   },
   {
-   "name": "Amir Yazdanbakhsh",
+   "name": "Amirali Kaboli",
    "count": 1,
    "papers": [
-    "ithemal-icml"
+    "palkar:vldb:2018"
    ],
    "viaCites": 1,
    "viaUses": 0
@@ -26577,6 +26675,15 @@
    "count": 1,
    "papers": [
     "bruening:phd-thesis:2004"
+   ],
+   "viaCites": 1,
+   "viaUses": 0
+  },
+  {
+   "name": "André Brinkmann",
+   "count": 1,
+   "papers": [
+    "ansel:ipdps:2009"
    ],
    "viaCites": 1,
    "viaUses": 0
@@ -27392,6 +27499,15 @@
    "viaUses": 0
   },
   {
+   "name": "Asma Balamane",
+   "count": 1,
+   "papers": [
+    "ithemal-icml"
+   ],
+   "viaCites": 1,
+   "viaUses": 0
+  },
+  {
    "name": "Atefeh Sohrabizadeh",
    "count": 1,
    "papers": [
@@ -27491,6 +27607,15 @@
    "viaUses": 0
   },
   {
+   "name": "B. A. Nayfeh",
+   "count": 1,
+   "papers": [
+    "amarasinghe:siam:1995"
+   ],
+   "viaCites": 1,
+   "viaUses": 0
+  },
+  {
    "name": "B. Appelbe",
    "count": 1,
    "papers": [
@@ -27522,6 +27647,15 @@
    "count": 1,
    "papers": [
     "thies:dna:2006"
+   ],
+   "viaCites": 1,
+   "viaUses": 0
+  },
+  {
+   "name": "B. Bodin",
+   "count": 1,
+   "papers": [
+    "thies:cc:2002"
    ],
    "viaCites": 1,
    "viaUses": 0
@@ -27576,15 +27710,6 @@
    "count": 1,
    "papers": [
     "thies:ictd:2009"
-   ],
-   "viaCites": 1,
-   "viaUses": 0
-  },
-  {
-   "name": "B. Fischer",
-   "count": 1,
-   "papers": [
-    "thies:ecoop:2005"
    ],
    "viaCites": 1,
    "viaUses": 0
@@ -27702,6 +27827,15 @@
    "count": 1,
    "papers": [
     "ansel:pact:2014"
+   ],
+   "viaCites": 1,
+   "viaUses": 0
+  },
+  {
+   "name": "B. Åkesson",
+   "count": 1,
+   "papers": [
+    "thies:cc:2002"
    ],
    "viaCites": 1,
    "viaUses": 0
@@ -27905,15 +28039,6 @@
    "viaUses": 0
   },
   {
-   "name": "Ben Brock",
-   "count": 1,
-   "papers": [
-    "Kjolstad:2017:TTG:3155562.3155683"
-   ],
-   "viaCites": 1,
-   "viaUses": 0
-  },
-  {
    "name": "Ben Hertzberg",
    "count": 1,
    "papers": [
@@ -27954,15 +28079,6 @@
    "count": 1,
    "papers": [
     "ansel:pact:2014"
-   ],
-   "viaCites": 1,
-   "viaUses": 0
-  },
-  {
-   "name": "Benjamin Brock",
-   "count": 1,
-   "papers": [
-    "halide:pldi:2013"
    ],
    "viaCites": 1,
    "viaUses": 0
@@ -28472,6 +28588,15 @@
    "viaUses": 0
   },
   {
+   "name": "Boris Traskov",
+   "count": 1,
+   "papers": [
+    "thies:cc:2002"
+   ],
+   "viaCites": 1,
+   "viaUses": 0
+  },
+  {
    "name": "Bowei Du",
    "count": 1,
    "papers": [
@@ -28805,6 +28930,15 @@
    "viaUses": 0
   },
   {
+   "name": "C. Amza",
+   "count": 1,
+   "papers": [
+    "hall:computer:1996"
+   ],
+   "viaCites": 1,
+   "viaUses": 0
+  },
+  {
    "name": "C. Broom",
    "count": 1,
    "papers": [
@@ -29003,10 +29137,10 @@
    "viaUses": 0
   },
   {
-   "name": "C. Silvano",
+   "name": "C. Rochange",
    "count": 1,
    "papers": [
-    "gordon:asplos:2006"
+    "thies:cc:2002"
    ],
    "viaCites": 1,
    "viaUses": 0
@@ -29079,6 +29213,15 @@
    "count": 1,
    "papers": [
     "halide:pldi:2013"
+   ],
+   "viaCites": 1,
+   "viaUses": 0
+  },
+  {
+   "name": "Calin Glitia",
+   "count": 1,
+   "papers": [
+    "thies:cc:2002"
    ],
    "viaCites": 1,
    "viaUses": 0
@@ -29187,15 +29330,6 @@
    "count": 1,
    "papers": [
     "larsen:pldi:2000"
-   ],
-   "viaCites": 1,
-   "viaUses": 0
-  },
-  {
-   "name": "Cecilia Di Chio",
-   "count": 1,
-   "papers": [
-    "pacula:evoapps:2012"
    ],
    "viaCites": 1,
    "viaUses": 0
@@ -29534,6 +29668,15 @@
    "viaUses": 0
   },
   {
+   "name": "Chen-Han Ho",
+   "count": 1,
+   "papers": [
+    "taylor:micro:2002"
+   ],
+   "viaCites": 1,
+   "viaUses": 0
+  },
+  {
    "name": "Chenchen Hong",
    "count": 1,
    "papers": [
@@ -29741,19 +29884,19 @@
    "viaUses": 0
   },
   {
-   "name": "Chien-Chin Huang",
+   "name": "Chien-chin Huang",
    "count": 1,
    "papers": [
-    "halide:pldi:2013"
+    "Ragan-Kelley:2017:HDA:3176926.3150211"
    ],
    "viaCites": 1,
    "viaUses": 0
   },
   {
-   "name": "Chien-chin Huang",
+   "name": "Chien-Chin Huang",
    "count": 1,
    "papers": [
-    "Ragan-Kelley:2017:HDA:3176926.3150211"
+    "halide:pldi:2013"
    ],
    "viaCites": 1,
    "viaUses": 0
@@ -30074,6 +30217,15 @@
    "viaUses": 0
   },
   {
+   "name": "Christopher Krügel",
+   "count": 1,
+   "papers": [
+    "bruening:cgo:2003"
+   ],
+   "viaCites": 1,
+   "viaUses": 0
+  },
+  {
    "name": "Christopher L. Crutchfield",
    "count": 1,
    "papers": [
@@ -30240,15 +30392,6 @@
    "count": 1,
    "papers": [
     "ansel:pact:2014"
-   ],
-   "viaCites": 1,
-   "viaUses": 0
-  },
-  {
-   "name": "Chuqi Jiang",
-   "count": 1,
-   "papers": [
-    "gordon:asplos:2006"
    ],
    "viaCites": 1,
    "viaUses": 0
@@ -30497,15 +30640,6 @@
    "viaUses": 0
   },
   {
-   "name": "Cristiana Amza",
-   "count": 1,
-   "papers": [
-    "hall:computer:1996"
-   ],
-   "viaCites": 1,
-   "viaUses": 0
-  },
-  {
    "name": "Cristiano Lino Felicio",
    "count": 1,
    "papers": [
@@ -30722,15 +30856,6 @@
    "viaUses": 0
   },
   {
-   "name": "D. Heine",
-   "count": 1,
-   "papers": [
-    "amarasinghe:siam:1995"
-   ],
-   "viaCites": 1,
-   "viaUses": 0
-  },
-  {
    "name": "D. Hiniker",
    "count": 1,
    "papers": [
@@ -30929,15 +31054,6 @@
    "viaUses": 0
   },
   {
-   "name": "D. Potop-Butucaru",
-   "count": 1,
-   "papers": [
-    "waingold:computer:1997"
-   ],
-   "viaCites": 1,
-   "viaUses": 0
-  },
-  {
    "name": "D. Song",
    "count": 1,
    "papers": [
@@ -30960,6 +31076,15 @@
    "count": 1,
    "papers": [
     "ansel:pact:2014"
+   ],
+   "viaCites": 1,
+   "viaUses": 0
+  },
+  {
+   "name": "D. Yeung",
+   "count": 1,
+   "papers": [
+    "hall:computer:1996"
    ],
    "viaCites": 1,
    "viaUses": 0
@@ -31721,6 +31846,15 @@
    "viaUses": 0
   },
   {
+   "name": "David L. Heine",
+   "count": 1,
+   "papers": [
+    "amarasinghe:siam:1995"
+   ],
+   "viaCites": 1,
+   "viaUses": 0
+  },
+  {
    "name": "David L. Potter",
    "count": 1,
    "papers": [
@@ -32243,15 +32377,6 @@
    "viaUses": 0
   },
   {
-   "name": "Diane Orhan",
-   "count": 1,
-   "papers": [
-    "gordon:asplos:2002"
-   ],
-   "viaCites": 1,
-   "viaUses": 0
-  },
-  {
    "name": "Dibyendu",
    "count": 1,
    "papers": [
@@ -32378,6 +32503,15 @@
    "viaUses": 0
   },
   {
+   "name": "Dinei A. Rockenbach",
+   "count": 1,
+   "papers": [
+    "thies:cc:2002"
+   ],
+   "viaCites": 1,
+   "viaUses": 0
+  },
+  {
    "name": "Ding Ye",
    "count": 1,
    "papers": [
@@ -32427,6 +32561,15 @@
    "count": 1,
    "papers": [
     "lerer:dev:2010"
+   ],
+   "viaCites": 1,
+   "viaUses": 0
+  },
+  {
+   "name": "Dipanjan Das",
+   "count": 1,
+   "papers": [
+    "bruening:cgo:2003"
    ],
    "viaCites": 1,
    "viaUses": 0
@@ -32558,15 +32701,6 @@
    "viaUses": 0
   },
   {
-   "name": "Dominik Grewe",
-   "count": 1,
-   "papers": [
-    "stephenson:cgo:2005"
-   ],
-   "viaCites": 1,
-   "viaUses": 0
-  },
-  {
    "name": "Donald D. Nguyen",
    "count": 1,
    "papers": [
@@ -32580,15 +32714,6 @@
    "count": 1,
    "papers": [
     "olszewski:asplos:2009"
-   ],
-   "viaCites": 1,
-   "viaUses": 0
-  },
-  {
-   "name": "Donald Yeung",
-   "count": 1,
-   "papers": [
-    "waingold:computer:1997"
    ],
    "viaCites": 1,
    "viaUses": 0
@@ -32756,6 +32881,15 @@
    "viaUses": 0
   },
   {
+   "name": "Dumitru Potop‐Butucaru",
+   "count": 1,
+   "papers": [
+    "waingold:computer:1997"
+   ],
+   "viaCites": 1,
+   "viaUses": 0
+  },
+  {
    "name": "E. Allen Emerson",
    "count": 1,
    "papers": [
@@ -32868,6 +33002,15 @@
    "count": 1,
    "papers": [
     "ansel:ipdps:2009"
+   ],
+   "viaCites": 1,
+   "viaUses": 0
+  },
+  {
+   "name": "E. Nelson",
+   "count": 1,
+   "papers": [
+    "urbanski:loc:2006"
    ],
    "viaCites": 1,
    "viaUses": 0
@@ -33413,15 +33556,6 @@
    "viaUses": 0
   },
   {
-   "name": "Enrico Martinelli",
-   "count": 1,
-   "papers": [
-    "taylor:isca:2004"
-   ],
-   "viaCites": 1,
-   "viaUses": 0
-  },
-  {
    "name": "Enzo Rucci",
    "count": 1,
    "papers": [
@@ -33854,37 +33988,10 @@
    "viaUses": 0
   },
   {
-   "name": "F. Padua",
-   "count": 1,
-   "papers": [
-    "ansel:ipdps:2009"
-   ],
-   "viaCites": 1,
-   "viaUses": 0
-  },
-  {
    "name": "F. Pereira",
    "count": 1,
    "papers": [
     "bruening:cgo:2011"
-   ],
-   "viaCites": 1,
-   "viaUses": 0
-  },
-  {
-   "name": "F. Pêcheux",
-   "count": 1,
-   "papers": [
-    "waingold:computer:1997"
-   ],
-   "viaCites": 1,
-   "viaUses": 0
-  },
-  {
-   "name": "F. Wajsbürt",
-   "count": 1,
-   "papers": [
-    "waingold:computer:1997"
    ],
    "viaCites": 1,
    "viaUses": 0
@@ -34124,6 +34231,15 @@
    "viaUses": 1
   },
   {
+   "name": "Federico Padua",
+   "count": 1,
+   "papers": [
+    "ansel:ipdps:2009"
+   ],
+   "viaCites": 1,
+   "viaUses": 0
+  },
+  {
    "name": "Federico Pagnozzi",
    "count": 1,
    "papers": [
@@ -34146,6 +34262,15 @@
    "count": 1,
    "papers": [
     "lee:asplos:1998"
+   ],
+   "viaCites": 1,
+   "viaUses": 0
+  },
+  {
+   "name": "Fei Jia",
+   "count": 1,
+   "papers": [
+    "taylor:micro:2002"
    ],
    "viaCites": 1,
    "viaUses": 0
@@ -34295,6 +34420,15 @@
    "viaUses": 1
   },
   {
+   "name": "Fengwei Zhang",
+   "count": 1,
+   "papers": [
+    "bruening:vee:2012"
+   ],
+   "viaCites": 1,
+   "viaUses": 0
+  },
+  {
    "name": "Fernando Latorre",
    "count": 1,
    "papers": [
@@ -34412,15 +34546,6 @@
    "viaUses": 0
   },
   {
-   "name": "Formal Methods in Computer Aided Design",
-   "count": 1,
-   "papers": [
-    "thies:ecoop:2005"
-   ],
-   "viaCites": 1,
-   "viaUses": 0
-  },
-  {
    "name": "Forrest J. Robinson",
    "count": 1,
    "papers": [
@@ -34479,6 +34604,15 @@
    "count": 1,
    "papers": [
     "bruening:fddo:2001"
+   ],
+   "viaCites": 1,
+   "viaUses": 0
+  },
+  {
+   "name": "Franck Wajsbürt",
+   "count": 1,
+   "papers": [
+    "waingold:computer:1997"
    ],
    "viaCites": 1,
    "viaUses": 0
@@ -34569,6 +34703,15 @@
    "count": 1,
    "papers": [
     "wilson:sigplan:1994"
+   ],
+   "viaCites": 1,
+   "viaUses": 0
+  },
+  {
+   "name": "François Pêcheux",
+   "count": 1,
+   "papers": [
+    "waingold:computer:1997"
    ],
    "viaCites": 1,
    "viaUses": 0
@@ -34866,6 +35009,15 @@
    "count": 1,
    "papers": [
     "olszewski:asplos:2009"
+   ],
+   "viaCites": 1,
+   "viaUses": 0
+  },
+  {
+   "name": "G. Steffan",
+   "count": 1,
+   "papers": [
+    "hall:computer:1996"
    ],
    "viaCites": 1,
    "viaUses": 0
@@ -35312,15 +35464,6 @@
    "viaUses": 0
   },
   {
-   "name": "Georgios N. Yannakakis",
-   "count": 1,
-   "papers": [
-    "pacula:evoapps:2012"
-   ],
-   "viaCites": 1,
-   "viaUses": 0
-  },
-  {
    "name": "Georgios Psaropoulos",
    "count": 1,
    "papers": [
@@ -35460,6 +35603,15 @@
    "count": 1,
    "papers": [
     "stephenson:cgo:2005"
+   ],
+   "viaCites": 1,
+   "viaUses": 0
+  },
+  {
+   "name": "Giovanni Vigna",
+   "count": 1,
+   "papers": [
+    "bruening:cgo:2003"
    ],
    "viaCites": 1,
    "viaUses": 0
@@ -35996,7 +36148,7 @@
    "viaUses": 0
   },
   {
-   "name": "Gustavo Chavez",
+   "name": "Gustavo Chávez",
    "count": 1,
    "papers": [
     "ansel:pact:2014"
@@ -36005,10 +36157,10 @@
    "viaUses": 0
   },
   {
-   "name": "Gustavo Chávez",
+   "name": "Gustavo Ilha",
    "count": 1,
    "papers": [
-    "ansel:pact:2014"
+    "thies:cc:2002"
    ],
    "viaCites": 1,
    "viaUses": 0
@@ -36374,6 +36526,15 @@
    "viaUses": 0
   },
   {
+   "name": "Haiyan Li",
+   "count": 1,
+   "papers": [
+    "taylor:isca:2004"
+   ],
+   "viaCites": 1,
+   "viaUses": 0
+  },
+  {
    "name": "Haiyan Wang",
    "count": 1,
    "papers": [
@@ -36626,15 +36787,6 @@
    "viaUses": 0
   },
   {
-   "name": "Hao-Jan Huang",
-   "count": 1,
-   "papers": [
-    "bruening:cgo:2003"
-   ],
-   "viaCites": 1,
-   "viaUses": 0
-  },
-  {
    "name": "Haochen Gong",
    "count": 1,
    "papers": [
@@ -36747,6 +36899,15 @@
    "count": 1,
    "papers": [
     "maydan:popl:1993"
+   ],
+   "viaCites": 1,
+   "viaUses": 0
+  },
+  {
+   "name": "Harry A. G. Wijshoff",
+   "count": 1,
+   "papers": [
+    "stephenson:pldi:2003"
    ],
    "viaCites": 1,
    "viaUses": 0
@@ -37706,15 +37867,6 @@
    "viaUses": 0
   },
   {
-   "name": "I. Chaudhary",
-   "count": 1,
-   "papers": [
-    "bhive"
-   ],
-   "viaCites": 1,
-   "viaUses": 0
-  },
-  {
    "name": "I. F. Silva",
    "count": 1,
    "papers": [
@@ -37755,15 +37907,6 @@
    "count": 1,
    "papers": [
     "thies:cc:2002"
-   ],
-   "viaCites": 1,
-   "viaUses": 0
-  },
-  {
-   "name": "I. Virshup",
-   "count": 1,
-   "papers": [
-    "Kjolstad:2017:TTG:3155562.3155683"
    ],
    "viaCites": 1,
    "viaUses": 0
@@ -38057,6 +38200,15 @@
    "viaUses": 0
   },
   {
+   "name": "Isaac Virshup",
+   "count": 1,
+   "papers": [
+    "Kjolstad:2017:TTG:3155562.3155683"
+   ],
+   "viaCites": 1,
+   "viaUses": 0
+  },
+  {
    "name": "Isha Chaudhary",
    "count": 1,
    "papers": [
@@ -38327,15 +38479,6 @@
    "viaUses": 0
   },
   {
-   "name": "J. Buhler",
-   "count": 1,
-   "papers": [
-    "thies:cc:2002"
-   ],
-   "viaCites": 1,
-   "viaUses": 0
-  },
-  {
    "name": "J. Cambonie",
    "count": 1,
    "papers": [
@@ -38453,24 +38596,6 @@
    "viaUses": 0
   },
   {
-   "name": "J. Geldenhuys",
-   "count": 1,
-   "papers": [
-    "thies:ecoop:2005"
-   ],
-   "viaCites": 1,
-   "viaUses": 0
-  },
-  {
-   "name": "J. Greathouse",
-   "count": 1,
-   "papers": [
-    "zhao:cgo:2010"
-   ],
-   "viaCites": 1,
-   "viaUses": 0
-  },
-  {
    "name": "J. Ha",
    "count": 1,
    "papers": [
@@ -38502,24 +38627,6 @@
    "count": 1,
    "papers": [
     "thies:cc:2002"
-   ],
-   "viaCites": 1,
-   "viaUses": 0
-  },
-  {
-   "name": "J. Kaiser",
-   "count": 1,
-   "papers": [
-    "ansel:ipdps:2009"
-   ],
-   "viaCites": 1,
-   "viaUses": 0
-  },
-  {
-   "name": "J. Kitchen",
-   "count": 1,
-   "papers": [
-    "Kjolstad:2017:TTG:3155562.3155683"
    ],
    "viaCites": 1,
    "viaUses": 0
@@ -38574,6 +38681,15 @@
    "count": 1,
    "papers": [
     "larsen:pldi:2000"
+   ],
+   "viaCites": 1,
+   "viaUses": 0
+  },
+  {
+   "name": "J. Madsen",
+   "count": 1,
+   "papers": [
+    "amin:iccd:2009"
    ],
    "viaCites": 1,
    "viaUses": 0
@@ -38903,15 +39019,6 @@
    "viaUses": 0
   },
   {
-   "name": "J. ́. M. G. ́ıa",
-   "count": 1,
-   "papers": [
-    "urbanski:loc:2006"
-   ],
-   "viaCites": 1,
-   "viaUses": 0
-  },
-  {
    "name": "Jaakko Järvi",
    "count": 1,
    "papers": [
@@ -39128,6 +39235,15 @@
    "viaUses": 0
   },
   {
+   "name": "James Kitchen",
+   "count": 1,
+   "papers": [
+    "Kjolstad:2017:TTG:3155562.3155683"
+   ],
+   "viaCites": 1,
+   "viaUses": 0
+  },
+  {
    "name": "James M.",
    "count": 1,
    "papers": [
@@ -39249,6 +39365,15 @@
    "count": 1,
    "papers": [
     "halide:pldi:2013"
+   ],
+   "viaCites": 1,
+   "viaUses": 0
+  },
+  {
+   "name": "Janice M. Stone",
+   "count": 1,
+   "papers": [
+    "barua:isca:1999"
    ],
    "viaCites": 1,
    "viaUses": 0
@@ -39605,19 +39730,19 @@
    "viaUses": 0
   },
   {
-   "name": "Jeffrey Oplinger",
+   "name": "Jeffrey R. Diamond",
    "count": 1,
    "papers": [
-    "amarasinghe:siam:1995"
+    "taylor:micro:2002"
    ],
    "viaCites": 1,
    "viaUses": 0
   },
   {
-   "name": "Jeffrey R. Diamond",
+   "name": "Jeffrey T. Oplinger",
    "count": 1,
    "papers": [
-    "taylor:micro:2002"
+    "amarasinghe:siam:1995"
    ],
    "viaCites": 1,
    "viaUses": 0
@@ -41135,15 +41260,6 @@
    "viaUses": 0
   },
   {
-   "name": "Joseph L. Devietti",
-   "count": 1,
-   "papers": [
-    "olszewski:asplos:2009"
-   ],
-   "viaCites": 1,
-   "viaUses": 0
-  },
-  {
    "name": "Joseph L. Greathouse",
    "count": 1,
    "papers": [
@@ -41819,15 +41935,6 @@
    "viaUses": 0
   },
   {
-   "name": "Junil Kim",
-   "count": 1,
-   "papers": [
-    "Kjolstad:2017:TTG:3155562.3155683"
-   ],
-   "viaCites": 1,
-   "viaUses": 0
-  },
-  {
    "name": "Junior Loff",
    "count": 1,
    "papers": [
@@ -42134,15 +42241,6 @@
    "viaUses": 0
   },
   {
-   "name": "K. Fan",
-   "count": 1,
-   "papers": [
-    "thies:cc:2002"
-   ],
-   "viaCites": 1,
-   "viaUses": 0
-  },
-  {
    "name": "K. Hau",
    "count": 1,
    "papers": [
@@ -42174,6 +42272,15 @@
    "count": 1,
    "papers": [
     "maydan:popl:1993"
+   ],
+   "viaCites": 1,
+   "viaUses": 0
+  },
+  {
+   "name": "K. Mehrotra",
+   "count": 1,
+   "papers": [
+    "hall:computer:1996"
    ],
    "viaCites": 1,
    "viaUses": 0
@@ -42219,15 +42326,6 @@
    "count": 1,
    "papers": [
     "kiriansky:security:2002"
-   ],
-   "viaCites": 1,
-   "viaUses": 0
-  },
-  {
-   "name": "K. Ramani",
-   "count": 1,
-   "papers": [
-    "gordon:asplos:2006"
    ],
    "viaCites": 1,
    "viaUses": 0
@@ -42557,15 +42655,6 @@
    "viaUses": 0
   },
   {
-   "name": "Kangjie Lu",
-   "count": 1,
-   "papers": [
-    "olszewski:asplos:2009"
-   ],
-   "viaCites": 1,
-   "viaUses": 0
-  },
-  {
    "name": "Kangkook Jee",
    "count": 1,
    "papers": [
@@ -42606,15 +42695,6 @@
    "count": 1,
    "papers": [
     "palkar:vldb:2018"
-   ],
-   "viaCites": 1,
-   "viaUses": 0
-  },
-  {
-   "name": "Karthik Ramani",
-   "count": 1,
-   "papers": [
-    "lee:asplos:1998"
    ],
    "viaCites": 1,
    "viaUses": 0
@@ -42917,6 +42997,15 @@
    "viaUses": 0
   },
   {
+   "name": "Kenneth W. Taylor",
+   "count": 1,
+   "papers": [
+    "taylor:micro:2002"
+   ],
+   "viaCites": 1,
+   "viaUses": 0
+  },
+  {
    "name": "Kent Williams-King",
    "count": 1,
    "papers": [
@@ -43133,6 +43222,15 @@
    "viaUses": 0
   },
   {
+   "name": "Kim, Juni",
+   "count": 1,
+   "papers": [
+    "Kjolstad:2017:TTG:3155562.3155683"
+   ],
+   "viaCites": 1,
+   "viaUses": 0
+  },
+  {
    "name": "Kimberly Hau",
    "count": 1,
    "papers": [
@@ -43155,15 +43253,6 @@
    "count": 1,
    "papers": [
     "gordon:asplos:2006"
-   ],
-   "viaCites": 1,
-   "viaUses": 0
-  },
-  {
-   "name": "Kishan G. Mehrotra",
-   "count": 1,
-   "papers": [
-    "hall:computer:1996"
    ],
    "viaCites": 1,
    "viaUses": 0
@@ -43344,15 +43433,6 @@
    "count": 1,
    "papers": [
     "thies:cc:2002"
-   ],
-   "viaCites": 1,
-   "viaUses": 0
-  },
-  {
-   "name": "Konstantin Serebryany",
-   "count": 1,
-   "papers": [
-    "bruening:cgo:2011"
    ],
    "viaCites": 1,
    "viaUses": 0
@@ -44303,6 +44383,15 @@
    "viaUses": 0
   },
   {
+   "name": "Levente Jakab",
+   "count": 1,
+   "papers": [
+    "taylor:micro:2002"
+   ],
+   "viaCites": 1,
+   "viaUses": 0
+  },
+  {
    "name": "Lewis Girod",
    "count": 1,
    "papers": [
@@ -44379,15 +44468,6 @@
    "count": 1,
    "papers": [
     "ansel:pact:2014"
-   ],
-   "viaCites": 1,
-   "viaUses": 0
-  },
-  {
-   "name": "Liang Ling",
-   "count": 1,
-   "papers": [
-    "maydan:popl:1993"
    ],
    "viaCites": 1,
    "viaUses": 0
@@ -44523,6 +44603,15 @@
    "count": 1,
    "papers": [
     "ansel:pact:2014"
+   ],
+   "viaCites": 1,
+   "viaUses": 0
+  },
+  {
+   "name": "Ling Liang",
+   "count": 1,
+   "papers": [
+    "maydan:popl:1993"
    ],
    "viaCites": 1,
    "viaUses": 0
@@ -44811,15 +44900,6 @@
    "count": 1,
    "papers": [
     "graphit"
-   ],
-   "viaCites": 1,
-   "viaUses": 0
-  },
-  {
-   "name": "Lu, Li",
-   "count": 1,
-   "papers": [
-    "olszewski:asplos:2009"
    ],
    "viaCites": 1,
    "viaUses": 0
@@ -45122,15 +45202,6 @@
    "viaUses": 0
   },
   {
-   "name": "M. Acacio",
-   "count": 1,
-   "papers": [
-    "urbanski:loc:2006"
-   ],
-   "viaCites": 1,
-   "viaUses": 0
-  },
-  {
    "name": "M. Aguilar",
    "count": 1,
    "papers": [
@@ -45338,15 +45409,6 @@
    "viaUses": 0
   },
   {
-   "name": "M. Djemal",
-   "count": 1,
-   "papers": [
-    "waingold:computer:1997"
-   ],
-   "viaCites": 1,
-   "viaUses": 0
-  },
-  {
    "name": "M. Essadki",
    "count": 1,
    "papers": [
@@ -45405,6 +45467,15 @@
    "count": 1,
    "papers": [
     "waingold:computer:1997"
+   ],
+   "viaCites": 1,
+   "viaUses": 0
+  },
+  {
+   "name": "M. Haneda",
+   "count": 1,
+   "papers": [
+    "stephenson:pldi:2003"
    ],
    "viaCites": 1,
    "viaUses": 0
@@ -46085,19 +46156,19 @@
    "viaUses": 0
   },
   {
-   "name": "Mandeep Singh",
+   "name": "Manikandan Narayanan",
    "count": 1,
    "papers": [
-    "waingold:lcs-tr:1997"
+    "gordon:asplos:2002"
    ],
    "viaCites": 1,
    "viaUses": 0
   },
   {
-   "name": "Manikandan Narayanan",
+   "name": "Maninder Singh",
    "count": 1,
    "papers": [
-    "gordon:asplos:2002"
+    "waingold:lcs-tr:1997"
    ],
    "viaCites": 1,
    "viaUses": 0
@@ -46557,6 +46628,15 @@
    "count": 1,
    "papers": [
     "ansel:cgo:2011"
+   ],
+   "viaCites": 1,
+   "viaUses": 0
+  },
+  {
+   "name": "Marius Fleischer",
+   "count": 1,
+   "papers": [
+    "bruening:cgo:2003"
    ],
    "viaCites": 1,
    "viaUses": 0
@@ -47093,6 +47173,15 @@
    "viaUses": 0
   },
   {
+   "name": "Matthew D. Sinclair",
+   "count": 1,
+   "papers": [
+    "thies:cc:2002"
+   ],
+   "viaCites": 1,
+   "viaUses": 0
+  },
+  {
    "name": "Matthew Danish",
    "count": 1,
    "papers": [
@@ -47219,6 +47308,15 @@
    "viaUses": 0
   },
   {
+   "name": "Matthias Vogelgesang",
+   "count": 1,
+   "papers": [
+    "thies:cc:2002"
+   ],
+   "viaCites": 1,
+   "viaUses": 0
+  },
+  {
    "name": "Matthieu Amy",
    "count": 1,
    "papers": [
@@ -47304,6 +47402,24 @@
    "count": 1,
    "papers": [
     "buildit-cgo21"
+   ],
+   "viaCites": 1,
+   "viaUses": 0
+  },
+  {
+   "name": "Maya Gokhale",
+   "count": 1,
+   "papers": [
+    "barua:isca:1999"
+   ],
+   "viaCites": 1,
+   "viaUses": 0
+  },
+  {
+   "name": "Maysam Lavasani",
+   "count": 1,
+   "papers": [
+    "thies:cc:2002"
    ],
    "viaCites": 1,
    "viaUses": 0
@@ -47448,6 +47564,15 @@
    "count": 1,
    "papers": [
     "thies:cc:2002"
+   ],
+   "viaCites": 1,
+   "viaUses": 0
+  },
+  {
+   "name": "Mei Wen",
+   "count": 1,
+   "papers": [
+    "taylor:isca:2004"
    ],
    "viaCites": 1,
    "viaUses": 0
@@ -47826,15 +47951,6 @@
    "count": 1,
    "papers": [
     "bruening:phd-thesis:2004"
-   ],
-   "viaCites": 1,
-   "viaUses": 0
-  },
-  {
-   "name": "Michael L. Scott",
-   "count": 1,
-   "papers": [
-    "olszewski:asplos:2009"
    ],
    "viaCites": 1,
    "viaUses": 0
@@ -49370,6 +49486,15 @@
    "viaUses": 0
   },
   {
+   "name": "Nan Wu",
+   "count": 1,
+   "papers": [
+    "taylor:isca:2004"
+   ],
+   "viaCites": 1,
+   "viaUses": 0
+  },
+  {
    "name": "Nandita Vijaykumar",
    "count": 1,
    "papers": [
@@ -49932,15 +50057,6 @@
    "count": 1,
    "papers": [
     "halide:pldi:2013"
-   ],
-   "viaCites": 1,
-   "viaUses": 0
-  },
-  {
-   "name": "Niemann, Jörg-Christian",
-   "count": 1,
-   "papers": [
-    "waingold:computer:1997"
    ],
    "viaCites": 1,
    "viaUses": 0
@@ -50864,28 +50980,10 @@
    "viaUses": 0
   },
   {
-   "name": "P. Pop",
-   "count": 1,
-   "papers": [
-    "thies:nc:2007"
-   ],
-   "viaCites": 1,
-   "viaUses": 0
-  },
-  {
    "name": "P. Sadayyapan",
    "count": 1,
    "papers": [
     "kjolstad:oopsla:2017"
-   ],
-   "viaCites": 1,
-   "viaUses": 0
-  },
-  {
-   "name": "P. Stenström",
-   "count": 1,
-   "papers": [
-    "gordon:asplos:2006"
    ],
    "viaCites": 1,
    "viaUses": 0
@@ -50913,6 +51011,15 @@
    "count": 1,
    "papers": [
     "VarStudy2023"
+   ],
+   "viaCites": 1,
+   "viaUses": 0
+  },
+  {
+   "name": "P.M.W. Knijnenburg",
+   "count": 1,
+   "papers": [
+    "stephenson:pldi:2003"
    ],
    "viaCites": 1,
    "viaUses": 0
@@ -51354,6 +51461,15 @@
    "count": 1,
    "papers": [
     "ansel:ipdps:2009"
+   ],
+   "viaCites": 1,
+   "viaUses": 0
+  },
+  {
+   "name": "Payal Jain",
+   "count": 1,
+   "papers": [
+    "waingold:lcs-tr:1997"
    ],
    "viaCites": 1,
    "viaUses": 0
@@ -51836,10 +51952,28 @@
    "viaUses": 0
   },
   {
+   "name": "Philippe Glanon",
+   "count": 1,
+   "papers": [
+    "thies:cc:2002"
+   ],
+   "viaCites": 1,
+   "viaUses": 0
+  },
+  {
    "name": "Philippe Guillaume",
    "count": 1,
    "papers": [
     "wilson:sigplan:1994"
+   ],
+   "viaCites": 1,
+   "viaUses": 0
+  },
+  {
+   "name": "Philippe Moret",
+   "count": 1,
+   "papers": [
+    "zhao:cgo:2008"
    ],
    "viaCites": 1,
    "viaUses": 0
@@ -52065,15 +52199,6 @@
    "count": 1,
    "papers": [
     "kiriansky-micro18-dawg"
-   ],
-   "viaCites": 1,
-   "viaUses": 0
-  },
-  {
-   "name": "Prakalp Srivastava",
-   "count": 1,
-   "papers": [
-    "ansel:pact:2014"
    ],
    "viaCites": 1,
    "viaUses": 0
@@ -52326,6 +52451,15 @@
    "count": 1,
    "papers": [
     "zhang:bigdata:2017"
+   ],
+   "viaCites": 1,
+   "viaUses": 0
+  },
+  {
+   "name": "Priyanka Bose",
+   "count": 1,
+   "papers": [
+    "bruening:cgo:2003"
    ],
    "viaCites": 1,
    "viaUses": 0
@@ -52889,15 +53023,6 @@
    "viaUses": 0
   },
   {
-   "name": "R. Simone",
-   "count": 1,
-   "papers": [
-    "waingold:computer:1997"
-   ],
-   "viaCites": 1,
-   "viaUses": 0
-  },
-  {
    "name": "R. Steven Glanville",
    "count": 1,
    "papers": [
@@ -53280,15 +53405,6 @@
    "count": 1,
    "papers": [
     "urbanski:loc:2006"
-   ],
-   "viaCites": 1,
-   "viaUses": 0
-  },
-  {
-   "name": "Raymond Manley",
-   "count": 1,
-   "papers": [
-    "ansel:pldi:2009"
    ],
    "viaCites": 1,
    "viaUses": 0
@@ -53807,15 +53923,6 @@
    "viaUses": 0
   },
   {
-   "name": "Robert de Simone",
-   "count": 1,
-   "papers": [
-    "mgordon:phd-thesis:2010"
-   ],
-   "viaCites": 1,
-   "viaUses": 0
-  },
-  {
    "name": "Robert Gawlik",
    "count": 1,
    "papers": [
@@ -54054,15 +54161,6 @@
    "count": 1,
    "papers": [
     "halide:pldi:2013"
-   ],
-   "viaCites": 1,
-   "viaUses": 0
-  },
-  {
-   "name": "Roger D. Chamberlain",
-   "count": 1,
-   "papers": [
-    "thies:cc:2002"
    ],
    "viaCites": 1,
    "viaUses": 0
@@ -54428,15 +54526,6 @@
    "viaUses": 0
   },
   {
-   "name": "Russell Tessier",
-   "count": 1,
-   "papers": [
-    "gordon:asplos:2006"
-   ],
-   "viaCites": 1,
-   "viaUses": 0
-  },
-  {
    "name": "Rutvik Choudhary",
    "count": 1,
    "papers": [
@@ -54531,6 +54620,15 @@
    "count": 1,
    "papers": [
     "tiramisu"
+   ],
+   "viaCites": 1,
+   "viaUses": 0
+  },
+  {
+   "name": "S Thampuran",
+   "count": 1,
+   "papers": [
+    "waingold:lcs-tr:1997"
    ],
    "viaCites": 1,
    "viaUses": 0
@@ -55040,15 +55138,6 @@
    "viaUses": 0
   },
   {
-   "name": "S. Thampuran",
-   "count": 1,
-   "papers": [
-    "waingold:lcs-tr:1997"
-   ],
-   "viaCites": 1,
-   "viaUses": 0
-  },
-  {
    "name": "S. Tragoudas",
    "count": 1,
    "papers": [
@@ -55472,15 +55561,6 @@
    "viaUses": 0
   },
   {
-   "name": "Sandro Bartolini",
-   "count": 1,
-   "papers": [
-    "taylor:isca:2004"
-   ],
-   "viaCites": 1,
-   "viaUses": 0
-  },
-  {
    "name": "Sandya S. Mannarswamy",
    "count": 1,
    "papers": [
@@ -55805,6 +55885,15 @@
    "viaUses": 0
   },
   {
+   "name": "Scott A. Mahlke",
+   "count": 1,
+   "papers": [
+    "bruening:phd-thesis:2004"
+   ],
+   "viaCites": 1,
+   "viaUses": 0
+  },
+  {
    "name": "Scott B. Baden",
    "count": 1,
    "papers": [
@@ -56052,15 +56141,6 @@
    "count": 1,
    "papers": [
     "bruening:vee:2012"
-   ],
-   "viaCites": 1,
-   "viaUses": 0
-  },
-  {
-   "name": "Servesh Muralidharan",
-   "count": 1,
-   "papers": [
-    "gordon:asplos:2006"
    ],
    "viaCites": 1,
    "viaUses": 0
@@ -56345,6 +56425,15 @@
    "viaUses": 0
   },
   {
+   "name": "Sheng",
+   "count": 1,
+   "papers": [
+    "thies:cc:2002"
+   ],
+   "viaCites": 1,
+   "viaUses": 0
+  },
+  {
    "name": "Sheng Ma",
    "count": 1,
    "papers": [
@@ -56574,15 +56663,6 @@
    "count": 1,
    "papers": [
     "halide:pldi:2013"
-   ],
-   "viaCites": 1,
-   "viaUses": 0
-  },
-  {
-   "name": "Shoumeng Yan",
-   "count": 1,
-   "papers": [
-    "bruening:cgo:2003"
    ],
    "viaCites": 1,
    "viaUses": 0
@@ -58433,6 +58513,15 @@
    "viaUses": 0
   },
   {
+   "name": "T. Gross",
+   "count": 1,
+   "papers": [
+    "bruening:cgo:2003"
+   ],
+   "viaCites": 1,
+   "viaUses": 0
+  },
+  {
    "name": "T. Gunawan",
    "count": 1,
    "papers": [
@@ -59243,15 +59332,6 @@
    "viaUses": 0
   },
   {
-   "name": "Thomas Groß",
-   "count": 1,
-   "papers": [
-    "kiriansky:security:2002"
-   ],
-   "viaCites": 1,
-   "viaUses": 0
-  },
-  {
    "name": "Thomas Henretty",
    "count": 1,
    "papers": [
@@ -59504,15 +59584,6 @@
    "viaUses": 0
   },
   {
-   "name": "Tim Davis",
-   "count": 1,
-   "papers": [
-    "Kjolstad:2017:TTG:3155562.3155683"
-   ],
-   "viaCites": 1,
-   "viaUses": 0
-  },
-  {
    "name": "Tim Rosenkrantz",
    "count": 1,
    "papers": [
@@ -59523,15 +59594,6 @@
   },
   {
    "name": "Tim SuB",
-   "count": 1,
-   "papers": [
-    "ansel:ipdps:2009"
-   ],
-   "viaCites": 1,
-   "viaUses": 0
-  },
-  {
-   "name": "Tim Süß",
    "count": 1,
    "papers": [
     "ansel:ipdps:2009"
@@ -59553,15 +59615,6 @@
    "count": 1,
    "papers": [
     "ariya:cc:2002"
-   ],
-   "viaCites": 1,
-   "viaUses": 0
-  },
-  {
-   "name": "Timothy A. Davis",
-   "count": 1,
-   "papers": [
-    "graphit"
    ],
    "viaCites": 1,
    "viaUses": 0
@@ -59832,15 +59885,6 @@
    "count": 1,
    "papers": [
     "bruening:cgo:2003"
-   ],
-   "viaCites": 1,
-   "viaUses": 0
-  },
-  {
-   "name": "Tongsheng Geng",
-   "count": 1,
-   "papers": [
-    "gordon:asplos:2002"
    ],
    "viaCites": 1,
    "viaUses": 0
@@ -60530,6 +60574,15 @@
    "viaUses": 0
   },
   {
+   "name": "Venkatraman Govindaraju",
+   "count": 1,
+   "papers": [
+    "taylor:micro:2002"
+   ],
+   "viaCites": 1,
+   "viaUses": 0
+  },
+  {
    "name": "Venktesh",
    "count": 1,
    "papers": [
@@ -61007,6 +61060,15 @@
    "viaUses": 0
   },
   {
+   "name": "W. H. Minhass",
+   "count": 1,
+   "papers": [
+    "amin:iccd:2009"
+   ],
+   "viaCites": 1,
+   "viaUses": 0
+  },
+  {
    "name": "W. Haselmayr",
    "count": 1,
    "papers": [
@@ -61245,6 +61307,24 @@
    "count": 1,
    "papers": [
     "amarasinghe:pldi:1993"
+   ],
+   "viaCites": 1,
+   "viaUses": 0
+  },
+  {
+   "name": "Weiheng Bai",
+   "count": 1,
+   "papers": [
+    "bruening:cgo:2003"
+   ],
+   "viaCites": 1,
+   "viaUses": 0
+  },
+  {
+   "name": "Weihua",
+   "count": 1,
+   "papers": [
+    "thies:cc:2002"
    ],
    "viaCites": 1,
    "viaUses": 0
@@ -62249,6 +62329,15 @@
    "viaUses": 0
   },
   {
+   "name": "Xiaoye Sherry Li",
+   "count": 1,
+   "papers": [
+    "ansel:pact:2014"
+   ],
+   "viaCites": 1,
+   "viaUses": 0
+  },
+  {
    "name": "Xiaoye Wang",
    "count": 1,
    "papers": [
@@ -62289,15 +62378,6 @@
    "count": 1,
    "papers": [
     "tiramisu"
-   ],
-   "viaCites": 1,
-   "viaUses": 0
-  },
-  {
-   "name": "Xiapu Luo",
-   "count": 1,
-   "papers": [
-    "bruening:cgo:2003"
    ],
    "viaCites": 1,
    "viaUses": 0
@@ -63599,6 +63679,15 @@
    "viaUses": 0
   },
   {
+   "name": "Yiming Zhang",
+   "count": 1,
+   "papers": [
+    "graphit"
+   ],
+   "viaCites": 1,
+   "viaUses": 0
+  },
+  {
    "name": "Yin Zhang",
    "count": 1,
    "papers": [
@@ -64526,7 +64615,7 @@
    "viaUses": 0
   },
   {
-   "name": "Yuri Nishikawa",
+   "name": "Yuri 西川 Nishikawa",
    "count": 1,
    "papers": [
     "taylor:isca:2004"
@@ -64638,15 +64727,6 @@
    "count": 1,
    "papers": [
     "bruening:phd-thesis:2004"
-   ],
-   "viaCites": 1,
-   "viaUses": 0
-  },
-  {
-   "name": "Yuxin Hu",
-   "count": 1,
-   "papers": [
-    "bruening:cgo:2003"
    ],
    "viaCites": 1,
    "viaUses": 0
@@ -65183,15 +65263,6 @@
    "viaUses": 0
   },
   {
-   "name": "Zheng-hao He",
-   "count": 1,
-   "papers": [
-    "bruening:cgo:2003"
-   ],
-   "viaCites": 1,
-   "viaUses": 0
-  },
-  {
    "name": "Zhengding Hu",
    "count": 1,
    "papers": [
@@ -65349,15 +65420,6 @@
    "count": 1,
    "papers": [
     "olszewski:asplos:2009"
-   ],
-   "viaCites": 1,
-   "viaUses": 0
-  },
-  {
-   "name": "Zhenyu Ning",
-   "count": 1,
-   "papers": [
-    "bruening:cgo:2003"
    ],
    "viaCites": 1,
    "viaUses": 0

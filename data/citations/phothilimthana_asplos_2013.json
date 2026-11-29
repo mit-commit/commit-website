@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "key": "phothilimthana:asplos:2013",
- "generated": "2026-11-27",
+ "generated": "2026-11-28",
  "codebook": "0.2",
  "counts": {
   "records_raw": 119,
@@ -28,6 +28,24 @@
     "own-group"
    ],
    "evidence": "abstract"
+  },
+  {
+   "title": "Exploring Parallel Algorithmic Choices for Graph Analytics",
+   "function": "adopts-idea",
+   "split": "detailed",
+   "year": 2019,
+   "authors": "Akif Rehman",
+   "url": "https://www.semanticscholar.org/paper/768a63aede6e2b232d2258f2ad2a7ffb0225347f",
+   "cited_by": 0,
+   "centrality": "peripheral",
+   "confidence": "high",
+   "evidence": "contexts",
+   "prev_function": "passing-citation",
+   "relabel": {
+    "by": "lineage verifier (quoted citing sentence)",
+    "date": "2026-10-12",
+    "evidence": "Title/abstract: “Exploring Parallel Algorithmic Choices for Graph Analytics”"
+   }
   },
   {
    "title": "MLCD: Machine Learning-Based Code Version and Device Selection for Heterogeneous Systems",
@@ -69,7 +87,7 @@
    "evidence": "fulltext"
   },
   {
-   "title": "Edinburgh Research Explorer Compositional Compilation for Sparse , Irregular Data Parallelism",
+   "title": "Compositional Compilation for Sparse, Irregular Data Parallelism",
    "function": "positions",
    "split": "detailed",
    "year": 2017,
@@ -737,24 +755,6 @@
    "evidence": "contexts"
   },
   {
-   "title": "Exploring Parallel Algorithmic Choices for Graph Analytics",
-   "function": "adopts-idea",
-   "split": "passing",
-   "year": 2019,
-   "authors": "Akif Rehman",
-   "url": "https://www.semanticscholar.org/paper/768a63aede6e2b232d2258f2ad2a7ffb0225347f",
-   "cited_by": 0,
-   "centrality": "peripheral",
-   "confidence": "high",
-   "evidence": "contexts",
-   "prev_function": "passing-citation",
-   "relabel": {
-    "by": "lineage verifier (quoted citing sentence)",
-    "date": "2026-10-12",
-    "evidence": "Title/abstract: “Exploring Parallel Algorithmic Choices for Graph Analytics”"
-   }
-  },
-  {
    "title": "Mozart : Efficient Composition of Library Functions for Heterogeneous Execution",
    "function": "passing-citation",
    "split": "passing",
@@ -1202,7 +1202,7 @@
    "evidence": "contexts"
   },
   {
-   "title": "Edinburgh Research Explorer Generating Performance Portable Code using Rewrite Rules: From High-Level Functional Expressions to High-Performance OpenCL Code",
+   "title": "Generating Performance Portable Code using Rewrite Rules: From High-Level Functional Expressions to High-Performance OpenCL Code",
    "function": "passing-citation",
    "split": "passing",
    "authors": "Michel Steuwer, Christian Fensch, S. Lindley et al.",

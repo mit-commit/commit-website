@@ -1,13 +1,13 @@
 {
  "schema": 1,
  "key": "kiriansky-micro18-dawg",
- "generated": "2026-11-27",
+ "generated": "2026-11-28",
  "codebook": "0.2",
  "counts": {
   "records_raw": 439,
-  "works": 401,
+  "works": 399,
   "commit": 0,
-  "judged": 374,
+  "judged": 372,
   "gscholar": null
  },
  "citations": [
@@ -1138,20 +1138,6 @@
    "centrality": "peripheral",
    "confidence": "medium",
    "evidence": "contexts"
-  },
-  {
-   "title": "Untitled",
-   "function": "positions",
-   "split": "detailed",
-   "authors": "Sam Ainsworth",
-   "url": "https://openalex.org/W3199976353",
-   "cited_by": 23,
-   "centrality": "engaged",
-   "confidence": "medium",
-   "secondary": [
-    "surveys"
-   ],
-   "evidence": "abstract"
   },
   {
    "title": "A Comprehensive Survey of Transient Execution Vulnerabilities: from Meltdown and Specter to Modern Variants",
@@ -2557,19 +2543,6 @@
    "authors": "Zihao Dan, Jinyu Zhang, Jinzhao Lian et al.",
    "url": "https://doi.org/10.48550/arxiv.2611.25470",
    "cited_by": 0,
-   "centrality": "peripheral",
-   "confidence": "high",
-   "evidence": "fulltext"
-  },
-  {
-   "title": "Computer Aided Verification: 37th International Conference, CAV 2025, Zagreb, Croatia, July 23–25, 2025, Proceedings, Part III",
-   "function": "detailed-citation",
-   "split": "detailed",
-   "year": 2025,
-   "venue": "Lecture notes in computer science",
-   "authors": "Ružica Piskač, Zvonimir Rakamarić",
-   "url": "https://doi.org/10.1007/978-3-031-98682-6",
-   "cited_by": 4,
    "centrality": "peripheral",
    "confidence": "high",
    "evidence": "fulltext"

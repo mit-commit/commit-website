@@ -1,16 +1,57 @@
 {
  "schema": 1,
  "key": "stephenson:pldi:2000",
- "generated": "2026-11-27",
+ "generated": "2026-11-28",
  "codebook": "0.2",
  "counts": {
   "records_raw": 329,
-  "works": 258,
+  "works": 256,
   "commit": 1,
-  "judged": 208,
+  "judged": 211,
   "gscholar": null
  },
  "citations": [
+  {
+   "title": "Making HLS a Bit Wiser: From Standard High-Level Datatypes to Arbitrary Low-Level Bitwidths",
+   "function": "extends",
+   "split": "detailed",
+   "year": 2017,
+   "venue": "TSpace (University of Toronto)",
+   "authors": "Hsuan Hsiao",
+   "url": "https://openalex.org/W2766806672",
+   "cited_by": 0,
+   "centrality": "peripheral",
+   "confidence": "high",
+   "secondary": [
+    "passing-citation"
+   ],
+   "evidence": "contexts",
+   "prev_function": "detailed-citation",
+   "relabel": {
+    "by": "lineage verifier (quoted citing sentence)",
+    "date": "2026-10-12",
+    "evidence": "Title/abstract: “Arbitrary Low-Level Bitwidths”"
+   }
+  },
+  {
+   "title": "Improved bitwidth-aware variable packing",
+   "function": "extends",
+   "split": "detailed",
+   "year": 2013,
+   "venue": "ACM Transactions on Architecture and Code Optimization",
+   "authors": "V. Krishna Nandivada, Rajkishore Barik",
+   "url": "https://doi.org/10.1145/2509420.2509427",
+   "cited_by": 8,
+   "centrality": "engaged",
+   "confidence": "high",
+   "evidence": "contexts",
+   "prev_function": "uses-benchmark",
+   "relabel": {
+    "by": "lineage verifier (quoted citing sentence)",
+    "date": "2026-10-12",
+    "evidence": "Title/abstract: “Improved bitwidth-aware variable packing”"
+   }
+  },
   {
    "title": "Range and bitmask analysis for hardware optimization in high-level synthesis",
    "function": "extends",
@@ -23,6 +64,244 @@
    "centrality": "core",
    "confidence": "high",
    "evidence": "contexts"
+  },
+  {
+   "title": "Bitwidth Reduction via Symbolic Interval Analysis for Software Model Checking",
+   "function": "extends",
+   "split": "detailed",
+   "year": 2008,
+   "venue": "IEEE Transactions on Computer-Aided Design of Integrated Circuits and Systems",
+   "authors": "Aleksandr Zaks, Zijiang Yang, Ilya Shlyakhter et al.",
+   "url": "https://doi.org/10.1109/tcad.2008.925777",
+   "cited_by": 12,
+   "centrality": "peripheral",
+   "confidence": "low",
+   "evidence": "abstract",
+   "prev_function": "exemplifies",
+   "relabel": {
+    "by": "lineage verifier (quoted citing sentence)",
+    "date": "2026-10-12",
+    "evidence": "Title/abstract: “Bitwidth Reduction via Symbolic Interval Analysis”"
+   }
+  },
+  {
+   "title": "Low-Power Optimization by Smart Bit-Width Allocation in a SystemC-Based ASIC Design Environment",
+   "function": "extends",
+   "split": "detailed",
+   "year": 2007,
+   "venue": "IEEE Transactions on Computer-Aided Design of Integrated Circuits and Systems",
+   "authors": "Arindam Mallik, Debjit Sinha, Prithviraj Banerjee et al.",
+   "url": "https://doi.org/10.1109/tcad.2006.888291",
+   "cited_by": 39,
+   "centrality": "peripheral",
+   "confidence": "high",
+   "evidence": "contexts",
+   "prev_function": "detailed-citation",
+   "relabel": {
+    "by": "lineage verifier (quoted citing sentence)",
+    "date": "2026-10-12",
+    "evidence": "Title/abstract: “Smart Bit-Width Allocation”"
+   }
+  },
+  {
+   "title": "An automated, efficient and static bit-width optimization methodology towards maximum bit-width-to-error tradeoff with affine arithmetic model",
+   "function": "extends",
+   "split": "detailed",
+   "year": 2006,
+   "venue": "Asia and South Pacific Conference on Design Automation, 2006.",
+   "authors": "Yu Pu, Yajun Ha",
+   "url": "https://doi.org/10.1145/1118299.1118500",
+   "cited_by": 22,
+   "centrality": "engaged",
+   "confidence": "high",
+   "secondary": [
+    "detailed-citation"
+   ],
+   "evidence": "contexts",
+   "prev_function": "positions",
+   "relabel": {
+    "by": "lineage verifier (quoted citing sentence)",
+    "date": "2026-10-12",
+    "evidence": "Title/abstract: “automated, efficient and static bit-width optimization methodology”"
+   }
+  },
+  {
+   "title": "Enhanced Bitwidth-Aware Register Allocation",
+   "function": "extends",
+   "split": "detailed",
+   "year": 2006,
+   "venue": "Lecture notes in computer science",
+   "authors": "Rajkishore Barik, Vivek Sarkar",
+   "url": "https://doi.org/10.1007/11688839_21",
+   "cited_by": 8,
+   "centrality": "engaged",
+   "confidence": "high",
+   "secondary": [
+    "supports-claim",
+    "detailed-citation"
+   ],
+   "evidence": "contexts",
+   "prev_function": "positions",
+   "relabel": {
+    "by": "lineage verifier (quoted citing sentence)",
+    "date": "2026-10-12",
+    "evidence": "Title/abstract: “Enhanced Bitwidth-Aware Register Allocation”"
+   }
+  },
+  {
+   "title": "Smart Bit-width Allocation for Low Power Optimization in a SystemC based ASIC Design Environment",
+   "function": "extends",
+   "split": "detailed",
+   "year": 2006,
+   "venue": "Proceedings of the Design Automation & Test in Europe Conference",
+   "authors": "A. Mallik, Debjit Sinha, P. Banerjee et al.",
+   "url": "https://doi.org/10.1109/date.2006.243996",
+   "cited_by": 4,
+   "centrality": "peripheral",
+   "confidence": "high",
+   "evidence": "contexts",
+   "prev_function": "detailed-citation",
+   "relabel": {
+    "by": "lineage verifier (quoted citing sentence)",
+    "date": "2026-10-12",
+    "evidence": "Title/abstract: “Smart Bit-width Allocation”"
+   }
+  },
+  {
+   "title": "Bit-Width Analysis for General Applications",
+   "function": "extends",
+   "split": "detailed",
+   "year": 2005,
+   "venue": "DSpace@MIT (Massachusetts Institute of Technology)",
+   "authors": "Yang Ding, Weng‐Fai Wong",
+   "url": "https://openalex.org/W1482590435",
+   "cited_by": 3,
+   "centrality": "engaged",
+   "confidence": "medium",
+   "secondary": [
+    "detailed-citation"
+   ],
+   "evidence": "abstract",
+   "prev_function": "positions",
+   "relabel": {
+    "by": "lineage verifier (quoted citing sentence)",
+    "date": "2026-10-12",
+    "evidence": "Title/abstract: “Bit-Width Analysis for General Applications”"
+   }
+  },
+  {
+   "title": "Stochastic Bit-Width Approximation Using Extreme Value Theory for Customizable Processors",
+   "function": "extends",
+   "split": "detailed",
+   "year": 2004,
+   "venue": "Lecture notes in computer science",
+   "authors": "Emre Özer, Andy Nisbet, David Gregg",
+   "url": "https://doi.org/10.1007/978-3-540-24723-4_17",
+   "cited_by": 21,
+   "centrality": "peripheral",
+   "confidence": "high",
+   "evidence": "fulltext",
+   "prev_function": "detailed-citation",
+   "relabel": {
+    "by": "lineage verifier (quoted citing sentence)",
+    "date": "2026-10-12",
+    "evidence": "Title/abstract: “Stochastic Bit-Width Approximation”"
+   }
+  },
+  {
+   "title": "Unifying Bit-Width Optimisation for Fixed-Point and Floating-Point Designs",
+   "function": "extends",
+   "split": "detailed",
+   "year": 2004,
+   "venue": "12th Annual IEEE Symposium on Field-Programmable Custom Computing Machines",
+   "authors": "A.A. Gaffar, Oskar Mencer, Wayne Luk et al.",
+   "url": "https://doi.org/10.1109/fccm.2004.59",
+   "cited_by": 104,
+   "centrality": "peripheral",
+   "confidence": "high",
+   "evidence": "contexts",
+   "prev_function": "passing-citation",
+   "relabel": {
+    "by": "lineage verifier (quoted citing sentence)",
+    "date": "2026-10-12",
+    "evidence": "Title/abstract: “Unifying Bit-Width Optimisation”"
+   }
+  },
+  {
+   "title": "Advances in bit width selection methodology",
+   "function": "extends",
+   "split": "detailed",
+   "year": 2003,
+   "venue": "Proceedings IEEE International Conference on Application- Specific Systems, Architectures, and Processors",
+   "authors": "David Cachera, Tanguy Risset",
+   "url": "https://doi.org/10.1109/asap.2002.1030737",
+   "cited_by": 3,
+   "centrality": "engaged",
+   "confidence": "high",
+   "secondary": [
+    "detailed-citation"
+   ],
+   "evidence": "contexts",
+   "prev_function": "positions",
+   "relabel": {
+    "by": "lineage verifier (quoted citing sentence)",
+    "date": "2026-10-12",
+    "evidence": "Title/abstract: “Advances in bit width selection methodology”"
+   }
+  },
+  {
+   "title": "Floating-point bitwidth analysis via automatic differentiation",
+   "function": "extends",
+   "split": "detailed",
+   "year": 2003,
+   "venue": "2002 IEEE International Conference on Field-Programmable Technology, 2002. (FPT). Proceedings.",
+   "authors": "A.A. Gaffar, Oskar Mencer, Wayne Luk et al.",
+   "url": "https://doi.org/10.1109/fpt.2002.1188677",
+   "cited_by": 50,
+   "centrality": "peripheral",
+   "confidence": "high",
+   "evidence": "contexts",
+   "prev_function": "passing-citation",
+   "relabel": {
+    "by": "lineage verifier (quoted citing sentence)",
+    "date": "2026-10-12",
+    "evidence": "Title/abstract: “Floating-point bitwidth analysis”"
+   }
+  },
+  {
+   "title": "Precision Modeling and Bit-width Optimization of Floating-Point Applications",
+   "function": "extends",
+   "split": "detailed",
+   "year": 2003,
+   "authors": "Zhihong Zhao, Miriam Leeser",
+   "url": "https://openalex.org/W215503912",
+   "cited_by": 11,
+   "evidence": "abstract",
+   "prev_function": "unknown",
+   "relabel": {
+    "by": "lineage verifier (quoted citing sentence)",
+    "date": "2026-10-12",
+    "evidence": "Title/abstract: “Bit-width Optimization of Floating-Point Applications”"
+   }
+  },
+  {
+   "title": "A Framework for Bitwidth Optimization in System-on-Chip Design",
+   "function": "extends",
+   "split": "detailed",
+   "year": 2002,
+   "venue": "QIR (Kyushu University Institutional Repository) (Kyushu University)",
+   "authors": "H. Tomiyama, Yun Cao, U. Mesbah et al.",
+   "url": "https://openalex.org/W2335466511",
+   "cited_by": 1,
+   "centrality": "peripheral",
+   "confidence": "medium",
+   "evidence": "contexts",
+   "prev_function": "passing-citation",
+   "relabel": {
+    "by": "lineage verifier (quoted citing sentence)",
+    "date": "2026-10-12",
+    "evidence": "Title/abstract: “Bitwidth Optimization in System-on-Chip Design”"
+   }
   },
   {
    "title": "A Multi-threaded Fast Hardware Compiler for HDLs",
@@ -39,6 +318,27 @@
     "supports-claim"
    ],
    "evidence": "contexts"
+  },
+  {
+   "title": "Generating Power and Area Efficient Image Processing Pipelines through a DSL compiler on FPGAs using Automated Bitwidth Tuning",
+   "function": "uses-tool",
+   "split": "detailed",
+   "year": 2019,
+   "authors": "Suresh Purini",
+   "url": "https://www.semanticscholar.org/paper/48aa4a471e7a0151d1b8ffd8c4d0d2e02d3778cb",
+   "cited_by": 1,
+   "centrality": "peripheral",
+   "confidence": "high",
+   "secondary": [
+    "supports-claim"
+   ],
+   "evidence": "contexts",
+   "prev_function": "exemplifies",
+   "relabel": {
+    "by": "lineage verifier (quoted citing sentence)",
+    "date": "2026-10-12",
+    "evidence": "Title/abstract: “Automated Bitwidth Tuning”"
+   }
   },
   {
    "title": "Masking Soft Errors with Static Bitwise Analysis",
@@ -74,6 +374,26 @@
    "evidence": "contexts"
   },
   {
+   "title": "Bitwidth-optimized hardware accelerators with software fallback",
+   "function": "uses-tool",
+   "split": "detailed",
+   "year": 2013,
+   "venue": "International Conference on Field-Programmable Technology",
+   "authors": "Ana Klimovic, Jason H. Anderson",
+   "url": "https://doi.org/10.1109/fpt.2013.6718343",
+   "cited_by": 9,
+   "flags": [
+    "polluted-contexts"
+   ],
+   "evidence": "abstract+contexts",
+   "prev_function": "unknown",
+   "relabel": {
+    "by": "lineage verifier (quoted citing sentence)",
+    "date": "2026-10-12",
+    "evidence": "Title/abstract: “Bitwidth-optimized hardware accelerators”"
+   }
+  },
+  {
    "title": "Shortening Design Time through Multiplatform Simulations with a Portable OpenCL Golden-model: The LDPC Decoder Case",
    "function": "uses-tool",
    "split": "detailed",
@@ -88,6 +408,25 @@
     "supports-claim"
    ],
    "evidence": "contexts"
+  },
+  {
+   "title": "Bitwidth-aware high-level synthesis for designing low-power DSP applications",
+   "function": "uses-tool",
+   "split": "detailed",
+   "year": 2010,
+   "venue": "2010 17th IEEE International Conference on Electronics, Circuits and Systems",
+   "authors": "G. Lhairech-Lebreton, Philippe Coussy, Dominique Heller et al.",
+   "url": "https://doi.org/10.1109/icecs.2010.5724566",
+   "cited_by": 8,
+   "centrality": "peripheral",
+   "confidence": "high",
+   "evidence": "contexts",
+   "prev_function": "passing-citation",
+   "relabel": {
+    "by": "lineage verifier (quoted citing sentence)",
+    "date": "2026-10-12",
+    "evidence": "Title/abstract: “Bitwidth-aware high-level synthesis”"
+   }
   },
   {
    "title": "MP core",
@@ -119,6 +458,26 @@
    "evidence": "contexts"
   },
   {
+   "title": "Saving Energy with Per-Variable Bitwidth Speculation",
+   "function": "adopts-idea",
+   "split": "detailed",
+   "year": 2025,
+   "venue": "International Conference on Architectural Support for Programming Languages and Operating Systems",
+   "authors": "Tommy McMichen, David Dlott, Panitan Wongse-ammat et al.",
+   "url": "https://doi.org/10.1145/3676641.3716271",
+   "cited_by": 0,
+   "flags": [
+    "polluted-contexts"
+   ],
+   "evidence": "fulltext",
+   "prev_function": "unknown",
+   "relabel": {
+    "by": "lineage verifier (quoted citing sentence)",
+    "date": "2026-10-12",
+    "evidence": "Title/abstract: “Per-Variable Bitwidth Speculation”"
+   }
+  },
+  {
    "title": "Software-Directed Techniques for Improved GPU Register File Utilization",
    "function": "adopts-idea",
    "split": "detailed",
@@ -138,6 +497,28 @@
    "evidence": "abstract"
   },
   {
+   "title": "Synthesizing Power and Area Efficient Image Processing Pipelines on FPGAs using Customized Bit-widths",
+   "function": "adopts-idea",
+   "split": "detailed",
+   "year": 2018,
+   "venue": "arXiv.org",
+   "authors": "Vinamra Benara, Sahithi Rampalli, Z. Choudhury et al.",
+   "url": "https://doi.org/10.48550/arxiv.1803.02660",
+   "cited_by": 0,
+   "centrality": "engaged",
+   "confidence": "high",
+   "secondary": [
+    "surveys"
+   ],
+   "evidence": "contexts",
+   "prev_function": "positions",
+   "relabel": {
+    "by": "lineage verifier (quoted citing sentence)",
+    "date": "2026-10-12",
+    "evidence": "Title/abstract: “Customized Bit-widths”"
+   }
+  },
+  {
    "title": "Toward Dynamic Precision Scaling",
    "function": "adopts-idea",
    "split": "detailed",
@@ -149,6 +530,23 @@
    "centrality": "peripheral",
    "confidence": "high",
    "evidence": "fulltext"
+  },
+  {
+   "title": "A Bitwidth-Aware High-Level Synthesis Algorithm Using Operation Chainings for Tiled-DR Architectures",
+   "function": "adopts-idea",
+   "split": "detailed",
+   "year": 2017,
+   "venue": "IEICE Transactions on Fundamentals of Electronics Communications and Computer Sciences",
+   "authors": "Kotaro Terada, Masao Yanagisawa, Nozomu Togawa",
+   "url": "https://doi.org/10.1587/transfun.e100.a.2911",
+   "cited_by": 0,
+   "evidence": "abstract",
+   "prev_function": "unknown",
+   "relabel": {
+    "by": "lineage verifier (quoted citing sentence)",
+    "date": "2026-10-12",
+    "evidence": "Title/abstract: “Bitwidth-Aware High-Level Synthesis Algorithm”"
+   }
   },
   {
    "title": "Model-based input-adaptive vectorization",
@@ -253,6 +651,91 @@
    "evidence": "contexts"
   },
   {
+   "title": "Bitwidth aware global register allocation",
+   "function": "adopts-idea",
+   "split": "detailed",
+   "year": 2003,
+   "venue": "ACM-SIGACT Symposium on Principles of Programming Languages",
+   "authors": "Sriraman Tallam, Rajiv Gupta",
+   "url": "https://doi.org/10.1145/604131.604139",
+   "cited_by": 42,
+   "centrality": "engaged",
+   "confidence": "high",
+   "secondary": [
+    "supports-claim",
+    "detailed-citation"
+   ],
+   "evidence": "contexts",
+   "prev_function": "uses-benchmark",
+   "relabel": {
+    "by": "lineage verifier (quoted citing sentence)",
+    "date": "2026-10-12",
+    "evidence": "Title/abstract: “Bitwidth aware global register allocation”"
+   }
+  },
+  {
+   "title": "Quality-driven design by bitwidth optimization for video applications",
+   "function": "adopts-idea",
+   "split": "detailed",
+   "year": 2003,
+   "venue": "Proceedings of the ASP-DAC Asia and South Pacific Design Automation Conference, 2003.",
+   "authors": "Yun Cao, H. Yasuura",
+   "url": "https://doi.org/10.1109/aspdac.2003.1195074",
+   "cited_by": 12,
+   "centrality": "engaged",
+   "confidence": "high",
+   "secondary": [
+    "exemplifies"
+   ],
+   "evidence": "contexts",
+   "prev_function": "supports-claim",
+   "relabel": {
+    "by": "lineage verifier (quoted citing sentence)",
+    "date": "2026-10-12",
+    "evidence": "Title/abstract: “bitwidth optimization for video applications”"
+   }
+  },
+  {
+   "title": "Bitwidth cognizant architecture synthesis of custom hardware accelerators",
+   "function": "adopts-idea",
+   "split": "detailed",
+   "year": 2001,
+   "venue": "IEEE Transactions on Computer-Aided Design of Integrated Circuits and Systems",
+   "authors": "Scott Mahlke, Rajiv Ravindran, Michael Schlansker et al.",
+   "url": "https://doi.org/10.1109/43.959864",
+   "cited_by": 88,
+   "centrality": "engaged",
+   "confidence": "high",
+   "secondary": [
+    "detailed-citation"
+   ],
+   "evidence": "contexts",
+   "prev_function": "positions",
+   "relabel": {
+    "by": "lineage verifier (quoted citing sentence)",
+    "date": "2026-10-12",
+    "evidence": "Title/abstract: “Bitwidth cognizant architecture synthesis of custom hardware accelerators”"
+   }
+  },
+  {
+   "title": "Bitwidth Sensitive Code Generation in a Custom Embedded Accelerator Design System",
+   "function": "adopts-idea",
+   "split": "detailed",
+   "year": 2001,
+   "authors": "S. Mahlke, Rajiv A. Ravindran, M. Schlansker",
+   "url": "https://www.semanticscholar.org/paper/5445fd136d6863e049a849bef2576bec3a2b0151",
+   "cited_by": 1,
+   "centrality": "peripheral",
+   "confidence": "medium",
+   "evidence": "contexts",
+   "prev_function": "supports-claim",
+   "relabel": {
+    "by": "lineage verifier (quoted citing sentence)",
+    "date": "2026-10-12",
+    "evidence": "Title/abstract: “Bitwidth Sensitive Code Generation”"
+   }
+  },
+  {
    "title": "BitValue Inference: Detecting and Exploiting Narrow Bitwidth Computations",
    "function": "adopts-idea",
    "split": "detailed",
@@ -301,25 +784,6 @@
    "evidence": "contexts"
   },
   {
-   "title": "Improved bitwidth-aware variable packing",
-   "function": "extends",
-   "split": "detailed",
-   "year": 2013,
-   "venue": "ACM Transactions on Architecture and Code Optimization",
-   "authors": "V. Krishna Nandivada, Rajkishore Barik",
-   "url": "https://doi.org/10.1145/2509420.2509427",
-   "cited_by": 8,
-   "centrality": "engaged",
-   "confidence": "high",
-   "evidence": "contexts",
-   "prev_function": "uses-benchmark",
-   "relabel": {
-    "by": "lineage verifier (quoted citing sentence)",
-    "date": "2026-10-12",
-    "evidence": "Title/abstract: “Improved bitwidth-aware variable packing”"
-   }
-  },
-  {
    "title": "Speed and Precision in Range Analysis",
    "function": "uses-benchmark",
    "split": "detailed",
@@ -335,29 +799,6 @@
     "supports-claim"
    ],
    "evidence": "contexts"
-  },
-  {
-   "title": "Bitwidth aware global register allocation",
-   "function": "adopts-idea",
-   "split": "detailed",
-   "year": 2003,
-   "venue": "ACM-SIGACT Symposium on Principles of Programming Languages",
-   "authors": "Sriraman Tallam, Rajiv Gupta",
-   "url": "https://doi.org/10.1145/604131.604139",
-   "cited_by": 42,
-   "centrality": "engaged",
-   "confidence": "high",
-   "secondary": [
-    "supports-claim",
-    "detailed-citation"
-   ],
-   "evidence": "contexts",
-   "prev_function": "uses-benchmark",
-   "relabel": {
-    "by": "lineage verifier (quoted citing sentence)",
-    "date": "2026-10-12",
-    "evidence": "Title/abstract: “Bitwidth aware global register allocation”"
-   }
   },
   {
    "title": "Simple offset assignment in presence of subword data",
@@ -438,28 +879,6 @@
    "evidence": "contexts"
   },
   {
-   "title": "Synthesizing Power and Area Efficient Image Processing Pipelines on FPGAs using Customized Bit-widths",
-   "function": "adopts-idea",
-   "split": "detailed",
-   "year": 2018,
-   "venue": "arXiv.org",
-   "authors": "Vinamra Benara, Sahithi Rampalli, Z. Choudhury et al.",
-   "url": "https://doi.org/10.48550/arxiv.1803.02660",
-   "cited_by": 0,
-   "centrality": "engaged",
-   "confidence": "high",
-   "secondary": [
-    "surveys"
-   ],
-   "evidence": "contexts",
-   "prev_function": "positions",
-   "relabel": {
-    "by": "lineage verifier (quoted citing sentence)",
-    "date": "2026-10-12",
-    "evidence": "Title/abstract: “Customized Bit-widths”"
-   }
-  },
-  {
    "title": "Value-Deviation-Bounded Serial Data Encoding for Energy-Efficient Approximate Communication",
    "function": "positions",
    "split": "detailed",
@@ -517,28 +936,6 @@
    "evidence": "fulltext"
   },
   {
-   "title": "An automated, efficient and static bit-width optimization methodology towards maximum bit-width-to-error tradeoff with affine arithmetic model",
-   "function": "extends",
-   "split": "detailed",
-   "year": 2006,
-   "venue": "Asia and South Pacific Conference on Design Automation, 2006.",
-   "authors": "Yu Pu, Yajun Ha",
-   "url": "https://doi.org/10.1145/1118299.1118500",
-   "cited_by": 22,
-   "centrality": "engaged",
-   "confidence": "high",
-   "secondary": [
-    "detailed-citation"
-   ],
-   "evidence": "contexts",
-   "prev_function": "positions",
-   "relabel": {
-    "by": "lineage verifier (quoted citing sentence)",
-    "date": "2026-10-12",
-    "evidence": "Title/abstract: “automated, efficient and static bit-width optimization methodology”"
-   }
-  },
-  {
    "title": "Automating transformations from floating-point to fixed-point for implementing digital signal processing algorithms",
    "function": "positions",
    "split": "detailed",
@@ -553,29 +950,6 @@
     "surveys"
    ],
    "evidence": "fulltext"
-  },
-  {
-   "title": "Enhanced Bitwidth-Aware Register Allocation",
-   "function": "extends",
-   "split": "detailed",
-   "year": 2006,
-   "venue": "Lecture notes in computer science",
-   "authors": "Rajkishore Barik, Vivek Sarkar",
-   "url": "https://doi.org/10.1007/11688839_21",
-   "cited_by": 8,
-   "centrality": "engaged",
-   "confidence": "high",
-   "secondary": [
-    "supports-claim",
-    "detailed-citation"
-   ],
-   "evidence": "contexts",
-   "prev_function": "positions",
-   "relabel": {
-    "by": "lineage verifier (quoted citing sentence)",
-    "date": "2026-10-12",
-    "evidence": "Title/abstract: “Enhanced Bitwidth-Aware Register Allocation”"
-   }
   },
   {
    "title": "Optimum Wordlength Search Using Sensitivity Information",
@@ -637,28 +1011,6 @@
     "detailed-citation"
    ],
    "evidence": "fulltext"
-  },
-  {
-   "title": "Bit-Width Analysis for General Applications",
-   "function": "extends",
-   "split": "detailed",
-   "year": 2005,
-   "venue": "DSpace@MIT (Massachusetts Institute of Technology)",
-   "authors": "Yang Ding, Weng‐Fai Wong",
-   "url": "https://openalex.org/W1482590435",
-   "cited_by": 3,
-   "centrality": "engaged",
-   "confidence": "medium",
-   "secondary": [
-    "detailed-citation"
-   ],
-   "evidence": "abstract",
-   "prev_function": "positions",
-   "relabel": {
-    "by": "lineage verifier (quoted citing sentence)",
-    "date": "2026-10-12",
-    "evidence": "Title/abstract: “Bit-Width Analysis for General Applications”"
-   }
   },
   {
    "title": "Précis: A Usercentric Word-Length Optimization Tool",
@@ -746,28 +1098,6 @@
    "evidence": "contexts"
   },
   {
-   "title": "Advances in bit width selection methodology",
-   "function": "extends",
-   "split": "detailed",
-   "year": 2003,
-   "venue": "Proceedings IEEE International Conference on Application- Specific Systems, Architectures, and Processors",
-   "authors": "David Cachera, Tanguy Risset",
-   "url": "https://doi.org/10.1109/asap.2002.1030737",
-   "cited_by": 3,
-   "centrality": "engaged",
-   "confidence": "high",
-   "secondary": [
-    "detailed-citation"
-   ],
-   "evidence": "contexts",
-   "prev_function": "positions",
-   "relabel": {
-    "by": "lineage verifier (quoted citing sentence)",
-    "date": "2026-10-12",
-    "evidence": "Title/abstract: “Advances in bit width selection methodology”"
-   }
-  },
-  {
    "title": "Perturbation analysis for word-length optimization",
    "function": "positions",
    "split": "detailed",
@@ -830,28 +1160,6 @@
     "adopts-idea"
    ],
    "evidence": "contexts"
-  },
-  {
-   "title": "Bitwidth cognizant architecture synthesis of custom hardware accelerators",
-   "function": "adopts-idea",
-   "split": "detailed",
-   "year": 2001,
-   "venue": "IEEE Transactions on Computer-Aided Design of Integrated Circuits and Systems",
-   "authors": "Scott Mahlke, Rajiv Ravindran, Michael Schlansker et al.",
-   "url": "https://doi.org/10.1109/43.959864",
-   "cited_by": 88,
-   "centrality": "engaged",
-   "confidence": "high",
-   "secondary": [
-    "detailed-citation"
-   ],
-   "evidence": "contexts",
-   "prev_function": "positions",
-   "relabel": {
-    "by": "lineage verifier (quoted citing sentence)",
-    "date": "2026-10-12",
-    "evidence": "Title/abstract: “Bitwidth cognizant architecture synthesis of custom hardware accelerators”"
-   }
   },
   {
    "title": "On Availability of Bit-Narrow Operations in General-Purpose Applications",
@@ -1289,28 +1597,6 @@
    "evidence": "abstract"
   },
   {
-   "title": "Quality-driven design by bitwidth optimization for video applications",
-   "function": "adopts-idea",
-   "split": "detailed",
-   "year": 2003,
-   "venue": "Proceedings of the ASP-DAC Asia and South Pacific Design Automation Conference, 2003.",
-   "authors": "Yun Cao, H. Yasuura",
-   "url": "https://doi.org/10.1109/aspdac.2003.1195074",
-   "cited_by": 12,
-   "centrality": "engaged",
-   "confidence": "high",
-   "secondary": [
-    "exemplifies"
-   ],
-   "evidence": "contexts",
-   "prev_function": "supports-claim",
-   "relabel": {
-    "by": "lineage verifier (quoted citing sentence)",
-    "date": "2026-10-12",
-    "evidence": "Title/abstract: “bitwidth optimization for video applications”"
-   }
-  },
-  {
    "title": "An accelerated datapath width optimization scheme for area reduction of embedded systems",
    "function": "supports-claim",
    "split": "detailed",
@@ -1356,24 +1642,6 @@
    "evidence": "contexts"
   },
   {
-   "title": "Bitwidth Sensitive Code Generation in a Custom Embedded Accelerator Design System",
-   "function": "adopts-idea",
-   "split": "detailed",
-   "year": 2001,
-   "authors": "S. Mahlke, Rajiv A. Ravindran, M. Schlansker",
-   "url": "https://www.semanticscholar.org/paper/5445fd136d6863e049a849bef2576bec3a2b0151",
-   "cited_by": 1,
-   "centrality": "peripheral",
-   "confidence": "medium",
-   "evidence": "contexts",
-   "prev_function": "supports-claim",
-   "relabel": {
-    "by": "lineage verifier (quoted citing sentence)",
-    "date": "2026-10-12",
-    "evidence": "Title/abstract: “Bitwidth Sensitive Code Generation”"
-   }
-  },
-  {
    "title": "Frequent value locality and value-centric data cache design",
    "function": "supports-claim",
    "split": "detailed",
@@ -1411,27 +1679,6 @@
    "centrality": "peripheral",
    "confidence": "high",
    "evidence": "contexts"
-  },
-  {
-   "title": "Generating Power and Area Efficient Image Processing Pipelines through a DSL compiler on FPGAs using Automated Bitwidth Tuning",
-   "function": "uses-tool",
-   "split": "passing",
-   "year": 2019,
-   "authors": "Suresh Purini",
-   "url": "https://www.semanticscholar.org/paper/48aa4a471e7a0151d1b8ffd8c4d0d2e02d3778cb",
-   "cited_by": 1,
-   "centrality": "peripheral",
-   "confidence": "high",
-   "secondary": [
-    "supports-claim"
-   ],
-   "evidence": "contexts",
-   "prev_function": "exemplifies",
-   "relabel": {
-    "by": "lineage verifier (quoted citing sentence)",
-    "date": "2026-10-12",
-    "evidence": "Title/abstract: “Automated Bitwidth Tuning”"
-   }
   },
   {
    "title": "A Demand-Driven Pointer-Range Analysis Technique for Data Transmission Optimization",
@@ -1566,25 +1813,6 @@
    "centrality": "peripheral",
    "confidence": "medium",
    "evidence": "contexts"
-  },
-  {
-   "title": "Bitwidth Reduction via Symbolic Interval Analysis for Software Model Checking",
-   "function": "extends",
-   "split": "passing",
-   "year": 2008,
-   "venue": "IEEE Transactions on Computer-Aided Design of Integrated Circuits and Systems",
-   "authors": "Aleksandr Zaks, Zijiang Yang, Ilya Shlyakhter et al.",
-   "url": "https://doi.org/10.1109/tcad.2008.925777",
-   "cited_by": 12,
-   "centrality": "peripheral",
-   "confidence": "low",
-   "evidence": "abstract",
-   "prev_function": "exemplifies",
-   "relabel": {
-    "by": "lineage verifier (quoted citing sentence)",
-    "date": "2026-10-12",
-    "evidence": "Title/abstract: “Bitwidth Reduction via Symbolic Interval Analysis”"
-   }
   },
   {
    "title": "Multiobjective Optimization of FPGA-Based Medical Image Registration",
@@ -1786,28 +2014,6 @@
    "evidence": "contexts"
   },
   {
-   "title": "Making HLS a Bit Wiser: From Standard High-Level Datatypes to Arbitrary Low-Level Bitwidths",
-   "function": "extends",
-   "split": "detailed",
-   "year": 2017,
-   "venue": "TSpace (University of Toronto)",
-   "authors": "Hsuan Hsiao",
-   "url": "https://openalex.org/W2766806672",
-   "cited_by": 0,
-   "centrality": "peripheral",
-   "confidence": "high",
-   "secondary": [
-    "passing-citation"
-   ],
-   "evidence": "contexts",
-   "prev_function": "detailed-citation",
-   "relabel": {
-    "by": "lineage verifier (quoted citing sentence)",
-    "date": "2026-10-12",
-    "evidence": "Title/abstract: “Arbitrary Low-Level Bitwidths”"
-   }
-  },
-  {
    "title": "On Dynamic Precision Scaling",
    "function": "detailed-citation",
    "split": "detailed",
@@ -1946,25 +2152,6 @@
    "evidence": "contexts"
   },
   {
-   "title": "Low-Power Optimization by Smart Bit-Width Allocation in a SystemC-Based ASIC Design Environment",
-   "function": "extends",
-   "split": "detailed",
-   "year": 2007,
-   "venue": "IEEE Transactions on Computer-Aided Design of Integrated Circuits and Systems",
-   "authors": "Arindam Mallik, Debjit Sinha, Prithviraj Banerjee et al.",
-   "url": "https://doi.org/10.1109/tcad.2006.888291",
-   "cited_by": 39,
-   "centrality": "peripheral",
-   "confidence": "high",
-   "evidence": "contexts",
-   "prev_function": "detailed-citation",
-   "relabel": {
-    "by": "lineage verifier (quoted citing sentence)",
-    "date": "2026-10-12",
-    "evidence": "Title/abstract: “Smart Bit-Width Allocation”"
-   }
-  },
-  {
    "title": "Efficient Design Methods for Embedded Communication Systems",
    "function": "detailed-citation",
    "split": "detailed",
@@ -1976,25 +2163,6 @@
    "centrality": "peripheral",
    "confidence": "high",
    "evidence": "contexts"
-  },
-  {
-   "title": "Smart Bit-width Allocation for Low Power Optimization in a SystemC based ASIC Design Environment",
-   "function": "extends",
-   "split": "detailed",
-   "year": 2006,
-   "venue": "Proceedings of the Design Automation & Test in Europe Conference",
-   "authors": "A. Mallik, Debjit Sinha, P. Banerjee et al.",
-   "url": "https://doi.org/10.1109/date.2006.243996",
-   "cited_by": 4,
-   "centrality": "peripheral",
-   "confidence": "high",
-   "evidence": "contexts",
-   "prev_function": "detailed-citation",
-   "relabel": {
-    "by": "lineage verifier (quoted citing sentence)",
-    "date": "2026-10-12",
-    "evidence": "Title/abstract: “Smart Bit-width Allocation”"
-   }
   },
   {
    "title": "A Power Reduction Method for Low-Precision Computation",
@@ -2035,25 +2203,6 @@
    "centrality": "peripheral",
    "confidence": "high",
    "evidence": "contexts"
-  },
-  {
-   "title": "Stochastic Bit-Width Approximation Using Extreme Value Theory for Customizable Processors",
-   "function": "extends",
-   "split": "detailed",
-   "year": 2004,
-   "venue": "Lecture notes in computer science",
-   "authors": "Emre Özer, Andy Nisbet, David Gregg",
-   "url": "https://doi.org/10.1007/978-3-540-24723-4_17",
-   "cited_by": 21,
-   "centrality": "peripheral",
-   "confidence": "high",
-   "evidence": "fulltext",
-   "prev_function": "detailed-citation",
-   "relabel": {
-    "by": "lineage verifier (quoted citing sentence)",
-    "date": "2026-10-12",
-    "evidence": "Title/abstract: “Stochastic Bit-Width Approximation”"
-   }
   },
   {
    "title": "Widening Integer Arithmetic",
@@ -2334,19 +2483,6 @@
    "evidence": "contexts"
   },
   {
-   "title": "Proceedings of the Twenty-Fourth ACM Symposium on Operating Systems Principles",
-   "function": "passing-citation",
-   "split": "passing",
-   "year": 2013,
-   "venue": "Symposium on Operating Systems Principles",
-   "authors": "M. Kaminsky, M. Dahlin",
-   "url": "https://doi.org/10.1145/2517349",
-   "cited_by": 82,
-   "centrality": "peripheral",
-   "confidence": "low",
-   "evidence": "fulltext"
-  },
-  {
    "title": "Statistical analysis and modeling for error composition in approximate computation circuits",
    "function": "passing-citation",
    "split": "passing",
@@ -2477,25 +2613,6 @@
    "centrality": "peripheral",
    "confidence": "medium",
    "evidence": "contexts"
-  },
-  {
-   "title": "Bitwidth-aware high-level synthesis for designing low-power DSP applications",
-   "function": "uses-tool",
-   "split": "passing",
-   "year": 2010,
-   "venue": "2010 17th IEEE International Conference on Electronics, Circuits and Systems",
-   "authors": "G. Lhairech-Lebreton, Philippe Coussy, Dominique Heller et al.",
-   "url": "https://doi.org/10.1109/icecs.2010.5724566",
-   "cited_by": 8,
-   "centrality": "peripheral",
-   "confidence": "high",
-   "evidence": "contexts",
-   "prev_function": "passing-citation",
-   "relabel": {
-    "by": "lineage verifier (quoted citing sentence)",
-    "date": "2026-10-12",
-    "evidence": "Title/abstract: “Bitwidth-aware high-level synthesis”"
-   }
   },
   {
    "title": "SQNR Estimation of Fixed-Point DSP Algorithms",
@@ -2808,25 +2925,6 @@
    "evidence": "fulltext"
   },
   {
-   "title": "Unifying Bit-Width Optimisation for Fixed-Point and Floating-Point Designs",
-   "function": "extends",
-   "split": "passing",
-   "year": 2004,
-   "venue": "12th Annual IEEE Symposium on Field-Programmable Custom Computing Machines",
-   "authors": "A.A. Gaffar, Oskar Mencer, Wayne Luk et al.",
-   "url": "https://doi.org/10.1109/fccm.2004.59",
-   "cited_by": 104,
-   "centrality": "peripheral",
-   "confidence": "high",
-   "evidence": "contexts",
-   "prev_function": "passing-citation",
-   "relabel": {
-    "by": "lineage verifier (quoted citing sentence)",
-    "date": "2026-10-12",
-    "evidence": "Title/abstract: “Unifying Bit-Width Optimisation”"
-   }
-  },
-  {
    "title": "CASCADE - configurable and scalable DSP environment",
    "function": "passing-citation",
    "split": "passing",
@@ -2838,25 +2936,6 @@
    "centrality": "peripheral",
    "confidence": "high",
    "evidence": "contexts"
-  },
-  {
-   "title": "Floating-point bitwidth analysis via automatic differentiation",
-   "function": "extends",
-   "split": "passing",
-   "year": 2003,
-   "venue": "2002 IEEE International Conference on Field-Programmable Technology, 2002. (FPT). Proceedings.",
-   "authors": "A.A. Gaffar, Oskar Mencer, Wayne Luk et al.",
-   "url": "https://doi.org/10.1109/fpt.2002.1188677",
-   "cited_by": 50,
-   "centrality": "peripheral",
-   "confidence": "high",
-   "evidence": "contexts",
-   "prev_function": "passing-citation",
-   "relabel": {
-    "by": "lineage verifier (quoted citing sentence)",
-    "date": "2026-10-12",
-    "evidence": "Title/abstract: “Floating-point bitwidth analysis”"
-   }
   },
   {
    "title": "Object equality profiling",
@@ -2909,25 +2988,6 @@
    "centrality": "peripheral",
    "confidence": "high",
    "evidence": "contexts"
-  },
-  {
-   "title": "A Framework for Bitwidth Optimization in System-on-Chip Design",
-   "function": "extends",
-   "split": "passing",
-   "year": 2002,
-   "venue": "QIR (Kyushu University Institutional Repository) (Kyushu University)",
-   "authors": "H. Tomiyama, Yun Cao, U. Mesbah et al.",
-   "url": "https://openalex.org/W2335466511",
-   "cited_by": 1,
-   "centrality": "peripheral",
-   "confidence": "medium",
-   "evidence": "contexts",
-   "prev_function": "passing-citation",
-   "relabel": {
-    "by": "lineage verifier (quoted citing sentence)",
-    "date": "2026-10-12",
-    "evidence": "Title/abstract: “Bitwidth Optimization in System-on-Chip Design”"
-   }
   },
   {
    "title": "Compiler Design for a Network Processor",
@@ -3070,26 +3130,6 @@
    "commit": true
   },
   {
-   "title": "Saving Energy with Per-Variable Bitwidth Speculation",
-   "function": "adopts-idea",
-   "split": null,
-   "year": 2025,
-   "venue": "International Conference on Architectural Support for Programming Languages and Operating Systems",
-   "authors": "Tommy McMichen, David Dlott, Panitan Wongse-ammat et al.",
-   "url": "https://doi.org/10.1145/3676641.3716271",
-   "cited_by": 0,
-   "flags": [
-    "polluted-contexts"
-   ],
-   "evidence": "fulltext",
-   "prev_function": "unknown",
-   "relabel": {
-    "by": "lineage verifier (quoted citing sentence)",
-    "date": "2026-10-12",
-    "evidence": "Title/abstract: “Per-Variable Bitwidth Speculation”"
-   }
-  },
-  {
    "title": "Static program analysis based on virtual register renaming",
    "function": "unknown",
    "split": null,
@@ -3102,37 +3142,6 @@
     "polluted-contexts"
    ],
    "evidence": "abstract"
-  },
-  {
-   "title": "Applied Reconfigurable Computing",
-   "function": "unknown",
-   "split": null,
-   "year": 2019,
-   "venue": "Lecture notes in computer science",
-   "authors": "ARC 2019 Darmstadt, Christian Hochberger, Brent Nelson et al.",
-   "url": "https://doi.org/10.1007/978-3-030-17227-5",
-   "cited_by": 10,
-   "flags": [
-    "polluted-contexts"
-   ],
-   "evidence": "fulltext"
-  },
-  {
-   "title": "A Bitwidth-Aware High-Level Synthesis Algorithm Using Operation Chainings for Tiled-DR Architectures",
-   "function": "adopts-idea",
-   "split": null,
-   "year": 2017,
-   "venue": "IEICE Transactions on Fundamentals of Electronics Communications and Computer Sciences",
-   "authors": "Kotaro Terada, Masao Yanagisawa, Nozomu Togawa",
-   "url": "https://doi.org/10.1587/transfun.e100.a.2911",
-   "cited_by": 0,
-   "evidence": "abstract",
-   "prev_function": "unknown",
-   "relabel": {
-    "by": "lineage verifier (quoted citing sentence)",
-    "date": "2026-10-12",
-    "evidence": "Title/abstract: “Bitwidth-Aware High-Level Synthesis Algorithm”"
-   }
   },
   {
    "title": "A high-performance hardware architecture of an image matching system based on the optimised SIFT algorithm",
@@ -3161,26 +3170,6 @@
     "polluted-contexts"
    ],
    "evidence": "abstract"
-  },
-  {
-   "title": "Bitwidth-optimized hardware accelerators with software fallback",
-   "function": "uses-tool",
-   "split": null,
-   "year": 2013,
-   "venue": "International Conference on Field-Programmable Technology",
-   "authors": "Ana Klimovic, Jason H. Anderson",
-   "url": "https://doi.org/10.1109/fpt.2013.6718343",
-   "cited_by": 9,
-   "flags": [
-    "polluted-contexts"
-   ],
-   "evidence": "abstract+contexts",
-   "prev_function": "unknown",
-   "relabel": {
-    "by": "lineage verifier (quoted citing sentence)",
-    "date": "2026-10-12",
-    "evidence": "Title/abstract: “Bitwidth-optimized hardware accelerators”"
-   }
   },
   {
    "title": "Exploiting Input Parameter Uncertainty for Reducing Datapath Precision of SPICE Device Models",
@@ -3435,22 +3424,6 @@
     "polluted-contexts"
    ],
    "evidence": "abstract"
-  },
-  {
-   "title": "Precision Modeling and Bit-width Optimization of Floating-Point Applications",
-   "function": "extends",
-   "split": null,
-   "year": 2003,
-   "authors": "Zhihong Zhao, Miriam Leeser",
-   "url": "https://openalex.org/W215503912",
-   "cited_by": 11,
-   "evidence": "abstract",
-   "prev_function": "unknown",
-   "relabel": {
-    "by": "lineage verifier (quoted citing sentence)",
-    "date": "2026-10-12",
-    "evidence": "Title/abstract: “Bit-width Optimization of Floating-Point Applications”"
-   }
   },
   {
    "title": "Two-dimensional signal gating for low power in high-performance multipliers",

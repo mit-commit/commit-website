@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "key": "rawn:oopsla:2021",
- "generated": "2026-11-27",
+ "generated": "2026-11-28",
  "codebook": "0.2",
  "counts": {
   "records_raw": 43,
@@ -655,7 +655,7 @@
    "evidence": "title_only"
   },
   {
-   "title": "Edinburgh Research Explorer A semi-ring dictionary query language for data science",
+   "title": "A semi-ring dictionary query language for data science",
    "function": "unclassified",
    "split": null,
    "authors": "Amir Shaikhha, Mathieu Huot, Shideh Hashemian et al.",

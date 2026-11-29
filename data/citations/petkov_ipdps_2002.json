@@ -1,15 +1,16 @@
 {
  "schema": 1,
  "key": "petkov:ipdps:2002",
- "generated": "2026-08-24",
+ "generated": "2026-11-28",
  "codebook": "0.2",
  "counts": {
-  "records_raw": 41,
-  "works": 31,
+  "records_raw": 43,
+  "works": 33,
   "commit": 0,
-  "judged": 22,
+  "judged": 24,
   "gscholar": null
  },
+ "reception": "In the citing literature the transformation survives as a name: works reference unroll-and-squash itself, usually in a sentence crediting it as a way to pipeline loops under resource constraints. The high-level-synthesis literature on loop pipelining places it among the transformations it builds past, and signal-processing implementations on FPGAs apply it to their kernels. The record is nearly all differentiation and technique credit rather than reuse of an artifact \u2014 the reception of a transformation that entered the compiler vocabulary and is engaged wherever loop pipelining is surveyed.",
  "citations": [
   {
    "title": "Low-complexity Two Instruction Set Computer architecture for sensor network using Skipjack encryption",
@@ -206,6 +207,19 @@
    "evidence": "contexts"
   },
   {
+   "title": "Recursive Variable Expansion: A Transformation for Reconfigurable Computing",
+   "function": "exemplifies",
+   "split": "passing",
+   "cited_by": 1,
+   "year": 2011,
+   "venue": "Research Repository (Delft University of Technology)",
+   "authors": "Zubair Nawaz",
+   "url": "https://openalex.org/W1572243004",
+   "centrality": "peripheral",
+   "confidence": "medium",
+   "evidence": "fulltext"
+  },
+  {
    "title": "Scheduling of Iterative Algorithms with Matrix Operations for Efficient FPGA Design\u2014Implementation of Finite Interval Constant Modulus Algorithm",
    "function": "detailed-citation",
    "split": "detailed",
@@ -280,6 +294,19 @@
    "centrality": "peripheral",
    "confidence": "medium",
    "evidence": "contexts"
+  },
+  {
+   "title": "Parall\u00e9lisme des nids de boucles pour l\u2019optimisation du temps d\u2019ex\u00e9cution et de la taille du code",
+   "function": "passing-citation",
+   "split": "passing",
+   "cited_by": 1,
+   "year": 2013,
+   "venue": "theses.fr (ABES)",
+   "authors": "Yaroub Elloumi",
+   "url": "https://doi.org/10.70675/34a17906z4a98z465czb34ezc1dc2edf4178",
+   "centrality": "peripheral",
+   "confidence": "high",
+   "evidence": "fulltext"
   },
   {
    "title": "Loop Parallelization Algorithm for Specific Case of Loop-carried Dependence for Hardware Compilation",
@@ -404,6 +431,5 @@
    "url": "https://www.semanticscholar.org/paper/d1eabf088f5092a869439366016f7884e8eb4e30",
    "evidence": "title_only"
   }
- ],
- "reception": "In the citing literature the transformation survives as a name: works reference unroll-and-squash itself, usually in a sentence crediting it as a way to pipeline loops under resource constraints. The high-level-synthesis literature on loop pipelining places it among the transformations it builds past, and signal-processing implementations on FPGAs apply it to their kernels. The record is nearly all differentiation and technique credit rather than reuse of an artifact \u2014 the reception of a transformation that entered the compiler vocabulary and is engaged wherever loop pipelining is surveyed."
+ ]
 }

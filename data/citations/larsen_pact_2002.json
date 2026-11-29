@@ -1,16 +1,39 @@
 {
  "schema": 1,
  "key": "larsen:pact:2002",
- "generated": "2026-11-27",
+ "generated": "2026-11-28",
  "codebook": "0.2",
  "counts": {
   "records_raw": 92,
   "works": 87,
   "commit": 11,
-  "judged": 68,
+  "judged": 69,
   "gscholar": null
  },
  "citations": [
+  {
+   "title": "goSLP: globally optimized superword level parallelism framework",
+   "function": "extends",
+   "split": "detailed",
+   "year": 2018,
+   "venue": "Proc. ACM Program. Lang.",
+   "authors": "Charith Mendis, Saman P. Amarasinghe",
+   "url": "https://doi.org/10.1145/3276480",
+   "cited_by": 31,
+   "centrality": "peripheral",
+   "confidence": "high",
+   "flags": [
+    "own-group"
+   ],
+   "evidence": "contexts",
+   "commit": true,
+   "prev_function": "passing-citation",
+   "relabel": {
+    "by": "lineage verifier (quoted citing sentence)",
+    "date": "2026-10-12",
+    "evidence": "Title/abstract: “superword level parallelism (SLP)”"
+   }
+  },
   {
    "title": "Compilation techniques for short-vector instructions",
    "function": "extends",
@@ -28,6 +51,79 @@
     "own-group"
    ],
    "evidence": "contexts"
+  },
+  {
+   "title": "Compiler optimizations for architectures supporting superword-level parallelism",
+   "function": "extends",
+   "split": "detailed",
+   "year": 2005,
+   "authors": "Mary W. Hall, Jaewook Shin",
+   "url": "https://www.semanticscholar.org/paper/74694cb0402790213cf970df421f77de9f77143b",
+   "cited_by": 5,
+   "evidence": "title_only",
+   "prev_function": "unclassified",
+   "relabel": {
+    "by": "lineage verifier (quoted citing sentence)",
+    "date": "2026-10-12",
+    "evidence": "Title/abstract: “Compiler optimizations for architectures supporting superword-level parallelism”"
+   }
+  },
+  {
+   "title": "Superword-Level Parallelism in the Presence of Control Flow",
+   "function": "extends",
+   "split": "detailed",
+   "year": 2005,
+   "venue": "International Symposium on Code Generation and Optimization",
+   "authors": "Jaewook Shin, Mary Hall, Jacqueline Chame",
+   "url": "https://doi.org/10.1109/cgo.2005.33",
+   "cited_by": 127,
+   "centrality": "peripheral",
+   "confidence": "high",
+   "evidence": "contexts",
+   "prev_function": "passing-citation",
+   "relabel": {
+    "by": "lineage verifier (quoted citing sentence)",
+    "date": "2026-10-12",
+    "evidence": "Title/abstract: “Superword-Level Parallelism in the Presence of Control Flow”"
+   }
+  },
+  {
+   "title": "Compiler-controlled caching in superword register files for multimedia extension architectures",
+   "function": "extends",
+   "split": "detailed",
+   "year": 2003,
+   "venue": "Proceedings.International Conference on Parallel Architectures and Compilation Techniques",
+   "authors": "Jaewook Shin, Jacqueline Chame, Mary Hall",
+   "url": "https://doi.org/10.1109/pact.2002.1106003",
+   "cited_by": 12,
+   "centrality": "peripheral",
+   "confidence": "high",
+   "evidence": "fulltext",
+   "prev_function": "supports-claim",
+   "relabel": {
+    "by": "lineage verifier (quoted citing sentence)",
+    "date": "2026-10-12",
+    "evidence": "Title/abstract: “Compiler-controlled caching in superword register files for multimedia extension architectures”"
+   }
+  },
+  {
+   "title": "Exploiting Superword-Level Locality in Multimedia Extension Architectures",
+   "function": "extends",
+   "split": "detailed",
+   "year": 2003,
+   "venue": "J. Instr. Level Parallelism",
+   "authors": "Jaewook Shin, Jacqueline Chame, Mary W. Hall",
+   "url": "https://www.semanticscholar.org/paper/e1e6eb1576663e6a8ef6a3b6fb7afa328895ca8b",
+   "cited_by": 21,
+   "centrality": "peripheral",
+   "confidence": "medium",
+   "evidence": "contexts",
+   "prev_function": "supports-claim",
+   "relabel": {
+    "by": "lineage verifier (quoted citing sentence)",
+    "date": "2026-10-12",
+    "evidence": "Title/abstract: “Exploiting Superword-Level Locality in Multimedia Extension Architectures”"
+   }
   },
   {
    "title": "Software orchestration of ILP on TPAs",
@@ -124,6 +220,25 @@
    "centrality": "engaged",
    "confidence": "high",
    "evidence": "fulltext"
+  },
+  {
+   "title": "Superword level parallelism aware word length optimization",
+   "function": "adopts-idea",
+   "split": "detailed",
+   "year": 2017,
+   "venue": "Design, Automation and Test in Europe",
+   "authors": "Ali Hassan El Moussawi, Steven Derrien",
+   "url": "https://doi.org/10.23919/date.2017.7927148",
+   "cited_by": 1,
+   "centrality": "peripheral",
+   "confidence": "high",
+   "evidence": "contexts",
+   "prev_function": "passing-citation",
+   "relabel": {
+    "by": "lineage verifier (quoted citing sentence)",
+    "date": "2026-10-12",
+    "evidence": "Title/abstract: “Superword level parallelism aware word length optimization”"
+   }
   },
   {
    "title": "A SIMD optimization framework for retargetable compilers",
@@ -356,25 +471,6 @@
    "evidence": "fulltext"
   },
   {
-   "title": "Compiler-controlled caching in superword register files for multimedia extension architectures",
-   "function": "extends",
-   "split": "detailed",
-   "year": 2003,
-   "venue": "Proceedings.International Conference on Parallel Architectures and Compilation Techniques",
-   "authors": "Jaewook Shin, Jacqueline Chame, Mary Hall",
-   "url": "https://doi.org/10.1109/pact.2002.1106003",
-   "cited_by": 12,
-   "centrality": "peripheral",
-   "confidence": "high",
-   "evidence": "fulltext",
-   "prev_function": "supports-claim",
-   "relabel": {
-    "by": "lineage verifier (quoted citing sentence)",
-    "date": "2026-10-12",
-    "evidence": "Title/abstract: “Compiler-controlled caching in superword register files for multimedia extension architectures”"
-   }
-  },
-  {
    "title": "Convergent scheduling",
    "function": "supports-claim",
    "split": "detailed",
@@ -393,25 +489,6 @@
    ],
    "evidence": "fulltext",
    "commit": true
-  },
-  {
-   "title": "Exploiting Superword-Level Locality in Multimedia Extension Architectures",
-   "function": "extends",
-   "split": "detailed",
-   "year": 2003,
-   "venue": "J. Instr. Level Parallelism",
-   "authors": "Jaewook Shin, Jacqueline Chame, Mary W. Hall",
-   "url": "https://www.semanticscholar.org/paper/e1e6eb1576663e6a8ef6a3b6fb7afa328895ca8b",
-   "cited_by": 21,
-   "centrality": "peripheral",
-   "confidence": "medium",
-   "evidence": "contexts",
-   "prev_function": "supports-claim",
-   "relabel": {
-    "by": "lineage verifier (quoted citing sentence)",
-    "date": "2026-10-12",
-    "evidence": "Title/abstract: “Exploiting Superword-Level Locality in Multimedia Extension Architectures”"
-   }
   },
   {
    "title": "A Preliminary Study on the Vectorization of Multimedia Applications for Multimedia Extensions",
@@ -629,29 +706,6 @@
    "commit": true
   },
   {
-   "title": "goSLP: globally optimized superword level parallelism framework",
-   "function": "extends",
-   "split": "passing",
-   "year": 2018,
-   "venue": "Proc. ACM Program. Lang.",
-   "authors": "Charith Mendis, Saman P. Amarasinghe",
-   "url": "https://doi.org/10.1145/3276480",
-   "cited_by": 31,
-   "centrality": "peripheral",
-   "confidence": "high",
-   "flags": [
-    "own-group"
-   ],
-   "evidence": "contexts",
-   "commit": true,
-   "prev_function": "passing-citation",
-   "relabel": {
-    "by": "lineage verifier (quoted citing sentence)",
-    "date": "2026-10-12",
-    "evidence": "Title/abstract: “superword level parallelism (SLP)”"
-   }
-  },
-  {
    "title": "Quelques algorithmes rapides pour la finance quantitative. (Some fast algorithms for quantitative finance)",
    "function": "passing-citation",
    "split": "passing",
@@ -662,25 +716,6 @@
    "centrality": "peripheral",
    "confidence": "medium",
    "evidence": "abstract+contexts"
-  },
-  {
-   "title": "Superword level parallelism aware word length optimization",
-   "function": "adopts-idea",
-   "split": "passing",
-   "year": 2017,
-   "venue": "Design, Automation and Test in Europe",
-   "authors": "Ali Hassan El Moussawi, Steven Derrien",
-   "url": "https://doi.org/10.23919/date.2017.7927148",
-   "cited_by": 1,
-   "centrality": "peripheral",
-   "confidence": "high",
-   "evidence": "contexts",
-   "prev_function": "passing-citation",
-   "relabel": {
-    "by": "lineage verifier (quoted citing sentence)",
-    "date": "2026-10-12",
-    "evidence": "Title/abstract: “Superword level parallelism aware word length optimization”"
-   }
   },
   {
    "title": "Exploiting mixed SIMD parallelism by reducing data reorganization overhead",
@@ -958,25 +993,6 @@
    "evidence": "contexts"
   },
   {
-   "title": "Superword-Level Parallelism in the Presence of Control Flow",
-   "function": "extends",
-   "split": "passing",
-   "year": 2005,
-   "venue": "International Symposium on Code Generation and Optimization",
-   "authors": "Jaewook Shin, Mary Hall, Jacqueline Chame",
-   "url": "https://doi.org/10.1109/cgo.2005.33",
-   "cited_by": 127,
-   "centrality": "peripheral",
-   "confidence": "high",
-   "evidence": "contexts",
-   "prev_function": "passing-citation",
-   "relabel": {
-    "by": "lineage verifier (quoted citing sentence)",
-    "date": "2026-10-12",
-    "evidence": "Title/abstract: “Superword-Level Parallelism in the Presence of Control Flow”"
-   }
-  },
-  {
    "title": "Scalar Operand Networks: Design, Implementation, and Analysis",
    "function": "passing-citation",
    "split": "passing",
@@ -1181,7 +1197,7 @@
    "evidence": "title_only"
   },
   {
-   "title": "Proceedings of the GCC Developers' Summit",
+   "title": "MILEPOST GCC: machine learning based research compiler",
    "function": "unclassified",
    "split": null,
    "year": 2008,
@@ -1209,22 +1225,6 @@
    "url": "https://www.semanticscholar.org/paper/7da4fc231885d041ab17d1099c82d73e5c99872a",
    "cited_by": 30,
    "evidence": "title_only"
-  },
-  {
-   "title": "Compiler optimizations for architectures supporting superword-level parallelism",
-   "function": "extends",
-   "split": null,
-   "year": 2005,
-   "authors": "Mary W. Hall, Jaewook Shin",
-   "url": "https://www.semanticscholar.org/paper/74694cb0402790213cf970df421f77de9f77143b",
-   "cited_by": 5,
-   "evidence": "title_only",
-   "prev_function": "unclassified",
-   "relabel": {
-    "by": "lineage verifier (quoted citing sentence)",
-    "date": "2026-10-12",
-    "evidence": "Title/abstract: “Compiler optimizations for architectures supporting superword-level parallelism”"
-   }
   },
   {
    "title": "Convergent scheduling : a flexible and extensible scheduling framework for clustered VLIW architectures",

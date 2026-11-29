@@ -1,16 +1,35 @@
 {
  "schema": 1,
  "key": "chou:2018:formats",
- "generated": "2026-11-27",
+ "generated": "2026-11-28",
  "codebook": "0.2",
  "counts": {
   "records_raw": 203,
-  "works": 187,
+  "works": 186,
   "commit": 22,
-  "judged": 175,
+  "judged": 174,
   "gscholar": null
  },
  "citations": [
+  {
+   "title": "A Tensor Algebra Compiler for Sparse Differentiation",
+   "function": "extends",
+   "split": "detailed",
+   "year": 2024,
+   "venue": "IEEE/ACM International Symposium on Code Generation and Optimization",
+   "authors": "Amir Shaikhha, Mathieu Huot, Shideh Hashemian",
+   "url": "https://doi.org/10.1109/cgo57630.2024.10444787",
+   "cited_by": 6,
+   "centrality": "peripheral",
+   "confidence": "high",
+   "evidence": "contexts",
+   "prev_function": "exemplifies",
+   "relabel": {
+    "by": "lineage verifier (quoted citing sentence)",
+    "date": "2026-10-12",
+    "evidence": "Title/abstract: “A Tensor Algebra Compiler for Sparse Differentiation”"
+   }
+  },
   {
    "title": "Compiler Support for Sparse Tensor Convolutions",
    "function": "extends",
@@ -29,6 +48,25 @@
     "own-group"
    ],
    "evidence": "fulltext"
+  },
+  {
+   "title": "SparseAuto: An Auto-scheduler for Sparse Tensor Computations using Recursive Loop Nest Restructuring",
+   "function": "extends",
+   "split": "detailed",
+   "year": 2024,
+   "venue": "Proceedings of the ACM on Programming Languages",
+   "authors": "Adhitha Dias, Logan Anderson, Kirshanthan Sundararajah et al.",
+   "url": "https://doi.org/10.1145/3689730",
+   "cited_by": 6,
+   "centrality": "peripheral",
+   "confidence": "high",
+   "evidence": "fulltext",
+   "prev_function": "detailed-citation",
+   "relabel": {
+    "by": "lineage verifier (quoted citing sentence)",
+    "date": "2026-10-12",
+    "evidence": "Title/abstract: “General sparse tensor algebra compilers are not always versatile enough to generate asymptotically optimal code for sparse tensor contractions”"
+   }
   },
   {
    "title": "Compilation of dynamic sparse tensor algebra",
@@ -86,6 +124,27 @@
    ],
    "evidence": "contexts",
    "commit": true
+  },
+  {
+   "title": "A High Performance Sparse Tensor Algebra Compiler in MLIR",
+   "function": "extends",
+   "split": "detailed",
+   "year": 2021,
+   "authors": "Ruiqin Tian, Luanzheng Guo, Jiajia Li et al.",
+   "url": "https://doi.org/10.1109/llvmhpc54804.2021.00009",
+   "cited_by": 33,
+   "centrality": "engaged",
+   "confidence": "medium",
+   "secondary": [
+    "positions"
+   ],
+   "evidence": "fulltext",
+   "prev_function": "baseline",
+   "relabel": {
+    "by": "lineage verifier (quoted citing sentence)",
+    "date": "2026-10-12",
+    "evidence": "Title/abstract: “A High Performance Sparse Tensor Algebra Compiler in MLIR”"
+   }
   },
   {
    "title": "Dynamic Sparse Tensor Algebra Compilation",
@@ -374,6 +433,29 @@
     "own-group"
    ],
    "evidence": "fulltext"
+  },
+  {
+   "title": "An Attempt to Generate Code for Symmetric Tensor Computations",
+   "function": "uses-tool",
+   "split": "detailed",
+   "year": 2021,
+   "venue": "arXiv.org",
+   "authors": "Jessica Shi, Stephen Chou, Fredrik Kjolstad et al.",
+   "url": "https://doi.org/10.48550/arxiv.2110.00186",
+   "cited_by": 2,
+   "centrality": "peripheral",
+   "confidence": "high",
+   "flags": [
+    "own-group"
+   ],
+   "evidence": "contexts",
+   "commit": true,
+   "prev_function": "detailed-citation",
+   "relabel": {
+    "by": "lineage verifier (quoted citing sentence)",
+    "date": "2026-10-12",
+    "evidence": "Title/abstract: “using the taco tensor algebra compiler, into code”"
+   }
   },
   {
    "title": "BuildIt: A Type-Based Multi-stage Programming Framework for Code Generation in C++",
@@ -726,6 +808,67 @@
    "evidence": "contexts"
   },
   {
+   "title": "Functional collection programming with semi-ring dictionaries",
+   "function": "adopts-idea",
+   "split": "detailed",
+   "year": 2022,
+   "venue": "Proceedings of the ACM on Programming Languages",
+   "authors": "Amir Shaikhha, Mathieu Huot, Jaclyn Smith et al.",
+   "url": "https://doi.org/10.1145/3527333",
+   "cited_by": 29,
+   "centrality": "engaged",
+   "confidence": "high",
+   "secondary": [
+    "detailed-citation",
+    "exemplifies"
+   ],
+   "evidence": "contexts",
+   "prev_function": "supports-claim",
+   "relabel": {
+    "by": "lineage verifier (quoted citing sentence)",
+    "date": "2026-10-12",
+    "evidence": "the curried one corresponds to CSF using hash tables [Chou et al. 2018]"
+   }
+  },
+  {
+   "title": "A Tensor Algebra Compiler library interface and runtime",
+   "function": "adopts-idea",
+   "split": "detailed",
+   "year": 2019,
+   "authors": "Patricio. Noyola",
+   "url": "https://www.semanticscholar.org/paper/19a33cf85784395a43957265f9d983b438f6527a",
+   "cited_by": 0,
+   "centrality": "peripheral",
+   "confidence": "medium",
+   "evidence": "contexts",
+   "prev_function": "supports-claim",
+   "relabel": {
+    "by": "lineage verifier (quoted citing sentence)",
+    "date": "2026-10-12",
+    "evidence": "By composing these per-dimension formats, it is possible to recreate variants of many tensor formats, as well as many generalizations of these formats for higher order tensors [15, 7]."
+   }
+  },
+  {
+   "title": "A semi-ring dictionary query language for data science",
+   "function": "adopts-idea",
+   "split": "detailed",
+   "authors": "Amir Shaikhha, Mathieu Huot, Shideh Hashemian et al.",
+   "url": "https://www.semanticscholar.org/paper/ce557ca29d25d409140dcc9306c20039db853133",
+   "cited_by": 0,
+   "centrality": "engaged",
+   "confidence": "high",
+   "secondary": [
+    "detailed-citation"
+   ],
+   "evidence": "contexts",
+   "prev_function": "supports-claim",
+   "relabel": {
+    "by": "lineage verifier (quoted citing sentence)",
+    "date": "2026-10-12",
+    "evidence": "the curried one corresponds to CSF using hash tables Chou et al. (2018)"
+   }
+  },
+  {
    "title": "SpEQ: Translation of Sparse Codes using Equivalences",
    "function": "uses-benchmark",
    "split": "detailed",
@@ -785,27 +928,6 @@
     "positions"
    ],
    "evidence": "abstract"
-  },
-  {
-   "title": "A High Performance Sparse Tensor Algebra Compiler in MLIR",
-   "function": "extends",
-   "split": "detailed",
-   "year": 2021,
-   "authors": "Ruiqin Tian, Luanzheng Guo, Jiajia Li et al.",
-   "url": "https://doi.org/10.1109/llvmhpc54804.2021.00009",
-   "cited_by": 33,
-   "centrality": "engaged",
-   "confidence": "medium",
-   "secondary": [
-    "positions"
-   ],
-   "evidence": "fulltext",
-   "prev_function": "baseline",
-   "relabel": {
-    "by": "lineage verifier (quoted citing sentence)",
-    "date": "2026-10-12",
-    "evidence": "Title/abstract: “A High Performance Sparse Tensor Algebra Compiler in MLIR”"
-   }
   },
   {
    "title": "Efﬁcient Web-Based Parallel Sparse Matrix-Vector Multiplication",
@@ -1221,29 +1343,6 @@
    "evidence": "fulltext"
   },
   {
-   "title": "Functional collection programming with semi-ring dictionaries",
-   "function": "adopts-idea",
-   "split": "detailed",
-   "year": 2022,
-   "venue": "Proceedings of the ACM on Programming Languages",
-   "authors": "Amir Shaikhha, Mathieu Huot, Jaclyn Smith et al.",
-   "url": "https://doi.org/10.1145/3527333",
-   "cited_by": 29,
-   "centrality": "engaged",
-   "confidence": "high",
-   "secondary": [
-    "detailed-citation",
-    "exemplifies"
-   ],
-   "evidence": "contexts",
-   "prev_function": "supports-claim",
-   "relabel": {
-    "by": "lineage verifier (quoted citing sentence)",
-    "date": "2026-10-12",
-    "evidence": "the curried one corresponds to CSF using hash tables [Chou et al. 2018]"
-   }
-  },
-  {
    "title": "Sparseloop: An Analytical Approach To Sparse Tensor Accelerator Modeling",
    "function": "supports-claim",
    "split": "detailed",
@@ -1289,24 +1388,6 @@
    "evidence": "fulltext"
   },
   {
-   "title": "A Tensor Algebra Compiler library interface and runtime",
-   "function": "adopts-idea",
-   "split": "detailed",
-   "year": 2019,
-   "authors": "Patricio. Noyola",
-   "url": "https://www.semanticscholar.org/paper/19a33cf85784395a43957265f9d983b438f6527a",
-   "cited_by": 0,
-   "centrality": "peripheral",
-   "confidence": "medium",
-   "evidence": "contexts",
-   "prev_function": "supports-claim",
-   "relabel": {
-    "by": "lineage verifier (quoted citing sentence)",
-    "date": "2026-10-12",
-    "evidence": "By composing these per-dimension formats, it is possible to recreate variants of many tensor formats, as well as many generalizations of these formats for higher order tensors [15, 7]."
-   }
-  },
-  {
    "title": "Automatic Specialization of Polyhedral Programs on Sparse Structures",
    "function": "supports-claim",
    "split": "detailed",
@@ -1316,26 +1397,6 @@
    "centrality": "peripheral",
    "confidence": "medium",
    "evidence": "contexts"
-  },
-  {
-   "title": "Edinburgh Research Explorer A semi-ring dictionary query language for data science",
-   "function": "adopts-idea",
-   "split": "detailed",
-   "authors": "Amir Shaikhha, Mathieu Huot, Shideh Hashemian et al.",
-   "url": "https://www.semanticscholar.org/paper/ce557ca29d25d409140dcc9306c20039db853133",
-   "cited_by": 0,
-   "centrality": "engaged",
-   "confidence": "high",
-   "secondary": [
-    "detailed-citation"
-   ],
-   "evidence": "contexts",
-   "prev_function": "supports-claim",
-   "relabel": {
-    "by": "lineage verifier (quoted citing sentence)",
-    "date": "2026-10-12",
-    "evidence": "the curried one corresponds to CSF using hash tables Chou et al. (2018)"
-   }
   },
   {
    "title": "Bullseye Hash: An Efficient Hash-Table for Sparse Tensor Contraction",
@@ -1505,25 +1566,6 @@
     "detailed-citation"
    ],
    "evidence": "contexts"
-  },
-  {
-   "title": "A Tensor Algebra Compiler for Sparse Differentiation",
-   "function": "extends",
-   "split": "passing",
-   "year": 2024,
-   "venue": "IEEE/ACM International Symposium on Code Generation and Optimization",
-   "authors": "Amir Shaikhha, Mathieu Huot, Shideh Hashemian",
-   "url": "https://doi.org/10.1109/cgo57630.2024.10444787",
-   "cited_by": 6,
-   "centrality": "peripheral",
-   "confidence": "high",
-   "evidence": "contexts",
-   "prev_function": "exemplifies",
-   "relabel": {
-    "by": "lineage verifier (quoted citing sentence)",
-    "date": "2026-10-12",
-    "evidence": "Title/abstract: “A Tensor Algebra Compiler for Sparse Differentiation”"
-   }
   },
   {
    "title": "Accelerating Sparse MTTKRP for Small Tensor Decomposition on GPU $\\mathcal{X}_{(d)}$",
@@ -2048,25 +2090,6 @@
    "evidence": "contexts"
   },
   {
-   "title": "SparseAuto: An Auto-scheduler for Sparse Tensor Computations using Recursive Loop Nest Restructuring",
-   "function": "extends",
-   "split": "detailed",
-   "year": 2024,
-   "venue": "Proceedings of the ACM on Programming Languages",
-   "authors": "Adhitha Dias, Logan Anderson, Kirshanthan Sundararajah et al.",
-   "url": "https://doi.org/10.1145/3689730",
-   "cited_by": 6,
-   "centrality": "peripheral",
-   "confidence": "high",
-   "evidence": "fulltext",
-   "prev_function": "detailed-citation",
-   "relabel": {
-    "by": "lineage verifier (quoted citing sentence)",
-    "date": "2026-10-12",
-    "evidence": "Title/abstract: “General sparse tensor algebra compilers are not always versatile enough to generate asymptotically optimal code for sparse tensor contractions”"
-   }
-  },
-  {
    "title": "The EDGE Language: Extended General Einsums for Graph Algorithms",
    "function": "detailed-citation",
    "split": "detailed",
@@ -2192,29 +2215,6 @@
    ],
    "evidence": "contexts",
    "commit": true
-  },
-  {
-   "title": "An Attempt to Generate Code for Symmetric Tensor Computations",
-   "function": "uses-tool",
-   "split": "detailed",
-   "year": 2021,
-   "venue": "arXiv.org",
-   "authors": "Jessica Shi, Stephen Chou, Fredrik Kjolstad et al.",
-   "url": "https://doi.org/10.48550/arxiv.2110.00186",
-   "cited_by": 2,
-   "centrality": "peripheral",
-   "confidence": "high",
-   "flags": [
-    "own-group"
-   ],
-   "evidence": "contexts",
-   "commit": true,
-   "prev_function": "detailed-citation",
-   "relabel": {
-    "by": "lineage verifier (quoted citing sentence)",
-    "date": "2026-10-12",
-    "evidence": "Title/abstract: “using the taco tensor algebra compiler, into code”"
-   }
   },
   {
    "title": "Extending Sparse Tensor Accelerators to Support Multiple Compression Formats",
@@ -2692,19 +2692,6 @@
    "flags": [
     "polluted-contexts"
    ],
-   "evidence": "fulltext"
-  },
-  {
-   "title": "Mathematical Aspects of Computer and Information Sciences: 8th International Conference, MACIS 2019, Gebze, Turkey, November 13–15, 2019, Revised Selected Papers",
-   "function": "passing-citation",
-   "split": "passing",
-   "year": 2020,
-   "venue": "International Conference on Mathematical Aspects of Computer and Information Sciences",
-   "authors": "Daniel Slamanig, Elias P. Tsigaridas, Zafeirakis Zafeirakopoulos",
-   "url": "https://doi.org/10.1007/978-3-030-43120-4",
-   "cited_by": 21,
-   "centrality": "peripheral",
-   "confidence": "high",
    "evidence": "fulltext"
   },
   {

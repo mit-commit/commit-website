@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "key": "karczmarek:sm-thesis:2002",
- "generated": "2026-11-27",
+ "generated": "2026-11-28",
  "codebook": "0.2",
  "counts": {
   "records_raw": 23,
@@ -11,6 +11,29 @@
   "gscholar": null
  },
  "citations": [
+  {
+   "title": "Linear analysis and optimization of stream programs",
+   "function": "extends",
+   "split": "detailed",
+   "year": 2003,
+   "venue": "ACM-SIGPLAN Symposium on Programming Language Design and Implementation",
+   "authors": "Andrew A. Lamb, W. Thies, Saman P. Amarasinghe",
+   "url": "https://doi.org/10.1145/781131.781134",
+   "cited_by": 39,
+   "centrality": "peripheral",
+   "confidence": "medium",
+   "flags": [
+    "own-group"
+   ],
+   "evidence": "contexts",
+   "commit": true,
+   "prev_function": "detailed-citation",
+   "relabel": {
+    "by": "lineage verifier (quoted citing sentence)",
+    "date": "2026-10-12",
+    "evidence": "Title/abstract: “Our input language is StreamIt”"
+   }
+  },
   {
    "title": "Stream Programming for Image and Video Compression",
    "function": "uses-tool",
@@ -157,29 +180,6 @@
    ],
    "evidence": "contexts",
    "commit": true
-  },
-  {
-   "title": "Linear analysis and optimization of stream programs",
-   "function": "extends",
-   "split": "detailed",
-   "year": 2003,
-   "venue": "ACM-SIGPLAN Symposium on Programming Language Design and Implementation",
-   "authors": "Andrew A. Lamb, W. Thies, Saman P. Amarasinghe",
-   "url": "https://doi.org/10.1145/781131.781134",
-   "cited_by": 39,
-   "centrality": "peripheral",
-   "confidence": "medium",
-   "flags": [
-    "own-group"
-   ],
-   "evidence": "contexts",
-   "commit": true,
-   "prev_function": "detailed-citation",
-   "relabel": {
-    "by": "lineage verifier (quoted citing sentence)",
-    "date": "2026-10-12",
-    "evidence": "Title/abstract: “Our input language is StreamIt”"
-   }
   },
   {
    "title": "StreamIt: A Language and Compiler for Communication-Exposed Architectures",

@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "key": "sullivan:ivme:2003",
- "generated": "2026-11-27",
+ "generated": "2026-11-28",
  "codebook": "0.2",
  "counts": {
   "records_raw": 100,
@@ -44,6 +44,143 @@
    "evidence": "fulltext"
   },
   {
+   "title": "Simple optimizing JIT compilation of higher-order dynamic programming languages",
+   "function": "adopts-idea",
+   "split": "detailed",
+   "year": 2019,
+   "authors": "Baptiste Saleil",
+   "url": "https://www.semanticscholar.org/paper/98496c6c56794434373830051e3bc14effe3057a",
+   "cited_by": 0,
+   "centrality": "peripheral",
+   "confidence": "medium",
+   "secondary": [
+    "supports-claim"
+   ],
+   "evidence": "contexts",
+   "prev_function": "exemplifies",
+   "relabel": {
+    "by": "lineage verifier (quoted citing sentence)",
+    "date": "2026-10-12",
+    "evidence": "The DynamoRIO [17, 133] project has shown that the negative impact on performance of the interpretation of dynamic languages can be decreased using compilation traces (commonly referred to as tracing)."
+   }
+  },
+  {
+   "title": "Building JIT compilers for dynamic languages with low development effort",
+   "function": "adopts-idea",
+   "split": "detailed",
+   "year": 2018,
+   "venue": "VMIL@SPLASH",
+   "authors": "Baptiste Saleil, Marc Feeley",
+   "url": "https://doi.org/10.1145/3281287.3281294",
+   "cited_by": 3,
+   "centrality": "peripheral",
+   "confidence": "medium",
+   "evidence": "contexts",
+   "prev_function": "exemplifies",
+   "relabel": {
+    "by": "lineage verifier (quoted citing sentence)",
+    "date": "2026-10-12",
+    "evidence": "The DynamoRIO [20] project showed that the negative performance of the interpretation of dynamic languages can be decreased using compilation traces."
+   }
+  },
+  {
+   "title": "Adaptive just-in-time value class optimization for lowering memory consumption and improving execution time performance",
+   "function": "adopts-idea",
+   "split": "detailed",
+   "year": 2016,
+   "venue": "Science of Computer Programming",
+   "authors": "Tobias Pape, Carl Friedrich Bolz, Robert Hirschfeld",
+   "url": "https://doi.org/10.1016/j.scico.2016.08.003",
+   "cited_by": 6,
+   "centrality": "peripheral",
+   "confidence": "medium",
+   "evidence": "contexts",
+   "prev_function": "detailed-citation",
+   "relabel": {
+    "by": "lineage verifier (quoted citing sentence)",
+    "date": "2026-10-12",
+    "evidence": "Tracing an interpreter that runs a program instead of tracing the program itself it the core idea of meta-tracing jit compilers, pioneered in the DynamoRIO project [42]."
+   }
+  },
+  {
+   "title": "Adaptive just-in-time value class optimization",
+   "function": "adopts-idea",
+   "split": "detailed",
+   "year": 2015,
+   "venue": "ACM Symposium on Applied Computing",
+   "authors": "Tobias Pape, Carl Friedrich Bolz, Robert Hirschfeld",
+   "url": "https://doi.org/10.1145/2695664.2695837",
+   "cited_by": 3,
+   "centrality": "peripheral",
+   "confidence": "medium",
+   "evidence": "fulltext",
+   "prev_function": "detailed-citation",
+   "relabel": {
+    "by": "lineage verifier (quoted citing sentence)",
+    "date": "2026-10-12",
+    "evidence": "Tracing an interpreter that runs a program instead of tracing the program itself it the core idea of meta-tracing jit compilers, pioneered in the DynamoRIO project [42]."
+   }
+  },
+  {
+   "title": "Pycket: a tracing JIT for a functional language",
+   "function": "adopts-idea",
+   "split": "detailed",
+   "year": 2015,
+   "venue": "ACM SIGPLAN Notices",
+   "authors": "Spenser Bauman, Carl Friedrich Bolz, Robert Hirschfeld et al.",
+   "url": "https://doi.org/10.1145/2858949.2784740",
+   "cited_by": 45,
+   "centrality": "engaged",
+   "confidence": "high",
+   "secondary": [
+    "supports-claim"
+   ],
+   "evidence": "fulltext",
+   "prev_function": "detailed-citation",
+   "relabel": {
+    "by": "lineage verifier (quoted citing sentence)",
+    "date": "2026-10-12",
+    "evidence": "The core idea of meta-tracing, which is to trace an interpreter running a program rather than a program itself, was pioneered by Sullivan et al. (2003) in DynamoRIO."
+   }
+  },
+  {
+   "title": "Meta-tracing makes a fast Racket",
+   "function": "adopts-idea",
+   "split": "detailed",
+   "year": 2014,
+   "authors": "Carl Friedrich Bolz-Tereick, Jeremy G. Siek, Sam Tobin-Hochstadt",
+   "url": "https://www.semanticscholar.org/paper/333ea43ab30ae453d6bd847360cd475275e0acbf",
+   "cited_by": 19,
+   "centrality": "peripheral",
+   "confidence": "high",
+   "evidence": "contexts",
+   "prev_function": "detailed-citation",
+   "relabel": {
+    "by": "lineage verifier (quoted citing sentence)",
+    "date": "2026-10-12",
+    "evidence": "The core idea of meta-tracing, which is tracing not the program directly, but the interpreter running the program was pioneered by DynamoRIO [Sullivan et al., 2003]."
+   }
+  },
+  {
+   "title": "Tracing the meta-level",
+   "function": "adopts-idea",
+   "split": "detailed",
+   "year": 2009,
+   "venue": "ICOOOLPS@ECOOP",
+   "authors": "Carl Friedrich Bolz, Antonio Cuni, Maciej Fijałkowski et al.",
+   "url": "https://doi.org/10.1145/1565824.1565827",
+   "cited_by": 281,
+   "centrality": "peripheral",
+   "confidence": "high",
+   "evidence": "contexts",
+   "prev_function": "detailed-citation",
+   "relabel": {
+    "by": "lineage verifier (quoted citing sentence)",
+    "date": "2026-10-12",
+    "evidence": "has been tried before in the context of the DynamoRIO project [27], which has been a great inspiration for our work."
+   }
+  },
+  {
    "title": "Quantitative information flow as network flow capacity",
    "function": "adopts-idea",
    "split": "detailed",
@@ -58,6 +195,28 @@
     "own-group"
    ],
    "evidence": "fulltext"
+  },
+  {
+   "title": "LIFT: A Low-Overhead Practical Information Flow Tracking System for Detecting Security Attacks",
+   "function": "adopts-idea",
+   "split": "detailed",
+   "year": 2006,
+   "venue": "Proceedings of the ... annual International Symposium on Microarchitecture/Proceedings of the annual International Symposium on Microarchitecture",
+   "authors": "Feng Qin, Cheng Wang, Zhenmin Li et al.",
+   "url": "https://doi.org/10.1109/micro.2006.29",
+   "cited_by": 421,
+   "centrality": "peripheral",
+   "confidence": "high",
+   "secondary": [
+    "supports-claim"
+   ],
+   "evidence": "fulltext",
+   "prev_function": "exemplifies",
+   "relabel": {
+    "by": "lineage verifier (quoted citing sentence)",
+    "date": "2026-10-12",
+    "evidence": "Like other dynamic binary instrumentation and translation frameworks [6, 29, 37], StarDBT manages a code cache to store the translated code so that the original code is translated once and executed multiple times in order to amortize the translation cost."
+   }
   },
   {
    "title": "The Case for Flexible ISAs: Unleashing Hardware and Software",
@@ -210,46 +369,6 @@
    "evidence": "contexts"
   },
   {
-   "title": "Simple optimizing JIT compilation of higher-order dynamic programming languages",
-   "function": "adopts-idea",
-   "split": "passing",
-   "year": 2019,
-   "authors": "Baptiste Saleil",
-   "url": "https://www.semanticscholar.org/paper/98496c6c56794434373830051e3bc14effe3057a",
-   "cited_by": 0,
-   "centrality": "peripheral",
-   "confidence": "medium",
-   "secondary": [
-    "supports-claim"
-   ],
-   "evidence": "contexts",
-   "prev_function": "exemplifies",
-   "relabel": {
-    "by": "lineage verifier (quoted citing sentence)",
-    "date": "2026-10-12",
-    "evidence": "The DynamoRIO [17, 133] project has shown that the negative impact on performance of the interpretation of dynamic languages can be decreased using compilation traces (commonly referred to as tracing)."
-   }
-  },
-  {
-   "title": "Building JIT compilers for dynamic languages with low development effort",
-   "function": "adopts-idea",
-   "split": "passing",
-   "year": 2018,
-   "venue": "VMIL@SPLASH",
-   "authors": "Baptiste Saleil, Marc Feeley",
-   "url": "https://doi.org/10.1145/3281287.3281294",
-   "cited_by": 3,
-   "centrality": "peripheral",
-   "confidence": "medium",
-   "evidence": "contexts",
-   "prev_function": "exemplifies",
-   "relabel": {
-    "by": "lineage verifier (quoted citing sentence)",
-    "date": "2026-10-12",
-    "evidence": "The DynamoRIO [20] project showed that the negative performance of the interpretation of dynamic languages can be decreased using compilation traces."
-   }
-  },
-  {
    "title": "Dynamically dispatching speculative threads to improve sequential execution",
    "function": "exemplifies",
    "split": "passing",
@@ -266,28 +385,6 @@
    "evidence": "contexts"
   },
   {
-   "title": "LIFT: A Low-Overhead Practical Information Flow Tracking System for Detecting Security Attacks",
-   "function": "adopts-idea",
-   "split": "passing",
-   "year": 2006,
-   "venue": "Proceedings of the ... annual International Symposium on Microarchitecture/Proceedings of the annual International Symposium on Microarchitecture",
-   "authors": "Feng Qin, Cheng Wang, Zhenmin Li et al.",
-   "url": "https://doi.org/10.1109/micro.2006.29",
-   "cited_by": 421,
-   "centrality": "peripheral",
-   "confidence": "high",
-   "secondary": [
-    "supports-claim"
-   ],
-   "evidence": "fulltext",
-   "prev_function": "exemplifies",
-   "relabel": {
-    "by": "lineage verifier (quoted citing sentence)",
-    "date": "2026-10-12",
-    "evidence": "Like other dynamic binary instrumentation and translation frameworks [6, 29, 37], StarDBT manages a code cache to store the translated code so that the original code is translated once and executed multiple times in order to amortize the translation cost."
-   }
-  },
-  {
    "title": "Automatically Generated Supernodes for AST Interpreters Improve Virtual-Machine Performance",
    "function": "detailed-citation",
    "split": "detailed",
@@ -301,25 +398,6 @@
    "evidence": "contexts"
   },
   {
-   "title": "Adaptive just-in-time value class optimization for lowering memory consumption and improving execution time performance",
-   "function": "adopts-idea",
-   "split": "detailed",
-   "year": 2016,
-   "venue": "Science of Computer Programming",
-   "authors": "Tobias Pape, Carl Friedrich Bolz, Robert Hirschfeld",
-   "url": "https://doi.org/10.1016/j.scico.2016.08.003",
-   "cited_by": 6,
-   "centrality": "peripheral",
-   "confidence": "medium",
-   "evidence": "contexts",
-   "prev_function": "detailed-citation",
-   "relabel": {
-    "by": "lineage verifier (quoted citing sentence)",
-    "date": "2026-10-12",
-    "evidence": "Tracing an interpreter that runs a program instead of tracing the program itself it the core idea of meta-tracing jit compilers, pioneered in the DynamoRIO project [42]."
-   }
-  },
-  {
    "title": "Tracing Algorithmic Primitives in RSqueak/VM",
    "function": "detailed-citation",
    "split": "detailed",
@@ -331,65 +409,6 @@
    "centrality": "peripheral",
    "confidence": "high",
    "evidence": "fulltext"
-  },
-  {
-   "title": "Adaptive just-in-time value class optimization",
-   "function": "adopts-idea",
-   "split": "detailed",
-   "year": 2015,
-   "venue": "ACM Symposium on Applied Computing",
-   "authors": "Tobias Pape, Carl Friedrich Bolz, Robert Hirschfeld",
-   "url": "https://doi.org/10.1145/2695664.2695837",
-   "cited_by": 3,
-   "centrality": "peripheral",
-   "confidence": "medium",
-   "evidence": "fulltext",
-   "prev_function": "detailed-citation",
-   "relabel": {
-    "by": "lineage verifier (quoted citing sentence)",
-    "date": "2026-10-12",
-    "evidence": "Tracing an interpreter that runs a program instead of tracing the program itself it the core idea of meta-tracing jit compilers, pioneered in the DynamoRIO project [42]."
-   }
-  },
-  {
-   "title": "Pycket: a tracing JIT for a functional language",
-   "function": "adopts-idea",
-   "split": "detailed",
-   "year": 2015,
-   "venue": "ACM SIGPLAN Notices",
-   "authors": "Spenser Bauman, Carl Friedrich Bolz, Robert Hirschfeld et al.",
-   "url": "https://doi.org/10.1145/2858949.2784740",
-   "cited_by": 45,
-   "centrality": "engaged",
-   "confidence": "high",
-   "secondary": [
-    "supports-claim"
-   ],
-   "evidence": "fulltext",
-   "prev_function": "detailed-citation",
-   "relabel": {
-    "by": "lineage verifier (quoted citing sentence)",
-    "date": "2026-10-12",
-    "evidence": "The core idea of meta-tracing, which is to trace an interpreter running a program rather than a program itself, was pioneered by Sullivan et al. (2003) in DynamoRIO."
-   }
-  },
-  {
-   "title": "Meta-tracing makes a fast Racket",
-   "function": "adopts-idea",
-   "split": "detailed",
-   "year": 2014,
-   "authors": "Carl Friedrich Bolz-Tereick, Jeremy G. Siek, Sam Tobin-Hochstadt",
-   "url": "https://www.semanticscholar.org/paper/333ea43ab30ae453d6bd847360cd475275e0acbf",
-   "cited_by": 19,
-   "centrality": "peripheral",
-   "confidence": "high",
-   "evidence": "contexts",
-   "prev_function": "detailed-citation",
-   "relabel": {
-    "by": "lineage verifier (quoted citing sentence)",
-    "date": "2026-10-12",
-    "evidence": "The core idea of meta-tracing, which is tracing not the program directly, but the interpreter running the program was pioneered by DynamoRIO [Sullivan et al., 2003]."
-   }
   },
   {
    "title": "Runtime feedback in a meta-tracing JIT for efficient dynamic languages",
@@ -406,25 +425,6 @@
     "positions"
    ],
    "evidence": "fulltext"
-  },
-  {
-   "title": "Tracing the meta-level",
-   "function": "adopts-idea",
-   "split": "detailed",
-   "year": 2009,
-   "venue": "ICOOOLPS@ECOOP",
-   "authors": "Carl Friedrich Bolz, Antonio Cuni, Maciej Fijałkowski et al.",
-   "url": "https://doi.org/10.1145/1565824.1565827",
-   "cited_by": 281,
-   "centrality": "peripheral",
-   "confidence": "high",
-   "evidence": "contexts",
-   "prev_function": "detailed-citation",
-   "relabel": {
-    "by": "lineage verifier (quoted citing sentence)",
-    "date": "2026-10-12",
-    "evidence": "has been tried before in the context of the DynamoRIO project [27], which has been a great inspiration for our work."
-   }
   },
   {
    "title": "Mixed mode execution with context threading",

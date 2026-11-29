@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "key": "chen:pldi:2022",
- "generated": "2026-11-27",
+ "generated": "2026-11-28",
  "codebook": "0.2",
  "counts": {
   "records_raw": 28,
@@ -11,27 +11,6 @@
   "gscholar": null
  },
  "citations": [
-  {
-   "title": "A Framework for Fine-Grained Program Versioning",
-   "function": "uses-tool",
-   "split": "detailed",
-   "year": 2024,
-   "venue": "Micro",
-   "authors": "Yishen Chen, Saman Amarasinghe",
-   "url": "https://doi.org/10.1109/micro61859.2024.00024",
-   "cited_by": 1,
-   "centrality": "core",
-   "confidence": "high",
-   "secondary": [
-    "extends",
-    "baseline"
-   ],
-   "flags": [
-    "own-group"
-   ],
-   "evidence": "abstract",
-   "commit": true
-  },
   {
    "title": "Enhancing SLP Vectorization through Hybrid Slice Selection",
    "function": "extends",
@@ -74,22 +53,6 @@
    }
   },
   {
-   "title": "If-Convert as Early as You Must",
-   "function": "positions",
-   "split": "detailed",
-   "year": 2024,
-   "venue": "International Conference on Compiler Construction",
-   "authors": "Dorit Nuzman, Ayal Zaks, Ziv Ben-Zion",
-   "url": "https://doi.org/10.1145/3640537.3641562",
-   "cited_by": 0,
-   "centrality": "engaged",
-   "confidence": "medium",
-   "secondary": [
-    "detailed-citation"
-   ],
-   "evidence": "abstract"
-  },
-  {
    "title": "Superword level parallelism vectorization method for signal processing algorithms oriented to double loops",
    "function": "extends",
    "split": "detailed",
@@ -107,6 +70,43 @@
     "date": "2026-10-12",
     "evidence": "Title/abstract: “Superword Level Parallelism (SLP) vectorization, a key technique in automatic vectorization”"
    }
+  },
+  {
+   "title": "A Framework for Fine-Grained Program Versioning",
+   "function": "uses-tool",
+   "split": "detailed",
+   "year": 2024,
+   "venue": "Micro",
+   "authors": "Yishen Chen, Saman Amarasinghe",
+   "url": "https://doi.org/10.1109/micro61859.2024.00024",
+   "cited_by": 1,
+   "centrality": "core",
+   "confidence": "high",
+   "secondary": [
+    "extends",
+    "baseline"
+   ],
+   "flags": [
+    "own-group"
+   ],
+   "evidence": "abstract",
+   "commit": true
+  },
+  {
+   "title": "If-Convert as Early as You Must",
+   "function": "positions",
+   "split": "detailed",
+   "year": 2024,
+   "venue": "International Conference on Compiler Construction",
+   "authors": "Dorit Nuzman, Ayal Zaks, Ziv Ben-Zion",
+   "url": "https://doi.org/10.1145/3640537.3641562",
+   "cited_by": 0,
+   "centrality": "engaged",
+   "confidence": "medium",
+   "secondary": [
+    "detailed-citation"
+   ],
+   "evidence": "abstract"
   },
   {
    "title": "Lazy Evaluation for the Lazy: Automatically Transforming Call-by-Value into Call-by-Need",

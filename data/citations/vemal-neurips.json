@@ -1,13 +1,13 @@
 {
  "schema": 1,
  "key": "vemal-neurips",
- "generated": "2026-11-27",
+ "generated": "2026-11-28",
  "codebook": "0.2",
  "counts": {
   "records_raw": 50,
-  "works": 48,
+  "works": 47,
   "commit": 1,
-  "judged": 38,
+  "judged": 37,
   "gscholar": null
  },
  "citations": [
@@ -454,17 +454,6 @@
    "authors": "Akash Dutta, Jordi Alcaraz, Ali TehraniJamsaz et al.",
    "url": "https://doi.org/10.1145/3588195.3592984",
    "cited_by": 22,
-   "centrality": "peripheral",
-   "confidence": "high",
-   "evidence": "fulltext"
-  },
-  {
-   "title": "Proceedings of the 2nd International Workshop on Extreme Heterogeneity Solutions",
-   "function": "passing-citation",
-   "split": "passing",
-   "year": 2023,
-   "url": "https://doi.org/10.1145/3587278",
-   "cited_by": 0,
    "centrality": "peripheral",
    "confidence": "high",
    "evidence": "fulltext"

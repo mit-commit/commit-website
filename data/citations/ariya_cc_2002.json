@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "key": "ariya:cc:2002",
- "generated": "2026-11-27",
+ "generated": "2026-11-28",
  "codebook": "0.2",
  "counts": {
   "records_raw": 43,
@@ -297,7 +297,7 @@
    "evidence": "contexts"
   },
   {
-   "title": "Edinburgh Research Explorer A shared compilation stack for distributed-memory parallelism in stencil DSLs",
+   "title": "A shared compilation stack for distributed-memory parallelism in stencil DSLs",
    "function": "exemplifies",
    "split": "passing",
    "authors": "George Bisbas, Anton Lydike, Emilien Bauer et al.",

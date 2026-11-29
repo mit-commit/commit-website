@@ -1,13 +1,13 @@
 {
  "schema": 1,
  "key": "thies:micro:2007",
- "generated": "2026-11-27",
+ "generated": "2026-11-28",
  "codebook": "0.2",
  "counts": {
   "records_raw": 406,
-  "works": 361,
+  "works": 360,
   "commit": 1,
-  "judged": 157,
+  "judged": 156,
   "gscholar": null
  },
  "citations": [
@@ -1961,19 +1961,6 @@
    "centrality": "peripheral",
    "confidence": "high",
    "evidence": "contexts"
-  },
-  {
-   "title": "Proceedings of the 4th Many-core Applications Research Community (MARC) Symposium",
-   "function": "passing-citation",
-   "split": "passing",
-   "year": 2012,
-   "venue": "HAL",
-   "authors": "Peter Tröger, Andreas Polze",
-   "url": "https://openalex.org/W3173997865",
-   "cited_by": 3,
-   "centrality": "peripheral",
-   "confidence": "high",
-   "evidence": "fulltext"
   },
   {
    "title": "Profiling Data-Dependence to Assist Parallelization: Framework, Scope, and Optimization",

@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "key": "ansel:pldi:2011",
- "generated": "2026-11-27",
+ "generated": "2026-11-28",
  "codebook": "0.2",
  "counts": {
   "records_raw": 143,
@@ -1812,10 +1812,10 @@
    "evidence": "title_only"
   },
   {
-   "title": "I ����� : Trustworthy Just-In-Time Compilers with Symbolic Meta-Execution",
+   "title": "Icarus: Trustworthy Just-In-Time Compilers with Symbolic Meta-Execution",
    "function": "unclassified",
    "split": null,
-   "authors": "Naomi Smith, Abhishek Sharma, J. Ucsd et al.",
+   "authors": "Naomi Smith, Abhishek Sharma, John Renner et al.",
    "url": "https://www.semanticscholar.org/paper/7cd169f365caed84c72e8272345e125468ae4d57",
    "cited_by": 0,
    "evidence": "title_only"

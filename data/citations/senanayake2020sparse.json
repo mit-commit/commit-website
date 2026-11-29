@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "key": "senanayake2020sparse",
- "generated": "2026-11-27",
+ "generated": "2026-11-28",
  "codebook": "0.2",
  "counts": {
   "records_raw": 86,
@@ -1192,10 +1192,10 @@
    "evidence": "abstract"
   },
   {
-   "title": "Edinburgh Research Explorer C2TACO: Lifting Tensor Code to TACO",
+   "title": "C2TACO: Lifting Tensor Code to TACO",
    "function": "passing-citation",
    "split": "passing",
-   "authors": "José Wesley de, Souza Magalhães, Elizabeth Polgreen et al.",
+   "authors": "José Wesley de Souza Magalhães, Jackson Woodruff, Elizabeth Polgreen et al.",
    "url": "https://www.semanticscholar.org/paper/11296e9b85c887f7e9c5b37ff29d7379fe53e8ef",
    "cited_by": 0,
    "centrality": "peripheral",

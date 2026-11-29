@@ -1,13 +1,13 @@
 {
  "schema": 1,
  "key": "thies:pact:2010",
- "generated": "2026-11-27",
+ "generated": "2026-11-28",
  "codebook": "0.2",
  "counts": {
   "records_raw": 268,
-  "works": 221,
+  "works": 219,
   "commit": 1,
-  "judged": 178,
+  "judged": 177,
   "gscholar": null
  },
  "citations": [
@@ -71,6 +71,51 @@
    "centrality": "engaged",
    "confidence": "medium",
    "evidence": "abstract"
+  },
+  {
+   "title": "A Study of Dynamic Phase Adaptation Using a Dynamic Multicore Processor",
+   "function": "adopts-idea",
+   "split": "detailed",
+   "year": 2017,
+   "venue": "ACM Transactions on Embedded Computing Systems",
+   "authors": "Paul-Jules Micolet, A. Gordon Smith, Christophe Dubach",
+   "url": "https://doi.org/10.1145/3126523",
+   "cited_by": 3,
+   "centrality": "peripheral",
+   "confidence": "medium",
+   "evidence": "contexts",
+   "prev_function": "exemplifies",
+   "relabel": {
+    "by": "lineage verifier (quoted citing sentence)",
+    "date": "2026-10-12",
+    "evidence": "using high-level information from StreamIt’s [22] language constructs"
+   }
+  },
+  {
+   "title": "StreaMorph: A case for synthesizing energy-efficient adaptive programs using high-level abstractions",
+   "function": "adopts-idea",
+   "split": "detailed",
+   "year": 2013,
+   "venue": "International Conference on Embedded Software",
+   "authors": "Dai Bui, Edward A. Lee",
+   "url": "https://doi.org/10.1109/emsoft.2013.6658598",
+   "cited_by": 6,
+   "centrality": "engaged",
+   "confidence": "high",
+   "secondary": [
+    "detailed-citation",
+    "exemplifies"
+   ],
+   "flags": [
+    "polluted-contexts"
+   ],
+   "evidence": "contexts",
+   "prev_function": "supports-claim",
+   "relabel": {
+    "by": "lineage verifier (quoted citing sentence)",
+    "date": "2026-10-12",
+    "evidence": "Finally, our work derives from the work by the StreamIt compiler group [14, 15, 33]."
+   }
   },
   {
    "title": "DAG-Order: An Order-Based Dynamic DAG Scheduling for Real-Time Networks-on-Chip",
@@ -780,19 +825,6 @@
    "evidence": "abstract+contexts"
   },
   {
-   "title": "Proceedings of the 7th Junior Researcher Workshop on Real-Time Computing: JRWRTC 2013: Sophia Antipolis, France, October 16-18, 2013",
-   "function": "uses-benchmark",
-   "split": "detailed",
-   "year": 2013,
-   "venue": "UvA-DARE (University of Amsterdam)",
-   "authors": "Sue Altmeyer",
-   "url": "https://openalex.org/W2253367020",
-   "cited_by": 0,
-   "centrality": "engaged",
-   "confidence": "medium",
-   "evidence": "fulltext"
-  },
-  {
    "title": "Real-time scheduling of dataflow graphs",
    "function": "uses-benchmark",
    "split": "detailed",
@@ -1465,32 +1497,6 @@
    "evidence": "contexts"
   },
   {
-   "title": "StreaMorph: A case for synthesizing energy-efficient adaptive programs using high-level abstractions",
-   "function": "adopts-idea",
-   "split": "detailed",
-   "year": 2013,
-   "venue": "International Conference on Embedded Software",
-   "authors": "Dai Bui, Edward A. Lee",
-   "url": "https://doi.org/10.1109/emsoft.2013.6658598",
-   "cited_by": 6,
-   "centrality": "engaged",
-   "confidence": "high",
-   "secondary": [
-    "detailed-citation",
-    "exemplifies"
-   ],
-   "flags": [
-    "polluted-contexts"
-   ],
-   "evidence": "contexts",
-   "prev_function": "supports-claim",
-   "relabel": {
-    "by": "lineage verifier (quoted citing sentence)",
-    "date": "2026-10-12",
-    "evidence": "Finally, our work derives from the work by the StreamIt compiler group [14, 15, 33]."
-   }
-  },
-  {
    "title": "Symmetry Breaking for Multi-criteria Mapping and Scheduling on Multicores",
    "function": "supports-claim",
    "split": "detailed",
@@ -1828,25 +1834,6 @@
    "centrality": "peripheral",
    "confidence": "medium",
    "evidence": "contexts"
-  },
-  {
-   "title": "A Study of Dynamic Phase Adaptation Using a Dynamic Multicore Processor",
-   "function": "adopts-idea",
-   "split": "passing",
-   "year": 2017,
-   "venue": "ACM Transactions on Embedded Computing Systems",
-   "authors": "Paul-Jules Micolet, A. Gordon Smith, Christophe Dubach",
-   "url": "https://doi.org/10.1145/3126523",
-   "cited_by": 3,
-   "centrality": "peripheral",
-   "confidence": "medium",
-   "evidence": "contexts",
-   "prev_function": "exemplifies",
-   "relabel": {
-    "by": "lineage verifier (quoted citing sentence)",
-    "date": "2026-10-12",
-    "evidence": "using high-level information from StreamIt’s [22] language constructs"
-   }
   },
   {
    "title": "Assessing user preferences in programming language design",
@@ -2596,19 +2583,6 @@
     "polluted-contexts"
    ],
    "evidence": "abstract"
-  },
-  {
-   "title": "Proceedings of the first international workshop on Investigating dataflow in embedded computing architectures (IDEA 2015), January 21, 2015, Amsterdam, The Netherlands",
-   "function": "unknown",
-   "split": null,
-   "year": 2015,
-   "authors": "W. Ahmad, R. D. Groote, Alok Lele et al.",
-   "url": "https://www.semanticscholar.org/paper/de8585ef2e9b58390f449cacd334a7d8f58756bd",
-   "cited_by": 0,
-   "flags": [
-    "polluted-contexts"
-   ],
-   "evidence": "contexts"
   },
   {
    "title": "Self-adaptivity of applications on network on chip multiprocessors",

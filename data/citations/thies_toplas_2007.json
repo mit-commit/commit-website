@@ -1,15 +1,16 @@
 {
  "schema": 1,
  "key": "thies:toplas:2007",
- "generated": "2026-08-24",
+ "generated": "2026-11-28",
  "codebook": "0.2",
  "counts": {
-  "records_raw": 20,
-  "works": 17,
+  "records_raw": 23,
+  "works": 20,
   "commit": 0,
-  "judged": 11,
+  "judged": 13,
   "gscholar": null
  },
+ "reception": "The step was taken up. The storage-optimization literature treats the affine unified occupancy vector as a formal object to build on: the lattice-based memory-allocation line generalized it explicitly \u2014 extended lattice-based allocation subsumes occupancy vectors among its unified inputs \u2014 and the intra-array storage-optimization work that followed positions its contributions against this framework. Its ideas also reappear in polyhedral treatments of sparse code generation. The citations are few and concentrated in one community, but almost all of them are substantive: this is a paper cited by the people extending its mathematics.",
  "citations": [
   {
    "title": "Extended lattice-based memory allocation",
@@ -133,6 +134,32 @@
    "evidence": "fulltext"
   },
   {
+   "title": "Techniques d'exploration architecturale de design a usage specifique pour l'acceleration de boucles",
+   "function": "detailed-citation",
+   "split": "detailed",
+   "cited_by": 0,
+   "year": 2010,
+   "venue": "PolyPublie (\u00c9cole Polytechnique de Montr\u00e9al)",
+   "authors": "Mame Maria Mbaye",
+   "url": "https://openalex.org/W142404023",
+   "centrality": "peripheral",
+   "confidence": "high",
+   "evidence": "fulltext"
+  },
+  {
+   "title": "Scalable Trace-based Compile-Time Memory Allocation",
+   "function": "passing-citation",
+   "split": "passing",
+   "cited_by": 0,
+   "year": 2024,
+   "venue": "theses.fr (ABES)",
+   "authors": "Hugo Thievenaz",
+   "url": "https://doi.org/10.70675/93ae0f87zccd1z45c3zafc9z395cf2973bca",
+   "centrality": "peripheral",
+   "confidence": "medium",
+   "evidence": "fulltext"
+  },
+  {
    "title": "A Study on Balancing Parallelism, Data Locality, and Recomputation in Existing PDE Solvers",
    "function": "passing-citation",
    "split": "passing",
@@ -211,6 +238,16 @@
    "evidence": "title_only"
   },
   {
+   "title": "Project-Team GRAAL Algorithms and Scheduling for Distributed Heterogeneous Platforms Grenoble-Rh\u00f4ne-Alpes",
+   "function": "unclassified",
+   "split": null,
+   "cited_by": 0,
+   "year": 2008,
+   "authors": "Grenoble-Rh\u00f4ne-Alpes",
+   "url": "https://www.semanticscholar.org/paper/4eb20f843a65c6bcfd723e9285eb99bf5a2f3d5d",
+   "evidence": "title_only"
+  },
+  {
    "title": "Research Statement Languages, Compilers, and Tools for Multicore Architectures",
    "function": "unclassified",
    "split": null,
@@ -219,6 +256,5 @@
    "url": "https://www.semanticscholar.org/paper/cc24eab217f6df1b815a97435ae0e5d867121578",
    "evidence": "title_only"
   }
- ],
- "reception": "The step was taken up. The storage-optimization literature treats the affine unified occupancy vector as a formal object to build on: the lattice-based memory-allocation line generalized it explicitly \u2014 extended lattice-based allocation subsumes occupancy vectors among its unified inputs \u2014 and the intra-array storage-optimization work that followed positions its contributions against this framework. Its ideas also reappear in polyhedral treatments of sparse code generation. The citations are few and concentrated in one community, but almost all of them are substantive: this is a paper cited by the people extending its mathematics."
+ ]
 }

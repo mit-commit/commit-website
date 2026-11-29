@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "key": "ding:pldi:2015",
- "generated": "2026-11-27",
+ "generated": "2026-11-28",
  "codebook": "0.2",
  "counts": {
   "records_raw": 172,
@@ -29,6 +29,25 @@
    "evidence": "contexts"
   },
   {
+   "title": "Exploring accelerator and parallel graph algorithmic choices for temporal graphs",
+   "function": "adopts-idea",
+   "split": "detailed",
+   "year": 2020,
+   "venue": "PMAM@PPoPP",
+   "authors": "Akif Rehman, Masab Ahmad, Omer Khan",
+   "url": "https://doi.org/10.1145/3380536.3380540",
+   "cited_by": 5,
+   "centrality": "peripheral",
+   "confidence": "high",
+   "evidence": "fulltext",
+   "prev_function": "passing-citation",
+   "relabel": {
+    "by": "lineage verifier (quoted citing sentence)",
+    "date": "2026-10-12",
+    "evidence": "Title/abstract: “Exploring accelerator and parallel graph algorithmic choices for temporal graphs”"
+   }
+  },
+  {
    "title": "A pattern based algorithmic autotuner for graph processing on GPUs",
    "function": "adopts-idea",
    "split": "detailed",
@@ -43,6 +62,46 @@
     "exemplifies"
    ],
    "evidence": "contexts"
+  },
+  {
+   "title": "Exploring Parallel Algorithmic Choices for Graph Analytics",
+   "function": "adopts-idea",
+   "split": "detailed",
+   "year": 2019,
+   "authors": "Akif Rehman",
+   "url": "https://www.semanticscholar.org/paper/768a63aede6e2b232d2258f2ad2a7ffb0225347f",
+   "cited_by": 0,
+   "centrality": "engaged",
+   "confidence": "high",
+   "secondary": [
+    "supports-claim"
+   ],
+   "evidence": "contexts",
+   "prev_function": "positions",
+   "relabel": {
+    "by": "lineage verifier (quoted citing sentence)",
+    "date": "2026-10-12",
+    "evidence": "Title/abstract: “Exploring Parallel Algorithmic Choices for Graph Analytics”"
+   }
+  },
+  {
+   "title": "Online-Autotuning in the Presence of Algorithmic Choice",
+   "function": "adopts-idea",
+   "split": "detailed",
+   "year": 2017,
+   "venue": "IEEE International Symposium on Parallel & Distributed Processing, Workshops and Phd Forum",
+   "authors": "Philip Pfaffe, Martin Tillmann, Sigmar Walter et al.",
+   "url": "https://doi.org/10.1109/ipdpsw.2017.28",
+   "cited_by": 13,
+   "centrality": "engaged",
+   "confidence": "medium",
+   "evidence": "contexts",
+   "prev_function": "detailed-citation",
+   "relabel": {
+    "by": "lineage verifier (quoted citing sentence)",
+    "date": "2026-10-12",
+    "evidence": "Title/abstract: “Online-Autotuning in the Presence of Algorithmic Choice”"
+   }
   },
   {
    "title": "Proliferation framework on input data set to improve memory latency in multicores for optimization",
@@ -149,27 +208,6 @@
    "centrality": "engaged",
    "confidence": "low",
    "evidence": "abstract"
-  },
-  {
-   "title": "Exploring Parallel Algorithmic Choices for Graph Analytics",
-   "function": "adopts-idea",
-   "split": "detailed",
-   "year": 2019,
-   "authors": "Akif Rehman",
-   "url": "https://www.semanticscholar.org/paper/768a63aede6e2b232d2258f2ad2a7ffb0225347f",
-   "cited_by": 0,
-   "centrality": "engaged",
-   "confidence": "high",
-   "secondary": [
-    "supports-claim"
-   ],
-   "evidence": "contexts",
-   "prev_function": "positions",
-   "relabel": {
-    "by": "lineage verifier (quoted citing sentence)",
-    "date": "2026-10-12",
-    "evidence": "Title/abstract: “Exploring Parallel Algorithmic Choices for Graph Analytics”"
-   }
   },
   {
    "title": "Apollo: Reusable Models for Fast, Dynamic Tuning of Input-Dependent Code",
@@ -810,25 +848,6 @@
    "evidence": "contexts"
   },
   {
-   "title": "Online-Autotuning in the Presence of Algorithmic Choice",
-   "function": "adopts-idea",
-   "split": "detailed",
-   "year": 2017,
-   "venue": "IEEE International Symposium on Parallel & Distributed Processing, Workshops and Phd Forum",
-   "authors": "Philip Pfaffe, Martin Tillmann, Sigmar Walter et al.",
-   "url": "https://doi.org/10.1109/ipdpsw.2017.28",
-   "cited_by": 13,
-   "centrality": "engaged",
-   "confidence": "medium",
-   "evidence": "contexts",
-   "prev_function": "detailed-citation",
-   "relabel": {
-    "by": "lineage verifier (quoted citing sentence)",
-    "date": "2026-10-12",
-    "evidence": "Title/abstract: “Online-Autotuning in the Presence of Algorithmic Choice”"
-   }
-  },
-  {
    "title": "An Introduction to Autotuning Parallel Applications",
    "function": "detailed-citation",
    "split": "detailed",
@@ -1143,25 +1162,6 @@
    "centrality": "peripheral",
    "confidence": "high",
    "evidence": "contexts"
-  },
-  {
-   "title": "Exploring accelerator and parallel graph algorithmic choices for temporal graphs",
-   "function": "adopts-idea",
-   "split": "passing",
-   "year": 2020,
-   "venue": "PMAM@PPoPP",
-   "authors": "Akif Rehman, Masab Ahmad, Omer Khan",
-   "url": "https://doi.org/10.1145/3380536.3380540",
-   "cited_by": 5,
-   "centrality": "peripheral",
-   "confidence": "high",
-   "evidence": "fulltext",
-   "prev_function": "passing-citation",
-   "relabel": {
-    "by": "lineage verifier (quoted citing sentence)",
-    "date": "2026-10-12",
-    "evidence": "Title/abstract: “Exploring accelerator and parallel graph algorithmic choices for temporal graphs”"
-   }
   },
   {
    "title": "Identifying and (automatically) remedying performance problems in CPU/GPU applications",

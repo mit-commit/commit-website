@@ -1,16 +1,58 @@
 {
  "schema": 1,
  "key": "stephenson:cgo:2005",
- "generated": "2026-11-27",
+ "generated": "2026-11-28",
  "codebook": "0.2",
  "counts": {
   "records_raw": 304,
-  "works": 238,
+  "works": 236,
   "commit": 0,
-  "judged": 202,
+  "judged": 200,
   "gscholar": null
  },
  "citations": [
+  {
+   "title": "Optimizing Program Efficiency with Loop Unroll Factor Prediction",
+   "function": "adopts-idea",
+   "split": "detailed",
+   "year": 2023,
+   "venue": "Information Sciences Letters",
+   "authors": "E. Alwan, R. Baity, An International",
+   "url": "https://doi.org/10.18576/isl/120601",
+   "cited_by": 2,
+   "centrality": "peripheral",
+   "confidence": "medium",
+   "evidence": "contexts",
+   "prev_function": "detailed-citation",
+   "relabel": {
+    "by": "lineage verifier (quoted citing sentence)",
+    "date": "2026-10-12",
+    "evidence": "Based on the aforementioned, this study aims to create a model that can predict the optimal unrolling factor."
+   }
+  },
+  {
+   "title": "Multi-objective Exploration for Practical Optimization Decisions in Binary Translation",
+   "function": "adopts-idea",
+   "split": "detailed",
+   "year": 2019,
+   "venue": "ACM Transactions on Embedded Computing Systems",
+   "authors": "Sunghyun Park, Youfeng Wu, Janghaeng Lee et al.",
+   "url": "https://doi.org/10.1145/3358185",
+   "cited_by": 2,
+   "centrality": "engaged",
+   "confidence": "high",
+   "secondary": [
+    "supports-claim",
+    "detailed-citation"
+   ],
+   "evidence": "contexts",
+   "prev_function": "positions",
+   "relabel": {
+    "by": "lineage verifier (quoted citing sentence)",
+    "date": "2026-10-12",
+    "evidence": "In our experiment, SVM and nearest neighbor, which are recommended for the static compiler [34], showed good accuracy improvement compared to the baseline heuristics."
+   }
+  },
   {
    "title": "Analysis and parameter prediction of compiler transformation for graphics processors",
    "function": "adopts-idea",
@@ -154,21 +196,6 @@
    "evidence": "contexts"
   },
   {
-   "title": "Untitled",
-   "function": "positions",
-   "split": "detailed",
-   "year": 2023,
-   "venue": "Information Sciences Letters",
-   "url": "https://doi.org/10.18576/isl/1206",
-   "cited_by": 0,
-   "centrality": "engaged",
-   "confidence": "medium",
-   "secondary": [
-    "detailed-citation"
-   ],
-   "evidence": "abstract"
-  },
-  {
    "title": "Efficient Loop Unrolling Factor Prediction Algorithm using Machine Learning Models",
    "function": "positions",
    "split": "detailed",
@@ -199,29 +226,6 @@
     "exemplifies"
    ],
    "evidence": "contexts"
-  },
-  {
-   "title": "Multi-objective Exploration for Practical Optimization Decisions in Binary Translation",
-   "function": "adopts-idea",
-   "split": "detailed",
-   "year": 2019,
-   "venue": "ACM Transactions on Embedded Computing Systems",
-   "authors": "Sunghyun Park, Youfeng Wu, Janghaeng Lee et al.",
-   "url": "https://doi.org/10.1145/3358185",
-   "cited_by": 2,
-   "centrality": "engaged",
-   "confidence": "high",
-   "secondary": [
-    "supports-claim",
-    "detailed-citation"
-   ],
-   "evidence": "contexts",
-   "prev_function": "positions",
-   "relabel": {
-    "by": "lineage verifier (quoted citing sentence)",
-    "date": "2026-10-12",
-    "evidence": "In our experiment, SVM and nearest neighbor, which are recommended for the static compiler [34], showed good accuracy improvement compared to the baseline heuristics."
-   }
   },
   {
    "title": "Using Ensemble Learning to Improve Automatic Vectorization of Tensor Contraction Program",
@@ -1315,22 +1319,6 @@
    "evidence": "abstract"
   },
   {
-   "title": "Languages and Compilers for Parallel Computing",
-   "function": "exemplifies",
-   "split": "passing",
-   "year": 2012,
-   "venue": "Lecture Notes in Computer Science",
-   "authors": "H. Kasahara, K. Kimura",
-   "url": "https://doi.org/10.1007/978-3-642-37658-0",
-   "cited_by": 13,
-   "centrality": "peripheral",
-   "confidence": "low",
-   "flags": [
-    "polluted-contexts"
-   ],
-   "evidence": "contexts"
-  },
-  {
    "title": "MATS : A Model-Driven Adaptive Tuning System for Parallel Workloads",
    "function": "exemplifies",
    "split": "passing",
@@ -1575,7 +1563,7 @@
    "evidence": "contexts"
   },
   {
-   "title": "Edinburgh Research Explorer Revealing Compiler Heuristics through Automated Discovery and Optimization",
+   "title": "Revealing Compiler Heuristics through Automated Discovery and Optimization",
    "function": "exemplifies",
    "split": "passing",
    "authors": "Volker Seeker, Chris Cummins, Murray Cole et al.",
@@ -1586,7 +1574,7 @@
    "evidence": "contexts"
   },
   {
-   "title": "Edinburgh Research Explorer “It Looks Like You’re Writing a Parallel Loop”",
+   "title": "“It Looks Like You’re Writing a Parallel Loop”",
    "function": "exemplifies",
    "split": "passing",
    "authors": "Aleksandr Maramzin, Christos Vasiladiotis, Roberto Castañeda Lozano et al.",
@@ -1608,25 +1596,6 @@
    "centrality": "peripheral",
    "confidence": "medium",
    "evidence": "contexts"
-  },
-  {
-   "title": "Optimizing Program Efficiency with Loop Unroll Factor Prediction",
-   "function": "adopts-idea",
-   "split": "detailed",
-   "year": 2023,
-   "venue": "Information Sciences Letters",
-   "authors": "E. Alwan, R. Baity, An International",
-   "url": "https://doi.org/10.18576/isl/120601",
-   "cited_by": 2,
-   "centrality": "peripheral",
-   "confidence": "medium",
-   "evidence": "contexts",
-   "prev_function": "detailed-citation",
-   "relabel": {
-    "by": "lineage verifier (quoted citing sentence)",
-    "date": "2026-10-12",
-    "evidence": "Based on the aforementioned, this study aims to create a model that can predict the optimal unrolling factor."
-   }
   },
   {
    "title": "Automatic Source-to-Source Optimizations using Machine Learning",
