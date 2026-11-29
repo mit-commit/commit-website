@@ -14,10 +14,10 @@
   {
    "slug": "autotuning",
    "title": "PetaBricks and OpenTuner lineage",
-   "count": 206,
+   "count": 207,
    "generations": 4,
    "roots": 18,
-   "outside": 194
+   "outside": 195
   },
   {
    "slug": "slp",
@@ -30,10 +30,10 @@
   {
    "slug": "raw",
    "title": "Raw lineage",
-   "count": 217,
+   "count": 218,
    "generations": 2,
    "roots": 38,
-   "outside": 203
+   "outside": 204
   },
   {
    "slug": "suif",
@@ -46,10 +46,10 @@
   {
    "slug": "dynamorio",
    "title": "DynamoRIO and Program Shepherding lineage",
-   "count": 320,
+   "count": 324,
    "generations": 5,
    "roots": 25,
-   "outside": 316
+   "outside": 320
   },
   {
    "slug": "metaopt",
@@ -62,10 +62,10 @@
   {
    "slug": "streamit",
    "title": "StreamIt lineage",
-   "count": 248,
+   "count": 249,
    "generations": 3,
    "roots": 37,
-   "outside": 237
+   "outside": 238
   },
   {
    "slug": "taco-finch",
@@ -140,6 +140,6 @@
    "outside": 40
   }
  ],
- "generation1": "2026-11-28",
- "citations_commit": "c754fe43671959e6a350a9451bcef01abfa46ae1"
+ "generation1": "2026-11-29",
+ "citations_commit": "12a7018527523798938b3f2f065b0f835e3641be"
 }

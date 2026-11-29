@@ -56,3 +56,12 @@ map already holds); three titles were corrected (repository cover-page text, and
 two entries titled "Untitled"); one broken character in an evidence quote was
 repaired. No paper was moved. The four records held out on 2026-11-27 are no
 longer in the citation data, so nothing is held out now.
+
+Updated 2026-11-29. Added: 8 entries in five lines (PetaBricks and OpenTuner 1,
+Raw 1, SUIF 1, DynamoRIO 4, StreamIt 1; one paper is in both the Raw and the
+StreamIt map) and one link between two COMMIT papers in DynamoRIO. These citing
+works were already in the citation lists; they were judged, or judged again,
+from their full text on 2026-11-29 and are now labelled as building on a COMMIT
+paper. One entry was dropped from the SUIF map with its citation record: a
+second copy of a Stanford dissertation the map already holds, listed under its
+cover-page text. No paper was moved.
