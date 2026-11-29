@@ -1,13 +1,13 @@
 {
  "schema": 1,
  "key": "halide:pldi:2013",
- "generated": "2026-11-28",
+ "generated": "2026-11-29",
  "codebook": "0.2",
  "counts": {
   "records_raw": 2011,
   "works": 1774,
   "commit": 44,
-  "judged": 1377,
+  "judged": 1397,
   "gscholar": null
  },
  "reception": "The wider citing literature engages the paper along two paths \u2014 through the compiler, and through the idea of separating an algorithm from its schedule \u2014 and the idea traveled further. TVM carried the compute/schedule separation into deep-learning compilation and became a lineage of its own \u2014 a meaningful share of the citations reach Halide only as TVM's ancestor \u2014 while T2S-Tensor and HeteroCL adapted the model to spatial hardware and FPGAs, and TACO's scheduling language generalized it to sparse iteration spaces. The compiler itself became shared research infrastructure: the automatic-scheduling literature, from tree-search and beam-search schedulers to Monte-Carlo tuners, treats Halide as its standard substrate, and verification work has targeted both its compiler and its scheduling rewrites.\n\nBeyond research descendants, Halide pipelines run in production imaging systems \u2014 synthetic depth-of-field on mobile phones among them \u2014 and imaging-DSP toolchains extend the compiler toward their own targets. The remaining citation mass is the signature of an idea that became vocabulary: several hundred works cite the paper as one item in lists of domain-specific compilers, or with a single sentence crediting the origin of the algorithm/schedule separation, without engaging the system itself.",
@@ -677,6 +677,22 @@
    "evidence": "contexts"
   },
   {
+   "title": "A Unified Synthesis Framework for Dataflow Accelerators Through Multi-level Software and Hardware Intermediate Representations",
+   "function": "uses-tool",
+   "split": "detailed",
+   "cited_by": 0,
+   "year": 2025,
+   "venue": "Lecture notes in computer science",
+   "authors": "Xiaochen Hao, Ruifan Xu, Yun Eric Liang",
+   "url": "https://doi.org/10.1007/978-981-95-1021-4_6",
+   "centrality": "core",
+   "confidence": "high",
+   "secondary": [
+    "adopts-idea"
+   ],
+   "evidence": "fulltext"
+  },
+  {
    "title": "Applications of novel programming languages and compilation techniques to accelerating quantum many-body science",
    "function": "uses-tool",
    "split": "detailed",
@@ -753,6 +769,22 @@
    "centrality": "core",
    "confidence": "high",
    "evidence": "contexts"
+  },
+  {
+   "title": "ImageMap: Enabling Efficient Mapping from Image Processing DSL to CGRA",
+   "function": "uses-tool",
+   "split": "detailed",
+   "cited_by": 2,
+   "year": 2024,
+   "venue": "Lecture notes in computer science",
+   "authors": "Bizhao Shi, Tuo Dai, Sunan Zou et al.",
+   "url": "https://doi.org/10.1007/978-3-031-69577-3_5",
+   "centrality": "core",
+   "confidence": "high",
+   "secondary": [
+    "adopts-idea"
+   ],
+   "evidence": "fulltext"
   },
   {
    "title": "Template-Based Automatic Library Function Generation with Halide for Compute-Intensive Simulink Models",
@@ -6805,6 +6837,25 @@
    "evidence": "fulltext"
   },
   {
+   "title": "FPGA-Specific Compilers",
+   "function": "surveys",
+   "split": "detailed",
+   "cited_by": 1,
+   "year": 2024,
+   "venue": "Springer eBooks",
+   "authors": "Nitish Srivastava, Gai Liu, Yi\u2010Hsiang Lai et al.",
+   "url": "https://doi.org/10.1007/978-981-97-9314-3_25",
+   "centrality": "peripheral",
+   "confidence": "high",
+   "secondary": [
+    "detailed-citation"
+   ],
+   "flags": [
+    "lineage"
+   ],
+   "evidence": "fulltext"
+  },
+  {
    "title": "Scheduling Languages: A Past, Present, and Future Taxonomy",
    "function": "surveys",
    "split": "detailed",
@@ -7403,6 +7454,19 @@
    "evidence": "fulltext"
   },
   {
+   "title": "A compiler approach to map algebra: automatic parallelization, locality optimization, and GPU acceleration of raster spatial analysis",
+   "function": "supports-claim",
+   "split": "detailed",
+   "cited_by": 9,
+   "year": 2017,
+   "venue": "GeoInformatica",
+   "authors": "Jes\u00fas Caraba\u00f1o, Jan Westerholm, Tapani Sarjakoski",
+   "url": "https://doi.org/10.1007/s10707-017-0312-3",
+   "centrality": "peripheral",
+   "confidence": "high",
+   "evidence": "fulltext"
+  },
+  {
    "title": "Program Analysis and Compilation Techniques for Speeding up Transactional Database Workloads",
    "function": "supports-claim",
    "split": "detailed",
@@ -7595,6 +7659,19 @@
    "evidence": "fulltext"
   },
   {
+   "title": "Abstraction at What Cost? Evaluating Python DSLs for Transformer GPU Kernel Primitives on Nvidia Blackwell",
+   "function": "exemplifies",
+   "split": "passing",
+   "cited_by": 0,
+   "year": 2026,
+   "venue": "Lecture notes in computer science",
+   "authors": "Tanmay Nandanikar, Bartosz Sawicki",
+   "url": "https://doi.org/10.1007/978-3-032-35248-4_7",
+   "centrality": "peripheral",
+   "confidence": "high",
+   "evidence": "fulltext"
+  },
+  {
    "title": "Adaptive Operator Fusion with Subproblem Decomposition for Enhanced Memory Efficiency",
    "function": "exemplifies",
    "split": "passing",
@@ -7736,6 +7813,19 @@
    "venue": "Proceedings of the 5th Workshop on Heterogeneous Composable and Disaggregated Systems",
    "authors": "Zhen Peng, R. Gioiosa, Gokcen Kestor et al.",
    "url": "https://doi.org/10.1145/3832472.3832475",
+   "centrality": "peripheral",
+   "confidence": "high",
+   "evidence": "fulltext"
+  },
+  {
+   "title": "Characterizing the Performance and Usability of GPU JIT Compilation Interfaces using Proteus",
+   "function": "exemplifies",
+   "split": "passing",
+   "cited_by": 0,
+   "year": 2026,
+   "venue": "ISC High Performance (ISC)",
+   "authors": "Zane Fink, Konstantinos Parasyris, David A. Beckingsale et al.",
+   "url": "https://doi.org/10.23919/isc.2026.11520491",
    "centrality": "peripheral",
    "confidence": "high",
    "evidence": "fulltext"
@@ -8104,6 +8194,19 @@
    "evidence": "contexts"
   },
   {
+   "title": "ParSolGen (Parallel Solvers Generator) - An Automated Numerical Parallel Programs Generator for Distributed Memory Parallel Computers",
+   "function": "exemplifies",
+   "split": "passing",
+   "cited_by": 0,
+   "year": 2026,
+   "venue": "Lecture notes in computer science",
+   "authors": "Nikolay Belyaev",
+   "url": "https://doi.org/10.1007/978-3-032-19144-1_45",
+   "centrality": "peripheral",
+   "confidence": "high",
+   "evidence": "fulltext"
+  },
+  {
    "title": "Program lifting for acceleration",
    "function": "exemplifies",
    "split": "passing",
@@ -8376,6 +8479,19 @@
    "secondary": [
     "detailed-citation"
    ],
+   "evidence": "fulltext"
+  },
+  {
+   "title": "VLMSysTrojan: Stealthy System-Aware Backdoor Attacks Against Vision-Language Models",
+   "function": "exemplifies",
+   "split": "passing",
+   "cited_by": 2,
+   "year": 2026,
+   "venue": "Lecture notes in computer science",
+   "authors": "Yezheng Cheng, Zexin Li, Jiaqi Wu et al.",
+   "url": "https://doi.org/10.1007/978-3-032-37718-0_25",
+   "centrality": "peripheral",
+   "confidence": "high",
    "evidence": "fulltext"
   },
   {
@@ -8696,6 +8812,19 @@
    "evidence": "fulltext"
   },
   {
+   "title": "FGSMS: Fine-Grained SM Scheduling for Efficient Deep Learning Computing",
+   "function": "exemplifies",
+   "split": "passing",
+   "cited_by": 0,
+   "year": 2025,
+   "venue": "Lecture notes in computer science",
+   "authors": "Nanjian Zhou, Fan Wu, Zhizhuo Liu et al.",
+   "url": "https://doi.org/10.1007/978-981-95-0006-2_43",
+   "centrality": "peripheral",
+   "confidence": "high",
+   "evidence": "fulltext"
+  },
+  {
    "title": "Galley: Modern Query Optimization for Sparse Tensor Programs",
    "function": "exemplifies",
    "split": "passing",
@@ -8839,6 +8968,19 @@
    "evidence": "contexts"
   },
   {
+   "title": "LLM-Driven Cross-Platform Code Generation for Polyhedral Optimized NPDP Codes",
+   "function": "exemplifies",
+   "split": "passing",
+   "cited_by": 1,
+   "year": 2025,
+   "venue": "Lecture notes in computer science",
+   "authors": "Marek Pa\u0142kowski",
+   "url": "https://doi.org/10.1007/978-3-031-85700-3_12",
+   "centrality": "peripheral",
+   "confidence": "high",
+   "evidence": "fulltext"
+  },
+  {
    "title": "Luthier: Bridging Auto-Tuning and Vendor Libraries for Efficient Deep Learning Inference",
    "function": "exemplifies",
    "split": "passing",
@@ -8912,6 +9054,19 @@
    "venue": "The international journal of high performance computing applications",
    "authors": "Youngjun Lee, K. Weide, Wesley Kwiecinski et al.",
    "url": "https://doi.org/10.1177/10943420261465929",
+   "centrality": "peripheral",
+   "confidence": "high",
+   "evidence": "fulltext"
+  },
+  {
+   "title": "ParSolGen - A Language and Automated Parallel Programs Construction Tool for Numerical Algorithms",
+   "function": "exemplifies",
+   "split": "passing",
+   "cited_by": 0,
+   "year": 2025,
+   "venue": "Lecture notes in computer science",
+   "authors": "Nikolay Belyaev",
+   "url": "https://doi.org/10.1007/978-3-032-06751-7_7",
    "centrality": "peripheral",
    "confidence": "high",
    "evidence": "fulltext"
@@ -9203,6 +9358,22 @@
    "evidence": "fulltext"
   },
   {
+   "title": "Accelerator Design with High-Level Synthesis",
+   "function": "exemplifies",
+   "split": "passing",
+   "cited_by": 1,
+   "year": 2024,
+   "venue": "Springer eBooks",
+   "authors": "Christian Pilato, Stephanie Soldavini",
+   "url": "https://doi.org/10.1007/978-981-97-9314-3_19",
+   "centrality": "peripheral",
+   "confidence": "high",
+   "secondary": [
+    "detailed-citation"
+   ],
+   "evidence": "fulltext"
+  },
+  {
    "title": "Adaptive Auto-Tuning Framework for Global Exploration of Stencil Optimization on GPUs",
    "function": "exemplifies",
    "split": "passing",
@@ -9431,6 +9602,19 @@
    "evidence": "abstract"
   },
   {
+   "title": "High-Level Synthesis",
+   "function": "exemplifies",
+   "split": "passing",
+   "cited_by": 1,
+   "year": 2024,
+   "venue": "Springer eBooks",
+   "authors": "Kaihui Tu, Xifan Tang, Cunxi Yu et al.",
+   "url": "https://doi.org/10.1007/978-981-99-7755-0_8",
+   "centrality": "peripheral",
+   "confidence": "high",
+   "evidence": "fulltext"
+  },
+  {
    "title": "High-Performance FFT Code Generation via MLIR Linalg Dialect and SIMD Micro-Kernels",
    "function": "exemplifies",
    "split": "passing",
@@ -9509,6 +9693,19 @@
    "secondary": [
     "supports-claim"
    ],
+   "evidence": "fulltext"
+  },
+  {
+   "title": "Retargetable Compilation",
+   "function": "exemplifies",
+   "split": "passing",
+   "cited_by": 0,
+   "year": 2024,
+   "venue": "Springer eBooks",
+   "authors": "Gert Goossens, Dirk Lanneer, Johan Van Praet et al.",
+   "url": "https://doi.org/10.1007/978-981-97-9314-3_67",
+   "centrality": "peripheral",
+   "confidence": "high",
    "evidence": "fulltext"
   },
   {
@@ -9906,6 +10103,32 @@
    "centrality": "peripheral",
    "confidence": "medium",
    "evidence": "contexts"
+  },
+  {
+   "title": "Irregular Workloads at Risk of Losing the Hardware Lottery",
+   "function": "exemplifies",
+   "split": "passing",
+   "cited_by": 0,
+   "year": 2023,
+   "venue": "Springer eBooks",
+   "authors": "Nimish Shah, Wannes Meert, Marian Verhelst",
+   "url": "https://doi.org/10.1007/978-3-031-33136-7_1",
+   "centrality": "peripheral",
+   "confidence": "high",
+   "evidence": "fulltext"
+  },
+  {
+   "title": "Language Agnostic Approach for Unification of Implementation Variants for Different Computing Devices",
+   "function": "exemplifies",
+   "split": "passing",
+   "cited_by": 4,
+   "year": 2023,
+   "venue": "Lecture notes in computer science",
+   "authors": "Anshu Dubey, Tom Klosterman",
+   "url": "https://doi.org/10.1007/978-3-031-30442-2_21",
+   "centrality": "peripheral",
+   "confidence": "high",
+   "evidence": "fulltext"
   },
   {
    "title": "Looplets: A Language for Structured Coiteration",
@@ -10330,6 +10553,19 @@
    "evidence": "contexts"
   },
   {
+   "title": "Domain-Specific Runtime to Orchestrate Computation on Heterogeneous Platforms",
+   "function": "exemplifies",
+   "split": "passing",
+   "cited_by": 10,
+   "year": 2022,
+   "venue": "Lecture notes in computer science",
+   "authors": "Jared O\u2019Neal, Mohamed Wahib, Anshu Dubey et al.",
+   "url": "https://doi.org/10.1007/978-3-031-06156-1_13",
+   "centrality": "peripheral",
+   "confidence": "high",
+   "evidence": "fulltext"
+  },
+  {
    "title": "EasyView: Enabling and Scheduling Tensor Views in Deep Learning Compilers",
    "function": "exemplifies",
    "split": "passing",
@@ -10405,6 +10641,19 @@
    "centrality": "peripheral",
    "confidence": "high",
    "evidence": "abstract+contexts"
+  },
+  {
+   "title": "Generating C: System Description",
+   "function": "exemplifies",
+   "split": "passing",
+   "cited_by": 3,
+   "year": 2022,
+   "venue": "Lecture notes in computer science",
+   "authors": "Oleg Kiselyov",
+   "url": "https://doi.org/10.1007/978-3-030-99461-7_5",
+   "centrality": "peripheral",
+   "confidence": "high",
+   "evidence": "fulltext"
   },
   {
    "title": "GPU Load Balancing",
@@ -16013,6 +16262,19 @@
    "evidence": "fulltext"
   },
   {
+   "title": "Processing of High-Speed Imaging Data with Galaxy and Cwltool",
+   "function": "passing-citation",
+   "split": "passing",
+   "cited_by": 0,
+   "year": 2026,
+   "venue": "Lecture notes in computer science",
+   "authors": "I. P. Baranov, Maxim Gorodnichev, Sergey V. Starinskiy et al.",
+   "url": "https://doi.org/10.1007/978-3-032-13127-0_4",
+   "centrality": "peripheral",
+   "confidence": "high",
+   "evidence": "fulltext"
+  },
+  {
    "title": "Programming In-Storage Computing with Located, Stateful Dataflow",
    "function": "passing-citation",
    "split": "passing",
@@ -17781,6 +18043,19 @@
    "evidence": "contexts"
   },
   {
+   "title": "The Lower Limit of Energy Consumption",
+   "function": "passing-citation",
+   "split": "passing",
+   "cited_by": 0,
+   "year": 2021,
+   "venue": "Springer eBooks",
+   "authors": "Junichiro Makino",
+   "url": "https://doi.org/10.1007/978-3-030-76871-3_3",
+   "centrality": "peripheral",
+   "confidence": "high",
+   "evidence": "fulltext"
+  },
+  {
    "title": "Using Python for Model Inference in Deep Learning",
    "function": "passing-citation",
    "split": "passing",
@@ -19225,20 +19500,6 @@
    "evidence": "abstract"
   },
   {
-   "title": "Characterizing the Performance and Usability of GPU JIT Compilation Interfaces using Proteus",
-   "function": "unknown",
-   "split": null,
-   "cited_by": 0,
-   "year": 2026,
-   "venue": "ISC High Performance (ISC)",
-   "authors": "Zane Fink, Konstantinos Parasyris, David A. Beckingsale et al.",
-   "url": "https://doi.org/10.23919/isc.2026.11520491",
-   "flags": [
-    "polluted-contexts"
-   ],
-   "evidence": "abstract"
-  },
-  {
    "title": "Fast implementation of SSIMULACRA2 for image quality assessment",
    "function": "unknown",
    "split": null,
@@ -19479,7 +19740,7 @@
    "flags": [
     "polluted-contexts"
    ],
-   "evidence": "abstract"
+   "evidence": "fulltext"
   },
   {
    "title": "Unified Modeling for Emulating Electric Energy Systems: Toward Digital Twin That Might Work",
@@ -19532,6 +19793,20 @@
     "polluted-contexts"
    ],
    "evidence": "contexts"
+  },
+  {
+   "title": "\u201cNear-Optimal\u201d Designs",
+   "function": "unknown",
+   "split": null,
+   "cited_by": 1,
+   "year": 2021,
+   "venue": "Springer eBooks",
+   "authors": "Junichiro Makino",
+   "url": "https://doi.org/10.1007/978-3-030-76871-3_5",
+   "flags": [
+    "polluted-contexts"
+   ],
+   "evidence": "fulltext"
   },
   {
    "title": "Learning From Generated Stencil Programs",
@@ -19770,17 +20045,6 @@
    "evidence": "title_only"
   },
   {
-   "title": "Abstraction at What Cost? Evaluating Python DSLs for Transformer GPU Kernel Primitives on Nvidia Blackwell",
-   "function": "unclassified",
-   "split": null,
-   "cited_by": 0,
-   "year": 2026,
-   "venue": "Lecture notes in computer science",
-   "authors": "Tanmay Nandanikar, Bartosz Sawicki",
-   "url": "https://doi.org/10.1007/978-3-032-35248-4_7",
-   "evidence": "title_only"
-  },
-  {
    "title": "Accl++ : A high-productivity programming language for performance and code portability on heterogeneous systems",
    "function": "unclassified",
    "split": null,
@@ -19998,28 +20262,6 @@
    "evidence": "title_only"
   },
   {
-   "title": "ParSolGen (Parallel Solvers Generator) - An Automated Numerical Parallel Programs Generator for Distributed Memory Parallel Computers",
-   "function": "unclassified",
-   "split": null,
-   "cited_by": 0,
-   "year": 2026,
-   "venue": "Lecture notes in computer science",
-   "authors": "Nikolay Belyaev",
-   "url": "https://doi.org/10.1007/978-3-032-19144-1_45",
-   "evidence": "title_only"
-  },
-  {
-   "title": "Processing of High-Speed Imaging Data with Galaxy and Cwltool",
-   "function": "unclassified",
-   "split": null,
-   "cited_by": 0,
-   "year": 2026,
-   "venue": "Lecture notes in computer science",
-   "authors": "I. P. Baranov, Maxim Gorodnichev, Sergey V. Starinskiy et al.",
-   "url": "https://doi.org/10.1007/978-3-032-13127-0_4",
-   "evidence": "title_only"
-  },
-  {
    "title": "SA\u2010Cost: Structure\u2010Aware Cost Model With Attention for Tensor Program Tuning",
    "function": "unclassified",
    "split": null,
@@ -20129,17 +20371,6 @@
    "evidence": "title_only"
   },
   {
-   "title": "VLMSysTrojan: Stealthy System-Aware Backdoor Attacks Against Vision-Language Models",
-   "function": "unclassified",
-   "split": null,
-   "cited_by": 2,
-   "year": 2026,
-   "venue": "Lecture notes in computer science",
-   "authors": "Yezheng Cheng, Zexin Li, Jiaqi Wu et al.",
-   "url": "https://doi.org/10.1007/978-3-032-37718-0_25",
-   "evidence": "title_only"
-  },
-  {
    "title": "A Compute Graph Simulation and Implementation Framework Targeting AMD Versal AI Engines",
    "function": "unclassified",
    "split": null,
@@ -20159,17 +20390,6 @@
    "venue": "International Conference on Software Composition",
    "authors": "Yangjie Zhou, Honglin Zhu, Qian Qiu et al.",
    "url": "https://doi.org/10.1145/3712285.3759779",
-   "evidence": "title_only"
-  },
-  {
-   "title": "A Unified Synthesis Framework for Dataflow Accelerators Through Multi-level Software and Hardware Intermediate Representations",
-   "function": "unclassified",
-   "split": null,
-   "cited_by": 0,
-   "year": 2025,
-   "venue": "Lecture notes in computer science",
-   "authors": "Xiaochen Hao, Ruifan Xu, Yun Eric Liang",
-   "url": "https://doi.org/10.1007/978-981-95-1021-4_6",
    "evidence": "title_only"
   },
   {
@@ -20261,17 +20481,6 @@
    "evidence": "title_only"
   },
   {
-   "title": "FGSMS: Fine-Grained SM Scheduling for Efficient Deep Learning Computing",
-   "function": "unclassified",
-   "split": null,
-   "cited_by": 0,
-   "year": 2025,
-   "venue": "Lecture notes in computer science",
-   "authors": "Nanjian Zhou, Fan Wu, Zhizhuo Liu et al.",
-   "url": "https://doi.org/10.1007/978-981-95-0006-2_43",
-   "evidence": "title_only"
-  },
-  {
    "title": "FlatD: Protecting Deep Neural Network Program from Reversing Attacks",
    "function": "unclassified",
    "split": null,
@@ -20350,17 +20559,6 @@
    "evidence": "title_only"
   },
   {
-   "title": "LLM-Driven Cross-Platform Code Generation for Polyhedral Optimized NPDP Codes",
-   "function": "unclassified",
-   "split": null,
-   "cited_by": 1,
-   "year": 2025,
-   "venue": "Lecture notes in computer science",
-   "authors": "Marek Pa\u0142kowski",
-   "url": "https://doi.org/10.1007/978-3-031-85700-3_12",
-   "evidence": "title_only"
-  },
-  {
    "title": "Mercury: Unlocking Multi-GPU Operator Optimization for LLMs via Remote Memory Scheduling",
    "function": "unclassified",
    "split": null,
@@ -20403,17 +20601,6 @@
    "venue": "Proceedings of the ACM on Programming Languages",
    "authors": "Yifan Zhao, Egan Johnson, Prasanth Chatarasi et al.",
    "url": "https://doi.org/10.1145/3808298",
-   "evidence": "title_only"
-  },
-  {
-   "title": "ParSolGen - A Language and Automated Parallel Programs Construction Tool for Numerical Algorithms",
-   "function": "unclassified",
-   "split": null,
-   "cited_by": 0,
-   "year": 2025,
-   "venue": "Lecture notes in computer science",
-   "authors": "Nikolay Belyaev",
-   "url": "https://doi.org/10.1007/978-3-032-06751-7_7",
    "evidence": "title_only"
   },
   {
@@ -20625,17 +20812,6 @@
    "evidence": "title_only"
   },
   {
-   "title": "Accelerator Design with High-Level Synthesis",
-   "function": "unclassified",
-   "split": null,
-   "cited_by": 1,
-   "year": 2024,
-   "venue": "Springer eBooks",
-   "authors": "Christian Pilato, Stephanie Soldavini",
-   "url": "https://doi.org/10.1007/978-981-97-9314-3_19",
-   "evidence": "title_only"
-  },
-  {
    "title": "Advancing the state of the art of directive-based programming for GPUs: runtime and compilation",
    "function": "unclassified",
    "split": null,
@@ -20701,17 +20877,6 @@
    "evidence": "title_only"
   },
   {
-   "title": "FPGA-Specific Compilers",
-   "function": "unclassified",
-   "split": null,
-   "cited_by": 1,
-   "year": 2024,
-   "venue": "Springer eBooks",
-   "authors": "Nitish Srivastava, Gai Liu, Yi\u2010Hsiang Lai et al.",
-   "url": "https://doi.org/10.1007/978-981-97-9314-3_25",
-   "evidence": "title_only"
-  },
-  {
    "title": "HiEval: A scheduling performance estimation approach for spatial accelerators via hierarchical abstraction",
    "function": "unclassified",
    "split": null,
@@ -20720,28 +20885,6 @@
    "venue": "Journal of systems architecture",
    "authors": "Zhipeng Wu, Yue Hu, Ning Li et al.",
    "url": "https://doi.org/10.1016/j.sysarc.2024.103079",
-   "evidence": "title_only"
-  },
-  {
-   "title": "High-Level Synthesis",
-   "function": "unclassified",
-   "split": null,
-   "cited_by": 1,
-   "year": 2024,
-   "venue": "Springer eBooks",
-   "authors": "Kaihui Tu, Xifan Tang, Cunxi Yu et al.",
-   "url": "https://doi.org/10.1007/978-981-99-7755-0_8",
-   "evidence": "title_only"
-  },
-  {
-   "title": "ImageMap: Enabling Efficient Mapping from Image Processing DSL to CGRA",
-   "function": "unclassified",
-   "split": null,
-   "cited_by": 2,
-   "year": 2024,
-   "venue": "Lecture notes in computer science",
-   "authors": "Bizhao Shi, Tuo Dai, Sunan Zou et al.",
-   "url": "https://doi.org/10.1007/978-3-031-69577-3_5",
    "evidence": "title_only"
   },
   {
@@ -20851,17 +20994,6 @@
    "venue": "International Conference for High Performance Computing, Networking, Storage and Analysis",
    "authors": "Zaifeng Pan, Zhen Zheng, Feng Zhang et al.",
    "url": "https://doi.org/10.1109/sc41406.2024.00047",
-   "evidence": "title_only"
-  },
-  {
-   "title": "Retargetable Compilation",
-   "function": "unclassified",
-   "split": null,
-   "cited_by": 0,
-   "year": 2024,
-   "venue": "Springer eBooks",
-   "authors": "Gert Goossens, Dirk Lanneer, Johan Van Praet et al.",
-   "url": "https://doi.org/10.1007/978-981-97-9314-3_67",
    "evidence": "title_only"
   },
   {
@@ -21182,28 +21314,6 @@
    "evidence": "title_only"
   },
   {
-   "title": "Irregular Workloads at Risk of Losing the Hardware Lottery",
-   "function": "unclassified",
-   "split": null,
-   "cited_by": 0,
-   "year": 2023,
-   "venue": "Springer eBooks",
-   "authors": "Nimish Shah, Wannes Meert, Marian Verhelst",
-   "url": "https://doi.org/10.1007/978-3-031-33136-7_1",
-   "evidence": "title_only"
-  },
-  {
-   "title": "Language Agnostic Approach for Unification of Implementation Variants for Different Computing Devices",
-   "function": "unclassified",
-   "split": null,
-   "cited_by": 4,
-   "year": 2023,
-   "venue": "Lecture notes in computer science",
-   "authors": "Anshu Dubey, Tom Klosterman",
-   "url": "https://doi.org/10.1007/978-3-031-30442-2_21",
-   "evidence": "title_only"
-  },
-  {
    "title": "Mosaic: An Interoperable Compiler for Tensor Algebra",
    "function": "unclassified",
    "split": null,
@@ -21423,17 +21533,6 @@
    "evidence": "title_only"
   },
   {
-   "title": "Domain-Specific Runtime to Orchestrate Computation on Heterogeneous Platforms",
-   "function": "unclassified",
-   "split": null,
-   "cited_by": 10,
-   "year": 2022,
-   "venue": "Lecture notes in computer science",
-   "authors": "Jared O\u2019Neal, Mohamed Wahib, Anshu Dubey et al.",
-   "url": "https://doi.org/10.1007/978-3-031-06156-1_13",
-   "evidence": "title_only"
-  },
-  {
    "title": "Efficient and Sound Differentiable Programming in a Functional Array-Processing Language",
    "function": "unclassified",
    "split": null,
@@ -21464,17 +21563,6 @@
    "venue": "Concurrency and Computation",
    "authors": "V. M. Ros\u00e1rio, A. F. Silva, A. Zanella et al.",
    "url": "https://doi.org/10.1002/cpe.6869",
-   "evidence": "title_only"
-  },
-  {
-   "title": "Generating C: System Description",
-   "function": "unclassified",
-   "split": null,
-   "cited_by": 3,
-   "year": 2022,
-   "venue": "Lecture notes in computer science",
-   "authors": "Oleg Kiselyov",
-   "url": "https://doi.org/10.1007/978-3-030-99461-7_5",
    "evidence": "title_only"
   },
   {
@@ -21856,17 +21944,6 @@
    "evidence": "title_only"
   },
   {
-   "title": "The Lower Limit of Energy Consumption",
-   "function": "unclassified",
-   "split": null,
-   "cited_by": 0,
-   "year": 2021,
-   "venue": "Springer eBooks",
-   "authors": "Junichiro Makino",
-   "url": "https://doi.org/10.1007/978-3-030-76871-3_3",
-   "evidence": "title_only"
-  },
-  {
    "title": "Toward Code Generation: A Survey and Lessons from Semantic Parsing",
    "function": "unclassified",
    "split": null,
@@ -21907,17 +21984,6 @@
    "venue": "Principles of High-Performance Processor Design",
    "authors": "Junichiro Makino",
    "url": "https://doi.org/10.1007/978-3-030-76871-3_2",
-   "evidence": "title_only"
-  },
-  {
-   "title": "\u201cNear-Optimal\u201d Designs",
-   "function": "unclassified",
-   "split": null,
-   "cited_by": 1,
-   "year": 2021,
-   "venue": "Springer eBooks",
-   "authors": "Junichiro Makino",
-   "url": "https://doi.org/10.1007/978-3-030-76871-3_5",
    "evidence": "title_only"
   },
   {
@@ -22715,17 +22781,6 @@
    "venue": "Lecture notes in electrical engineering",
    "authors": "Mengqin Li, Xiaopin Zhong",
    "url": "https://doi.org/10.1007/978-981-10-4154-9_15",
-   "evidence": "title_only"
-  },
-  {
-   "title": "A compiler approach to map algebra: automatic parallelization, locality optimization, and GPU acceleration of raster spatial analysis",
-   "function": "unclassified",
-   "split": null,
-   "cited_by": 9,
-   "year": 2017,
-   "venue": "GeoInformatica",
-   "authors": "Jes\u00fas Caraba\u00f1o, Jan Westerholm, Tapani Sarjakoski",
-   "url": "https://doi.org/10.1007/s10707-017-0312-3",
    "evidence": "title_only"
   },
   {

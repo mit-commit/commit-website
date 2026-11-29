@@ -1,13 +1,13 @@
 {
  "schema": 1,
  "key": "taylor:micro:2002",
- "generated": "2026-11-28",
+ "generated": "2026-11-29",
  "codebook": "0.2",
  "counts": {
   "records_raw": 1208,
   "works": 1050,
   "commit": 15,
-  "judged": 442,
+  "judged": 457,
   "gscholar": null
  },
  "reception": "In the wider literature Raw stands as the exemplar of the tiled microprocessor. Much of its influence is routed through descendants \u2014 the tiled-microprocessor line that followed it and the commercial many-core designs it led to \u2014 so a portion of the citing literature engages Raw's ideas through successor machines rather than the original. The fabricated chip also had a working life of its own: a 1020-node microphone-array beamformer, software-based instruction caching, and stream-algorithm studies used the Raw machine as their platform.\n\nA second, quieter pattern runs through the architecture literature: individual measurements from this paper became standing evidence. The fraction of chip resources consumed by the interconnect and the latencies of the scalar operand network are cited across a long line of network-on-chip papers as the motivating numbers for their designs. Beyond that, the paper appears wherever tiled architectures are enumerated \u2014 a fixture of the related-work paragraph that places any spatial architecture in context.",
@@ -186,6 +186,22 @@
     "own-group"
    ],
    "evidence": "abstract+contexts"
+  },
+  {
+   "title": "A domain-specific approach for software development on Manycore platforms",
+   "function": "uses-tool",
+   "split": "detailed",
+   "cited_by": 1,
+   "year": 2008,
+   "venue": "ACM SIGARCH Computer Architecture News",
+   "authors": "Jerker Bengtsson, Bertil Svensson",
+   "url": "https://doi.org/10.1145/1556444.1556446",
+   "centrality": "core",
+   "confidence": "high",
+   "secondary": [
+    "detailed-citation"
+   ],
+   "evidence": "fulltext"
   },
   {
    "title": "Abstract Machines for Polymorphous Computing",
@@ -454,6 +470,21 @@
     "own-group"
    ],
    "evidence": "contexts"
+  },
+  {
+   "title": "Energy characterization of a tiled architecture processor with on-chip networks",
+   "function": "uses-tool",
+   "split": "detailed",
+   "cited_by": 133,
+   "year": 2003,
+   "authors": "Jason Sungtae Kim, Michael Taylor, Jason Miller et al.",
+   "url": "https://doi.org/10.1145/871506.871610",
+   "centrality": "core",
+   "confidence": "high",
+   "flags": [
+    "own-group"
+   ],
+   "evidence": "fulltext"
   },
   {
    "title": "Linear analysis and optimization of stream programs",
@@ -824,6 +855,22 @@
    "evidence": "abstract"
   },
   {
+   "title": "Power-driven design of router microarchitectures in on-chip networks",
+   "function": "baseline",
+   "split": "detailed",
+   "cited_by": 345,
+   "year": 2003,
+   "venue": "International Symposium on Microarchitecture",
+   "authors": "Hangsheng Wang, Li-Shiuan Peh, Sharad Malik",
+   "url": "https://doi.org/10.1109/micro.2003.1253187",
+   "centrality": "engaged",
+   "confidence": "high",
+   "secondary": [
+    "supports-claim"
+   ],
+   "evidence": "fulltext"
+  },
+  {
    "title": "A RISC-V Implementation of the Sharing Architecture",
    "function": "positions",
    "split": "detailed",
@@ -1166,6 +1213,19 @@
    "evidence": "contexts"
   },
   {
+   "title": "PLUG",
+   "function": "positions",
+   "split": "detailed",
+   "cited_by": 39,
+   "year": 2009,
+   "venue": "ACM SIGCOMM Computer Communication Review",
+   "authors": "Lorenzo De Carli, Yi Pan, Amit Kumar et al.",
+   "url": "https://doi.org/10.1145/1594977.1592593",
+   "centrality": "engaged",
+   "confidence": "high",
+   "evidence": "fulltext"
+  },
+  {
    "title": "Polymorphic pipeline array",
    "function": "positions",
    "split": "detailed",
@@ -1281,6 +1341,21 @@
    "url": "https://doi.org/10.62904/tsrn1e82",
    "centrality": "peripheral",
    "confidence": "medium",
+   "evidence": "fulltext"
+  },
+  {
+   "title": "Coarse-Grained Reconfigurable Array Architectures",
+   "function": "surveys",
+   "split": "detailed",
+   "cited_by": 75,
+   "year": 2018,
+   "authors": "Bjorn De Sutter, Praveen Raghavan, Andy Lambrechts",
+   "url": "https://doi.org/10.1007/978-3-319-91734-4_12",
+   "centrality": "engaged",
+   "confidence": "high",
+   "secondary": [
+    "detailed-citation"
+   ],
    "evidence": "fulltext"
   },
   {
@@ -2774,6 +2849,18 @@
    "evidence": "contexts"
   },
   {
+   "title": "Allocation and Scheduling of Dataflow Graphs on Hybrid Dataflow/von Neumann Architectures",
+   "function": "exemplifies",
+   "split": "passing",
+   "cited_by": 0,
+   "year": 2023,
+   "authors": "Anoop Bhagyanath, Nadine Kercher, Klaus Schneider",
+   "url": "https://doi.org/10.1145/3610579.3611079",
+   "centrality": "peripheral",
+   "confidence": "high",
+   "evidence": "fulltext"
+  },
+  {
    "title": "Dalorex: A Data-Local Program Execution and Architecture for Memory-bound Applications",
    "function": "exemplifies",
    "split": "passing",
@@ -2959,6 +3046,19 @@
    "evidence": "fulltext"
   },
   {
+   "title": "TRAVERSAL: A Fast and Adaptive Graph-Based Placement and Routing for CGRAs",
+   "function": "exemplifies",
+   "split": "passing",
+   "cited_by": 30,
+   "year": 2020,
+   "venue": "IEEE Transactions on Computer-Aided Design of Integrated Circuits and Systems",
+   "authors": "Michael Canesche, Marcelo Menezes, Westerley Carvalho et al.",
+   "url": "https://doi.org/10.1109/tcad.2020.3025513",
+   "centrality": "peripheral",
+   "confidence": "high",
+   "evidence": "fulltext"
+  },
+  {
    "title": "Xdense: A Mesh Grid Sensor Network for Extreme Dense Sensing",
    "function": "exemplifies",
    "split": "passing",
@@ -3088,6 +3188,19 @@
    "centrality": "peripheral",
    "confidence": "medium",
    "evidence": "abstract+contexts"
+  },
+  {
+   "title": "Alleviating Scalability Limitation of Accelerator-Based Platforms",
+   "function": "exemplifies",
+   "split": "passing",
+   "cited_by": 5,
+   "year": 2018,
+   "venue": "IEEE Transactions on Computer-Aided Design of Integrated Circuits and Systems",
+   "authors": "Nasibeh Teimouri, Hamed Tabkhi, Gunar Schirner",
+   "url": "https://doi.org/10.1109/tcad.2018.2846632",
+   "centrality": "peripheral",
+   "confidence": "high",
+   "evidence": "fulltext"
   },
   {
    "title": "Design and Implementation of MIMO OFDM IEEE802.11n Receiver Blocks on Heterogeneous Multicore Architecture",
@@ -3360,6 +3473,18 @@
    "evidence": "fulltext"
   },
   {
+   "title": "Scheduling stream programs with improving arithmetic unit usage on NoC-based VLIW multi-core architectures",
+   "function": "exemplifies",
+   "split": "passing",
+   "cited_by": 2,
+   "year": 2015,
+   "authors": "Guoyue Jiang, Zhaolin Li, Fang Wang et al.",
+   "url": "https://doi.org/10.1145/2742854.2742872",
+   "centrality": "peripheral",
+   "confidence": "high",
+   "evidence": "fulltext"
+  },
+  {
    "title": "An FPGA implementation of an investigative many-core processor, Fynbos : in support of a Fortran autoparallelising software pipeline",
    "function": "exemplifies",
    "split": "passing",
@@ -3466,6 +3591,19 @@
    "evidence": "contexts"
   },
   {
+   "title": "A High-Utilization Scheduling Schemeof Stream Programs on ClusteredVLIW Stream Architectures",
+   "function": "exemplifies",
+   "split": "passing",
+   "cited_by": 5,
+   "year": 2013,
+   "venue": "IEEE Transactions on Parallel and Distributed Systems",
+   "authors": "Guoyue Jiang, Zhaolin Li, Fang Wang et al.",
+   "url": "https://doi.org/10.1109/tpds.2013.80",
+   "centrality": "peripheral",
+   "confidence": "high",
+   "evidence": "fulltext"
+  },
+  {
    "title": "Adaptive Distributed Architectures for Future Semiconductor Technologies",
    "function": "exemplifies",
    "split": "passing",
@@ -3515,6 +3653,18 @@
    "centrality": "peripheral",
    "confidence": "high",
    "evidence": "abstract+contexts"
+  },
+  {
+   "title": "Design of high-throughput Inter-PE communication with application-level flow control protocol for many-core architectures",
+   "function": "exemplifies",
+   "split": "passing",
+   "cited_by": 2,
+   "year": 2013,
+   "authors": "Jyu-Yuan Lai, Ting-Shuo Hsu, Po\u2010Yu Chen et al.",
+   "url": "https://doi.org/10.1145/2489068.2489074",
+   "centrality": "peripheral",
+   "confidence": "high",
+   "evidence": "fulltext"
   },
   {
    "title": "Libra: Achieving Efficient Instruction- and Data- Parallel Execution for Mobile Applications.",
@@ -3842,6 +3992,19 @@
    "evidence": "fulltext"
   },
   {
+   "title": "An Efficient Memory Organization for High-ILP Inner Modem Baseband SDR Processors",
+   "function": "exemplifies",
+   "split": "passing",
+   "cited_by": 9,
+   "year": 2009,
+   "venue": "Journal of Signal Processing Systems",
+   "authors": "Bjorn De Sutter, Osman Allam, Praveen Raghavan et al.",
+   "url": "https://doi.org/10.1007/s11265-009-0412-x",
+   "centrality": "peripheral",
+   "confidence": "high",
+   "evidence": "fulltext"
+  },
+  {
    "title": "CGRA express",
    "function": "exemplifies",
    "split": "passing",
@@ -3994,6 +4157,32 @@
    "centrality": "peripheral",
    "confidence": "high",
    "evidence": "contexts"
+  },
+  {
+   "title": "Streamware",
+   "function": "exemplifies",
+   "split": "passing",
+   "cited_by": 74,
+   "year": 2008,
+   "venue": "ACM SIGPLAN Notices",
+   "authors": "Jayanth Gummaraju, Joel Coburn, Yoshio Turner et al.",
+   "url": "https://doi.org/10.1145/1346281.1346319",
+   "centrality": "peripheral",
+   "confidence": "high",
+   "evidence": "fulltext"
+  },
+  {
+   "title": "A 64-bit stream processor architecture for scientific applications",
+   "function": "exemplifies",
+   "split": "passing",
+   "cited_by": 63,
+   "year": 2007,
+   "venue": "International Symposium on Computer Architecture",
+   "authors": "Xuejun Yang, Xiaobo Yan, Zuocheng Xing et al.",
+   "url": "https://doi.org/10.1145/1250662.1250689",
+   "centrality": "peripheral",
+   "confidence": "high",
+   "evidence": "fulltext"
   },
   {
    "title": "A Predictive NoC Architecture for Vision Systems Dedicated to Image Analysis",
@@ -5261,6 +5450,21 @@
    "evidence": "fulltext"
   },
   {
+   "title": "UpDown: Efficient Manycore based on Many Threading and Scalable Memory Parallelism",
+   "function": "passing-citation",
+   "split": "passing",
+   "cited_by": 0,
+   "year": 2026,
+   "authors": "Andronicus Rajasukumar, Ruiqi Xu, Tianchi Zhang et al.",
+   "url": "https://doi.org/10.1145/3797905.3800534",
+   "centrality": "peripheral",
+   "confidence": "low",
+   "flags": [
+    "own-group"
+   ],
+   "evidence": "fulltext"
+  },
+  {
    "title": "REPLICATED HARDWARE ARCHITECTURE FOR HIGH END PHONES AND MOBILEDEVICES",
    "function": "passing-citation",
    "split": "passing",
@@ -6215,6 +6419,20 @@
    "evidence": "abstract"
   },
   {
+   "title": "Software thread integration for instruction-level parallelism",
+   "function": "unknown",
+   "split": null,
+   "cited_by": 4,
+   "year": 2013,
+   "venue": "ACM Transactions on Embedded Computing Systems",
+   "authors": "Won So, Alexander G. Dean",
+   "url": "https://doi.org/10.1145/2512466",
+   "flags": [
+    "polluted-contexts"
+   ],
+   "evidence": "fulltext"
+  },
+  {
    "title": "The Effect of Communication and Synchronization on Amdahl Law in Multicore Systems",
    "function": "unknown",
    "split": null,
@@ -7004,6 +7222,20 @@
    "evidence": "abstract"
   },
   {
+   "title": "Comprehensive frequency-dependent substrate noise analysis using boundary element methods",
+   "function": "unknown",
+   "split": null,
+   "cited_by": 16,
+   "year": 2002,
+   "venue": "Digest of technical papers/Digest of technical papers - IEEE/ACM International Conference on Computer-Aided Design",
+   "authors": "Hongmei Li, Jorge Carballido, Harry Yu et al.",
+   "url": "https://doi.org/10.1145/774572.774573",
+   "flags": [
+    "polluted-contexts"
+   ],
+   "evidence": "fulltext"
+  },
+  {
    "title": "Design and Performance of Scalable High-Performance Programmable Routers - Doctoral Dissertation, August 2002",
    "function": "unknown",
    "split": null,
@@ -7034,16 +7266,6 @@
    "venue": "Journal of Physics Conference Series",
    "authors": "Kasanagottu Srinivas1, M Krishna Chaitanya, A.V.V. Sudhakar et al.",
    "url": "https://doi.org/10.1088/1742-6596/3246/1/012013",
-   "evidence": "title_only"
-  },
-  {
-   "title": "UpDown: Efficient Manycore based on Many Threading and Scalable Memory Parallelism",
-   "function": "unclassified",
-   "split": null,
-   "cited_by": 0,
-   "year": 2026,
-   "authors": "Andronicus Rajasukumar, Ruiqi Xu, Tianchi Zhang et al.",
-   "url": "https://doi.org/10.1145/3797905.3800534",
    "evidence": "title_only"
   },
   {
@@ -7118,16 +7340,6 @@
    "year": 2023,
    "authors": "Haleh Khojasteh, Hirad Tabatabaei",
    "url": "https://doi.org/10.1109/csce60160.2023.00342",
-   "evidence": "title_only"
-  },
-  {
-   "title": "Allocation and Scheduling of Dataflow Graphs on Hybrid Dataflow/von Neumann Architectures",
-   "function": "unclassified",
-   "split": null,
-   "cited_by": 0,
-   "year": 2023,
-   "authors": "Anoop Bhagyanath, Nadine Kercher, Klaus Schneider",
-   "url": "https://doi.org/10.1145/3610579.3611079",
    "evidence": "title_only"
   },
   {
@@ -7482,17 +7694,6 @@
    "evidence": "title_only"
   },
   {
-   "title": "TRAVERSAL: A Fast and Adaptive Graph-Based Placement and Routing for CGRAs",
-   "function": "unclassified",
-   "split": null,
-   "cited_by": 30,
-   "year": 2020,
-   "venue": "IEEE Transactions on Computer-Aided Design of Integrated Circuits and Systems",
-   "authors": "Michael Canesche, Marcelo Menezes, Westerley Carvalho et al.",
-   "url": "https://doi.org/10.1109/tcad.2020.3025513",
-   "evidence": "title_only"
-  },
-  {
    "title": "Approximate Computing Applied to Bacterial Genome Identification using Self-Organizing Maps",
    "function": "unclassified",
    "split": null,
@@ -7566,17 +7767,6 @@
    "evidence": "title_only"
   },
   {
-   "title": "Alleviating Scalability Limitation of Accelerator-Based Platforms",
-   "function": "unclassified",
-   "split": null,
-   "cited_by": 5,
-   "year": 2018,
-   "venue": "IEEE Transactions on Computer-Aided Design of Integrated Circuits and Systems",
-   "authors": "Nasibeh Teimouri, Hamed Tabkhi, Gunar Schirner",
-   "url": "https://doi.org/10.1109/tcad.2018.2846632",
-   "evidence": "title_only"
-  },
-  {
    "title": "ATAR: An Adaptive Thermal-Aware Routing Algorithm for 3-D Network-on-Chip Systems",
    "function": "unclassified",
    "split": null,
@@ -7596,16 +7786,6 @@
    "venue": "OakTrust (Texas A&M University Libraries)",
    "authors": "Shilpa Bhosekar",
    "url": "https://openalex.org/W2931395602",
-   "evidence": "title_only"
-  },
-  {
-   "title": "Coarse-Grained Reconfigurable Array Architectures",
-   "function": "unclassified",
-   "split": null,
-   "cited_by": 75,
-   "year": 2018,
-   "authors": "Bjorn De Sutter, Praveen Raghavan, Andy Lambrechts",
-   "url": "https://doi.org/10.1007/978-3-319-91734-4_12",
    "evidence": "title_only"
   },
   {
@@ -8319,16 +8499,6 @@
    "evidence": "title_only"
   },
   {
-   "title": "Scheduling stream programs with improving arithmetic unit usage on NoC-based VLIW multi-core architectures",
-   "function": "unclassified",
-   "split": null,
-   "cited_by": 2,
-   "year": 2015,
-   "authors": "Guoyue Jiang, Zhaolin Li, Fang Wang et al.",
-   "url": "https://doi.org/10.1145/2742854.2742872",
-   "evidence": "title_only"
-  },
-  {
    "title": "SPF: Segmented processor framework for energy efficient proactive routing based applications in MANET",
    "function": "unclassified",
    "split": null,
@@ -8569,17 +8739,6 @@
    "evidence": "title_only"
   },
   {
-   "title": "A High-Utilization Scheduling Schemeof Stream Programs on ClusteredVLIW Stream Architectures",
-   "function": "unclassified",
-   "split": null,
-   "cited_by": 5,
-   "year": 2013,
-   "venue": "IEEE Transactions on Parallel and Distributed Systems",
-   "authors": "Guoyue Jiang, Zhaolin Li, Fang Wang et al.",
-   "url": "https://doi.org/10.1109/tpds.2013.80",
-   "evidence": "title_only"
-  },
-  {
    "title": "A power-efficient network-on-chip for multi-core stream processors",
    "function": "unclassified",
    "split": null,
@@ -8673,16 +8832,6 @@
    "venue": "Elsevier eBooks",
    "authors": "Sanjay Deshpande",
    "url": "https://doi.org/10.1016/b978-0-12-416018-7.00005-5",
-   "evidence": "title_only"
-  },
-  {
-   "title": "Design of high-throughput Inter-PE communication with application-level flow control protocol for many-core architectures",
-   "function": "unclassified",
-   "split": null,
-   "cited_by": 2,
-   "year": 2013,
-   "authors": "Jyu-Yuan Lai, Ting-Shuo Hsu, Po\u2010Yu Chen et al.",
-   "url": "https://doi.org/10.1145/2489068.2489074",
    "evidence": "title_only"
   },
   {
@@ -8924,17 +9073,6 @@
    "venue": "Proyecto de investigaci\u00f3n:",
    "authors": "A. Orde\u00f1ana Miguel, Jos\u00e9 Luis",
    "url": "https://openalex.org/W2538934675",
-   "evidence": "title_only"
-  },
-  {
-   "title": "Software thread integration for instruction-level parallelism",
-   "function": "unclassified",
-   "split": null,
-   "cited_by": 4,
-   "year": 2013,
-   "venue": "ACM Transactions on Embedded Computing Systems",
-   "authors": "Won So, Alexander G. Dean",
-   "url": "https://doi.org/10.1145/2512466",
    "evidence": "title_only"
   },
   {
@@ -10069,17 +10207,6 @@
    "evidence": "title_only"
   },
   {
-   "title": "An Efficient Memory Organization for High-ILP Inner Modem Baseband SDR Processors",
-   "function": "unclassified",
-   "split": null,
-   "cited_by": 9,
-   "year": 2009,
-   "venue": "Journal of Signal Processing Systems",
-   "authors": "Bjorn De Sutter, Osman Allam, Praveen Raghavan et al.",
-   "url": "https://doi.org/10.1007/s11265-009-0412-x",
-   "evidence": "title_only"
-  },
-  {
    "title": "An encoding scheme to reduce power consumption in Networks-on-Chip",
    "function": "unclassified",
    "split": null,
@@ -10320,17 +10447,6 @@
    "evidence": "title_only"
   },
   {
-   "title": "PLUG",
-   "function": "unclassified",
-   "split": null,
-   "cited_by": 39,
-   "year": 2009,
-   "venue": "ACM SIGCOMM Computer Communication Review",
-   "authors": "Lorenzo De Carli, Yi Pan, Amit Kumar et al.",
-   "url": "https://doi.org/10.1145/1594977.1592593",
-   "evidence": "title_only"
-  },
-  {
    "title": "Polymorphic Pipeline Array: A Flexible Multicore Accelerator for Mobile Multimedia Applications.",
    "function": "unclassified",
    "split": null,
@@ -10491,17 +10607,6 @@
    "venue": "arXiv (Cornell University)",
    "authors": "Fei Wei, Huazhong Yang",
    "url": "https://doi.org/10.48550/arxiv.0910.0663",
-   "evidence": "title_only"
-  },
-  {
-   "title": "A domain-specific approach for software development on Manycore platforms",
-   "function": "unclassified",
-   "split": null,
-   "cited_by": 1,
-   "year": 2008,
-   "venue": "ACM SIGARCH Computer Architecture News",
-   "authors": "Jerker Bengtsson, Bertil Svensson",
-   "url": "https://doi.org/10.1145/1556444.1556446",
    "evidence": "title_only"
   },
   {
@@ -10956,17 +11061,6 @@
    "evidence": "title_only"
   },
   {
-   "title": "Streamware",
-   "function": "unclassified",
-   "split": null,
-   "cited_by": 74,
-   "year": 2008,
-   "venue": "ACM SIGPLAN Notices",
-   "authors": "Jayanth Gummaraju, Joel Coburn, Yoshio Turner et al.",
-   "url": "https://doi.org/10.1145/1353536.1346319",
-   "evidence": "title_only"
-  },
-  {
    "title": "Synthesis of application accelerators on Runtime Reconfigurable Hardware",
    "function": "unclassified",
    "split": null,
@@ -10996,17 +11090,6 @@
    "venue": "IEEE Micro",
    "authors": "Yatin Hoskote, Sriram Vangal, A. Singh et al.",
    "url": "https://doi.org/10.1109/mm.2007.77",
-   "evidence": "title_only"
-  },
-  {
-   "title": "A 64-bit stream processor architecture for scientific applications",
-   "function": "unclassified",
-   "split": null,
-   "cited_by": 63,
-   "year": 2007,
-   "venue": "ACM SIGARCH Computer Architecture News",
-   "authors": "Xuejun Yang, Xiaobo Yan, Zuocheng Xing et al.",
-   "url": "https://doi.org/10.1145/1273440.1250689",
    "evidence": "title_only"
   },
   {
@@ -12244,27 +12327,6 @@
    "evidence": "title_only"
   },
   {
-   "title": "Energy characterization of a tiled architecture processor with on-chip networks",
-   "function": "unclassified",
-   "split": null,
-   "cited_by": 133,
-   "year": 2003,
-   "authors": "Jason Sungtae Kim, Michael Taylor, Jason Miller et al.",
-   "url": "https://doi.org/10.1145/871506.871610",
-   "evidence": "title_only"
-  },
-  {
-   "title": "Power-driven design of router microarchitectures in on-chip networks",
-   "function": "unclassified",
-   "split": null,
-   "cited_by": 345,
-   "year": 2003,
-   "venue": "International Symposium on Microarchitecture",
-   "authors": "Hangsheng Wang, Li-Shiuan Peh, Sharad Malik",
-   "url": "https://doi.org/10.5555/956417.956568",
-   "evidence": "title_only"
-  },
-  {
    "title": "PowerHerd",
    "function": "unclassified",
    "split": null,
@@ -12326,17 +12388,6 @@
    "venue": "ERA",
    "authors": "Lennart Beringer",
    "url": "https://openalex.org/W569520944",
-   "evidence": "title_only"
-  },
-  {
-   "title": "Comprehensive frequency-dependent substrate noise analysis using boundary element methods",
-   "function": "unclassified",
-   "split": null,
-   "cited_by": 16,
-   "year": 2002,
-   "venue": "Digest of technical papers/Digest of technical papers - IEEE/ACM International Conference on Computer-Aided Design",
-   "authors": "Hongmei Li, Jorge Carballido, Harry Yu et al.",
-   "url": "https://doi.org/10.1145/774572.774573",
    "evidence": "title_only"
   },
   {

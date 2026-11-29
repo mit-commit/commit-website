@@ -7,7 +7,7 @@
   "records_raw": 1753,
   "works": 1451,
   "commit": 38,
-  "judged": 979,
+  "judged": 997,
   "gscholar": null
  },
  "reception": "Beyond the project, the citing literature engaged both halves of the work. The compiler and its programs served as infrastructure across the field: sketching-based synthesis took bit-streaming StreamIt programs as its input domain, and a line of mapping work \u2014 partitioning streaming parallelism for multicores, software-pipelined execution on GPUs, Flextream's adaptive compilation, Sponge, and Optimus's synthesis to FPGAs \u2014 compiled or scheduled StreamIt programs onto nearly every parallel substrate of its era. Several manycore projects adopted the language outright as their input format.\n\nThe paper's most distinctive afterlife belongs to its benchmark suite. Dozens of evaluations across compilers and architectures run on the StreamIt benchmarks \u2014 often through the STR2RTS refactoring, itself a paper about the suite \u2014 so the workloads outlived the compiler as the streaming community's shared reference set. In the surrounding literature the language appears as the canonical member of lists of streaming languages, alongside the dataflow work it descends from.",
@@ -878,6 +878,21 @@
    "evidence": "contexts"
   },
   {
+   "title": "Throughput-Driven Parallel Embedded Software Synthesis from Synchronous Dataflow Models: Caveats and Remedies",
+   "function": "uses-tool",
+   "split": "detailed",
+   "cited_by": 0,
+   "year": 2016,
+   "authors": "Matin Hashemi, Kamyar Mirzazad Barijough, Soheil Ghiasi",
+   "url": "https://doi.org/10.1007/978-3-319-47307-9_4",
+   "centrality": "core",
+   "confidence": "high",
+   "secondary": [
+    "uses-benchmark"
+   ],
+   "evidence": "fulltext"
+  },
+  {
    "title": "CommGuard",
    "function": "uses-tool",
    "split": "detailed",
@@ -1256,6 +1271,26 @@
    "evidence": "contexts"
   },
   {
+   "title": "An empirical characterization of stream programs and its implications for language and compiler design",
+   "function": "uses-tool",
+   "split": "detailed",
+   "cited_by": 170,
+   "commit": true,
+   "year": 2010,
+   "venue": "International Conference on Parallel Architectures and Compilation Techniques",
+   "authors": "William Thies, Saman Amarasinghe",
+   "url": "https://doi.org/10.1145/1854273.1854319",
+   "centrality": "core",
+   "confidence": "high",
+   "secondary": [
+    "uses-benchmark"
+   ],
+   "flags": [
+    "own-group"
+   ],
+   "evidence": "fulltext"
+  },
+  {
    "title": "Integrating Streaming Computations for Efficient Execution on Novel Multicore Architectures",
    "function": "uses-tool",
    "split": "detailed",
@@ -1312,6 +1347,19 @@
     "uses-benchmark"
    ],
    "evidence": "contexts"
+  },
+  {
+   "title": "A computing origami",
+   "function": "uses-tool",
+   "split": "detailed",
+   "cited_by": 49,
+   "year": 2009,
+   "venue": "2009 46th ACM/IEEE Design Automation Conference",
+   "authors": "Andrei Hagiescu, Weng\u2010Fai Wong, David F. Bacon et al.",
+   "url": "https://doi.org/10.1145/1629911.1629987",
+   "centrality": "core",
+   "confidence": "high",
+   "evidence": "fulltext"
   },
   {
    "title": "Disjoint-path routing: Efficient communication for streaming applications",
@@ -2662,6 +2710,22 @@
    "evidence": "contexts"
   },
   {
+   "title": "Mapping stream programs onto multicore platforms by local search and genetic algorithm",
+   "function": "uses-benchmark",
+   "split": "detailed",
+   "cited_by": 3,
+   "year": 2016,
+   "venue": "Computer Languages",
+   "authors": "S. M. Farhad, Muhammad Ali Nayeem, Md. Khaledur Rahman et al.",
+   "url": "https://doi.org/10.1016/j.cl.2016.08.007",
+   "centrality": "engaged",
+   "confidence": "high",
+   "secondary": [
+    "exemplifies"
+   ],
+   "evidence": "fulltext"
+  },
+  {
    "title": "Towards Low Overhead Control Flow Checking Using Regular Structured Control",
    "function": "uses-benchmark",
    "split": "detailed",
@@ -3097,6 +3161,22 @@
    "evidence": "contexts"
   },
   {
+   "title": "Orchestration by approximation",
+   "function": "uses-benchmark",
+   "split": "detailed",
+   "cited_by": 30,
+   "year": 2011,
+   "venue": "ASPLOS XVI",
+   "authors": "S. M. Farhad, Yousun Ko, Bernd Burgstaller et al.",
+   "url": "https://doi.org/10.1145/1950365.1950406",
+   "centrality": "core",
+   "confidence": "high",
+   "secondary": [
+    "uses-tool"
+   ],
+   "evidence": "fulltext"
+  },
+  {
    "title": "Towards flexible exascale stream processing system simulation",
    "function": "uses-benchmark",
    "split": "detailed",
@@ -3209,6 +3289,19 @@
    "centrality": "engaged",
    "confidence": "high",
    "evidence": "contexts"
+  },
+  {
+   "title": "Mapping stream programs onto heterogeneous multiprocessor systems",
+   "function": "uses-benchmark",
+   "split": "detailed",
+   "cited_by": 35,
+   "year": 2009,
+   "venue": "International Conference on Compilers, Architecture, and Synthesis for Embedded Systems",
+   "authors": "Paul Carpenter, Alex Ram\u00edrez, Eduard Ayguad\u00e9",
+   "url": "https://doi.org/10.1145/1629395.1629406",
+   "centrality": "engaged",
+   "confidence": "high",
+   "evidence": "fulltext"
   },
   {
    "title": "Parallelizing sequential applications on commodity hardware using a low-cost software transactional memory",
@@ -3806,6 +3899,19 @@
    "evidence": "contexts"
   },
   {
+   "title": "Stream parallelism with ordered data constraints on multi-core systems",
+   "function": "positions",
+   "split": "detailed",
+   "cited_by": 22,
+   "year": 2018,
+   "venue": "The Journal of Supercomputing",
+   "authors": "Dalvan Griebler, Renato B. Hoffmann, Marco Danelutto et al.",
+   "url": "https://doi.org/10.1007/s11227-018-2482-7",
+   "centrality": "engaged",
+   "confidence": "high",
+   "evidence": "fulltext"
+  },
+  {
    "title": "A Region-Based Approach to Pipeline Parallelism in Java Programs on Multicores",
    "function": "positions",
    "split": "detailed",
@@ -3954,6 +4060,19 @@
     "polluted-contexts"
    ],
    "evidence": "contexts"
+  },
+  {
+   "title": "Compiling high performance recursive filters",
+   "function": "positions",
+   "split": "detailed",
+   "cited_by": 18,
+   "year": 2015,
+   "venue": "High Performance Graphics",
+   "authors": "Gaurav Chaurasia, Jonathan Ragan\u2010Kelley, Sylvain Paris et al.",
+   "url": "https://doi.org/10.1145/2790060.2790063",
+   "centrality": "engaged",
+   "confidence": "high",
+   "evidence": "fulltext"
   },
   {
    "title": "Coordination with Structured Composition for Cyber-physical Systems",
@@ -4892,6 +5011,23 @@
    "evidence": "contexts"
   },
   {
+   "title": "Orchestrating the execution of stream programs on multicore platforms",
+   "function": "positions",
+   "split": "detailed",
+   "cited_by": 227,
+   "year": 2008,
+   "venue": "ACM-SIGPLAN Symposium on Programming Language Design and Implementation",
+   "authors": "Manjunath Kudlur, Scott Mahlke",
+   "url": "https://doi.org/10.1145/1375581.1375596",
+   "centrality": "engaged",
+   "confidence": "high",
+   "secondary": [
+    "uses-tool",
+    "exemplifies"
+   ],
+   "evidence": "fulltext"
+  },
+  {
    "title": "Performance scalability of decoupled software pipelining",
    "function": "positions",
    "split": "detailed",
@@ -5133,6 +5269,22 @@
    "centrality": "engaged",
    "confidence": "high",
    "evidence": "contexts"
+  },
+  {
+   "title": "Cg",
+   "function": "positions",
+   "split": "detailed",
+   "cited_by": 547,
+   "year": 2003,
+   "venue": "ACM Transactions on Graphics",
+   "authors": "William R. Mark, R. Steven Glanville, Kurt Akeley et al.",
+   "url": "https://doi.org/10.1145/1201775.882362",
+   "centrality": "engaged",
+   "confidence": "high",
+   "secondary": [
+    "exemplifies"
+   ],
+   "evidence": "fulltext"
   },
   {
    "title": "Cg in Two Pages",
@@ -7497,6 +7649,18 @@
    "evidence": "contexts"
   },
   {
+   "title": "Introduction",
+   "function": "exemplifies",
+   "split": "passing",
+   "cited_by": 0,
+   "year": 2013,
+   "authors": "Haris Javaid, Sri Parameswaran",
+   "url": "https://doi.org/10.1007/978-3-319-01113-4_1",
+   "centrality": "peripheral",
+   "confidence": "high",
+   "evidence": "fulltext"
+  },
+  {
    "title": "JFlow: Practical refactorings for flow-based parallelism",
    "function": "exemplifies",
    "split": "passing",
@@ -7572,6 +7736,19 @@
    "centrality": "peripheral",
    "confidence": "high",
    "evidence": "abstract+contexts"
+  },
+  {
+   "title": "Software thread integration for instruction-level parallelism",
+   "function": "exemplifies",
+   "split": "passing",
+   "cited_by": 4,
+   "year": 2013,
+   "venue": "ACM Transactions on Embedded Computing Systems",
+   "authors": "Won So, Alexander G. Dean",
+   "url": "https://doi.org/10.1145/2512466",
+   "centrality": "peripheral",
+   "confidence": "high",
+   "evidence": "fulltext"
   },
   {
    "title": "Toward harnessing a Java high-level language virtual machine for supporting software testing",
@@ -7712,6 +7889,19 @@
    "centrality": "peripheral",
    "confidence": "high",
    "evidence": "contexts"
+  },
+  {
+   "title": "Comparability Graph Coloring for Optimizing Utilization of Software-Managed Stream Register Files for Stream Processors",
+   "function": "exemplifies",
+   "split": "passing",
+   "cited_by": 7,
+   "year": 2012,
+   "venue": "ACM Transactions on Architecture and Code Optimization",
+   "authors": "Xuejun Yang, Li Wang, Jingling Xue et al.",
+   "url": "https://doi.org/10.1145/2133382.2133387",
+   "centrality": "peripheral",
+   "confidence": "high",
+   "evidence": "fulltext"
   },
   {
    "title": "Compiler : parser context checker type inference optimiser code generator Common Runtime Interface Multi-Threaded Runtime System Sequential Runtime System Micro-Threaded Runtime System Runtime Components CRI Deployment Functions Types & Patterns Threading StreamsI",
@@ -8749,6 +8939,22 @@
    "evidence": "contexts"
   },
   {
+   "title": "Versatile Task Assignment for Heterogeneous Soft Dual-Processor Platforms",
+   "function": "exemplifies",
+   "split": "passing",
+   "cited_by": 11,
+   "year": 2010,
+   "venue": "IEEE Transactions on Computer-Aided Design of Integrated Circuits and Systems",
+   "authors": "Matin Hashemi, Soheil Ghiasi",
+   "url": "https://doi.org/10.1109/tcad.2010.2041856",
+   "centrality": "peripheral",
+   "confidence": "medium",
+   "secondary": [
+    "detailed-citation"
+   ],
+   "evidence": "fulltext"
+  },
+  {
    "title": "A Coordination Language for Programming Embedded Multi-Core Systems",
    "function": "exemplifies",
    "split": "passing",
@@ -9186,6 +9392,22 @@
    "evidence": "contexts"
   },
   {
+   "title": "Optimizing scientific application loops on stream processors",
+   "function": "exemplifies",
+   "split": "passing",
+   "cited_by": 14,
+   "year": 2008,
+   "venue": "ACM SIGPLAN Conference on Languages, Compilers, and Tools for Embedded Systems",
+   "authors": "Li Wang, Xuejun Yang, Jingling Xue et al.",
+   "url": "https://doi.org/10.1145/1375657.1375679",
+   "centrality": "peripheral",
+   "confidence": "high",
+   "secondary": [
+    "positions"
+   ],
+   "evidence": "fulltext"
+  },
+  {
    "title": "Streaming Extensions for Object-Oriented Languages",
    "function": "exemplifies",
    "split": "passing",
@@ -9222,6 +9444,19 @@
    "centrality": "peripheral",
    "confidence": "high",
    "evidence": "contexts"
+  },
+  {
+   "title": "A 64-bit stream processor architecture for scientific applications",
+   "function": "exemplifies",
+   "split": "passing",
+   "cited_by": 63,
+   "year": 2007,
+   "venue": "International Symposium on Computer Architecture",
+   "authors": "Xuejun Yang, Xiaobo Yan, Zuocheng Xing et al.",
+   "url": "https://doi.org/10.1145/1250662.1250689",
+   "centrality": "peripheral",
+   "confidence": "high",
+   "evidence": "fulltext"
   },
   {
    "title": "A Code Generation Framework for Actor-Oriented Models with Partial Evaluation",
@@ -10791,6 +11026,19 @@
    "centrality": "peripheral",
    "confidence": "low",
    "evidence": "contexts"
+  },
+  {
+   "title": "Buffer Sharing in Rendezvous Programs",
+   "function": "detailed-citation",
+   "split": "detailed",
+   "cited_by": 1,
+   "year": 2010,
+   "venue": "IEEE Transactions on Computer-Aided Design of Integrated Circuits and Systems",
+   "authors": "Nalini Vasudevan, Stephen A. Edwards",
+   "url": "https://doi.org/10.1109/tcad.2010.2052840",
+   "centrality": "peripheral",
+   "confidence": "high",
+   "evidence": "fulltext"
   },
   {
    "title": "Combining process splitting and merging transformations for Polyhedral Process Networks",
@@ -12865,6 +13113,19 @@
    "evidence": "contexts"
   },
   {
+   "title": "Streamware",
+   "function": "passing-citation",
+   "split": "passing",
+   "cited_by": 74,
+   "year": 2008,
+   "venue": "International Conference on Architectural Support for Programming Languages and Operating Systems",
+   "authors": "Jayanth Gummaraju, Joel Coburn, Yoshio Turner et al.",
+   "url": "https://doi.org/10.1145/1346281.1346319",
+   "centrality": "peripheral",
+   "confidence": "medium",
+   "evidence": "fulltext"
+  },
+  {
    "title": "The Galois System: Optimistic Parallelization of Irregular Programs",
    "function": "passing-citation",
    "split": "passing",
@@ -13427,6 +13688,20 @@
     "polluted-contexts"
    ],
    "evidence": "contexts"
+  },
+  {
+   "title": "Towards an Evidence-Based Understanding of Emergence of Architecture through Continuous Refactoring in Agile Software Development",
+   "function": "unknown",
+   "split": null,
+   "cited_by": 22,
+   "year": 2014,
+   "venue": "2014 IEEE/IFIP Conference on Software Architecture",
+   "authors": "Lianping Chen, Muhammad Ali Babar",
+   "url": "https://doi.org/10.1109/wicsa.2014.45",
+   "flags": [
+    "polluted-contexts"
+   ],
+   "evidence": "fulltext"
   },
   {
    "title": "Unified dataflow model for the analysis of data and pipeline parallelism, and buffer sizing",
@@ -14181,6 +14456,20 @@
    "authors": "Jinquan Dai, Long Li, Bo Huang",
    "url": "https://doi.org/10.1109/cgo.2007.30",
    "evidence": "abstract"
+  },
+  {
+   "title": "Sketching stencils",
+   "function": "unknown",
+   "split": null,
+   "cited_by": 150,
+   "year": 2007,
+   "venue": "ACM-SIGPLAN Symposium on Programming Language Design and Implementation",
+   "authors": "Armando Solar-Lezama, Gilad Arnold, Liviu Tancau et al.",
+   "url": "https://doi.org/10.1145/1250734.1250754",
+   "flags": [
+    "polluted-contexts"
+   ],
+   "evidence": "fulltext"
   },
   {
    "title": "Stream execution on wide-issue clustered VLIW architectures",
@@ -15023,17 +15312,6 @@
    "evidence": "title_only"
   },
   {
-   "title": "Stream parallelism with ordered data constraints on multi-core systems",
-   "function": "unclassified",
-   "split": null,
-   "cited_by": 22,
-   "year": 2018,
-   "venue": "The Journal of Supercomputing",
-   "authors": "Dalvan Griebler, Renato B. Hoffmann, Marco Danelutto et al.",
-   "url": "https://doi.org/10.1007/s11227-018-2482-7",
-   "evidence": "title_only"
-  },
-  {
    "title": "Workload Shaping Energy Optimizations with Predictable Performance for Mobile Sensing",
    "function": "unclassified",
    "split": null,
@@ -15284,17 +15562,6 @@
    "evidence": "title_only"
   },
   {
-   "title": "Mapping stream programs onto multicore platforms by local search and genetic algorithm",
-   "function": "unclassified",
-   "split": null,
-   "cited_by": 3,
-   "year": 2016,
-   "venue": "Computer Languages",
-   "authors": "S. M. Farhad, Muhammad Ali Nayeem, Md. Khaledur Rahman et al.",
-   "url": "https://doi.org/10.1016/j.cl.2016.08.007",
-   "evidence": "title_only"
-  },
-  {
    "title": "MAPS: A Software Development Environment for Embedded Multi-core Applications",
    "function": "unclassified",
    "split": null,
@@ -15365,16 +15632,6 @@
    "year": 2016,
    "authors": "Gregor Sievers, Boris H\u00fcbener, Johannes Ax et al.",
    "url": "https://doi.org/10.1007/978-3-319-49679-5_3",
-   "evidence": "title_only"
-  },
-  {
-   "title": "Throughput-Driven Parallel Embedded Software Synthesis from Synchronous Dataflow Models: Caveats and Remedies",
-   "function": "unclassified",
-   "split": null,
-   "cited_by": 0,
-   "year": 2016,
-   "authors": "Matin Hashemi, Kamyar Mirzazad Barijough, Soheil Ghiasi",
-   "url": "https://doi.org/10.1007/978-3-319-47307-9_4",
    "evidence": "title_only"
   },
   {
@@ -15470,17 +15727,6 @@
    "year": 2015,
    "authors": "J. S. Bhanu, A. Babu, P. Trimurthy",
    "url": "https://openalex.org/W2546984218",
-   "evidence": "title_only"
-  },
-  {
-   "title": "Compiling high performance recursive filters",
-   "function": "unclassified",
-   "split": null,
-   "cited_by": 18,
-   "year": 2015,
-   "venue": "High Performance Graphics",
-   "authors": "Gaurav Chaurasia, Jonathan Ragan\u2010Kelley, Sylvain Paris et al.",
-   "url": "https://doi.org/10.1145/2790060.2790063",
    "evidence": "title_only"
   },
   {
@@ -15911,17 +16157,6 @@
    "evidence": "title_only"
   },
   {
-   "title": "Towards an Evidence-Based Understanding of Emergence of Architecture through Continuous Refactoring in Agile Software Development",
-   "function": "unclassified",
-   "split": null,
-   "cited_by": 22,
-   "year": 2014,
-   "venue": "2014 IEEE/IFIP Conference on Software Architecture",
-   "authors": "Lianping Chen, Muhammad Ali Babar",
-   "url": "https://doi.org/10.1109/wicsa.2014.45",
-   "evidence": "title_only"
-  },
-  {
    "title": "What brought us here?",
    "function": "unclassified",
    "split": null,
@@ -16213,16 +16448,6 @@
    "evidence": "title_only"
   },
   {
-   "title": "Introduction",
-   "function": "unclassified",
-   "split": null,
-   "cited_by": 0,
-   "year": 2013,
-   "authors": "Haris Javaid, Sri Parameswaran",
-   "url": "https://doi.org/10.1007/978-3-319-01113-4_1",
-   "evidence": "title_only"
-  },
-  {
    "title": "Literature Survey",
    "function": "unclassified",
    "split": null,
@@ -16346,17 +16571,6 @@
    "evidence": "title_only"
   },
   {
-   "title": "Software thread integration for instruction-level parallelism",
-   "function": "unclassified",
-   "split": null,
-   "cited_by": 4,
-   "year": 2013,
-   "venue": "ACM Transactions on Embedded Computing Systems",
-   "authors": "Won So, Alexander G. Dean",
-   "url": "https://doi.org/10.1145/2512466",
-   "evidence": "title_only"
-  },
-  {
    "title": "Symmetry Breaking for Multi-criteria Mapping and Scheduling on Multicores",
    "function": "unclassified",
    "split": null,
@@ -16451,17 +16665,6 @@
    "venue": "ACM Symposium on Parallelism in Algorithms and Architectures",
    "authors": "Kunal Agrawal, Jeremy T. Fineman, Jordan Krage et al.",
    "url": "https://doi.org/10.1145/2312005.2312049",
-   "evidence": "title_only"
-  },
-  {
-   "title": "Comparability Graph Coloring for Optimizing Utilization of Software-Managed Stream Register Files for Stream Processors",
-   "function": "unclassified",
-   "split": null,
-   "cited_by": 7,
-   "year": 2012,
-   "venue": "ACM Transactions on Architecture and Code Optimization",
-   "authors": "Xuejun Yang, Li Wang, Jingling Xue et al.",
-   "url": "https://doi.org/10.1145/2133382.2133387",
    "evidence": "title_only"
   },
   {
@@ -16797,17 +17000,6 @@
    "evidence": "title_only"
   },
   {
-   "title": "Orchestration by approximation",
-   "function": "unclassified",
-   "split": null,
-   "cited_by": 30,
-   "year": 2011,
-   "venue": "ASPLOS XVI",
-   "authors": "S. M. Farhad, Yousun Ko, Bernd Burgstaller et al.",
-   "url": "https://doi.org/10.1145/1950365.1950406",
-   "evidence": "title_only"
-  },
-  {
    "title": "Parallel Multimedia Algorithms in P2G",
    "function": "unclassified",
    "split": null,
@@ -16904,18 +17096,6 @@
    "evidence": "title_only"
   },
   {
-   "title": "An empirical characterization of stream programs and its implications for language and compiler design",
-   "function": "unclassified",
-   "split": null,
-   "cited_by": 170,
-   "commit": true,
-   "year": 2010,
-   "venue": "International Conference on Parallel Architectures and Compilation Techniques",
-   "authors": "William Thies, Saman Amarasinghe",
-   "url": "https://doi.org/10.1145/1854273.1854319",
-   "evidence": "title_only"
-  },
-  {
    "title": "An MPI-Stream Hybrid Programming Model for Computational Clusters",
    "function": "unclassified",
    "split": null,
@@ -16933,17 +17113,6 @@
    "cited_by": 0,
    "year": 2010,
    "url": "https://www.semanticscholar.org/paper/72eb52da65473afe8e83cbf7b3bc984ad4970496",
-   "evidence": "title_only"
-  },
-  {
-   "title": "Buffer Sharing in Rendezvous Programs",
-   "function": "unclassified",
-   "split": null,
-   "cited_by": 1,
-   "year": 2010,
-   "venue": "IEEE Transactions on Computer-Aided Design of Integrated Circuits and Systems",
-   "authors": "Nalini Vasudevan, Stephen A. Edwards",
-   "url": "https://doi.org/10.1109/tcad.2010.2052840",
    "evidence": "title_only"
   },
   {
@@ -17148,17 +17317,6 @@
    "evidence": "title_only"
   },
   {
-   "title": "Versatile Task Assignment for Heterogeneous Soft Dual-Processor Platforms",
-   "function": "unclassified",
-   "split": null,
-   "cited_by": 11,
-   "year": 2010,
-   "venue": "IEEE Transactions on Computer-Aided Design of Integrated Circuits and Systems",
-   "authors": "Matin Hashemi, Soheil Ghiasi",
-   "url": "https://doi.org/10.1109/tcad.2010.2041856",
-   "evidence": "title_only"
-  },
-  {
    "title": "Virtual Multicast",
    "function": "unclassified",
    "split": null,
@@ -17167,17 +17325,6 @@
    "venue": "InTech eBooks",
    "authors": "Petr Holub, Eva Hladk",
    "url": "https://doi.org/10.5772/8498",
-   "evidence": "title_only"
-  },
-  {
-   "title": "A computing origami",
-   "function": "unclassified",
-   "split": null,
-   "cited_by": 49,
-   "year": 2009,
-   "venue": "2009 46th ACM/IEEE Design Automation Conference",
-   "authors": "Andrei Hagiescu, Weng\u2010Fai Wong, David F. Bacon et al.",
-   "url": "https://doi.org/10.1145/1629911.1629987",
    "evidence": "title_only"
   },
   {
@@ -17314,17 +17461,6 @@
    "year": 2009,
    "authors": "Easwaran Raman",
    "url": "https://www.semanticscholar.org/paper/9adf9496f9d2dd991f50094c7e24a638d05a2244",
-   "evidence": "title_only"
-  },
-  {
-   "title": "Mapping stream programs onto heterogeneous multiprocessor systems",
-   "function": "unclassified",
-   "split": null,
-   "cited_by": 35,
-   "year": 2009,
-   "venue": "International Conference on Compilers, Architecture, and Synthesis for Embedded Systems",
-   "authors": "Paul Carpenter, Alex Ram\u00edrez, Eduard Ayguad\u00e9",
-   "url": "https://doi.org/10.1145/1629395.1629406",
    "evidence": "title_only"
   },
   {
@@ -17573,28 +17709,6 @@
    "evidence": "title_only"
   },
   {
-   "title": "Optimizing scientific application loops on stream processors",
-   "function": "unclassified",
-   "split": null,
-   "cited_by": 14,
-   "year": 2008,
-   "venue": "ACM SIGPLAN Conference on Languages, Compilers, and Tools for Embedded Systems",
-   "authors": "Li Wang, Xuejun Yang, Jingling Xue et al.",
-   "url": "https://doi.org/10.1145/1375657.1375679",
-   "evidence": "title_only"
-  },
-  {
-   "title": "Orchestrating the execution of stream programs on multicore platforms",
-   "function": "unclassified",
-   "split": null,
-   "cited_by": 227,
-   "year": 2008,
-   "venue": "ACM-SIGPLAN Symposium on Programming Language Design and Implementation",
-   "authors": "Manjunath Kudlur, Scott Mahlke",
-   "url": "https://doi.org/10.1145/1375581.1375596",
-   "evidence": "title_only"
-  },
-  {
    "title": "Partial evaluation for optimized compilation of actor-oriented models",
    "function": "unclassified",
    "split": null,
@@ -17679,17 +17793,6 @@
    "evidence": "title_only"
   },
   {
-   "title": "Streamware",
-   "function": "unclassified",
-   "split": null,
-   "cited_by": 74,
-   "year": 2008,
-   "venue": "International Conference on Architectural Support for Programming Languages and Operating Systems",
-   "authors": "Jayanth Gummaraju, Joel Coburn, Yoshio Turner et al.",
-   "url": "https://doi.org/10.1145/1346281.1346319",
-   "evidence": "title_only"
-  },
-  {
    "title": "The velocity compiler: extracting efficient multicore execution from legacy sequential codes",
    "function": "unclassified",
    "split": null,
@@ -17729,17 +17832,6 @@
    "venue": "IEEE International Conference on Data Engineering",
    "authors": "Lewis Girod, Mei Yuan, Ryan Newton et al.",
    "url": "https://doi.org/10.1109/icde.2008.4497527",
-   "evidence": "title_only"
-  },
-  {
-   "title": "A 64-bit stream processor architecture for scientific applications",
-   "function": "unclassified",
-   "split": null,
-   "cited_by": 63,
-   "year": 2007,
-   "venue": "International Symposium on Computer Architecture",
-   "authors": "Xuejun Yang, Xiaobo Yan, Zuocheng Xing et al.",
-   "url": "https://doi.org/10.1145/1250662.1250689",
    "evidence": "title_only"
   },
   {
@@ -17877,17 +17969,6 @@
    "venue": "Journal of Signal Processing Systems",
    "authors": "Ming-Yung Ko, Chung-Ching Shen, Shuvra S. Bhattachryya",
    "url": "https://doi.org/10.1007/s11265-007-0114-1",
-   "evidence": "title_only"
-  },
-  {
-   "title": "Sketching stencils",
-   "function": "unclassified",
-   "split": null,
-   "cited_by": 150,
-   "year": 2007,
-   "venue": "ACM-SIGPLAN Symposium on Programming Language Design and Implementation",
-   "authors": "Armando Solar-Lezama, Gilad Arnold, Liviu Tancau et al.",
-   "url": "https://doi.org/10.1145/1250734.1250754",
    "evidence": "title_only"
   },
   {
@@ -18151,17 +18232,6 @@
    "year": 2003,
    "authors": "S. Levitan, M. Sakr",
    "url": "https://openalex.org/W1672549261",
-   "evidence": "title_only"
-  },
-  {
-   "title": "Cg",
-   "function": "unclassified",
-   "split": null,
-   "cited_by": 547,
-   "year": 2003,
-   "venue": "ACM Transactions on Graphics",
-   "authors": "William R. Mark, R. Steven Glanville, Kurt Akeley et al.",
-   "url": "https://doi.org/10.1145/1201775.882362",
    "evidence": "title_only"
   },
   {

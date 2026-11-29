@@ -7,21 +7,21 @@
    "gscholar": null,
    "functions": {
     "extends": 42,
-    "uses-tool": 100,
+    "uses-tool": 102,
     "adopts-idea": 100,
     "uses-benchmark": 25,
     "baseline": 34,
     "positions": 153,
-    "surveys": 23,
-    "supports-claim": 26,
-    "exemplifies": 388,
+    "surveys": 24,
+    "supports-claim": 27,
+    "exemplifies": 402,
     "detailed-citation": 202,
-    "passing-citation": 248
+    "passing-citation": 250
    },
    "centrality": {
-    "core": 98,
+    "core": 100,
     "engaged": 248,
-    "peripheral": 978
+    "peripheral": 996
    }
   },
   "netblocks-pldi24": {
@@ -2558,21 +2558,21 @@
    "gscholar": null,
    "functions": {
     "extends": 22,
-    "uses-tool": 56,
+    "uses-tool": 58,
     "adopts-idea": 34,
-    "uses-benchmark": 88,
+    "uses-benchmark": 91,
     "baseline": 4,
-    "positions": 135,
+    "positions": 139,
     "surveys": 36,
     "supports-claim": 10,
-    "exemplifies": 299,
-    "detailed-citation": 126,
-    "passing-citation": 139
+    "exemplifies": 305,
+    "detailed-citation": 127,
+    "passing-citation": 140
    },
    "centrality": {
-    "engaged": 203,
-    "core": 74,
-    "peripheral": 672
+    "engaged": 209,
+    "core": 77,
+    "peripheral": 680
    }
   },
   "taylor:micro:2002": {
@@ -2580,21 +2580,21 @@
    "gscholar": null,
    "functions": {
     "extends": 2,
-    "uses-tool": 16,
+    "uses-tool": 18,
     "adopts-idea": 21,
     "uses-benchmark": 2,
-    "baseline": 1,
-    "positions": 33,
-    "surveys": 31,
+    "baseline": 2,
+    "positions": 34,
+    "surveys": 32,
     "supports-claim": 71,
-    "exemplifies": 157,
+    "exemplifies": 166,
     "detailed-citation": 41,
-    "passing-citation": 55
+    "passing-citation": 56
    },
    "centrality": {
-    "core": 14,
-    "engaged": 47,
-    "peripheral": 365
+    "core": 16,
+    "engaged": 50,
+    "peripheral": 375
    }
   },
   "amarasinghe:ijpp:2005": {
@@ -2641,11 +2641,11 @@
     "extends": 2,
     "adopts-idea": 1,
     "positions": 6,
-    "detailed-citation": 1,
+    "detailed-citation": 2,
     "passing-citation": 3
    },
    "centrality": {
-    "engaged": 5,
+    "engaged": 6,
     "peripheral": 8
    }
   },

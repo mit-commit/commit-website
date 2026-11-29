@@ -1,13 +1,13 @@
 {
  "schema": 1,
  "key": "thies:toplas:2007",
- "generated": "2026-11-28",
+ "generated": "2026-11-29",
  "codebook": "0.2",
  "counts": {
   "records_raw": 23,
   "works": 20,
   "commit": 0,
-  "judged": 13,
+  "judged": 14,
   "gscholar": null
  },
  "reception": "The step was taken up. The storage-optimization literature treats the affine unified occupancy vector as a formal object to build on: the lattice-based memory-allocation line generalized it explicitly \u2014 extended lattice-based allocation subsumes occupancy vectors among its unified inputs \u2014 and the intra-array storage-optimization work that followed positions its contributions against this framework. Its ideas also reappear in polyhedral treatments of sparse code generation. The citations are few and concentrated in one community, but almost all of them are substantive: this is a paper cited by the people extending its mathematics.",
@@ -134,6 +134,19 @@
    "evidence": "fulltext"
   },
   {
+   "title": "An Affine Scheduling Framework for Integrating Data Layout and Loop Transformations",
+   "function": "detailed-citation",
+   "split": "detailed",
+   "cited_by": 6,
+   "year": 2022,
+   "venue": "Lecture notes in computer science",
+   "authors": "Jun Shirako, Vivek Sarkar",
+   "url": "https://doi.org/10.1007/978-3-030-95953-1_1",
+   "centrality": "engaged",
+   "confidence": "high",
+   "evidence": "fulltext"
+  },
+  {
    "title": "Techniques d'exploration architecturale de design a usage specifique pour l'acceleration de boucles",
    "function": "detailed-citation",
    "split": "detailed",
@@ -205,17 +218,6 @@
    "authors": "Anthony Coadou",
    "url": "https://openalex.org/W413572962",
    "evidence": "abstract"
-  },
-  {
-   "title": "An Affine Scheduling Framework for Integrating Data Layout and Loop Transformations",
-   "function": "unclassified",
-   "split": null,
-   "cited_by": 6,
-   "year": 2022,
-   "venue": "Lecture notes in computer science",
-   "authors": "Jun Shirako, Vivek Sarkar",
-   "url": "https://doi.org/10.1007/978-3-030-95953-1_1",
-   "evidence": "title_only"
   },
   {
    "title": "Sub-Polyhedral Compilation using (Unit-)Two-Variables-Per-Inequality Polyhedra. (Compilation sous-poly\u00e9drique reposant sur des syst\u00e8mes \u00e0 deux variables par in\u00e9galit\u00e9)",
