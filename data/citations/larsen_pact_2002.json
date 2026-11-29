@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "key": "larsen:pact:2002",
- "generated": "2026-11-28",
+ "generated": "2026-11-29",
  "codebook": "0.2",
  "counts": {
   "records_raw": 92,
@@ -305,7 +305,7 @@
    "flags": [
     "polluted-contexts"
    ],
-   "evidence": "contexts"
+   "evidence": "fulltext"
   },
   {
    "title": "Multi-platform Auto-vectorization",

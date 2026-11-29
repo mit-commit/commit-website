@@ -1,13 +1,13 @@
 {
  "schema": 1,
  "key": "tiramisu",
- "generated": "2026-11-28",
+ "generated": "2026-11-29",
  "codebook": "0.2",
  "counts": {
   "records_raw": 421,
   "works": 410,
   "commit": 21,
-  "judged": 373,
+  "judged": 374,
   "gscholar": null
  },
  "citations": [
@@ -1002,19 +1002,6 @@
    "evidence": "fulltext"
   },
   {
-   "title": "Characterizing the Performance and Usability of GPU JIT Compilation Interfaces using Proteus",
-   "function": "exemplifies",
-   "split": "passing",
-   "year": 2026,
-   "venue": "ISC High Performance (ISC)",
-   "authors": "Zane Fink, Konstantinos Parasyris, David A. Beckingsale et al.",
-   "url": "https://doi.org/10.23919/isc.2026.11520491",
-   "cited_by": 0,
-   "centrality": "peripheral",
-   "confidence": "low",
-   "evidence": "abstract"
-  },
-  {
    "title": "Comparing Parallel Functional Array Languages: Programming and Performance",
    "function": "exemplifies",
    "split": "passing",
@@ -1351,6 +1338,19 @@
    "centrality": "peripheral",
    "confidence": "low",
    "evidence": "abstract"
+  },
+  {
+   "title": "LLM-Driven Cross-Platform Code Generation for Polyhedral Optimized NPDP Codes",
+   "function": "exemplifies",
+   "split": "passing",
+   "year": 2025,
+   "venue": "Lecture notes in computer science",
+   "authors": "Marek Pałkowski",
+   "url": "https://doi.org/10.1007/978-3-031-85700-3_12",
+   "cited_by": 2,
+   "centrality": "peripheral",
+   "confidence": "high",
+   "evidence": "fulltext"
   },
   {
    "title": "Modeling Layout Abstractions Using Integer Set Relations",
@@ -3610,6 +3610,19 @@
    "evidence": "fulltext"
   },
   {
+   "title": "Characterizing the Performance and Usability of GPU JIT Compilation Interfaces using Proteus",
+   "function": "passing-citation",
+   "split": "passing",
+   "year": 2026,
+   "venue": "ISC High Performance (ISC)",
+   "authors": "Zane Fink, Konstantinos Parasyris, David A. Beckingsale et al.",
+   "url": "https://doi.org/10.23919/isc.2026.11520491",
+   "cited_by": 0,
+   "centrality": "peripheral",
+   "confidence": "high",
+   "evidence": "fulltext"
+  },
+  {
    "title": "Clockwork: A Compiler for Composable Network Simulation Schedulers",
    "function": "passing-citation",
    "split": "passing",
@@ -5427,17 +5440,6 @@
    "authors": "Anxing Xie, Yonghua Hu, Yaohua Wang et al.",
    "url": "https://doi.org/10.1016/j.sysarc.2025.103359",
    "cited_by": 5,
-   "evidence": "title_only"
-  },
-  {
-   "title": "LLM-Driven Cross-Platform Code Generation for Polyhedral Optimized NPDP Codes",
-   "function": "unclassified",
-   "split": null,
-   "year": 2025,
-   "venue": "Lecture notes in computer science",
-   "authors": "Marek Pałkowski",
-   "url": "https://doi.org/10.1007/978-3-031-85700-3_12",
-   "cited_by": 2,
    "evidence": "title_only"
   },
   {

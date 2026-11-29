@@ -1,13 +1,13 @@
 {
  "schema": 1,
  "key": "moritz:lcs-tm:1999",
- "generated": "2026-11-27",
+ "generated": "2026-11-29",
  "codebook": "0.2",
  "counts": {
   "records_raw": 28,
   "works": 28,
   "commit": 1,
-  "judged": 21,
+  "judged": 23,
   "gscholar": null
  },
  "citations": [
@@ -206,6 +206,22 @@
    "evidence": "fulltext"
   },
   {
+   "title": "A Novel Object-Oriented Software Cache for Scratchpad-Based Multi-Core Clusters",
+   "function": "detailed-citation",
+   "split": "detailed",
+   "year": 2014,
+   "venue": "Journal of Signal Processing Systems",
+   "authors": "Christian Pinto, L. Benini",
+   "url": "https://doi.org/10.1007/s11265-014-0881-4",
+   "cited_by": 2,
+   "centrality": "engaged",
+   "confidence": "high",
+   "secondary": [
+    "positions"
+   ],
+   "evidence": "fulltext"
+  },
+  {
    "title": "Software instruction caching",
    "function": "detailed-citation",
    "split": "detailed",
@@ -303,6 +319,19 @@
    "evidence": "fulltext"
   },
   {
+   "title": "Morphware and Configware",
+   "function": "passing-citation",
+   "split": "passing",
+   "year": 2006,
+   "venue": "Kluwer Academic Publishers eBooks",
+   "authors": "Reiner W. Hartenstein",
+   "url": "https://doi.org/10.1007/0-387-27705-6_11",
+   "cited_by": 5,
+   "centrality": "peripheral",
+   "confidence": "high",
+   "evidence": "fulltext"
+  },
+  {
    "title": "Cool-cache for hot multimedia",
    "function": "passing-citation",
    "split": "passing",
@@ -343,20 +372,6 @@
    "authors": "Hsien-Hsin S. Lee, Dong Hyuk Woo",
    "url": "https://openalex.org/W2124664609",
    "cited_by": 0,
-   "flags": [
-    "polluted-contexts"
-   ],
-   "evidence": "abstract"
-  },
-  {
-   "title": "Morphware and Configware",
-   "function": "unknown",
-   "split": null,
-   "year": 2006,
-   "venue": "Kluwer Academic Publishers eBooks",
-   "authors": "Reiner W. Hartenstein",
-   "url": "https://doi.org/10.1007/0-387-27705-6_11",
-   "cited_by": 5,
    "flags": [
     "polluted-contexts"
    ],
@@ -417,17 +432,6 @@
     "polluted-contexts"
    ],
    "evidence": "fulltext"
-  },
-  {
-   "title": "A Novel Object-Oriented Software Cache for Scratchpad-Based Multi-Core Clusters",
-   "function": "unclassified",
-   "split": null,
-   "year": 2014,
-   "venue": "Journal of Signal Processing Systems",
-   "authors": "Christian Pinto, L. Benini",
-   "url": "https://doi.org/10.1007/s11265-014-0881-4",
-   "cited_by": 2,
-   "evidence": "title_only"
   }
  ]
 }

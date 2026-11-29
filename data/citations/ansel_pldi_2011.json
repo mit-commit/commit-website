@@ -1,13 +1,13 @@
 {
  "schema": 1,
  "key": "ansel:pldi:2011",
- "generated": "2026-11-28",
+ "generated": "2026-11-29",
  "codebook": "0.2",
  "counts": {
   "records_raw": 143,
-  "works": 137,
+  "works": 135,
   "commit": 0,
-  "judged": 107,
+  "judged": 105,
   "gscholar": null
  },
  "citations": [
@@ -494,18 +494,6 @@
    "evidence": "contexts"
   },
   {
-   "title": "Washington University Open Scholarship Washington University Open Scholarship",
-   "function": "exemplifies",
-   "split": "passing",
-   "year": 2021,
-   "authors": "Yuqian Huo, Professor Ning Zhang",
-   "url": "https://www.semanticscholar.org/paper/bc61401858c7b74f3e1e6225fec85ca4a0b57110",
-   "cited_by": 2,
-   "centrality": "peripheral",
-   "confidence": "medium",
-   "evidence": "contexts"
-  },
-  {
    "title": "Finding Cracks in Shields: On the Security of Control Flow Integrity Mechanisms",
    "function": "exemplifies",
    "split": "passing",
@@ -687,17 +675,6 @@
    "secondary": [
     "positions"
    ],
-   "evidence": "contexts"
-  },
-  {
-   "title": "WashU Scholarly Repository WashU Scholarly Repository",
-   "function": "exemplifies",
-   "split": "passing",
-   "authors": "Chuqi Jiang",
-   "url": "https://www.semanticscholar.org/paper/2dbb1ebff4d7b763f2358e580d94bf43173538bc",
-   "cited_by": 0,
-   "centrality": "peripheral",
-   "confidence": "medium",
    "evidence": "contexts"
   },
   {

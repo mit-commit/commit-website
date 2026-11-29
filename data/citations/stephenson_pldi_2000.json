@@ -1,13 +1,13 @@
 {
  "schema": 1,
  "key": "stephenson:pldi:2000",
- "generated": "2026-11-28",
+ "generated": "2026-11-29",
  "codebook": "0.2",
  "counts": {
   "records_raw": 329,
   "works": 256,
   "commit": 1,
-  "judged": 211,
+  "judged": 212,
   "gscholar": null
  },
  "citations": [
@@ -1177,6 +1177,19 @@
     "uses-benchmark"
    ],
    "evidence": "contexts"
+  },
+  {
+   "title": "FPGA-Specific Compilers",
+   "function": "surveys",
+   "split": "detailed",
+   "year": 2024,
+   "venue": "Springer eBooks",
+   "authors": "Nitish Srivastava, Gai Liu, Yi‐Hsiang Lai et al.",
+   "url": "https://doi.org/10.1007/978-981-97-9314-3_25",
+   "cited_by": 1,
+   "centrality": "peripheral",
+   "confidence": "low",
+   "evidence": "fulltext"
   },
   {
    "title": "Analysis of Finite Word-Length Effects in Fixed-Point Systems",
@@ -3494,17 +3507,6 @@
     "polluted-contexts"
    ],
    "evidence": "abstract"
-  },
-  {
-   "title": "FPGA-Specific Compilers",
-   "function": "unclassified",
-   "split": null,
-   "year": 2024,
-   "venue": "Springer eBooks",
-   "authors": "Nitish Srivastava, Gai Liu, Yi‐Hsiang Lai et al.",
-   "url": "https://doi.org/10.1007/978-981-97-9314-3_25",
-   "cited_by": 1,
-   "evidence": "title_only"
   },
   {
    "title": "Unlocking Design Reuse with Hardware Compiler Frameworks",

@@ -1,13 +1,13 @@
 {
  "schema": 1,
  "key": "vemal-neurips",
- "generated": "2026-11-28",
+ "generated": "2026-11-29",
  "codebook": "0.2",
  "counts": {
   "records_raw": 50,
   "works": 47,
   "commit": 1,
-  "judged": 37,
+  "judged": 38,
   "gscholar": null
  },
  "citations": [
@@ -497,6 +497,19 @@
    "evidence": "abstract"
   },
   {
+   "title": "DeepCM: Deep neural networks to improve accuracy prediction of database cost models",
+   "function": "passing-citation",
+   "split": "passing",
+   "year": 2021,
+   "venue": "Concurrency and Computation Practice and Experience",
+   "authors": "Abdelkader Ouared, Abdelhafid Chadli, Mohamed Amine Daoud",
+   "url": "https://doi.org/10.1002/cpe.6724",
+   "cited_by": 14,
+   "centrality": "peripheral",
+   "confidence": "high",
+   "evidence": "fulltext"
+  },
+  {
    "title": "HERTI: A Reinforcement Learning-Augmented System for Efficient Real-Time Inference on Heterogeneous Embedded Systems",
    "function": "passing-citation",
    "split": "passing",
@@ -557,20 +570,6 @@
    "authors": "Zhirong Yuan, You Peng, Peng Cheng et al.",
    "url": "https://doi.org/10.1109/icde53745.2022.00192",
    "cited_by": 12,
-   "flags": [
-    "polluted-contexts"
-   ],
-   "evidence": "abstract"
-  },
-  {
-   "title": "DeepCM: Deep neural networks to improve accuracy prediction of database cost models",
-   "function": "unknown",
-   "split": null,
-   "year": 2021,
-   "venue": "Concurrency and Computation Practice and Experience",
-   "authors": "Abdelkader Ouared, Abdelhafid Chadli, Mohamed Amine Daoud",
-   "url": "https://doi.org/10.1002/cpe.6724",
-   "cited_by": 14,
    "flags": [
     "polluted-contexts"
    ],

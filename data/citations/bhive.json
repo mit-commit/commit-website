@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "key": "bhive",
- "generated": "2026-11-27",
+ "generated": "2026-11-29",
  "codebook": "0.2",
  "counts": {
   "records_raw": 48,
@@ -54,7 +54,7 @@
    "cited_by": 6,
    "centrality": "engaged",
    "confidence": "high",
-   "evidence": "contexts"
+   "evidence": "fulltext"
   },
   {
    "title": "Toolkit for Micro-Benchmarking of Assembly Basic Blocks on Modern CPU Architectures",
@@ -476,7 +476,7 @@
     "uses-benchmark",
     "detailed-citation"
    ],
-   "evidence": "contexts"
+   "evidence": "fulltext"
   },
   {
    "title": "APT-GET",

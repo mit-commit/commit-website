@@ -1,13 +1,13 @@
 {
  "schema": 1,
  "key": "ragankelley:halide:2012",
- "generated": "2026-11-28",
+ "generated": "2026-11-29",
  "codebook": "0.2",
  "counts": {
   "records_raw": 379,
   "works": 328,
   "commit": 17,
-  "judged": 289,
+  "judged": 291,
   "gscholar": null
  },
  "citations": [
@@ -2414,6 +2414,19 @@
    "evidence": "contexts"
   },
   {
+   "title": "Sky Computing: Opportunities and Challenges",
+   "function": "exemplifies",
+   "split": "passing",
+   "year": 2024,
+   "venue": "Studies in systems, decision and control",
+   "authors": "Ion Gabriel Stoica",
+   "url": "https://doi.org/10.1007/978-3-031-62158-1_2",
+   "cited_by": 7,
+   "centrality": "peripheral",
+   "confidence": "high",
+   "evidence": "fulltext"
+  },
+  {
    "title": "UFO Instruction Graphs Are Machine Knittable",
    "function": "exemplifies",
    "split": "passing",
@@ -4004,6 +4017,19 @@
    "evidence": "fulltext"
   },
   {
+   "title": "2D/3D Image Capture and Representation",
+   "function": "passing-citation",
+   "split": "passing",
+   "year": 2025,
+   "venue": "Springer eBooks",
+   "authors": "Scott Krig",
+   "url": "https://doi.org/10.1007/978-981-99-3393-8_1",
+   "cited_by": 1,
+   "centrality": "peripheral",
+   "confidence": "low",
+   "evidence": "fulltext"
+  },
+  {
    "title": "High-Resolution Photo Enhancement in Real-Time: A Laplacian Pyramid Network",
    "function": "passing-citation",
    "split": "passing",
@@ -4705,17 +4731,6 @@
    "evidence": "title_only"
   },
   {
-   "title": "2D/3D Image Capture and Representation",
-   "function": "unclassified",
-   "split": null,
-   "year": 2025,
-   "venue": "Springer eBooks",
-   "authors": "Scott Krig",
-   "url": "https://doi.org/10.1007/978-981-99-3393-8_1",
-   "cited_by": 1,
-   "evidence": "title_only"
-  },
-  {
    "title": "Designing across domains with declarative thinking: Insights from the 96-Eyes ptychographic imager project",
    "function": "unclassified",
    "split": null,
@@ -4735,17 +4750,6 @@
    "authors": "Houda Boukham, Guido Wachsmuth, Oskar van Rest et al.",
    "url": "https://doi.org/10.1016/j.scico.2025.103377",
    "cited_by": 0,
-   "evidence": "title_only"
-  },
-  {
-   "title": "Sky Computing: Opportunities and Challenges",
-   "function": "unclassified",
-   "split": null,
-   "year": 2024,
-   "venue": "Studies in systems, decision and control",
-   "authors": "Ion Gabriel Stoica",
-   "url": "https://doi.org/10.1007/978-3-031-62158-1_2",
-   "cited_by": 7,
    "evidence": "title_only"
   },
   {

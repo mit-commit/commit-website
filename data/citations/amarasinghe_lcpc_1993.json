@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "key": "amarasinghe:lcpc:1993",
- "generated": "2026-11-28",
+ "generated": "2026-11-29",
  "codebook": "0.2",
  "counts": {
   "records_raw": 137,
@@ -1152,6 +1152,20 @@
    "evidence": "abstract"
   },
   {
+   "title": "Improving whole-program locality using intra-procedural and inter-procedural transformations",
+   "function": "unknown",
+   "split": null,
+   "year": 2005,
+   "venue": "Journal of Parallel and Distributed Computing",
+   "authors": "Mahmut Kandemir",
+   "url": "https://doi.org/10.1016/j.jpdc.2004.12.004",
+   "cited_by": 6,
+   "flags": [
+    "polluted-contexts"
+   ],
+   "evidence": "fulltext"
+  },
+  {
    "title": "Automatic data and computation decomposition for distributed memory machines",
    "function": "unknown",
    "split": null,
@@ -1330,17 +1344,6 @@
    "authors": "D. Brent Weatherly, David K. Lowenthal, Mario Nakazawa et al.",
    "url": "https://doi.org/10.1016/j.jpdc.2006.02.002",
    "cited_by": 9,
-   "evidence": "title_only"
-  },
-  {
-   "title": "Improving whole-program locality using intra-procedural and inter-procedural transformations",
-   "function": "unclassified",
-   "split": null,
-   "year": 2005,
-   "venue": "Journal of Parallel and Distributed Computing",
-   "authors": "Mahmut Kandemir",
-   "url": "https://doi.org/10.1016/j.jpdc.2004.12.004",
-   "cited_by": 6,
    "evidence": "title_only"
   },
   {

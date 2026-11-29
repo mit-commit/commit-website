@@ -1,13 +1,13 @@
 {
  "schema": 1,
  "key": "urbanski:loc:2006",
- "generated": "2026-11-28",
+ "generated": "2026-11-29",
  "codebook": "0.2",
  "counts": {
   "records_raw": 228,
   "works": 207,
   "commit": 3,
-  "judged": 140,
+  "judged": 141,
   "gscholar": null
  },
  "citations": [
@@ -143,6 +143,19 @@
    "centrality": "engaged",
    "confidence": "high",
    "evidence": "contexts"
+  },
+  {
+   "title": "On-Chip Control Synthesis",
+   "function": "uses-benchmark",
+   "split": "detailed",
+   "year": 2016,
+   "venue": "Springer eBooks",
+   "authors": "Paul Pop, Wajid Hassan Minhass, Jan Madsen",
+   "url": "https://doi.org/10.1007/978-3-319-29599-2_10",
+   "cited_by": 0,
+   "centrality": "engaged",
+   "confidence": "high",
+   "evidence": "fulltext"
   },
   {
    "title": "Microvalve Enabled Digital Microfluidic Systems for High-Performance Biochemical and Genetic Analysis",
@@ -2533,17 +2546,6 @@
    "authors": "Camille Girabawe, Seth Fraden",
    "url": "https://doi.org/10.1016/j.snb.2016.07.065",
    "cited_by": 6,
-   "evidence": "title_only"
-  },
-  {
-   "title": "On-Chip Control Synthesis",
-   "function": "unclassified",
-   "split": null,
-   "year": 2016,
-   "venue": "Springer eBooks",
-   "authors": "Paul Pop, Wajid Hassan Minhass, Jan Madsen",
-   "url": "https://doi.org/10.1007/978-3-319-29599-2_10",
-   "cited_by": 0,
    "evidence": "title_only"
   },
   {

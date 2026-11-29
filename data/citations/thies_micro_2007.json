@@ -1,13 +1,13 @@
 {
  "schema": 1,
  "key": "thies:micro:2007",
- "generated": "2026-11-28",
+ "generated": "2026-11-29",
  "codebook": "0.2",
  "counts": {
   "records_raw": 406,
   "works": 360,
   "commit": 1,
-  "judged": 156,
+  "judged": 157,
   "gscholar": null
  },
  "citations": [
@@ -1934,6 +1934,19 @@
    "flags": [
     "polluted-contexts"
    ],
+   "evidence": "fulltext"
+  },
+  {
+   "title": "B-Queue: Efficient and Practical Queuing for Fast Core-to-Core Communication",
+   "function": "passing-citation",
+   "split": "passing",
+   "year": 2012,
+   "venue": "International Journal of Parallel Programming",
+   "authors": "Junchang Wang, Kai Zhang, Xinan Tang et al.",
+   "url": "https://doi.org/10.1007/s10766-012-0213-x",
+   "cited_by": 23,
+   "centrality": "peripheral",
+   "confidence": "high",
    "evidence": "fulltext"
   },
   {
@@ -4909,17 +4922,6 @@
    "authors": "Chih-Sheng Lin, Chao-Sheng Lin, Yu-Shin Lin et al.",
    "url": "https://doi.org/10.1016/j.sysarc.2013.05.024",
    "cited_by": 32,
-   "evidence": "title_only"
-  },
-  {
-   "title": "B-Queue: Efficient and Practical Queuing for Fast Core-to-Core Communication",
-   "function": "unclassified",
-   "split": null,
-   "year": 2012,
-   "venue": "International Journal of Parallel Programming",
-   "authors": "Junchang Wang, Kai Zhang, Xinan Tang et al.",
-   "url": "https://doi.org/10.1007/s10766-012-0213-x",
-   "cited_by": 23,
    "evidence": "title_only"
   },
   {

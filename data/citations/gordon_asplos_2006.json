@@ -1,13 +1,13 @@
 {
  "schema": 1,
  "key": "gordon:asplos:2006",
- "generated": "2026-11-28",
+ "generated": "2026-11-29",
  "codebook": "0.2",
  "counts": {
   "records_raw": 857,
-  "works": 686,
+  "works": 685,
   "commit": 10,
-  "judged": 554,
+  "judged": 556,
   "gscholar": null
  },
  "citations": [
@@ -569,6 +569,22 @@
    "evidence": "contexts"
   },
   {
+   "title": "Mapping stream programs onto multicore platforms by local search and genetic algorithm",
+   "function": "uses-benchmark",
+   "split": "detailed",
+   "year": 2016,
+   "venue": "Computer Languages",
+   "authors": "S. M. Farhad, Muhammad Ali Nayeem, Md. Khaledur Rahman et al.",
+   "url": "https://doi.org/10.1016/j.cl.2016.08.007",
+   "cited_by": 3,
+   "centrality": "engaged",
+   "confidence": "high",
+   "secondary": [
+    "supports-claim"
+   ],
+   "evidence": "fulltext"
+  },
+  {
    "title": "Optimisation de la localité des données sur architectures manycœurs",
    "function": "uses-benchmark",
    "split": "detailed",
@@ -711,7 +727,7 @@
    "cited_by": 3,
    "centrality": "engaged",
    "confidence": "high",
-   "evidence": "contexts"
+   "evidence": "fulltext"
   },
   {
    "title": "Profile-guided deployment of stream programs on multicores",
@@ -6719,6 +6735,19 @@
    "evidence": "abstract"
   },
   {
+   "title": "Introduction",
+   "function": "passing-citation",
+   "split": "passing",
+   "year": 2013,
+   "venue": "Springer eBooks",
+   "authors": "Haris Javaid, Sri Parameswaran",
+   "url": "https://doi.org/10.1007/978-3-319-01113-4_1",
+   "cited_by": 0,
+   "centrality": "peripheral",
+   "confidence": "high",
+   "evidence": "fulltext"
+  },
+  {
    "title": "Mapping parallel programs to heterogeneous CPU/GPU architectures using a Monte Carlo Tree Search",
    "function": "passing-citation",
    "split": "passing",
@@ -8919,17 +8948,6 @@
    "evidence": "title_only"
   },
   {
-   "title": "Mapping stream programs onto multicore platforms by local search and genetic algorithm",
-   "function": "unclassified",
-   "split": null,
-   "year": 2016,
-   "venue": "Computer Languages",
-   "authors": "S. M. Farhad, Muhammad Ali Nayeem, Md. Khaledur Rahman et al.",
-   "url": "https://doi.org/10.1016/j.cl.2016.08.007",
-   "cited_by": 3,
-   "evidence": "title_only"
-  },
-  {
    "title": "Parallel compressive sampling matching pursuit algorithm for compressed sensing signal reconstruction with OpenCL",
    "function": "unclassified",
    "split": null,
@@ -9071,17 +9089,6 @@
    "authors": "Fernando Guirado, Concepció Roig, A. Ripoll",
    "url": "https://doi.org/10.1016/j.jpdc.2013.04.006",
    "cited_by": 11,
-   "evidence": "title_only"
-  },
-  {
-   "title": "Introduction",
-   "function": "unclassified",
-   "split": null,
-   "year": 2013,
-   "venue": "Springer eBooks",
-   "authors": "Haris Javaid, Sri Parameswaran",
-   "url": "https://doi.org/10.1007/978-3-319-01113-4_1",
-   "cited_by": 0,
    "evidence": "title_only"
   },
   {
@@ -9347,15 +9354,6 @@
    "year": 2007,
    "authors": "Severin Hacker, R. Simmons, C. Varming",
    "url": "https://www.semanticscholar.org/paper/aeb25ff202cf2f75026549ab2f0e0b633e5eb2d3",
-   "cited_by": 0,
-   "evidence": "title_only"
-  },
-  {
-   "title": "Kent Academic Repository",
-   "function": "unclassified",
-   "split": null,
-   "authors": "B. Joel",
-   "url": "https://www.semanticscholar.org/paper/12d8de5e75febccbf9f393f492212f7d98717327",
    "cited_by": 0,
    "evidence": "title_only"
   },

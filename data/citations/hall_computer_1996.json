@@ -1,13 +1,13 @@
 {
  "schema": 1,
  "key": "hall:computer:1996",
- "generated": "2026-11-28",
+ "generated": "2026-11-29",
  "codebook": "0.2",
  "counts": {
   "records_raw": 683,
-  "works": 665,
+  "works": 664,
   "commit": 6,
-  "judged": 512,
+  "judged": 514,
   "gscholar": null
  },
  "citations": [
@@ -2473,6 +2473,19 @@
    "evidence": "contexts"
   },
   {
+   "title": "Data partitioning‐based parallel irregular reductions",
+   "function": "supports-claim",
+   "split": "detailed",
+   "year": 2004,
+   "venue": "Concurrency and Computation Practice and Experience",
+   "authors": "Eladio Gutiérrez, Óscar Plata, Emilio L. Zapata",
+   "url": "https://doi.org/10.1002/cpe.769",
+   "cited_by": 9,
+   "centrality": "peripheral",
+   "confidence": "high",
+   "evidence": "fulltext"
+  },
+  {
    "title": "Advanced copy propagation for arrays",
    "function": "supports-claim",
    "split": "detailed",
@@ -2716,21 +2729,6 @@
    "confidence": "medium",
    "flags": [
     "own-group"
-   ],
-   "evidence": "contexts"
-  },
-  {
-   "title": "A DISSERTATION SUBMITTED TO THE DEPARTMENT OF MECHANICAL ENGINEERING AND THE COMMITTEE ON GRADUATE STUDIES OF STANFORD UNIVERSITY IN PARTIAL FULFILLMENT OF THE REQUIREMENTS FOR THE DEGREE OF DOCTOR OF PHILOSOPHY",
-   "function": "supports-claim",
-   "split": "detailed",
-   "year": 1995,
-   "authors": "Ming-Ju Edward Lee, W. Dally, Mark Horowitz",
-   "url": "https://www.semanticscholar.org/paper/e6c217e459f051042596700a5cc1d4aa4d85ba5e",
-   "cited_by": 0,
-   "centrality": "engaged",
-   "confidence": "high",
-   "secondary": [
-    "detailed-citation"
    ],
    "evidence": "contexts"
   },
@@ -4118,6 +4116,19 @@
    "evidence": "contexts"
   },
   {
+   "title": "Transformations of a 3D Image Reconstruction Algorithm for Data Transfer and Storage Optimisation",
+   "function": "exemplifies",
+   "split": "passing",
+   "year": 2000,
+   "venue": "Design Automation for Embedded Systems",
+   "authors": "Tanja Van Achteren, Marleen Adé, Rudy Lauwereins et al.",
+   "url": "https://doi.org/10.1023/a:1008958303888",
+   "cited_by": 3,
+   "centrality": "peripheral",
+   "confidence": "high",
+   "evidence": "fulltext"
+  },
+  {
    "title": "A Uniied Symbolic Evaluation Framework for Parallelizing Compilers",
    "function": "exemplifies",
    "split": "passing",
@@ -4985,6 +4996,19 @@
    "authors": "Yakup Budanaz, Pratyai Mazumder, Alexandru Calotoiu et al.",
    "url": "https://doi.org/10.48550/arxiv.2609.28724",
    "cited_by": 1,
+   "centrality": "peripheral",
+   "confidence": "high",
+   "evidence": "fulltext"
+  },
+  {
+   "title": "Performance Evaluation of OSCAR Multi-target Automatic Parallelizing Compiler on Intel, AMD, Arm and RISC-V Multicores",
+   "function": "passing-citation",
+   "split": "passing",
+   "year": 2022,
+   "venue": "Lecture notes in computer science",
+   "authors": "Birk Martin Magnussen, Tohma Kawasumi, Hiroki Mikami et al.",
+   "url": "https://doi.org/10.1007/978-3-030-99372-6_4",
+   "cited_by": 5,
    "centrality": "peripheral",
    "confidence": "high",
    "evidence": "fulltext"
@@ -7155,20 +7179,6 @@
    "evidence": "contexts"
   },
   {
-   "title": "Data partitioning‐based parallel irregular reductions",
-   "function": "unknown",
-   "split": null,
-   "year": 2004,
-   "venue": "Concurrency and Computation Practice and Experience",
-   "authors": "Eladio Gutiérrez, Óscar Plata, Emilio L. Zapata",
-   "url": "https://doi.org/10.1002/cpe.769",
-   "cited_by": 9,
-   "flags": [
-    "polluted-contexts"
-   ],
-   "evidence": "abstract"
-  },
-  {
    "title": "M3T: Morphable Multithreaded Memory Tiles",
    "function": "unknown",
    "split": null,
@@ -7390,17 +7400,6 @@
     "polluted-contexts"
    ],
    "evidence": "abstract"
-  },
-  {
-   "title": "Performance Evaluation of OSCAR Multi-target Automatic Parallelizing Compiler on Intel, AMD, Arm and RISC-V Multicores",
-   "function": "unclassified",
-   "split": null,
-   "year": 2022,
-   "venue": "Lecture notes in computer science",
-   "authors": "Birk Martin Magnussen, Tohma Kawasumi, Hiroki Mikami et al.",
-   "url": "https://doi.org/10.1007/978-3-030-99372-6_4",
-   "cited_by": 5,
-   "evidence": "title_only"
   },
   {
    "title": "Autotuning for Automatic Parallelization on Heterogeneous Systems",
@@ -8205,17 +8204,6 @@
    "authors": "M. Mudawwar",
    "url": "https://www.semanticscholar.org/paper/41f70775991f585e174b73efb9a49ab2a38abe38",
    "cited_by": 0,
-   "evidence": "title_only"
-  },
-  {
-   "title": "Transformations of a 3D Image Reconstruction Algorithm for Data Transfer and Storage Optimisation",
-   "function": "unclassified",
-   "split": null,
-   "year": 2000,
-   "venue": "Design Automation for Embedded Systems",
-   "authors": "Tanja Van Achteren, Marleen Adé, Rudy Lauwereins et al.",
-   "url": "https://doi.org/10.1023/a:1008958303888",
-   "cited_by": 3,
    "evidence": "title_only"
   },
   {

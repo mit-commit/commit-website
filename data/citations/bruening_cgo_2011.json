@@ -1,13 +1,13 @@
 {
  "schema": 1,
  "key": "bruening:cgo:2011",
- "generated": "2026-11-28",
+ "generated": "2026-11-29",
  "codebook": "0.2",
  "counts": {
   "records_raw": 242,
   "works": 238,
   "commit": 2,
-  "judged": 203,
+  "judged": 204,
   "gscholar": null
  },
  "citations": [
@@ -672,11 +672,8 @@
    "url": "https://doi.org/10.1134/s0361768824010079",
    "cited_by": 1,
    "centrality": "peripheral",
-   "confidence": "low",
-   "flags": [
-    "polluted-contexts"
-   ],
-   "evidence": "abstract"
+   "confidence": "high",
+   "evidence": "fulltext"
   },
   {
    "title": "Detection, exploitation and mitigation of memory errors",
@@ -1690,6 +1687,19 @@
    "centrality": "peripheral",
    "confidence": "low",
    "evidence": "abstract"
+  },
+  {
+   "title": "Hardware and Application Profiling Tools",
+   "function": "exemplifies",
+   "split": "passing",
+   "year": 2014,
+   "venue": "Advances in computers",
+   "authors": "Tomislav Janjusic, Krishna M. Kavi",
+   "url": "https://doi.org/10.1016/b978-0-12-420232-0.00003-9",
+   "cited_by": 3,
+   "centrality": "peripheral",
+   "confidence": "high",
+   "evidence": "fulltext"
   },
   {
    "title": "A Dynamic Approach to Locating Memory Leaks",
@@ -3137,17 +3147,6 @@
    "authors": "Edmund Ballou",
    "url": "https://www.semanticscholar.org/paper/0152d7554b3bd8372266e5ceddd0e2bf0ead6c11",
    "cited_by": 0,
-   "evidence": "title_only"
-  },
-  {
-   "title": "Hardware and Application Profiling Tools",
-   "function": "unclassified",
-   "split": null,
-   "year": 2014,
-   "venue": "Advances in computers",
-   "authors": "Tomislav Janjusic, Krishna M. Kavi",
-   "url": "https://doi.org/10.1016/b978-0-12-420232-0.00003-9",
-   "cited_by": 3,
    "evidence": "title_only"
   },
   {

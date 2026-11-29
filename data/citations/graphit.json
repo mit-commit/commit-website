@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "key": "graphit",
- "generated": "2026-11-28",
+ "generated": "2026-11-29",
  "codebook": "0.2",
  "counts": {
   "records_raw": 274,
@@ -522,19 +522,6 @@
     "positions"
    ],
    "evidence": "fulltext"
-  },
-  {
-   "title": "CGgraph: An Ultra-Fast Graph Processing System on Modern Commodity CPU-GPU Co-processor",
-   "function": "baseline",
-   "split": "detailed",
-   "year": 2024,
-   "venue": "Proceedings of the VLDB Endowment",
-   "authors": "Pengjie Cui, Haotian Liu, Bo Tang et al.",
-   "url": "https://doi.org/10.14778/3648160.3648179",
-   "cited_by": 30,
-   "centrality": "engaged",
-   "confidence": "low",
-   "evidence": "abstract"
   },
   {
    "title": "CoroGraph: Bridging Cache Efficiency and Work Efficiency for Graph Algorithm Execution",
@@ -2666,6 +2653,19 @@
    "authors": "Wenyue Zhao, Yang Cao, Peter Buneman et al.",
    "url": "https://doi.org/10.1145/3698833",
    "cited_by": 2,
+   "centrality": "peripheral",
+   "confidence": "high",
+   "evidence": "fulltext"
+  },
+  {
+   "title": "CGgraph: An Ultra-Fast Graph Processing System on Modern Commodity CPU-GPU Co-processor",
+   "function": "passing-citation",
+   "split": "passing",
+   "year": 2024,
+   "venue": "Proceedings of the VLDB Endowment",
+   "authors": "Pengjie Cui, Haotian Liu, Bo Tang et al.",
+   "url": "https://doi.org/10.14778/3648160.3648179",
+   "cited_by": 30,
    "centrality": "peripheral",
    "confidence": "high",
    "evidence": "fulltext"

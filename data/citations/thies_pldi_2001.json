@@ -1,13 +1,13 @@
 {
  "schema": 1,
  "key": "thies:pldi:2001",
- "generated": "2026-11-27",
+ "generated": "2026-11-29",
  "codebook": "0.2",
  "counts": {
   "records_raw": 119,
   "works": 87,
   "commit": 5,
-  "judged": 66,
+  "judged": 68,
   "gscholar": null
  },
  "citations": [
@@ -236,6 +236,19 @@
    "url": "https://doi.org/10.1145/1273444.1254778",
    "cited_by": 22,
    "centrality": "peripheral",
+   "confidence": "high",
+   "evidence": "fulltext"
+  },
+  {
+   "title": "An Affine Scheduling Framework for Integrating Data Layout and Loop Transformations",
+   "function": "detailed-citation",
+   "split": "detailed",
+   "year": 2022,
+   "venue": "Lecture notes in computer science",
+   "authors": "Jun Shirako, Vivek Sarkar",
+   "url": "https://doi.org/10.1007/978-3-030-95953-1_1",
+   "cited_by": 10,
+   "centrality": "engaged",
    "confidence": "high",
    "evidence": "fulltext"
   },
@@ -867,6 +880,19 @@
    "evidence": "fulltext"
   },
   {
+   "title": "Improving whole-program locality using intra-procedural and inter-procedural transformations",
+   "function": "passing-citation",
+   "split": "passing",
+   "year": 2005,
+   "venue": "Journal of Parallel and Distributed Computing",
+   "authors": "Mahmut Kandemir",
+   "url": "https://doi.org/10.1016/j.jpdc.2004.12.004",
+   "cited_by": 6,
+   "centrality": "peripheral",
+   "confidence": "high",
+   "evidence": "fulltext"
+  },
+  {
    "title": "Improving data locality by array contraction",
    "function": "passing-citation",
    "split": "passing",
@@ -1071,17 +1097,6 @@
    "evidence": "abstract"
   },
   {
-   "title": "An Affine Scheduling Framework for Integrating Data Layout and Loop Transformations",
-   "function": "unclassified",
-   "split": null,
-   "year": 2022,
-   "venue": "Lecture notes in computer science",
-   "authors": "Jun Shirako, Vivek Sarkar",
-   "url": "https://doi.org/10.1007/978-3-030-95953-1_1",
-   "cited_by": 10,
-   "evidence": "title_only"
-  },
-  {
    "title": "Compilation optimisante pour processeurs extensibles",
    "function": "unclassified",
    "split": null,
@@ -1120,17 +1135,6 @@
    "authors": "Albert Cohen",
    "url": "https://www.semanticscholar.org/paper/5758289a01a616007b454d343c1be2d034f298a7",
    "cited_by": 0,
-   "evidence": "title_only"
-  },
-  {
-   "title": "Improving whole-program locality using intra-procedural and inter-procedural transformations",
-   "function": "unclassified",
-   "split": null,
-   "year": 2005,
-   "venue": "Journal of Parallel and Distributed Computing",
-   "authors": "Mahmut Kandemir",
-   "url": "https://doi.org/10.1016/j.jpdc.2004.12.004",
-   "cited_by": 6,
    "evidence": "title_only"
   },
   {

@@ -1,13 +1,13 @@
 {
  "schema": 1,
  "key": "thies:phd-thesis:2009",
- "generated": "2026-11-27",
+ "generated": "2026-11-29",
  "codebook": "0.2",
  "counts": {
   "records_raw": 111,
   "works": 108,
   "commit": 2,
-  "judged": 68,
+  "judged": 85,
   "gscholar": null
  },
  "citations": [
@@ -22,6 +22,23 @@
    "cited_by": 0,
    "centrality": "engaged",
    "confidence": "medium",
+   "evidence": "fulltext"
+  },
+  {
+   "title": "Throughput-Driven Parallel Embedded Software Synthesis from Synchronous Dataflow Models: Caveats and Remedies",
+   "function": "uses-tool",
+   "split": "detailed",
+   "year": 2016,
+   "venue": "Springer eBooks",
+   "authors": "Matin Hashemi, Kamyar Mirzazad Barijough, Soheil Ghiasi",
+   "url": "https://doi.org/10.1007/978-3-319-47307-9_4",
+   "cited_by": 0,
+   "centrality": "core",
+   "confidence": "high",
+   "secondary": [
+    "uses-benchmark",
+    "passing-citation"
+   ],
    "evidence": "fulltext"
   },
   {
@@ -291,6 +308,22 @@
    "evidence": "fulltext"
   },
   {
+   "title": "A system-level FPGA design methodology for video applications with weakly-programmable hardware components",
+   "function": "positions",
+   "split": "detailed",
+   "year": 2014,
+   "venue": "Journal of Real-Time Image Processing",
+   "authors": "Henning Sahlbach, Daniel Thiele, Rolf Ernst",
+   "url": "https://doi.org/10.1007/s11554-014-0403-4",
+   "cited_by": 10,
+   "centrality": "engaged",
+   "confidence": "high",
+   "secondary": [
+    "exemplifies"
+   ],
+   "evidence": "fulltext"
+  },
+  {
    "title": "Streaming Computations with Precise Control",
    "function": "positions",
    "split": "detailed",
@@ -303,6 +336,35 @@
    "confidence": "high",
    "secondary": [
     "detailed-citation"
+   ],
+   "evidence": "fulltext"
+  },
+  {
+   "title": "Software Framework",
+   "function": "positions",
+   "split": "detailed",
+   "year": 2013,
+   "venue": "Embedded systems",
+   "authors": "Orlando Moreira, Henk Corporaal",
+   "url": "https://doi.org/10.1007/978-3-319-01246-9_2",
+   "cited_by": 0,
+   "centrality": "engaged",
+   "confidence": "medium",
+   "evidence": "fulltext"
+  },
+  {
+   "title": "The Shape of Things to Run",
+   "function": "positions",
+   "split": "detailed",
+   "year": 2013,
+   "venue": "Lecture notes in computer science",
+   "authors": "Josh Auerbach, Dave F. Bacon, Perry Cheng et al.",
+   "url": "https://doi.org/10.1007/978-3-642-39038-8_28",
+   "cited_by": 1,
+   "centrality": "engaged",
+   "confidence": "high",
+   "secondary": [
+    "exemplifies"
    ],
    "evidence": "fulltext"
   },
@@ -337,19 +399,6 @@
     "exemplifies"
    ],
    "evidence": "fulltext"
-  },
-  {
-   "title": "A Survey on Parallel Architectures and Programming Models",
-   "function": "surveys",
-   "split": "detailed",
-   "year": 2020,
-   "venue": "International Convention on Information and Communication Technology, Electronics and Microelectronics",
-   "authors": "Branimir Pervan, Josip Knezović",
-   "url": "https://doi.org/10.23919/mipro48935.2020.9245341",
-   "cited_by": 6,
-   "centrality": "peripheral",
-   "confidence": "low",
-   "evidence": "abstract"
   },
   {
    "title": "StreamPI: a stream-parallel programming extension for object-oriented programming languages",
@@ -391,6 +440,19 @@
    "cited_by": 0,
    "centrality": "peripheral",
    "confidence": "medium",
+   "evidence": "fulltext"
+  },
+  {
+   "title": "Stream parallelism with ordered data constraints on multi-core systems",
+   "function": "supports-claim",
+   "split": "detailed",
+   "year": 2018,
+   "venue": "The Journal of Supercomputing",
+   "authors": "Dalvan Griebler, Renato B. Hoffmann, Marco Danelutto et al.",
+   "url": "https://doi.org/10.1007/s11227-018-2482-7",
+   "cited_by": 28,
+   "centrality": "peripheral",
+   "confidence": "high",
    "evidence": "fulltext"
   },
   {
@@ -526,6 +588,19 @@
    "evidence": "fulltext"
   },
   {
+   "title": "A Survey on Parallel Architectures and Programming Models",
+   "function": "exemplifies",
+   "split": "passing",
+   "year": 2020,
+   "venue": "International Convention on Information and Communication Technology, Electronics and Microelectronics",
+   "authors": "Branimir Pervan, Josip Knezović",
+   "url": "https://doi.org/10.23919/mipro48935.2020.9245341",
+   "cited_by": 6,
+   "centrality": "peripheral",
+   "confidence": "medium",
+   "evidence": "fulltext"
+  },
+  {
    "title": "High-Level and Productive Stream Parallelism for Dedup, Ferret, and Bzip2",
    "function": "exemplifies",
    "split": "passing",
@@ -607,6 +682,19 @@
    "evidence": "fulltext"
   },
   {
+   "title": "Data Flow Implementation in Software and Hardware",
+   "function": "exemplifies",
+   "split": "passing",
+   "year": 2012,
+   "venue": "Springer eBooks",
+   "authors": "Patrick R. Schaumont",
+   "url": "https://doi.org/10.1007/978-1-4614-3737-6_3",
+   "cited_by": 1,
+   "centrality": "peripheral",
+   "confidence": "high",
+   "evidence": "fulltext"
+  },
+  {
    "title": "Scheduling streaming applications on a complex multicore platform",
    "function": "exemplifies",
    "split": "passing",
@@ -617,6 +705,19 @@
    "cited_by": 2,
    "centrality": "peripheral",
    "confidence": "medium",
+   "evidence": "fulltext"
+  },
+  {
+   "title": "Data Flow Modeling and Implementation",
+   "function": "exemplifies",
+   "split": "passing",
+   "year": 2010,
+   "venue": "Springer eBooks",
+   "authors": "Patrick R. Schaumont",
+   "url": "https://doi.org/10.1007/978-1-4419-6000-9_2",
+   "cited_by": 0,
+   "centrality": "peripheral",
+   "confidence": "high",
    "evidence": "fulltext"
   },
   {
@@ -760,6 +861,19 @@
    "evidence": "contexts"
   },
   {
+   "title": "Static Sessional Dataflow",
+   "function": "detailed-citation",
+   "split": "detailed",
+   "year": 2012,
+   "venue": "Lecture notes in computer science",
+   "authors": "Dominic Duggan, Jianhua Yao",
+   "url": "https://doi.org/10.1007/978-3-642-31057-7_22",
+   "cited_by": 2,
+   "centrality": "peripheral",
+   "confidence": "high",
+   "evidence": "fulltext"
+  },
+  {
    "title": "A Generalized Streaming Model for Concurrent Computing",
    "function": "detailed-citation",
    "split": "detailed",
@@ -822,6 +936,19 @@
    "evidence": "fulltext"
   },
   {
+   "title": "Mapping stream programs onto multicore platforms by local search and genetic algorithm",
+   "function": "passing-citation",
+   "split": "passing",
+   "year": 2016,
+   "venue": "Computer Languages",
+   "authors": "Sardar M. Farhad, Muhammad Ali Nayeem, Md. Khaledur Rahman et al.",
+   "url": "https://doi.org/10.1016/j.cl.2016.08.007",
+   "cited_by": 3,
+   "centrality": "peripheral",
+   "confidence": "high",
+   "evidence": "fulltext"
+  },
+  {
    "title": "Semantic-Preserving Transformations for Stream Program Orchestration on Multicore Architectures",
    "function": "passing-citation",
    "split": "passing",
@@ -846,6 +973,19 @@
    "centrality": "peripheral",
    "confidence": "low",
    "evidence": "contexts"
+  },
+  {
+   "title": "From software extensions to product lines of dataflow programs",
+   "function": "passing-citation",
+   "split": "passing",
+   "year": 2015,
+   "venue": "Software & Systems Modeling",
+   "authors": "Rui C. Gonçalves, Don S. Batory, João L. Sobral et al.",
+   "url": "https://doi.org/10.1007/s10270-015-0495-8",
+   "cited_by": 4,
+   "centrality": "peripheral",
+   "confidence": "high",
+   "evidence": "fulltext"
   },
   {
    "title": "ReFlO: an interactive tool for pipe-and-filter domain specification and program generation",
@@ -874,6 +1014,48 @@
    "evidence": "contexts"
   },
   {
+   "title": "Setting the Stage",
+   "function": "passing-citation",
+   "split": "passing",
+   "year": 2013,
+   "venue": "Embedded systems",
+   "authors": "Orlando Moreira, Henk Corporaal",
+   "url": "https://doi.org/10.1007/978-3-319-01246-9_1",
+   "cited_by": 0,
+   "centrality": "peripheral",
+   "confidence": "low",
+   "evidence": "fulltext"
+  },
+  {
+   "title": "Finite State Machine with Datapath",
+   "function": "passing-citation",
+   "split": "passing",
+   "year": 2012,
+   "venue": "Springer eBooks",
+   "authors": "Patrick R. Schaumont",
+   "url": "https://doi.org/10.1007/978-1-4614-3737-6_5",
+   "cited_by": 0,
+   "centrality": "peripheral",
+   "confidence": "low",
+   "flags": [
+    "polluted-contexts"
+   ],
+   "evidence": "fulltext"
+  },
+  {
+   "title": "General-Purpose Embedded Cores",
+   "function": "passing-citation",
+   "split": "passing",
+   "year": 2012,
+   "venue": "Springer eBooks",
+   "authors": "Patrick R. Schaumont",
+   "url": "https://doi.org/10.1007/978-1-4614-3737-6_7",
+   "cited_by": 0,
+   "centrality": "peripheral",
+   "confidence": "low",
+   "evidence": "fulltext"
+  },
+  {
    "title": "Improved static data-flow model for TDM scheduler",
    "function": "passing-citation",
    "split": "passing",
@@ -884,6 +1066,58 @@
    "cited_by": 3,
    "centrality": "peripheral",
    "confidence": "high",
+   "evidence": "fulltext"
+  },
+  {
+   "title": "Microprocessor Interfaces",
+   "function": "passing-citation",
+   "split": "passing",
+   "year": 2012,
+   "venue": "Springer eBooks",
+   "authors": "Patrick R. Schaumont",
+   "url": "https://doi.org/10.1007/978-1-4614-3737-6_11",
+   "cited_by": 0,
+   "centrality": "peripheral",
+   "confidence": "low",
+   "evidence": "fulltext"
+  },
+  {
+   "title": "Microprogrammed Architectures",
+   "function": "passing-citation",
+   "split": "passing",
+   "year": 2012,
+   "venue": "Springer eBooks",
+   "authors": "Patrick R. Schaumont",
+   "url": "https://doi.org/10.1007/978-1-4614-3737-6_6",
+   "cited_by": 0,
+   "centrality": "peripheral",
+   "confidence": "low",
+   "evidence": "fulltext"
+  },
+  {
+   "title": "On-Chip Busses",
+   "function": "passing-citation",
+   "split": "passing",
+   "year": 2012,
+   "venue": "Springer eBooks",
+   "authors": "Patrick R. Schaumont",
+   "url": "https://doi.org/10.1007/978-1-4614-3737-6_10",
+   "cited_by": 0,
+   "centrality": "peripheral",
+   "confidence": "low",
+   "evidence": "fulltext"
+  },
+  {
+   "title": "Principles of Hardware/Software Communication",
+   "function": "passing-citation",
+   "split": "passing",
+   "year": 2012,
+   "venue": "Springer eBooks",
+   "authors": "Patrick R. Schaumont",
+   "url": "https://doi.org/10.1007/978-1-4614-3737-6_9",
+   "cited_by": 0,
+   "centrality": "peripheral",
+   "confidence": "low",
    "evidence": "fulltext"
   },
   {
@@ -978,6 +1212,20 @@
    "evidence": "fulltext"
   },
   {
+   "title": "Three Cases and Qualitative Thematic Analysis",
+   "function": "unknown",
+   "split": null,
+   "year": 2022,
+   "venue": "Governing China in the 21st century",
+   "authors": "Yi‐Hong Liu",
+   "url": "https://doi.org/10.1007/978-981-16-7763-2_3",
+   "cited_by": 0,
+   "flags": [
+    "polluted-contexts"
+   ],
+   "evidence": "fulltext"
+  },
+  {
    "title": "RA-LPEL: A Resource-Aware Light-Weight Parallel Execution Layer for Reactive Stream Processing Networks on The SCC Many-core Tiled Architecture",
    "function": "unknown",
    "split": null,
@@ -1046,6 +1294,76 @@
    "evidence": "abstract"
   },
   {
+   "title": "AES Co-processor",
+   "function": "unknown",
+   "split": null,
+   "year": 2012,
+   "venue": "Springer eBooks",
+   "authors": "Patrick R. Schaumont",
+   "url": "https://doi.org/10.1007/978-1-4614-3737-6_14",
+   "cited_by": 0,
+   "flags": [
+    "polluted-contexts"
+   ],
+   "evidence": "fulltext"
+  },
+  {
+   "title": "Analysis of Control Flow and Data Flow",
+   "function": "unknown",
+   "split": null,
+   "year": 2012,
+   "venue": "Springer eBooks",
+   "authors": "Patrick R. Schaumont",
+   "url": "https://doi.org/10.1007/978-1-4614-3737-6_4",
+   "cited_by": 1,
+   "flags": [
+    "polluted-contexts"
+   ],
+   "evidence": "fulltext"
+  },
+  {
+   "title": "CORDIC Co-processor",
+   "function": "unknown",
+   "split": null,
+   "year": 2012,
+   "venue": "Springer eBooks",
+   "authors": "Patrick R. Schaumont",
+   "url": "https://doi.org/10.1007/978-1-4614-3737-6_15",
+   "cited_by": 0,
+   "flags": [
+    "polluted-contexts"
+   ],
+   "evidence": "fulltext"
+  },
+  {
+   "title": "Data Flow Modeling and Transformation",
+   "function": "unknown",
+   "split": null,
+   "year": 2012,
+   "venue": "Springer eBooks",
+   "authors": "Patrick R. Schaumont",
+   "url": "https://doi.org/10.1007/978-1-4614-3737-6_2",
+   "cited_by": 5,
+   "flags": [
+    "polluted-contexts"
+   ],
+   "evidence": "fulltext"
+  },
+  {
+   "title": "Hardware Interfaces",
+   "function": "unknown",
+   "split": null,
+   "year": 2012,
+   "venue": "Springer eBooks",
+   "authors": "Patrick R. Schaumont",
+   "url": "https://doi.org/10.1007/978-1-4614-3737-6_12",
+   "cited_by": 0,
+   "flags": [
+    "polluted-contexts"
+   ],
+   "evidence": "fulltext"
+  },
+  {
    "title": "Mapping streaming applications to OpenCL",
    "function": "unknown",
    "split": null,
@@ -1058,6 +1376,48 @@
     "polluted-contexts"
    ],
    "evidence": "abstract"
+  },
+  {
+   "title": "System on Chip",
+   "function": "unknown",
+   "split": null,
+   "year": 2012,
+   "venue": "Springer eBooks",
+   "authors": "Patrick R. Schaumont",
+   "url": "https://doi.org/10.1007/978-1-4614-3737-6_8",
+   "cited_by": 2,
+   "flags": [
+    "polluted-contexts"
+   ],
+   "evidence": "fulltext"
+  },
+  {
+   "title": "The Nature of Hardware and Software",
+   "function": "unknown",
+   "split": null,
+   "year": 2012,
+   "venue": "Springer eBooks",
+   "authors": "Patrick R. Schaumont",
+   "url": "https://doi.org/10.1007/978-1-4614-3737-6_1",
+   "cited_by": 6,
+   "flags": [
+    "polluted-contexts"
+   ],
+   "evidence": "fulltext"
+  },
+  {
+   "title": "Trivium Crypto-Coprocessor",
+   "function": "unknown",
+   "split": null,
+   "year": 2012,
+   "venue": "Springer eBooks",
+   "authors": "Patrick R. Schaumont",
+   "url": "https://doi.org/10.1007/978-1-4614-3737-6_13",
+   "cited_by": 0,
+   "flags": [
+    "polluted-contexts"
+   ],
+   "evidence": "fulltext"
   },
   {
    "title": "Memory-aware algorithms : from multicores to large scale platforms",
@@ -1146,292 +1506,6 @@
    "venue": "Springer eBooks",
    "authors": "Yi‐Hong Liu",
    "url": "https://doi.org/10.1007/978-981-19-5807-6_3",
-   "cited_by": 0,
-   "evidence": "title_only"
-  },
-  {
-   "title": "Three Cases and Qualitative Thematic Analysis",
-   "function": "unclassified",
-   "split": null,
-   "year": 2022,
-   "venue": "Governing China in the 21st century",
-   "authors": "Yi‐Hong Liu",
-   "url": "https://doi.org/10.1007/978-981-16-7763-2_3",
-   "cited_by": 0,
-   "evidence": "title_only"
-  },
-  {
-   "title": "Stream parallelism with ordered data constraints on multi-core systems",
-   "function": "unclassified",
-   "split": null,
-   "year": 2018,
-   "venue": "The Journal of Supercomputing",
-   "authors": "Dalvan Griebler, Renato B. Hoffmann, Marco Danelutto et al.",
-   "url": "https://doi.org/10.1007/s11227-018-2482-7",
-   "cited_by": 28,
-   "evidence": "title_only"
-  },
-  {
-   "title": "Mapping stream programs onto multicore platforms by local search and genetic algorithm",
-   "function": "unclassified",
-   "split": null,
-   "year": 2016,
-   "venue": "Computer Languages",
-   "authors": "Sardar M. Farhad, Muhammad Ali Nayeem, Md. Khaledur Rahman et al.",
-   "url": "https://doi.org/10.1016/j.cl.2016.08.007",
-   "cited_by": 3,
-   "evidence": "title_only"
-  },
-  {
-   "title": "Throughput-Driven Parallel Embedded Software Synthesis from Synchronous Dataflow Models: Caveats and Remedies",
-   "function": "unclassified",
-   "split": null,
-   "year": 2016,
-   "venue": "Springer eBooks",
-   "authors": "Matin Hashemi, Kamyar Mirzazad Barijough, Soheil Ghiasi",
-   "url": "https://doi.org/10.1007/978-3-319-47307-9_4",
-   "cited_by": 0,
-   "evidence": "title_only"
-  },
-  {
-   "title": "From software extensions to product lines of dataflow programs",
-   "function": "unclassified",
-   "split": null,
-   "year": 2015,
-   "venue": "Software & Systems Modeling",
-   "authors": "Rui C. Gonçalves, Don S. Batory, João L. Sobral et al.",
-   "url": "https://doi.org/10.1007/s10270-015-0495-8",
-   "cited_by": 4,
-   "evidence": "title_only"
-  },
-  {
-   "title": "A system-level FPGA design methodology for video applications with weakly-programmable hardware components",
-   "function": "unclassified",
-   "split": null,
-   "year": 2014,
-   "venue": "Journal of Real-Time Image Processing",
-   "authors": "Henning Sahlbach, Daniel Thiele, Rolf Ernst",
-   "url": "https://doi.org/10.1007/s11554-014-0403-4",
-   "cited_by": 10,
-   "evidence": "title_only"
-  },
-  {
-   "title": "Setting the Stage",
-   "function": "unclassified",
-   "split": null,
-   "year": 2013,
-   "venue": "Embedded systems",
-   "authors": "Orlando Moreira, Henk Corporaal",
-   "url": "https://doi.org/10.1007/978-3-319-01246-9_1",
-   "cited_by": 0,
-   "evidence": "title_only"
-  },
-  {
-   "title": "Software Framework",
-   "function": "unclassified",
-   "split": null,
-   "year": 2013,
-   "venue": "Embedded systems",
-   "authors": "Orlando Moreira, Henk Corporaal",
-   "url": "https://doi.org/10.1007/978-3-319-01246-9_2",
-   "cited_by": 0,
-   "evidence": "title_only"
-  },
-  {
-   "title": "The Shape of Things to Run",
-   "function": "unclassified",
-   "split": null,
-   "year": 2013,
-   "venue": "Lecture notes in computer science",
-   "authors": "Josh Auerbach, Dave F. Bacon, Perry Cheng et al.",
-   "url": "https://doi.org/10.1007/978-3-642-39038-8_28",
-   "cited_by": 1,
-   "evidence": "title_only"
-  },
-  {
-   "title": "AES Co-processor",
-   "function": "unclassified",
-   "split": null,
-   "year": 2012,
-   "venue": "Springer eBooks",
-   "authors": "Patrick R. Schaumont",
-   "url": "https://doi.org/10.1007/978-1-4614-3737-6_14",
-   "cited_by": 0,
-   "evidence": "title_only"
-  },
-  {
-   "title": "Analysis of Control Flow and Data Flow",
-   "function": "unclassified",
-   "split": null,
-   "year": 2012,
-   "venue": "Springer eBooks",
-   "authors": "Patrick R. Schaumont",
-   "url": "https://doi.org/10.1007/978-1-4614-3737-6_4",
-   "cited_by": 1,
-   "evidence": "title_only"
-  },
-  {
-   "title": "CORDIC Co-processor",
-   "function": "unclassified",
-   "split": null,
-   "year": 2012,
-   "venue": "Springer eBooks",
-   "authors": "Patrick R. Schaumont",
-   "url": "https://doi.org/10.1007/978-1-4614-3737-6_15",
-   "cited_by": 0,
-   "evidence": "title_only"
-  },
-  {
-   "title": "Data Flow Implementation in Software and Hardware",
-   "function": "unclassified",
-   "split": null,
-   "year": 2012,
-   "venue": "Springer eBooks",
-   "authors": "Patrick R. Schaumont",
-   "url": "https://doi.org/10.1007/978-1-4614-3737-6_3",
-   "cited_by": 1,
-   "evidence": "title_only"
-  },
-  {
-   "title": "Data Flow Modeling and Transformation",
-   "function": "unclassified",
-   "split": null,
-   "year": 2012,
-   "venue": "Springer eBooks",
-   "authors": "Patrick R. Schaumont",
-   "url": "https://doi.org/10.1007/978-1-4614-3737-6_2",
-   "cited_by": 5,
-   "evidence": "title_only"
-  },
-  {
-   "title": "Finite State Machine with Datapath",
-   "function": "unclassified",
-   "split": null,
-   "year": 2012,
-   "venue": "Springer eBooks",
-   "authors": "Patrick R. Schaumont",
-   "url": "https://doi.org/10.1007/978-1-4614-3737-6_5",
-   "cited_by": 0,
-   "evidence": "title_only"
-  },
-  {
-   "title": "General-Purpose Embedded Cores",
-   "function": "unclassified",
-   "split": null,
-   "year": 2012,
-   "venue": "Springer eBooks",
-   "authors": "Patrick R. Schaumont",
-   "url": "https://doi.org/10.1007/978-1-4614-3737-6_7",
-   "cited_by": 0,
-   "evidence": "title_only"
-  },
-  {
-   "title": "Hardware Interfaces",
-   "function": "unclassified",
-   "split": null,
-   "year": 2012,
-   "venue": "Springer eBooks",
-   "authors": "Patrick R. Schaumont",
-   "url": "https://doi.org/10.1007/978-1-4614-3737-6_12",
-   "cited_by": 0,
-   "evidence": "title_only"
-  },
-  {
-   "title": "Microprocessor Interfaces",
-   "function": "unclassified",
-   "split": null,
-   "year": 2012,
-   "venue": "Springer eBooks",
-   "authors": "Patrick R. Schaumont",
-   "url": "https://doi.org/10.1007/978-1-4614-3737-6_11",
-   "cited_by": 0,
-   "evidence": "title_only"
-  },
-  {
-   "title": "Microprogrammed Architectures",
-   "function": "unclassified",
-   "split": null,
-   "year": 2012,
-   "venue": "Springer eBooks",
-   "authors": "Patrick R. Schaumont",
-   "url": "https://doi.org/10.1007/978-1-4614-3737-6_6",
-   "cited_by": 0,
-   "evidence": "title_only"
-  },
-  {
-   "title": "On-Chip Busses",
-   "function": "unclassified",
-   "split": null,
-   "year": 2012,
-   "venue": "Springer eBooks",
-   "authors": "Patrick R. Schaumont",
-   "url": "https://doi.org/10.1007/978-1-4614-3737-6_10",
-   "cited_by": 0,
-   "evidence": "title_only"
-  },
-  {
-   "title": "Principles of Hardware/Software Communication",
-   "function": "unclassified",
-   "split": null,
-   "year": 2012,
-   "venue": "Springer eBooks",
-   "authors": "Patrick R. Schaumont",
-   "url": "https://doi.org/10.1007/978-1-4614-3737-6_9",
-   "cited_by": 0,
-   "evidence": "title_only"
-  },
-  {
-   "title": "Static Sessional Dataflow",
-   "function": "unclassified",
-   "split": null,
-   "year": 2012,
-   "venue": "Lecture notes in computer science",
-   "authors": "Dominic Duggan, Jianhua Yao",
-   "url": "https://doi.org/10.1007/978-3-642-31057-7_22",
-   "cited_by": 2,
-   "evidence": "title_only"
-  },
-  {
-   "title": "System on Chip",
-   "function": "unclassified",
-   "split": null,
-   "year": 2012,
-   "venue": "Springer eBooks",
-   "authors": "Patrick R. Schaumont",
-   "url": "https://doi.org/10.1007/978-1-4614-3737-6_8",
-   "cited_by": 2,
-   "evidence": "title_only"
-  },
-  {
-   "title": "The Nature of Hardware and Software",
-   "function": "unclassified",
-   "split": null,
-   "year": 2012,
-   "venue": "Springer eBooks",
-   "authors": "Patrick R. Schaumont",
-   "url": "https://doi.org/10.1007/978-1-4614-3737-6_1",
-   "cited_by": 6,
-   "evidence": "title_only"
-  },
-  {
-   "title": "Trivium Crypto-Coprocessor",
-   "function": "unclassified",
-   "split": null,
-   "year": 2012,
-   "venue": "Springer eBooks",
-   "authors": "Patrick R. Schaumont",
-   "url": "https://doi.org/10.1007/978-1-4614-3737-6_13",
-   "cited_by": 0,
-   "evidence": "title_only"
-  },
-  {
-   "title": "Data Flow Modeling and Implementation",
-   "function": "unclassified",
-   "split": null,
-   "year": 2010,
-   "venue": "Springer eBooks",
-   "authors": "Patrick R. Schaumont",
-   "url": "https://doi.org/10.1007/978-1-4419-6000-9_2",
    "cited_by": 0,
    "evidence": "title_only"
   },

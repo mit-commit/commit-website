@@ -1,13 +1,13 @@
 {
  "schema": 1,
  "key": "stephenson:pldi:2003",
- "generated": "2026-11-28",
+ "generated": "2026-11-29",
  "codebook": "0.2",
  "counts": {
   "records_raw": 356,
   "works": 341,
   "commit": 4,
-  "judged": 275,
+  "judged": 276,
   "gscholar": null
  },
  "citations": [
@@ -958,19 +958,6 @@
    "centrality": "peripheral",
    "confidence": "low",
    "evidence": "abstract"
-  },
-  {
-   "title": "Uncovering the performance bottleneck of modern HPC processor with static code analyzer: a case study on Kunpeng 920",
-   "function": "exemplifies",
-   "split": "passing",
-   "year": 2023,
-   "venue": "CCF Transactions on High Performance Computing",
-   "authors": "Shaojie Tan, Qingcai Jiang, Zhenwei Cao et al.",
-   "url": "https://doi.org/10.1007/s42514-023-00160-0",
-   "cited_by": 9,
-   "centrality": "peripheral",
-   "confidence": "high",
-   "evidence": "contexts"
   },
   {
    "title": "Automating reinforcement learning architecture design for code optimization",
@@ -2302,6 +2289,19 @@
    "evidence": "contexts"
   },
   {
+   "title": "Uncovering the performance bottleneck of modern HPC processor with static code analyzer: a case study on Kunpeng 920",
+   "function": "passing-citation",
+   "split": "passing",
+   "year": 2023,
+   "venue": "CCF Transactions on High Performance Computing",
+   "authors": "Shaojie Tan, Qingcai Jiang, Zhenwei Cao et al.",
+   "url": "https://doi.org/10.1007/s42514-023-00160-0",
+   "cited_by": 9,
+   "centrality": "peripheral",
+   "confidence": "high",
+   "evidence": "fulltext"
+  },
+  {
    "title": "A Parametric Microarchitecture Model for Accurate Basic Block Throughput Prediction on Recent Intel CPUs",
    "function": "passing-citation",
    "split": "passing",
@@ -2528,6 +2528,19 @@
    "centrality": "peripheral",
    "confidence": "high",
    "evidence": "contexts"
+  },
+  {
+   "title": "An efficient tile size selection model based on machine learning",
+   "function": "passing-citation",
+   "split": "passing",
+   "year": 2018,
+   "venue": "Journal of Parallel and Distributed Computing",
+   "authors": "Song Liu, Yuanzhen Cui, Qing Jiang et al.",
+   "url": "https://doi.org/10.1016/j.jpdc.2018.06.005",
+   "cited_by": 17,
+   "centrality": "peripheral",
+   "confidence": "high",
+   "evidence": "fulltext"
   },
   {
    "title": "Combining Software Cache Partitioning and Loop Tiling for Effective Shared Cache Management",
@@ -4040,17 +4053,6 @@
    "authors": "A. H. Ashouri",
    "url": "https://www.semanticscholar.org/paper/8f914d9ed223489795b415d754fdb7181e12bf17",
    "cited_by": 1,
-   "evidence": "title_only"
-  },
-  {
-   "title": "An efficient tile size selection model based on machine learning",
-   "function": "unclassified",
-   "split": null,
-   "year": 2018,
-   "venue": "Journal of Parallel and Distributed Computing",
-   "authors": "Song Liu, Yuanzhen Cui, Qing Jiang et al.",
-   "url": "https://doi.org/10.1016/j.jpdc.2018.06.005",
-   "cited_by": 17,
    "evidence": "title_only"
   },
   {

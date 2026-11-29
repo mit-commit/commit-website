@@ -1,31 +1,28 @@
 {
  "schema": 1,
  "key": "larsen:lcs-tm:2001",
- "generated": "2026-11-28",
+ "generated": "2026-11-29",
  "codebook": "0.2",
  "counts": {
   "records_raw": 11,
   "works": 11,
   "commit": 0,
-  "judged": 7,
+  "judged": 8,
   "gscholar": null
  },
  "citations": [
   {
-   "title": "Compiler optimizations for processors with SIMD instructions",
-   "function": "positions",
+   "title": "Vectorization past dependent branches through speculation",
+   "function": "adopts-idea",
    "split": "detailed",
-   "year": 2006,
-   "venue": "Software Practice and Experience",
-   "authors": "Ivan Pryanishnikov, Andreas Krall, Nigel Horspool",
-   "url": "https://doi.org/10.1002/spe.751",
-   "cited_by": 11,
-   "centrality": "engaged",
-   "confidence": "medium",
-   "secondary": [
-    "adopts-idea"
-   ],
-   "evidence": "abstract"
+   "year": 2013,
+   "venue": "International Conference on Parallel Architectures and Compilation Techniques",
+   "authors": "Majedul Haque Sujon, R. Clint Whaley, Qing Yi",
+   "url": "https://doi.org/10.5555/2523721.2523769",
+   "cited_by": 12,
+   "centrality": "peripheral",
+   "confidence": "high",
+   "evidence": "fulltext"
   },
   {
    "title": "Empirically Tuning HPC Kernels with iFKO",
@@ -51,6 +48,25 @@
    "cited_by": 36,
    "centrality": "peripheral",
    "confidence": "high",
+   "evidence": "fulltext"
+  },
+  {
+   "title": "Compiler optimizations for processors with SIMD instructions",
+   "function": "supports-claim",
+   "split": "detailed",
+   "year": 2006,
+   "venue": "Software Practice and Experience",
+   "authors": "Ivan Pryanishnikov, Andreas Krall, Nigel Horspool",
+   "url": "https://doi.org/10.1002/spe.751",
+   "cited_by": 11,
+   "centrality": "peripheral",
+   "confidence": "medium",
+   "secondary": [
+    "detailed-citation"
+   ],
+   "flags": [
+    "own-group"
+   ],
    "evidence": "fulltext"
   },
   {
@@ -104,20 +120,6 @@
    "centrality": "peripheral",
    "confidence": "high",
    "evidence": "fulltext"
-  },
-  {
-   "title": "Vectorization past dependent branches through speculation",
-   "function": "unknown",
-   "split": null,
-   "year": 2013,
-   "venue": "International Conference on Parallel Architectures and Compilation Techniques",
-   "authors": "Majedul Haque Sujon, R. Clint Whaley, Qing Yi",
-   "url": "https://doi.org/10.5555/2523721.2523769",
-   "cited_by": 12,
-   "flags": [
-    "polluted-contexts"
-   ],
-   "evidence": "abstract"
   },
   {
    "title": "The New C Standard (Excerpted material) An Economic and Cultural Commentary",

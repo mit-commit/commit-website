@@ -1,13 +1,13 @@
 {
  "schema": 1,
  "key": "hall:lcpc:1995",
- "generated": "2026-11-28",
+ "generated": "2026-11-29",
  "codebook": "0.2",
  "counts": {
   "records_raw": 81,
-  "works": 72,
+  "works": 71,
   "commit": 3,
-  "judged": 58,
+  "judged": 57,
   "gscholar": null
  },
  "citations": [
@@ -204,6 +204,22 @@
     "own-group"
    ],
    "evidence": "contexts"
+  },
+  {
+   "title": "Polynomial Time Array Dataflow Analysis",
+   "function": "positions",
+   "split": "detailed",
+   "year": 2003,
+   "venue": "Lecture notes in computer science",
+   "authors": "Robert Seater, David Wonnacott",
+   "url": "https://doi.org/10.1007/3-540-35767-x_27",
+   "cited_by": 6,
+   "centrality": "engaged",
+   "confidence": "high",
+   "secondary": [
+    "detailed-citation"
+   ],
+   "evidence": "fulltext"
   },
   {
    "title": "Efficient interprocedural array data-flow analysis for automatic program parallelization",
@@ -486,19 +502,6 @@
    "evidence": "fulltext"
   },
   {
-   "title": "Polynomial Time Array Dataflow Analysis",
-   "function": "detailed-citation",
-   "split": "detailed",
-   "year": 2003,
-   "venue": "Lecture notes in computer science",
-   "authors": "Robert Seater, David Wonnacott",
-   "url": "https://doi.org/10.1007/3-540-35767-x_27",
-   "cited_by": 6,
-   "centrality": "peripheral",
-   "confidence": "high",
-   "evidence": "contexts"
-  },
-  {
    "title": "Interprocedural Analysis Based on Guarded Array Regions",
    "function": "detailed-citation",
    "split": "detailed",
@@ -554,7 +557,7 @@
    "cited_by": 3,
    "centrality": "peripheral",
    "confidence": "low",
-   "evidence": "abstract"
+   "evidence": "fulltext"
   },
   {
    "title": "Probabilistic and Statistical Analysis of Perforated Patterns",
@@ -834,18 +837,6 @@
    "year": 1996,
    "authors": "MODELINGGregory R. Carmichael, Adrian Sandu, F. Potra et al.",
    "url": "https://www.semanticscholar.org/paper/f50d7f734ea7165253cff2645b78b32eb94aa2e4",
-   "cited_by": 0,
-   "centrality": "peripheral",
-   "confidence": "medium",
-   "evidence": "contexts"
-  },
-  {
-   "title": "A DISSERTATION SUBMITTED TO THE DEPARTMENT OF MECHANICAL ENGINEERING AND THE COMMITTEE ON GRADUATE STUDIES OF STANFORD UNIVERSITY IN PARTIAL FULFILLMENT OF THE REQUIREMENTS FOR THE DEGREE OF DOCTOR OF PHILOSOPHY",
-   "function": "passing-citation",
-   "split": "passing",
-   "year": 1995,
-   "authors": "Ming-Ju Edward Lee, W. Dally, Mark Horowitz",
-   "url": "https://www.semanticscholar.org/paper/e6c217e459f051042596700a5cc1d4aa4d85ba5e",
    "cited_by": 0,
    "centrality": "peripheral",
    "confidence": "medium",

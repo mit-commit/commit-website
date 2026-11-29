@@ -1,13 +1,13 @@
 {
  "schema": 1,
  "key": "ansel:pact:2014",
- "generated": "2026-11-28",
+ "generated": "2026-11-29",
  "codebook": "0.2",
  "counts": {
   "records_raw": 899,
   "works": 816,
   "commit": 21,
-  "judged": 717,
+  "judged": 718,
   "gscholar": null
  },
  "citations": [
@@ -1558,6 +1558,19 @@
    "flags": [
     "own-group"
    ],
+   "evidence": "fulltext"
+  },
+  {
+   "title": "Accuracy-aware optimization of approximate programs",
+   "function": "uses-tool",
+   "split": "detailed",
+   "year": 2015,
+   "venue": "DSpace@MIT (Massachusetts Institute of Technology)",
+   "authors": "Saša Misailovíc",
+   "url": "https://doi.org/10.5555/2830689.2830696",
+   "cited_by": 3,
+   "centrality": "core",
+   "confidence": "low",
    "evidence": "fulltext"
   },
   {
@@ -10649,17 +10662,6 @@
    "flags": [
     "polluted-contexts"
    ],
-   "evidence": "abstract"
-  },
-  {
-   "title": "Accuracy-aware optimization of approximate programs",
-   "function": "unknown",
-   "split": null,
-   "year": 2015,
-   "venue": "DSpace@MIT (Massachusetts Institute of Technology)",
-   "authors": "Saša Misailovíc",
-   "url": "https://doi.org/10.5555/2830689.2830696",
-   "cited_by": 3,
    "evidence": "abstract"
   },
   {

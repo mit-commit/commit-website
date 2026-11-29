@@ -1,13 +1,13 @@
 {
  "schema": 1,
  "key": "maydan:lcpc:1992",
- "generated": "2026-11-28",
+ "generated": "2026-11-29",
  "codebook": "0.2",
  "counts": {
   "records_raw": 75,
-  "works": 68,
+  "works": 67,
   "commit": 6,
-  "judged": 53,
+  "judged": 52,
   "gscholar": null
  },
  "citations": [
@@ -329,18 +329,6 @@
    "centrality": "peripheral",
    "confidence": "high",
    "evidence": "fulltext"
-  },
-  {
-   "title": "A DISSERTATION SUBMITTED TO THE DEPARTMENT OF MECHANICAL ENGINEERING AND THE COMMITTEE ON GRADUATE STUDIES OF STANFORD UNIVERSITY IN PARTIAL FULFILLMENT OF THE REQUIREMENTS FOR THE DEGREE OF DOCTOR OF PHILOSOPHY",
-   "function": "detailed-citation",
-   "split": "detailed",
-   "year": 1995,
-   "authors": "Ming-Ju Edward Lee, W. Dally, Mark Horowitz",
-   "url": "https://www.semanticscholar.org/paper/e6c217e459f051042596700a5cc1d4aa4d85ba5e",
-   "cited_by": 0,
-   "centrality": "peripheral",
-   "confidence": "high",
-   "evidence": "contexts"
   },
   {
    "title": "On data dependence analysis for compiling programs on distributed-memory machines (extended abstract)",

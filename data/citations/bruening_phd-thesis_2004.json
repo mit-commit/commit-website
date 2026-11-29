@@ -1,13 +1,13 @@
 {
  "schema": 1,
  "key": "bruening:phd-thesis:2004",
- "generated": "2026-11-28",
+ "generated": "2026-11-29",
  "codebook": "0.2",
  "counts": {
   "records_raw": 349,
   "works": 343,
   "commit": 7,
-  "judged": 272,
+  "judged": 294,
   "gscholar": null
  },
  "citations": [
@@ -70,6 +70,19 @@
    "secondary": [
     "exemplifies"
    ],
+   "evidence": "fulltext"
+  },
+  {
+   "title": "Smoke and Mirrors: Systematic OT Malware Elicitation",
+   "function": "uses-tool",
+   "split": "detailed",
+   "year": 2026,
+   "venue": "Lecture notes in computer science",
+   "authors": "Edward Chapman, Matthew Rodda, Timothy Hobson et al.",
+   "url": "https://doi.org/10.1007/978-3-032-42936-0_13",
+   "cited_by": 0,
+   "centrality": "core",
+   "confidence": "high",
    "evidence": "fulltext"
   },
   {
@@ -424,6 +437,19 @@
    "evidence": "fulltext"
   },
   {
+   "title": "CoPTA: Contiguous Pattern Speculating TLB Architecture",
+   "function": "uses-tool",
+   "split": "detailed",
+   "year": 2020,
+   "venue": "Lecture notes in computer science",
+   "authors": "Yichen Yang, Haojie Ye, Yuhan Chen et al.",
+   "url": "https://doi.org/10.1007/978-3-030-60939-9_5",
+   "cited_by": 2,
+   "centrality": "core",
+   "confidence": "high",
+   "evidence": "fulltext"
+  },
+  {
    "title": "DEFCON: Generating and Detecting Failure-prone Instruction Sequences via Stochastic Search",
    "function": "uses-tool",
    "split": "detailed",
@@ -673,6 +699,19 @@
    "evidence": "fulltext"
   },
   {
+   "title": "DynamoRIO-Based Malware Detection System under 10G Network Environment",
+   "function": "uses-tool",
+   "split": "detailed",
+   "year": 2014,
+   "venue": "Lecture notes in electrical engineering",
+   "authors": "Yongping Xiong, Shizhong Wu, Tao Zhang et al.",
+   "url": "https://doi.org/10.1007/978-3-662-45402-2_91",
+   "cited_by": 0,
+   "centrality": "core",
+   "confidence": "medium",
+   "evidence": "fulltext"
+  },
+  {
    "title": "Embracing heterogeneity with dynamic core boosting",
    "function": "uses-tool",
    "split": "detailed",
@@ -681,6 +720,19 @@
    "authors": "Hyoun Kyu Cho, Scott A. Mahlke",
    "url": "https://doi.org/10.1145/2597917.2597932",
    "cited_by": 4,
+   "centrality": "core",
+   "confidence": "high",
+   "evidence": "fulltext"
+  },
+  {
+   "title": "PaRV: Parallelizing Runtime Detection and Prevention of Concurrency Errors",
+   "function": "uses-tool",
+   "split": "detailed",
+   "year": 2013,
+   "venue": "Lecture notes in computer science",
+   "authors": "Ismail Kuru, Hassan Salehe Matar, Adrián Cristal et al.",
+   "url": "https://doi.org/10.1007/978-3-642-35632-2_6",
+   "cited_by": 2,
    "centrality": "core",
    "confidence": "high",
    "evidence": "fulltext"
@@ -928,6 +980,20 @@
    "centrality": "core",
    "confidence": "high",
    "evidence": "fulltext"
+  },
+  {
+   "title": "How to Do a Million Watchpoints: Efficient Debugging Using Dynamic Instrumentation",
+   "function": "uses-tool",
+   "split": "detailed",
+   "year": 2008,
+   "venue": "Springer eBooks",
+   "authors": "Qin Zhao, Rodric Rabbah, Saman P. Amarasinghe et al.",
+   "url": "https://doi.org/10.1007/978-3-540-78791-4_10",
+   "cited_by": 47,
+   "centrality": "core",
+   "confidence": "high",
+   "evidence": "fulltext",
+   "commit": true
   },
   {
    "title": "Investigating the utility of software semantics for host-based intrusion detection systems",
@@ -1184,6 +1250,22 @@
    "evidence": "fulltext"
   },
   {
+   "title": "A Static Instrumentation Method for ELF Binary",
+   "function": "baseline",
+   "split": "detailed",
+   "year": 2019,
+   "venue": "Advances in intelligent systems and computing",
+   "authors": "Wenchuan Yang, Yifei Wang, Baojiang Cui et al.",
+   "url": "https://doi.org/10.1007/978-3-030-22263-5_38",
+   "cited_by": 2,
+   "centrality": "engaged",
+   "confidence": "high",
+   "secondary": [
+    "exemplifies"
+   ],
+   "evidence": "fulltext"
+  },
+  {
    "title": "Performance Debugging Toolbox for Binaries : Sensitivity Analysis and Dependence Profiling",
    "function": "baseline",
    "split": "detailed",
@@ -1237,6 +1319,22 @@
    "authors": "Michael A. Laurenzano, Mustafa M. Tikir, Laura Carrington et al.",
    "url": "https://doi.org/10.1109/ispass.2010.5452024",
    "cited_by": 204,
+   "centrality": "engaged",
+   "confidence": "high",
+   "secondary": [
+    "positions"
+   ],
+   "evidence": "fulltext"
+  },
+  {
+   "title": "StarDBT: An Efficient Multi-platform Dynamic Binary Translation System",
+   "function": "baseline",
+   "split": "detailed",
+   "year": 2007,
+   "venue": "Lecture notes in computer science",
+   "authors": "Cheng Wang, Shiliang Hu, Ho-seop Kim et al.",
+   "url": "https://doi.org/10.1007/978-3-540-74309-5_3",
+   "cited_by": 52,
    "centrality": "engaged",
    "confidence": "high",
    "secondary": [
@@ -1406,20 +1504,20 @@
    "evidence": "fulltext"
   },
   {
-   "title": "A Survey of Software Dynamic Analysis Methods",
+   "title": "Hardware and Application Profiling Tools",
    "function": "surveys",
    "split": "detailed",
-   "year": 2024,
-   "venue": "Programming and Computer Software",
-   "authors": "В. В. Кулямин",
-   "url": "https://doi.org/10.1134/s0361768824010079",
-   "cited_by": 8,
-   "centrality": "peripheral",
-   "confidence": "low",
-   "flags": [
-    "polluted-contexts"
+   "year": 2014,
+   "venue": "Advances in computers",
+   "authors": "Tomislav Janjusic, Krishna M. Kavi",
+   "url": "https://doi.org/10.1016/b978-0-12-420232-0.00003-9",
+   "cited_by": 5,
+   "centrality": "engaged",
+   "confidence": "high",
+   "secondary": [
+    "exemplifies"
    ],
-   "evidence": "abstract"
+   "evidence": "fulltext"
   },
   {
    "title": "Runtime software adaptation: approaches and a programming tool",
@@ -1647,6 +1745,19 @@
    "evidence": "fulltext"
   },
   {
+   "title": "DBI-Assisted Behaviour Classification of Malicious Binary Applications",
+   "function": "exemplifies",
+   "split": "passing",
+   "year": 2026,
+   "venue": "Smart innovation, systems and technologies",
+   "authors": "Vlad Constantin Crăciun, Adrian Valentin Panaintescu, Mihai Leonte",
+   "url": "https://doi.org/10.1007/978-3-032-04878-3_2",
+   "cited_by": 0,
+   "centrality": "peripheral",
+   "confidence": "high",
+   "evidence": "fulltext"
+  },
+  {
    "title": "Low-Compilation-Cost Register Allocation in LLVM-Based Binary Translation",
    "function": "exemplifies",
    "split": "passing",
@@ -1654,6 +1765,19 @@
    "venue": "European Conference on Computer Systems",
    "authors": "Xiangwei Meng, Chen Gao, Wei Li et al.",
    "url": "https://doi.org/10.1145/3767295.3803591",
+   "cited_by": 0,
+   "centrality": "peripheral",
+   "confidence": "high",
+   "evidence": "fulltext"
+  },
+  {
+   "title": "MemBridge: Bridging the Static-Dynamic Semantic Gap in Memory Profiling via Variable-Centric Instrumentation",
+   "function": "exemplifies",
+   "split": "passing",
+   "year": 2026,
+   "venue": "Lecture notes in computer science",
+   "authors": "Wentao Feng, Shaowen Li, Ziyi Song et al.",
+   "url": "https://doi.org/10.1007/978-3-032-35248-4_5",
    "cited_by": 0,
    "centrality": "peripheral",
    "confidence": "high",
@@ -1725,6 +1849,19 @@
    "evidence": "fulltext"
   },
   {
+   "title": "The Residual Nondeterminism Gap in Forensic Record-and-Replay",
+   "function": "exemplifies",
+   "split": "passing",
+   "year": 2026,
+   "venue": "Lecture notes in computer science",
+   "authors": "Jason L. Wright, Thomas L. Baldwin",
+   "url": "https://doi.org/10.1007/978-3-032-35579-9_33",
+   "cited_by": 0,
+   "centrality": "peripheral",
+   "confidence": "high",
+   "evidence": "fulltext"
+  },
+  {
    "title": "ASC-Hook: Efficient System Call Interception for ARM",
    "function": "exemplifies",
    "split": "passing",
@@ -1764,6 +1901,45 @@
    "secondary": [
     "positions"
    ],
+   "evidence": "fulltext"
+  },
+  {
+   "title": "MCL-VD: Multi-modal contrastive learning with LoRA-enhanced GraphCodeBERT for effective vulnerability detection",
+   "function": "exemplifies",
+   "split": "passing",
+   "year": 2025,
+   "venue": "Automated Software Engineering",
+   "authors": "Yi Cao, Xiaolin Ju, Xiang Chen et al.",
+   "url": "https://doi.org/10.1007/s10515-025-00543-3",
+   "cited_by": 12,
+   "centrality": "peripheral",
+   "confidence": "high",
+   "evidence": "fulltext"
+  },
+  {
+   "title": "SIZALIZER: Multilevel Analysis Framework for Object Size Optimization",
+   "function": "exemplifies",
+   "split": "passing",
+   "year": 2025,
+   "venue": "Lecture notes in computer science",
+   "authors": "Andreas Hager-Clukas, Jonathan Schröter, Stefan Wallentowitz",
+   "url": "https://doi.org/10.1007/978-3-031-78377-7_8",
+   "cited_by": 4,
+   "centrality": "peripheral",
+   "confidence": "high",
+   "evidence": "fulltext"
+  },
+  {
+   "title": "A Survey of Software Dynamic Analysis Methods",
+   "function": "exemplifies",
+   "split": "passing",
+   "year": 2024,
+   "venue": "Programming and Computer Software",
+   "authors": "В. В. Кулямин",
+   "url": "https://doi.org/10.1134/s0361768824010079",
+   "cited_by": 8,
+   "centrality": "peripheral",
+   "confidence": "high",
    "evidence": "fulltext"
   },
   {
@@ -1832,6 +2008,19 @@
    "evidence": "fulltext"
   },
   {
+   "title": "CrossDBT: An LLVM-Based User-Level Dynamic Binary Translation Emulator",
+   "function": "exemplifies",
+   "split": "passing",
+   "year": 2022,
+   "venue": "Lecture notes in computer science",
+   "authors": "Wei Li, Xiaohui Luo, Yiran Zhang et al.",
+   "url": "https://doi.org/10.1007/978-3-031-12597-3_1",
+   "cited_by": 6,
+   "centrality": "peripheral",
+   "confidence": "high",
+   "evidence": "fulltext"
+  },
+  {
    "title": "Gadgets Splicing: Dynamic Binary Transformation for Precise Rewriting",
    "function": "exemplifies",
    "split": "passing",
@@ -1840,6 +2029,19 @@
    "authors": "Linan Tian, Yangyang Shi, Liwei Chen et al.",
    "url": "https://doi.org/10.1109/cgo53902.2022.9741259",
    "cited_by": 5,
+   "centrality": "peripheral",
+   "confidence": "high",
+   "evidence": "fulltext"
+  },
+  {
+   "title": "Root Causing MPI Workloads Imbalance Issues via Scalable MPI Critical Path Analysis",
+   "function": "exemplifies",
+   "split": "passing",
+   "year": 2022,
+   "venue": "Lecture notes in computer science",
+   "authors": "Artem Shatalin, Vitaly Slobodskoy, Maksim Fatin",
+   "url": "https://doi.org/10.1007/978-3-031-22941-1_37",
+   "cited_by": 1,
    "centrality": "peripheral",
    "confidence": "high",
    "evidence": "fulltext"
@@ -1973,6 +2175,19 @@
    "authors": "Marius Muench",
    "url": "https://doi.org/10.70675/717c7e9ez9179z46e4z9c0bz3fb1fb283bc6",
    "cited_by": 7,
+   "centrality": "peripheral",
+   "confidence": "high",
+   "evidence": "fulltext"
+  },
+  {
+   "title": "Next-Generation Intermediate Representations for Binary Code Analysis",
+   "function": "exemplifies",
+   "split": "passing",
+   "year": 2019,
+   "venue": "Programming and Computer Software",
+   "authors": "Mikhail Aleksandrovich Solovev, M. G. Bakulin, M. S. Gorbachev et al.",
+   "url": "https://doi.org/10.1134/s0361768819070107",
+   "cited_by": 4,
    "centrality": "peripheral",
    "confidence": "high",
    "evidence": "fulltext"
@@ -2228,6 +2443,19 @@
    "evidence": "fulltext"
   },
   {
+   "title": "IOPro: a parallel I/O profiling and visualization framework for high-performance storage systems",
+   "function": "exemplifies",
+   "split": "passing",
+   "year": 2014,
+   "venue": "The Journal of Supercomputing",
+   "authors": "Seong Jo Kim, Yuanrui Zhang, Seung Woo Son et al.",
+   "url": "https://doi.org/10.1007/s11227-014-1329-0",
+   "cited_by": 10,
+   "centrality": "peripheral",
+   "confidence": "high",
+   "evidence": "fulltext"
+  },
+  {
    "title": "DBIMAT: A Runtime Program Monitoring and Performance Analysis Tool Based on Dynamic Program Instrumentation Frameworks",
    "function": "exemplifies",
    "split": "passing",
@@ -2280,6 +2508,19 @@
    "evidence": "fulltext"
   },
   {
+   "title": "Predictive Taint Analysis for Extended Testing of Parallel Executions",
+   "function": "exemplifies",
+   "split": "passing",
+   "year": 2013,
+   "venue": "Lecture notes in computer science",
+   "authors": "Emmanuel Sifakis, Laurent Mounier",
+   "url": "https://doi.org/10.1007/978-3-319-03077-7_9",
+   "cited_by": 1,
+   "centrality": "peripheral",
+   "confidence": "high",
+   "evidence": "fulltext"
+  },
+  {
    "title": "A lightweight hybrid hardware/software approach for object-relative memory profiling",
    "function": "exemplifies",
    "split": "passing",
@@ -2302,8 +2543,8 @@
    "url": "https://openalex.org/W586615589",
    "cited_by": 2,
    "centrality": "peripheral",
-   "confidence": "low",
-   "evidence": "abstract"
+   "confidence": "high",
+   "evidence": "fulltext"
   },
   {
    "title": "Chrysalis analysis: incorporating synchronization arcs in dataflow-analysis-based parallel monitoring",
@@ -2565,6 +2806,19 @@
    "centrality": "peripheral",
    "confidence": "low",
    "evidence": "contexts"
+  },
+  {
+   "title": "Vectorizing divergent control flow with active-lane consolidation on long-vector architectures",
+   "function": "detailed-citation",
+   "split": "detailed",
+   "year": 2022,
+   "venue": "The Journal of Supercomputing",
+   "authors": "Wyatt Praharenka, David Pankratz, João P. L. de Carvalho et al.",
+   "url": "https://doi.org/10.1007/s11227-022-04359-w",
+   "cited_by": 2,
+   "centrality": "peripheral",
+   "confidence": "high",
+   "evidence": "fulltext"
   },
   {
    "title": "Automated Use-After-Free Detection and Exploit Mitigation: How Far Have We Gone?",
@@ -2963,6 +3217,19 @@
    "evidence": "fulltext"
   },
   {
+   "title": "Evolving scientific code adaptations with modularization frameworks",
+   "function": "passing-citation",
+   "split": "passing",
+   "year": 2023,
+   "venue": "Automated Software Engineering",
+   "authors": "Pilsung Kang",
+   "url": "https://doi.org/10.1007/s10515-023-00393-x",
+   "cited_by": 0,
+   "centrality": "peripheral",
+   "confidence": "high",
+   "evidence": "fulltext"
+  },
+  {
    "title": "Informed Memory Access Monitoring",
    "function": "passing-citation",
    "split": "passing",
@@ -3130,6 +3397,19 @@
    "evidence": "fulltext"
   },
   {
+   "title": "BinTrimmer: Towards Static Binary Debloating Through Abstract Interpretation",
+   "function": "passing-citation",
+   "split": "passing",
+   "year": 2019,
+   "venue": "Lecture notes in computer science",
+   "authors": "Nilo Redini, Ruoyu Wang, Aravind Machiry et al.",
+   "url": "https://doi.org/10.1007/978-3-030-22038-9_23",
+   "cited_by": 41,
+   "centrality": "peripheral",
+   "confidence": "high",
+   "evidence": "fulltext"
+  },
+  {
    "title": "Probabilistic Disassembly",
    "function": "passing-citation",
    "split": "passing",
@@ -3190,6 +3470,19 @@
    "authors": "Dong-Soo Ha, Wenhui Jin, Heekuck Oh",
    "url": "https://doi.org/10.1109/access.2018.2868411",
    "cited_by": 8,
+   "centrality": "peripheral",
+   "confidence": "high",
+   "evidence": "fulltext"
+  },
+  {
+   "title": "Static Binary Code Instrumentation for ARM Architecture",
+   "function": "passing-citation",
+   "split": "passing",
+   "year": 2018,
+   "venue": "Lecture notes in computer science",
+   "authors": "M.K. Ermakov",
+   "url": "https://doi.org/10.1007/978-3-319-74313-4_9",
+   "cited_by": 1,
    "centrality": "peripheral",
    "confidence": "high",
    "evidence": "fulltext"
@@ -3770,20 +4063,6 @@
    "evidence": "fulltext"
   },
   {
-   "title": "Next-Generation Intermediate Representations for Binary Code Analysis",
-   "function": "unknown",
-   "split": null,
-   "year": 2019,
-   "venue": "Programming and Computer Software",
-   "authors": "Mikhail Aleksandrovich Solovev, M. G. Bakulin, M. S. Gorbachev et al.",
-   "url": "https://doi.org/10.1134/s0361768819070107",
-   "cited_by": 4,
-   "flags": [
-    "polluted-contexts"
-   ],
-   "evidence": "abstract"
-  },
-  {
    "title": "Ramblr: Making Reassembly Great Again",
    "function": "unknown",
    "split": null,
@@ -4182,17 +4461,6 @@
    "evidence": "abstract"
   },
   {
-   "title": "DBI-Assisted Behaviour Classification of Malicious Binary Applications",
-   "function": "unclassified",
-   "split": null,
-   "year": 2026,
-   "venue": "Smart innovation, systems and technologies",
-   "authors": "Vlad Constantin Crăciun, Adrian Valentin Panaintescu, Mihai Leonte",
-   "url": "https://doi.org/10.1007/978-3-032-04878-3_2",
-   "cited_by": 0,
-   "evidence": "title_only"
-  },
-  {
    "title": "Execution-grounded synthesis and repair of translation rules for embedded ISAs",
    "function": "unclassified",
    "split": null,
@@ -4200,39 +4468,6 @@
    "venue": "Journal of Systems Architecture",
    "authors": "Guohao Wu, Huaijin Li, Mingyu Li et al.",
    "url": "https://doi.org/10.1016/j.sysarc.2026.103870",
-   "cited_by": 0,
-   "evidence": "title_only"
-  },
-  {
-   "title": "MemBridge: Bridging the Static-Dynamic Semantic Gap in Memory Profiling via Variable-Centric Instrumentation",
-   "function": "unclassified",
-   "split": null,
-   "year": 2026,
-   "venue": "Lecture notes in computer science",
-   "authors": "Wentao Feng, Shaowen Li, Ziyi Song et al.",
-   "url": "https://doi.org/10.1007/978-3-032-35248-4_5",
-   "cited_by": 0,
-   "evidence": "title_only"
-  },
-  {
-   "title": "Smoke and Mirrors: Systematic OT Malware Elicitation",
-   "function": "unclassified",
-   "split": null,
-   "year": 2026,
-   "venue": "Lecture notes in computer science",
-   "authors": "Edward Chapman, Matthew Rodda, Timothy Hobson et al.",
-   "url": "https://doi.org/10.1007/978-3-032-42936-0_13",
-   "cited_by": 0,
-   "evidence": "title_only"
-  },
-  {
-   "title": "The Residual Nondeterminism Gap in Forensic Record-and-Replay",
-   "function": "unclassified",
-   "split": null,
-   "year": 2026,
-   "venue": "Lecture notes in computer science",
-   "authors": "Jason L. Wright, Thomas L. Baldwin",
-   "url": "https://doi.org/10.1007/978-3-032-35579-9_33",
    "cited_by": 0,
    "evidence": "title_only"
   },
@@ -4248,28 +4483,6 @@
    "evidence": "title_only"
   },
   {
-   "title": "MCL-VD: Multi-modal contrastive learning with LoRA-enhanced GraphCodeBERT for effective vulnerability detection",
-   "function": "unclassified",
-   "split": null,
-   "year": 2025,
-   "venue": "Automated Software Engineering",
-   "authors": "Yi Cao, Xiaolin Ju, Xiang Chen et al.",
-   "url": "https://doi.org/10.1007/s10515-025-00543-3",
-   "cited_by": 12,
-   "evidence": "title_only"
-  },
-  {
-   "title": "SIZALIZER: Multilevel Analysis Framework for Object Size Optimization",
-   "function": "unclassified",
-   "split": null,
-   "year": 2025,
-   "venue": "Lecture notes in computer science",
-   "authors": "Andreas Hager-Clukas, Jonathan Schröter, Stefan Wallentowitz",
-   "url": "https://doi.org/10.1007/978-3-031-78377-7_8",
-   "cited_by": 4,
-   "evidence": "title_only"
-  },
-  {
    "title": "AugPersist: Automatically augmenting the persistence of coverage-based greybox fuzzing for persistent software",
    "function": "unclassified",
    "split": null,
@@ -4278,28 +4491,6 @@
    "authors": "Chiheng Wang, Jianshan Peng, Junhu Zhu et al.",
    "url": "https://doi.org/10.1016/j.cose.2024.104099",
    "cited_by": 0,
-   "evidence": "title_only"
-  },
-  {
-   "title": "Evolving scientific code adaptations with modularization frameworks",
-   "function": "unclassified",
-   "split": null,
-   "year": 2023,
-   "venue": "Automated Software Engineering",
-   "authors": "Pilsung Kang",
-   "url": "https://doi.org/10.1007/s10515-023-00393-x",
-   "cited_by": 0,
-   "evidence": "title_only"
-  },
-  {
-   "title": "CrossDBT: An LLVM-Based User-Level Dynamic Binary Translation Emulator",
-   "function": "unclassified",
-   "split": null,
-   "year": 2022,
-   "venue": "Lecture notes in computer science",
-   "authors": "Wei Li, Xiaohui Luo, Yiran Zhang et al.",
-   "url": "https://doi.org/10.1007/978-3-031-12597-3_1",
-   "cited_by": 6,
    "evidence": "title_only"
   },
   {
@@ -4314,28 +4505,6 @@
    "evidence": "title_only"
   },
   {
-   "title": "Root Causing MPI Workloads Imbalance Issues via Scalable MPI Critical Path Analysis",
-   "function": "unclassified",
-   "split": null,
-   "year": 2022,
-   "venue": "Lecture notes in computer science",
-   "authors": "Artem Shatalin, Vitaly Slobodskoy, Maksim Fatin",
-   "url": "https://doi.org/10.1007/978-3-031-22941-1_37",
-   "cited_by": 1,
-   "evidence": "title_only"
-  },
-  {
-   "title": "Vectorizing divergent control flow with active-lane consolidation on long-vector architectures",
-   "function": "unclassified",
-   "split": null,
-   "year": 2022,
-   "venue": "The Journal of Supercomputing",
-   "authors": "Wyatt Praharenka, David Pankratz, João P. L. de Carvalho et al.",
-   "url": "https://doi.org/10.1007/s11227-022-04359-w",
-   "cited_by": 2,
-   "evidence": "title_only"
-  },
-  {
    "title": "WDBT: Non-volatile memory wear characterization and mitigation for DBT systems",
    "function": "unclassified",
    "split": null,
@@ -4344,39 +4513,6 @@
    "authors": "Jin Xiang Wu, Jian Dong, Ruili Fang et al.",
    "url": "https://doi.org/10.1016/j.jss.2022.111247",
    "cited_by": 6,
-   "evidence": "title_only"
-  },
-  {
-   "title": "CoPTA: Contiguous Pattern Speculating TLB Architecture",
-   "function": "unclassified",
-   "split": null,
-   "year": 2020,
-   "venue": "Lecture notes in computer science",
-   "authors": "Yichen Yang, Haojie Ye, Yuhan Chen et al.",
-   "url": "https://doi.org/10.1007/978-3-030-60939-9_5",
-   "cited_by": 2,
-   "evidence": "title_only"
-  },
-  {
-   "title": "A Static Instrumentation Method for ELF Binary",
-   "function": "unclassified",
-   "split": null,
-   "year": 2019,
-   "venue": "Advances in intelligent systems and computing",
-   "authors": "Wenchuan Yang, Yifei Wang, Baojiang Cui et al.",
-   "url": "https://doi.org/10.1007/978-3-030-22263-5_38",
-   "cited_by": 2,
-   "evidence": "title_only"
-  },
-  {
-   "title": "BinTrimmer: Towards Static Binary Debloating Through Abstract Interpretation",
-   "function": "unclassified",
-   "split": null,
-   "year": 2019,
-   "venue": "Lecture notes in computer science",
-   "authors": "Nilo Redini, Ruoyu Wang, Aravind Machiry et al.",
-   "url": "https://doi.org/10.1007/978-3-030-22038-9_23",
-   "cited_by": 41,
    "evidence": "title_only"
   },
   {
@@ -4412,17 +4548,6 @@
    "evidence": "title_only"
   },
   {
-   "title": "Static Binary Code Instrumentation for ARM Architecture",
-   "function": "unclassified",
-   "split": null,
-   "year": 2018,
-   "venue": "Lecture notes in computer science",
-   "authors": "M.K. Ermakov",
-   "url": "https://doi.org/10.1007/978-3-319-74313-4_9",
-   "cited_by": 1,
-   "evidence": "title_only"
-  },
-  {
    "title": "A practical off-line taint analysis framework and its application in reverse engineering of file format",
    "function": "unclassified",
    "split": null,
@@ -4441,39 +4566,6 @@
    "authors": "S. Poornima, C. V. Guru Rao, S.P. Anandraj",
    "url": "https://openalex.org/W2915073748",
    "cited_by": 1,
-   "evidence": "title_only"
-  },
-  {
-   "title": "DynamoRIO-Based Malware Detection System under 10G Network Environment",
-   "function": "unclassified",
-   "split": null,
-   "year": 2014,
-   "venue": "Lecture notes in electrical engineering",
-   "authors": "Yongping Xiong, Shizhong Wu, Tao Zhang et al.",
-   "url": "https://doi.org/10.1007/978-3-662-45402-2_91",
-   "cited_by": 0,
-   "evidence": "title_only"
-  },
-  {
-   "title": "Hardware and Application Profiling Tools",
-   "function": "unclassified",
-   "split": null,
-   "year": 2014,
-   "venue": "Advances in computers",
-   "authors": "Tomislav Janjusic, Krishna M. Kavi",
-   "url": "https://doi.org/10.1016/b978-0-12-420232-0.00003-9",
-   "cited_by": 5,
-   "evidence": "title_only"
-  },
-  {
-   "title": "IOPro: a parallel I/O profiling and visualization framework for high-performance storage systems",
-   "function": "unclassified",
-   "split": null,
-   "year": 2014,
-   "venue": "The Journal of Supercomputing",
-   "authors": "Seong Jo Kim, Yuanrui Zhang, Seung Woo Son et al.",
-   "url": "https://doi.org/10.1007/s11227-014-1329-0",
-   "cited_by": 10,
    "evidence": "title_only"
   },
   {
@@ -4498,28 +4590,6 @@
    "evidence": "title_only"
   },
   {
-   "title": "PaRV: Parallelizing Runtime Detection and Prevention of Concurrency Errors",
-   "function": "unclassified",
-   "split": null,
-   "year": 2013,
-   "venue": "Lecture notes in computer science",
-   "authors": "Ismail Kuru, Hassan Salehe Matar, Adrián Cristal et al.",
-   "url": "https://doi.org/10.1007/978-3-642-35632-2_6",
-   "cited_by": 2,
-   "evidence": "title_only"
-  },
-  {
-   "title": "Predictive Taint Analysis for Extended Testing of Parallel Executions",
-   "function": "unclassified",
-   "split": null,
-   "year": 2013,
-   "venue": "Lecture notes in computer science",
-   "authors": "Emmanuel Sifakis, Laurent Mounier",
-   "url": "https://doi.org/10.1007/978-3-319-03077-7_9",
-   "cited_by": 1,
-   "evidence": "title_only"
-  },
-  {
    "title": "PERFORMANCE ANALYSIS AND VISUALIZATION FOR HIGH PERFORMANCE PARALLEL I/O",
    "function": "unclassified",
    "split": null,
@@ -4537,29 +4607,6 @@
    "authors": "Sean Heelan, Daniel Kroening",
    "url": "https://openalex.org/W2123834124",
    "cited_by": 33,
-   "evidence": "title_only"
-  },
-  {
-   "title": "How to Do a Million Watchpoints: Efficient Debugging Using Dynamic Instrumentation",
-   "function": "unclassified",
-   "split": null,
-   "year": 2008,
-   "venue": "Springer eBooks",
-   "authors": "Qin Zhao, Rodric Rabbah, Saman P. Amarasinghe et al.",
-   "url": "https://doi.org/10.1007/978-3-540-78791-4_10",
-   "cited_by": 47,
-   "evidence": "title_only",
-   "commit": true
-  },
-  {
-   "title": "StarDBT: An Efficient Multi-platform Dynamic Binary Translation System",
-   "function": "unclassified",
-   "split": null,
-   "year": 2007,
-   "venue": "Lecture notes in computer science",
-   "authors": "Cheng Wang, Shiliang Hu, Ho-seop Kim et al.",
-   "url": "https://doi.org/10.1007/978-3-540-74309-5_3",
-   "cited_by": 52,
    "evidence": "title_only"
   }
  ]

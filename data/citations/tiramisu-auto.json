@@ -1,13 +1,13 @@
 {
  "schema": 1,
  "key": "tiramisu-auto",
- "generated": "2026-11-27",
+ "generated": "2026-11-29",
  "codebook": "0.2",
  "counts": {
   "records_raw": 94,
   "works": 94,
   "commit": 2,
-  "judged": 82,
+  "judged": 83,
   "gscholar": null
  },
  "citations": [
@@ -467,6 +467,19 @@
    "flags": [
     "own-group"
    ],
+   "evidence": "fulltext"
+  },
+  {
+   "title": "Empowering Real-Time IoT Applications: A Brief Review on Leveraging GPU Acceleration for Latency Reduction",
+   "function": "supports-claim",
+   "split": "detailed",
+   "year": 2024,
+   "venue": "IFIP advances in information and communication technology",
+   "authors": "Amina Selma Haichour, Khaled Benfriha",
+   "url": "https://doi.org/10.1007/978-3-031-82065-6_8",
+   "cited_by": 3,
+   "centrality": "peripheral",
+   "confidence": "medium",
    "evidence": "fulltext"
   },
   {
@@ -1276,17 +1289,6 @@
    "authors": "Liang Zhu, Jianguo Yao, Haibing Guan",
    "url": "https://doi.org/10.1016/j.sysarc.2026.103708",
    "cited_by": 0,
-   "evidence": "title_only"
-  },
-  {
-   "title": "Empowering Real-Time IoT Applications: A Brief Review on Leveraging GPU Acceleration for Latency Reduction",
-   "function": "unclassified",
-   "split": null,
-   "year": 2024,
-   "venue": "IFIP advances in information and communication technology",
-   "authors": "Amina Selma Haichour, Khaled Benfriha",
-   "url": "https://doi.org/10.1007/978-3-031-82065-6_8",
-   "cited_by": 3,
    "evidence": "title_only"
   },
   {

@@ -1,13 +1,13 @@
 {
  "schema": 1,
  "key": "kotkar:hci4cid:2008",
- "generated": "2026-11-27",
+ "generated": "2026-11-29",
  "codebook": "0.2",
  "counts": {
   "records_raw": 28,
   "works": 26,
   "commit": 1,
-  "judged": 18,
+  "judged": 19,
   "gscholar": null
  },
  "citations": [
@@ -63,6 +63,19 @@
    "flags": [
     "own-group"
    ],
+   "evidence": "fulltext"
+  },
+  {
+   "title": "A spoken query system to access the real time agricultural commodity prices and weather information in Kannada language/dialects",
+   "function": "passing-citation",
+   "split": "passing",
+   "year": 2023,
+   "venue": "Multimedia Tools and Applications",
+   "authors": "Thimmaraja Yadava G, B. G. Nagaraja, H. S. Jayanna et al.",
+   "url": "https://doi.org/10.1007/s11042-023-16554-9",
+   "cited_by": 2,
+   "centrality": "peripheral",
+   "confidence": "high",
    "evidence": "fulltext"
   },
   {
@@ -327,17 +340,6 @@
     "polluted-contexts"
    ],
    "evidence": "fulltext"
-  },
-  {
-   "title": "A spoken query system to access the real time agricultural commodity prices and weather information in Kannada language/dialects",
-   "function": "unclassified",
-   "split": null,
-   "year": 2023,
-   "venue": "Multimedia Tools and Applications",
-   "authors": "Thimmaraja Yadava G, B. G. Nagaraja, H. S. Jayanna et al.",
-   "url": "https://doi.org/10.1007/s11042-023-16554-9",
-   "cited_by": 2,
-   "evidence": "title_only"
   },
   {
    "title": "Language independent search in MediaEval's Spoken Web Search task",

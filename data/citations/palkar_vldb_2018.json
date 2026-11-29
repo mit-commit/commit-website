@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "key": "palkar:vldb:2018",
- "generated": "2026-11-28",
+ "generated": "2026-11-29",
  "codebook": "0.2",
  "counts": {
   "records_raw": 122,
@@ -401,19 +401,6 @@
    "centrality": "peripheral",
    "confidence": "high",
    "evidence": "fulltext"
-  },
-  {
-   "title": "Future-Proof Data Systems",
-   "function": "exemplifies",
-   "split": "passing",
-   "year": 2026,
-   "venue": "Proceedings of the VLDB Endowment",
-   "authors": "Jana Giceva",
-   "url": "https://doi.org/10.14778/3827998.3838711",
-   "cited_by": 0,
-   "centrality": "peripheral",
-   "confidence": "medium",
-   "evidence": "abstract+contexts"
   },
   {
    "title": "Optimizing UDF Queries in SQL Data Engines",
@@ -1026,6 +1013,19 @@
    "centrality": "peripheral",
    "confidence": "high",
    "evidence": "contexts"
+  },
+  {
+   "title": "Future-Proof Data Systems",
+   "function": "passing-citation",
+   "split": "passing",
+   "year": 2026,
+   "venue": "Proceedings of the VLDB Endowment",
+   "authors": "Jana Giceva",
+   "url": "https://doi.org/10.14778/3827998.3838711",
+   "cited_by": 0,
+   "centrality": "peripheral",
+   "confidence": "high",
+   "evidence": "fulltext"
   },
   {
    "title": "InferF: Declarative Factorization of AI/ML Inferences over Joins",

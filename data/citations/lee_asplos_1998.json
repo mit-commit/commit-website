@@ -1,13 +1,13 @@
 {
  "schema": 1,
  "key": "lee:asplos:1998",
- "generated": "2026-11-28",
+ "generated": "2026-11-29",
  "codebook": "0.2",
  "counts": {
   "records_raw": 331,
-  "works": 292,
+  "works": 291,
   "commit": 23,
-  "judged": 222,
+  "judged": 223,
   "gscholar": null
  },
  "citations": [
@@ -1451,6 +1451,19 @@
    "centrality": "peripheral",
    "confidence": "high",
    "evidence": "contexts"
+  },
+  {
+   "title": "Hardware Architectures and Circuits",
+   "function": "exemplifies",
+   "split": "passing",
+   "year": 2022,
+   "venue": "Springer eBooks",
+   "authors": "Shaojun Wei, Leibo Liu, Jianfeng Zhu et al.",
+   "url": "https://doi.org/10.1007/978-981-19-6994-2_3",
+   "cited_by": 1,
+   "centrality": "peripheral",
+   "confidence": "high",
+   "evidence": "fulltext"
   },
   {
    "title": "Extended Abstract for Poster: “A New Polymorphic Computing Architecture Based on Fine-Grained Instruction Mobility”",
@@ -3532,20 +3545,6 @@
    "evidence": "fulltext"
   },
   {
-   "title": "Embedded Software",
-   "function": "unknown",
-   "split": null,
-   "year": 2001,
-   "venue": "Lecture Notes in Computer Science",
-   "authors": "Edward A. Lee",
-   "url": "https://doi.org/10.1007/3-540-45449-7",
-   "cited_by": 2,
-   "flags": [
-    "polluted-contexts"
-   ],
-   "evidence": "fulltext"
-  },
-  {
    "title": "Short RangeWir elessConnectivity for Next GenerationAr chitectures",
    "function": "unknown",
    "split": null,
@@ -3569,17 +3568,6 @@
     "polluted-contexts"
    ],
    "evidence": "contexts"
-  },
-  {
-   "title": "Hardware Architectures and Circuits",
-   "function": "unclassified",
-   "split": null,
-   "year": 2022,
-   "venue": "Springer eBooks",
-   "authors": "Shaojun Wei, Leibo Liu, Jianfeng Zhu et al.",
-   "url": "https://doi.org/10.1007/978-981-19-6994-2_3",
-   "cited_by": 1,
-   "evidence": "title_only"
   },
   {
    "title": "Program diagramming and fundamental programming patterns for a polymorphic computing dataflow processor",

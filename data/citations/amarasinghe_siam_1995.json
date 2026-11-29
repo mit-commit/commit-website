@@ -1,13 +1,13 @@
 {
  "schema": 1,
  "key": "amarasinghe:siam:1995",
- "generated": "2026-11-28",
+ "generated": "2026-11-29",
  "codebook": "0.2",
  "counts": {
   "records_raw": 92,
   "works": 84,
   "commit": 1,
-  "judged": 59,
+  "judged": 61,
   "gscholar": null
  },
  "citations": [
@@ -485,6 +485,32 @@
    "secondary": [
     "supports-claim"
    ],
+   "evidence": "fulltext"
+  },
+  {
+   "title": "Low-Power Processor-Level Data Transfer and Storage Exploration",
+   "function": "exemplifies",
+   "split": "passing",
+   "year": 2000,
+   "venue": "Springer eBooks",
+   "authors": "Erik Brockmeyer, Cedric Ghez, Wim Baetens et al.",
+   "url": "https://doi.org/10.1007/978-1-4757-3182-8_3",
+   "cited_by": 1,
+   "centrality": "peripheral",
+   "confidence": "high",
+   "evidence": "fulltext"
+  },
+  {
+   "title": "Transformations of a 3D Image Reconstruction Algorithm for Data Transfer and Storage Optimisation",
+   "function": "exemplifies",
+   "split": "passing",
+   "year": 2000,
+   "venue": "Design Automation for Embedded Systems",
+   "authors": "Tanja Van Achteren, Marleen Adé, Rudy Lauwereins et al.",
+   "url": "https://doi.org/10.1023/a:1008958303888",
+   "cited_by": 3,
+   "centrality": "peripheral",
+   "confidence": "high",
    "evidence": "fulltext"
   },
   {
@@ -1068,28 +1094,6 @@
    "authors": "Robert Kunz",
    "url": "https://openalex.org/W2576478229",
    "cited_by": 0,
-   "evidence": "title_only"
-  },
-  {
-   "title": "Low-Power Processor-Level Data Transfer and Storage Exploration",
-   "function": "unclassified",
-   "split": null,
-   "year": 2000,
-   "venue": "Springer eBooks",
-   "authors": "Erik Brockmeyer, Cedric Ghez, Wim Baetens et al.",
-   "url": "https://doi.org/10.1007/978-1-4757-3182-8_3",
-   "cited_by": 1,
-   "evidence": "title_only"
-  },
-  {
-   "title": "Transformations of a 3D Image Reconstruction Algorithm for Data Transfer and Storage Optimisation",
-   "function": "unclassified",
-   "split": null,
-   "year": 2000,
-   "venue": "Design Automation for Embedded Systems",
-   "authors": "Tanja Van Achteren, Marleen Adé, Rudy Lauwereins et al.",
-   "url": "https://doi.org/10.1023/a:1008958303888",
-   "cited_by": 3,
    "evidence": "title_only"
   },
   {

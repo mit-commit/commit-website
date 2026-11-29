@@ -1,13 +1,13 @@
 {
  "schema": 1,
  "key": "bruening:fddo:2001",
- "generated": "2026-11-28",
+ "generated": "2026-11-29",
  "codebook": "0.2",
  "counts": {
   "records_raw": 128,
   "works": 117,
   "commit": 6,
-  "judged": 75,
+  "judged": 79,
   "gscholar": null
  },
  "citations": [
@@ -445,6 +445,19 @@
    "evidence": "abstract"
   },
   {
+   "title": "A Static Instrumentation Method for IoT Firmware ELF Binary Emulation Patching",
+   "function": "exemplifies",
+   "split": "passing",
+   "year": 2020,
+   "venue": "Advances in intelligent systems and computing",
+   "authors": "Yiqi Sun, Baojiang Cui, Chen Chen et al.",
+   "url": "https://doi.org/10.1007/978-3-030-50399-4_58",
+   "cited_by": 0,
+   "centrality": "peripheral",
+   "confidence": "high",
+   "evidence": "fulltext"
+  },
+  {
    "title": "Data Structure Identification from Executions of Pointer Programs",
    "function": "exemplifies",
    "split": "passing",
@@ -521,8 +534,8 @@
    "url": "https://doi.org/10.1134/s0361768818060178",
    "cited_by": 1,
    "centrality": "peripheral",
-   "confidence": "medium",
-   "evidence": "abstract"
+   "confidence": "high",
+   "evidence": "fulltext"
   },
   {
    "title": "PwIN – Pwning Intel piN: Why DBI is Unsuitable for Security Applications",
@@ -665,6 +678,19 @@
    "evidence": "fulltext"
   },
   {
+   "title": "Partitioning the Conventional DBT System for Multiprocessors",
+   "function": "exemplifies",
+   "split": "passing",
+   "year": 2011,
+   "venue": "Journal of Computer Science and Technology",
+   "authors": "Ruhui Ma, Haibing Guan, Erzhou Zhu et al.",
+   "url": "https://doi.org/10.1007/s11390-011-1148-1",
+   "cited_by": 0,
+   "centrality": "peripheral",
+   "confidence": "high",
+   "evidence": "fulltext"
+  },
+  {
    "title": "RapidMRC",
    "function": "exemplifies",
    "split": "passing",
@@ -756,6 +782,19 @@
    "evidence": "fulltext"
   },
   {
+   "title": "PEBIL: binary instrumentation for practical data-intensive program analysis",
+   "function": "detailed-citation",
+   "split": "detailed",
+   "year": 2013,
+   "venue": "Cluster Computing",
+   "authors": "Michael A. Laurenzano, Joshua Peraza, Laura Carrington et al.",
+   "url": "https://doi.org/10.1007/s10586-013-0307-2",
+   "cited_by": 9,
+   "centrality": "peripheral",
+   "confidence": "high",
+   "evidence": "fulltext"
+  },
+  {
    "title": "Dynamic Optimization on Multi-core Platform",
    "function": "detailed-citation",
    "split": "detailed",
@@ -829,6 +868,19 @@
     "own-group"
    ],
    "evidence": "abstract"
+  },
+  {
+   "title": "The Use of Traces for Inlining in Java Programs",
+   "function": "detailed-citation",
+   "split": "detailed",
+   "year": 2005,
+   "venue": "Lecture notes in computer science",
+   "authors": "Borys J. Bradel, Tarek S. Abdelrahman",
+   "url": "https://doi.org/10.1007/11532378_14",
+   "cited_by": 8,
+   "centrality": "peripheral",
+   "confidence": "high",
+   "evidence": "fulltext"
   },
   {
    "title": "Efficient, transparent, and comprehensive runtime code manipulation",
@@ -1491,28 +1543,6 @@
    "evidence": "abstract"
   },
   {
-   "title": "A Static Instrumentation Method for IoT Firmware ELF Binary Emulation Patching",
-   "function": "unclassified",
-   "split": null,
-   "year": 2020,
-   "venue": "Advances in intelligent systems and computing",
-   "authors": "Yiqi Sun, Baojiang Cui, Chen Chen et al.",
-   "url": "https://doi.org/10.1007/978-3-030-50399-4_58",
-   "cited_by": 0,
-   "evidence": "title_only"
-  },
-  {
-   "title": "PEBIL: binary instrumentation for practical data-intensive program analysis",
-   "function": "unclassified",
-   "split": null,
-   "year": 2013,
-   "venue": "Cluster Computing",
-   "authors": "Michael A. Laurenzano, Joshua Peraza, Laura Carrington et al.",
-   "url": "https://doi.org/10.1007/s10586-013-0307-2",
-   "cited_by": 9,
-   "evidence": "title_only"
-  },
-  {
    "title": "SINOF: A dynamic-static combined framework for dynamic binary translation",
    "function": "unclassified",
    "split": null,
@@ -1535,17 +1565,6 @@
    "evidence": "title_only"
   },
   {
-   "title": "Partitioning the Conventional DBT System for Multiprocessors",
-   "function": "unclassified",
-   "split": null,
-   "year": 2011,
-   "venue": "Journal of Computer Science and Technology",
-   "authors": "Ruhui Ma, Haibing Guan, Erzhou Zhu et al.",
-   "url": "https://doi.org/10.1007/s11390-011-1148-1",
-   "cited_by": 0,
-   "evidence": "title_only"
-  },
-  {
    "title": "A study of potential parallelism among traces in Java programs",
    "function": "unclassified",
    "split": null,
@@ -1565,17 +1584,6 @@
    "authors": "Alexander V. Mirgorodskiy, Barton P. Miller",
    "url": "https://doi.org/10.5555/1496950.1496957",
    "cited_by": 18,
-   "evidence": "title_only"
-  },
-  {
-   "title": "The Use of Traces for Inlining in Java Programs",
-   "function": "unclassified",
-   "split": null,
-   "year": 2005,
-   "venue": "Lecture notes in computer science",
-   "authors": "Borys J. Bradel, Tarek S. Abdelrahman",
-   "url": "https://doi.org/10.1007/11532378_14",
-   "cited_by": 8,
    "evidence": "title_only"
   },
   {

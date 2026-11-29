@@ -1,13 +1,13 @@
 {
  "schema": 1,
  "key": "mgordon:phd-thesis:2010",
- "generated": "2026-11-28",
+ "generated": "2026-11-29",
  "codebook": "0.2",
  "counts": {
   "records_raw": 38,
   "works": 37,
   "commit": 3,
-  "judged": 34,
+  "judged": 35,
   "gscholar": null
  },
  "citations": [
@@ -25,6 +25,22 @@
    "secondary": [
     "uses-benchmark",
     "detailed-citation"
+   ],
+   "evidence": "fulltext"
+  },
+  {
+   "title": "Throughput-Driven Parallel Embedded Software Synthesis from Synchronous Dataflow Models: Caveats and Remedies",
+   "function": "uses-tool",
+   "split": "detailed",
+   "year": 2016,
+   "venue": "Springer eBooks",
+   "authors": "Matin Hashemi, Kamyar Mirzazad Barijough, Soheil Ghiasi",
+   "url": "https://doi.org/10.1007/978-3-319-47307-9_4",
+   "cited_by": 0,
+   "centrality": "engaged",
+   "confidence": "high",
+   "secondary": [
+    "exemplifies"
    ],
    "evidence": "fulltext"
   },
@@ -111,19 +127,6 @@
    "evidence": "fulltext"
   },
   {
-   "title": "DANBI: dynamic scheduling of irregular stream programs for many-core systems",
-   "function": "positions",
-   "split": "detailed",
-   "year": 2013,
-   "venue": "International Conference on Parallel Architectures and Compilation Techniques",
-   "authors": "Changwoo Min, Young Ik Eom",
-   "url": "https://doi.org/10.5555/2523721.2523749",
-   "cited_by": 13,
-   "centrality": "engaged",
-   "confidence": "medium",
-   "evidence": "abstract"
-  },
-  {
    "title": "Performance monitoring of throughput constrained dataflow programs executed on shared-memory multi-core architectures",
    "function": "surveys",
    "split": "detailed",
@@ -187,6 +190,23 @@
    "confidence": "medium",
    "secondary": [
     "exemplifies"
+   ],
+   "evidence": "fulltext"
+  },
+  {
+   "title": "DANBI: dynamic scheduling of irregular stream programs for many-core systems",
+   "function": "supports-claim",
+   "split": "detailed",
+   "year": 2013,
+   "venue": "International Conference on Parallel Architectures and Compilation Techniques",
+   "authors": "Changwoo Min, Young Ik Eom",
+   "url": "https://doi.org/10.5555/2523721.2523749",
+   "cited_by": 13,
+   "centrality": "engaged",
+   "confidence": "high",
+   "secondary": [
+    "exemplifies",
+    "positions"
    ],
    "evidence": "fulltext"
   },
@@ -515,17 +535,6 @@
     "polluted-contexts"
    ],
    "evidence": "abstract"
-  },
-  {
-   "title": "Throughput-Driven Parallel Embedded Software Synthesis from Synchronous Dataflow Models: Caveats and Remedies",
-   "function": "unclassified",
-   "split": null,
-   "year": 2016,
-   "venue": "Springer eBooks",
-   "authors": "Matin Hashemi, Kamyar Mirzazad Barijough, Soheil Ghiasi",
-   "url": "https://doi.org/10.1007/978-3-319-47307-9_4",
-   "cited_by": 0,
-   "evidence": "title_only"
   }
  ]
 }

@@ -1,13 +1,13 @@
 {
  "schema": 1,
  "key": "saman:phd-thesis:1997",
- "generated": "2026-11-27",
+ "generated": "2026-11-29",
  "codebook": "0.2",
  "counts": {
   "records_raw": 35,
   "works": 34,
   "commit": 3,
-  "judged": 24,
+  "judged": 26,
   "gscholar": null
  },
  "citations": [
@@ -98,6 +98,22 @@
    "authors": "Lakshminarayanan Renganarayana, Sanjay V. Rajopadhye",
    "url": "https://doi.org/10.25675/3.018705",
    "cited_by": 3,
+   "centrality": "engaged",
+   "confidence": "high",
+   "secondary": [
+    "detailed-citation"
+   ],
+   "evidence": "fulltext"
+  },
+  {
+   "title": "Polynomial Time Array Dataflow Analysis",
+   "function": "positions",
+   "split": "detailed",
+   "year": 2003,
+   "venue": "Lecture notes in computer science",
+   "authors": "Robert Morrison Seater, David Wonnacott",
+   "url": "https://doi.org/10.1007/3-540-35767-x_27",
+   "cited_by": 5,
    "centrality": "engaged",
    "confidence": "high",
    "secondary": [
@@ -341,6 +357,19 @@
    "evidence": "fulltext"
   },
   {
+   "title": "Generation of Efficient Nested Loops from Polyhedra",
+   "function": "passing-citation",
+   "split": "passing",
+   "year": 2000,
+   "venue": "International Journal of Parallel Programming",
+   "authors": "Fabien Quilleré, Sanjay V. Rajopadhye, Doran K. Wilde",
+   "url": "https://doi.org/10.1023/a:1007554627716",
+   "cited_by": 212,
+   "centrality": "peripheral",
+   "confidence": "high",
+   "evidence": "fulltext"
+  },
+  {
    "title": "Evaluation of predicated array data-flow analysis for automatic parallelization",
    "function": "passing-citation",
    "split": "passing",
@@ -440,28 +469,6 @@
    "authors": "AN Xiao-mi",
    "url": "https://openalex.org/W2139974734",
    "cited_by": 0,
-   "evidence": "title_only"
-  },
-  {
-   "title": "Polynomial Time Array Dataflow Analysis",
-   "function": "unclassified",
-   "split": null,
-   "year": 2003,
-   "venue": "Lecture notes in computer science",
-   "authors": "Robert Morrison Seater, David Wonnacott",
-   "url": "https://doi.org/10.1007/3-540-35767-x_27",
-   "cited_by": 5,
-   "evidence": "title_only"
-  },
-  {
-   "title": "Generation of Efficient Nested Loops from Polyhedra",
-   "function": "unclassified",
-   "split": null,
-   "year": 2000,
-   "venue": "International Journal of Parallel Programming",
-   "authors": "Fabien Quilleré, Sanjay V. Rajopadhye, Doran K. Wilde",
-   "url": "https://doi.org/10.1023/a:1007554627716",
-   "cited_by": 212,
    "evidence": "title_only"
   },
   {

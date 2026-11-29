@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "key": "taylor:hpca:2003",
- "generated": "2026-11-28",
+ "generated": "2026-11-29",
  "codebook": "0.2",
  "counts": {
   "records_raw": 231,
@@ -2145,6 +2145,20 @@
    "evidence": "fulltext"
   },
   {
+   "title": "DAG Processing Unit Version 2 (DPU-v2): Efficient Execution of Irregular Workloads on a Spatial Datapath",
+   "function": "unknown",
+   "split": null,
+   "year": 2023,
+   "venue": "Springer eBooks",
+   "authors": "Nimish Shah, Wannes Meert, Marian Verhelst",
+   "url": "https://doi.org/10.1007/978-3-031-33136-7_5",
+   "cited_by": 0,
+   "flags": [
+    "polluted-contexts"
+   ],
+   "evidence": "fulltext"
+  },
+  {
    "title": "NP-CGRA: Extending CGRAs for Efficient Processing of Light-weight Deep Neural Networks",
    "function": "unknown",
    "split": null,
@@ -2310,17 +2324,6 @@
     "polluted-contexts"
    ],
    "evidence": "abstract"
-  },
-  {
-   "title": "DAG Processing Unit Version 2 (DPU-v2): Efficient Execution of Irregular Workloads on a Spatial Datapath",
-   "function": "unclassified",
-   "split": null,
-   "year": 2023,
-   "venue": "Springer eBooks",
-   "authors": "Nimish Shah, Wannes Meert, Marian Verhelst",
-   "url": "https://doi.org/10.1007/978-3-031-33136-7_5",
-   "cited_by": 0,
-   "evidence": "title_only"
   },
   {
    "title": "A novel Wireless Network-on-Chip architecture with distributed directories for faster execution and minimal energy",

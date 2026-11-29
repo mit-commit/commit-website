@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "key": "goslp",
- "generated": "2026-11-28",
+ "generated": "2026-11-29",
  "codebook": "0.2",
  "counts": {
   "records_raw": 50,
@@ -273,6 +273,19 @@
     "passing-citation"
    ],
    "evidence": "contexts"
+  },
+  {
+   "title": "Uncovering the performance bottleneck of modern HPC processor with static code analyzer: a case study on Kunpeng 920",
+   "function": "supports-claim",
+   "split": "detailed",
+   "year": 2023,
+   "venue": "CCF Transactions on High Performance Computing",
+   "authors": "Shaojie Tan, Qingcai Jiang, Zhenwei Cao et al.",
+   "url": "https://doi.org/10.1007/s42514-023-00160-0",
+   "cited_by": 9,
+   "centrality": "peripheral",
+   "confidence": "medium",
+   "evidence": "fulltext"
   },
   {
    "title": "YFlows: Systematic Dataflow Exploration and Code Generation for Efficient Neural Network Inference using SIMD Architectures on CPUs",
@@ -584,19 +597,6 @@
    "authors": "Alexander J Root, M Ahmad, Dillon Sharlet et al.",
    "url": "https://doi.org/10.1145/3623278.3624768",
    "cited_by": 5,
-   "centrality": "peripheral",
-   "confidence": "high",
-   "evidence": "contexts"
-  },
-  {
-   "title": "Uncovering the performance bottleneck of modern HPC processor with static code analyzer: a case study on Kunpeng 920",
-   "function": "passing-citation",
-   "split": "passing",
-   "year": 2023,
-   "venue": "CCF Transactions on High Performance Computing",
-   "authors": "Shaojie Tan, Qingcai Jiang, Zhenwei Cao et al.",
-   "url": "https://doi.org/10.1007/s42514-023-00160-0",
-   "cited_by": 9,
    "centrality": "peripheral",
    "confidence": "high",
    "evidence": "contexts"

@@ -1,13 +1,13 @@
 {
  "schema": 1,
  "key": "thies:www:2002",
- "generated": "2026-11-27",
+ "generated": "2026-11-29",
  "codebook": "0.2",
  "counts": {
   "records_raw": 45,
   "works": 43,
   "commit": 1,
-  "judged": 34,
+  "judged": 35,
   "gscholar": null
  },
  "citations": [
@@ -241,6 +241,19 @@
    "cited_by": 77,
    "centrality": "peripheral",
    "confidence": "medium",
+   "evidence": "fulltext"
+  },
+  {
+   "title": "Changing the pace of search: Supporting “background” information seeking",
+   "function": "exemplifies",
+   "split": "passing",
+   "year": 2006,
+   "venue": "Journal of the American Society for Information Science and Technology",
+   "authors": "Matt Jones, George Robert Buchanan, Tzu‐Chiang Cheng et al.",
+   "url": "https://doi.org/10.1002/asi.20304",
+   "cited_by": 13,
+   "centrality": "peripheral",
+   "confidence": "low",
    "evidence": "fulltext"
   },
   {
@@ -505,20 +518,6 @@
    "authors": "Sibren Isaacman, Margaret Martonosi",
    "url": "https://openalex.org/W2131175008",
    "cited_by": 19,
-   "flags": [
-    "polluted-contexts"
-   ],
-   "evidence": "abstract"
-  },
-  {
-   "title": "Changing the pace of search: Supporting “background” information seeking",
-   "function": "unknown",
-   "split": null,
-   "year": 2006,
-   "venue": "Journal of the American Society for Information Science and Technology",
-   "authors": "Matt Jones, George Robert Buchanan, Tzu‐Chiang Cheng et al.",
-   "url": "https://doi.org/10.1002/asi.20304",
-   "cited_by": 13,
    "flags": [
     "polluted-contexts"
    ],

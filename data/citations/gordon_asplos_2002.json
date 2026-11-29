@@ -1,11 +1,11 @@
 {
  "schema": 1,
  "key": "gordon:asplos:2002",
- "generated": "2026-11-28",
+ "generated": "2026-11-29",
  "codebook": "0.2",
  "counts": {
   "records_raw": 543,
-  "works": 420,
+  "works": 419,
   "commit": 28,
   "judged": 356,
   "gscholar": null
@@ -5682,15 +5682,6 @@
    "authors": "Frank Penczek, Jukka Julku, H.J. Cai et al.",
    "url": "https://www.semanticscholar.org/paper/896b6fdac7cfc83364759719b63f57a668d81dc0",
    "cited_by": 8,
-   "evidence": "title_only"
-  },
-  {
-   "title": "Title : Integrated framework for heterogeneous embedded platforms using",
-   "function": "unclassified",
-   "split": null,
-   "year": 2013,
-   "url": "https://www.semanticscholar.org/paper/36a87fe5323f3bd28c8a2b4fa97e4de06ac85dbf",
-   "cited_by": 0,
    "evidence": "title_only"
   },
   {

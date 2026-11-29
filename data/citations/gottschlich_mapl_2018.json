@@ -1,16 +1,29 @@
 {
  "schema": 1,
  "key": "gottschlich:mapl:2018",
- "generated": "2026-11-27",
+ "generated": "2026-11-29",
  "codebook": "0.2",
  "counts": {
   "records_raw": 104,
   "works": 82,
   "commit": 1,
-  "judged": 67,
+  "judged": 69,
   "gscholar": null
  },
  "citations": [
+  {
+   "title": "Automation’s Role in Sustainable Aquaculture Practices",
+   "function": "supports-claim",
+   "split": "detailed",
+   "year": 2026,
+   "venue": "Springer water",
+   "authors": "Shivam Pandey, Gajender Singh, R. K. Gupta et al.",
+   "url": "https://doi.org/10.1007/978-3-032-16605-0_19",
+   "cited_by": 0,
+   "centrality": "peripheral",
+   "confidence": "medium",
+   "evidence": "fulltext"
+  },
   {
    "title": "ParaCodex: A Profiling-Guided Autonomous Coding Agent for Reliable Parallel Code Generation and Translation",
    "function": "supports-claim",
@@ -557,6 +570,22 @@
    "evidence": "contexts"
   },
   {
+   "title": "The Elephant in the Room: Towards the Application of Genetic Programming to Automatic Programming",
+   "function": "detailed-citation",
+   "split": "detailed",
+   "year": 2019,
+   "venue": "Genetic and evolutionary computation",
+   "authors": "Michael O’Neill, David Fagan",
+   "url": "https://doi.org/10.1007/978-3-030-04735-1_9",
+   "cited_by": 8,
+   "centrality": "engaged",
+   "confidence": "high",
+   "secondary": [
+    "positions"
+   ],
+   "evidence": "fulltext"
+  },
+  {
    "title": "A Zero-Positive Learning Approach for Diagnosing Software Performance Regressions",
    "function": "detailed-citation",
    "split": "detailed",
@@ -1100,17 +1129,6 @@
    "evidence": "abstract"
   },
   {
-   "title": "Automation’s Role in Sustainable Aquaculture Practices",
-   "function": "unclassified",
-   "split": null,
-   "year": 2026,
-   "venue": "Springer water",
-   "authors": "Shivam Pandey, Gajender Singh, R. K. Gupta et al.",
-   "url": "https://doi.org/10.1007/978-3-032-16605-0_19",
-   "cited_by": 0,
-   "evidence": "title_only"
-  },
-  {
    "title": "Konzeptionelle Grenzen",
    "function": "unclassified",
    "split": null,
@@ -1151,17 +1169,6 @@
    "authors": "Hossein Hajipour, Apratim Bhattacharyya, Mario Fritz",
    "url": "https://www.semanticscholar.org/paper/b7f6f4ced1901c5ce78aa2d09ca16d5088220a1f",
    "cited_by": 14,
-   "evidence": "title_only"
-  },
-  {
-   "title": "The Elephant in the Room: Towards the Application of Genetic Programming to Automatic Programming",
-   "function": "unclassified",
-   "split": null,
-   "year": 2019,
-   "venue": "Genetic and evolutionary computation",
-   "authors": "Michael O’Neill, David Fagan",
-   "url": "https://doi.org/10.1007/978-3-030-04735-1_9",
-   "cited_by": 8,
    "evidence": "title_only"
   },
   {

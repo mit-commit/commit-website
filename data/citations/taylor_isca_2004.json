@@ -1,13 +1,13 @@
 {
  "schema": 1,
  "key": "taylor:isca:2004",
- "generated": "2026-11-28",
+ "generated": "2026-11-29",
  "codebook": "0.2",
  "counts": {
   "records_raw": 505,
   "works": 455,
   "commit": 6,
-  "judged": 327,
+  "judged": 328,
   "gscholar": null
  },
  "citations": [
@@ -797,6 +797,19 @@
    "centrality": "peripheral",
    "confidence": "low",
    "evidence": "abstract"
+  },
+  {
+   "title": "Conception et développement d'un circuit multiprocesseurs en ASIC dédié à une caméra intelligente",
+   "function": "surveys",
+   "split": "detailed",
+   "year": 2015,
+   "venue": "theses.fr (ABES)",
+   "authors": "Mohamed Amine Boussadi",
+   "url": "https://doi.org/10.70675/33cc2377z3451z4976zb9f9z4317086f3a81",
+   "cited_by": 0,
+   "centrality": "engaged",
+   "confidence": "high",
+   "evidence": "fulltext"
   },
   {
    "title": "Literature Survey",
@@ -4715,20 +4728,6 @@
    "authors": "Ed Kresch",
    "url": "https://doi.org/10.1109/hpcsim.2015.7237064",
    "cited_by": 1,
-   "flags": [
-    "polluted-contexts"
-   ],
-   "evidence": "abstract"
-  },
-  {
-   "title": "Conception et développement d'un circuit multiprocesseurs en ASIC dédié à une caméra intelligente",
-   "function": "unknown",
-   "split": null,
-   "year": 2015,
-   "venue": "theses.fr (ABES)",
-   "authors": "Mohamed Amine Boussadi",
-   "url": "https://doi.org/10.70675/33cc2377z3451z4976zb9f9z4317086f3a81",
-   "cited_by": 0,
    "flags": [
     "polluted-contexts"
    ],

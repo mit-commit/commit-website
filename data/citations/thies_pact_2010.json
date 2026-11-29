@@ -1,13 +1,13 @@
 {
  "schema": 1,
  "key": "thies:pact:2010",
- "generated": "2026-11-28",
+ "generated": "2026-11-29",
  "codebook": "0.2",
  "counts": {
   "records_raw": 268,
   "works": 219,
   "commit": 1,
-  "judged": 177,
+  "judged": 178,
   "gscholar": null
  },
  "citations": [
@@ -506,6 +506,22 @@
    "centrality": "engaged",
    "confidence": "high",
    "evidence": "contexts"
+  },
+  {
+   "title": "Mapping stream programs onto multicore platforms by local search and genetic algorithm",
+   "function": "uses-benchmark",
+   "split": "detailed",
+   "year": 2016,
+   "venue": "Computer Languages",
+   "authors": "S. M. Farhad, Muhammad Ali Nayeem, Md. Khaledur Rahman et al.",
+   "url": "https://doi.org/10.1016/j.cl.2016.08.007",
+   "cited_by": 3,
+   "centrality": "peripheral",
+   "confidence": "high",
+   "secondary": [
+    "supports-claim"
+   ],
+   "evidence": "fulltext"
   },
   {
    "title": "Pattern Based Cache Coherency Architecture for Embedded Manycores",
@@ -1428,11 +1444,8 @@
    "url": "https://doi.org/10.5555/2523721.2523749",
    "cited_by": 14,
    "centrality": "peripheral",
-   "confidence": "low",
-   "secondary": [
-    "positions"
-   ],
-   "evidence": "abstract"
+   "confidence": "high",
+   "evidence": "fulltext"
   },
   {
    "title": "Exploiting just-enough parallelism when mapping streaming applications in hard real-time systems",
@@ -2849,17 +2862,6 @@
    "authors": "Dalvan Griebler",
    "url": "https://www.semanticscholar.org/paper/fcede0b18655bcd95262957fa063c3c7253c18a8",
    "cited_by": 25,
-   "evidence": "title_only"
-  },
-  {
-   "title": "Mapping stream programs onto multicore platforms by local search and genetic algorithm",
-   "function": "unclassified",
-   "split": null,
-   "year": 2016,
-   "venue": "Computer Languages",
-   "authors": "S. M. Farhad, Muhammad Ali Nayeem, Md. Khaledur Rahman et al.",
-   "url": "https://doi.org/10.1016/j.cl.2016.08.007",
-   "cited_by": 3,
    "evidence": "title_only"
   },
   {

@@ -1,11 +1,11 @@
 {
  "schema": 1,
  "key": "waingold:computer:1997",
- "generated": "2026-11-28",
+ "generated": "2026-11-29",
  "codebook": "0.2",
  "counts": {
   "records_raw": 972,
-  "works": 756,
+  "works": 755,
   "commit": 34,
   "judged": 559,
   "gscholar": null
@@ -3843,8 +3843,8 @@
    "url": "https://doi.org/10.1007/0-387-27705-6_11",
    "cited_by": 6,
    "centrality": "peripheral",
-   "confidence": "low",
-   "evidence": "abstract"
+   "confidence": "high",
+   "evidence": "fulltext"
   },
   {
    "title": "Packet Switched vs. Time Multiplexed FPGA Overlay Networks",
@@ -9037,20 +9037,6 @@
     "polluted-contexts"
    ],
    "evidence": "abstract+contexts"
-  },
-  {
-   "title": "Embedded Software",
-   "function": "unknown",
-   "split": null,
-   "year": 2001,
-   "venue": "Lecture Notes in Computer Science",
-   "authors": "Edward A. Lee",
-   "url": "https://doi.org/10.1007/3-540-45449-7",
-   "cited_by": 2,
-   "flags": [
-    "polluted-contexts"
-   ],
-   "evidence": "fulltext"
   },
   {
    "title": "Memory access optimisation for reconfigurable systems",

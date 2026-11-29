@@ -1,13 +1,13 @@
 {
  "schema": 1,
  "key": "kiriansky:security:2002",
- "generated": "2026-11-28",
+ "generated": "2026-11-29",
  "codebook": "0.2",
  "counts": {
   "records_raw": 574,
   "works": 542,
   "commit": 4,
-  "judged": 398,
+  "judged": 399,
   "gscholar": null
  },
  "citations": [
@@ -3260,6 +3260,19 @@
    "authors": "Ylìès Falcone, Srinivas Pinisetty",
    "url": "https://doi.org/10.1007/978-3-030-32079-9_4",
    "cited_by": 28,
+   "centrality": "peripheral",
+   "confidence": "high",
+   "evidence": "fulltext"
+  },
+  {
+   "title": "Practical and effective sandboxing for Linux containers",
+   "function": "passing-citation",
+   "split": "passing",
+   "year": 2019,
+   "venue": "Empirical Software Engineering",
+   "authors": "Zhiyuan Wan, David Lo, Xin Xia et al.",
+   "url": "https://doi.org/10.1007/s10664-019-09737-2",
+   "cited_by": 30,
    "centrality": "peripheral",
    "confidence": "high",
    "evidence": "fulltext"
@@ -6809,17 +6822,6 @@
    "authors": "Manaar Alam, Debdeep Mukhopadhyay, Sai Praveen Kadiyala et al.",
    "url": "https://doi.org/10.1007/s13389-020-00232-9",
    "cited_by": 2,
-   "evidence": "title_only"
-  },
-  {
-   "title": "Practical and effective sandboxing for Linux containers",
-   "function": "unclassified",
-   "split": null,
-   "year": 2019,
-   "venue": "Empirical Software Engineering",
-   "authors": "Zhiyuan Wan, David Lo, Xin Xia et al.",
-   "url": "https://doi.org/10.1007/s10664-019-09737-2",
-   "cited_by": 30,
    "evidence": "title_only"
   },
   {

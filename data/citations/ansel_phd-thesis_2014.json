@@ -1,13 +1,13 @@
 {
  "schema": 1,
  "key": "ansel:phd-thesis:2014",
- "generated": "2026-11-28",
+ "generated": "2026-11-29",
  "codebook": "0.2",
  "counts": {
   "records_raw": 11,
   "works": 11,
   "commit": 0,
-  "judged": 7,
+  "judged": 8,
   "gscholar": null
  },
  "citations": [
@@ -29,6 +29,19 @@
     "date": "2026-10-12",
     "evidence": "Title/abstract: “Online-Autotuning in the Presence of Algorithmic Choice”"
    }
+  },
+  {
+   "title": "Approximate Computing at the Algorithmic Level",
+   "function": "supports-claim",
+   "split": "detailed",
+   "year": 2022,
+   "venue": "Springer eBooks",
+   "authors": "Justine Bonnot, Alexandre Mercat, Erwan Nogues et al.",
+   "url": "https://doi.org/10.1007/978-3-030-94705-7_5",
+   "cited_by": 6,
+   "centrality": "engaged",
+   "confidence": "high",
+   "evidence": "fulltext"
   },
   {
    "title": "A Parameter Selection Process by Data Analysis for Tuning Multi-threaded Time-Stepping Algorithms",
@@ -135,17 +148,6 @@
     "polluted-contexts"
    ],
    "evidence": "abstract"
-  },
-  {
-   "title": "Approximate Computing at the Algorithmic Level",
-   "function": "unclassified",
-   "split": null,
-   "year": 2022,
-   "venue": "Springer eBooks",
-   "authors": "Justine Bonnot, Alexandre Mercat, Erwan Nogues et al.",
-   "url": "https://doi.org/10.1007/978-3-030-94705-7_5",
-   "cited_by": 6,
-   "evidence": "title_only"
   },
   {
    "title": "GreenC5: An adaptive, energy-aware collection for green software development",

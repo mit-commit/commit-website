@@ -1,13 +1,13 @@
 {
  "schema": 1,
  "key": "ithemal-icml",
- "generated": "2026-11-28",
+ "generated": "2026-11-29",
  "codebook": "0.2",
  "counts": {
   "records_raw": 170,
   "works": 168,
   "commit": 4,
-  "judged": 156,
+  "judged": 159,
   "gscholar": null
  },
  "citations": [
@@ -205,11 +205,11 @@
    "url": "https://doi.org/10.23919/date54114.2022.9774589",
    "cited_by": 14,
    "centrality": "engaged",
-   "confidence": "medium",
+   "confidence": "high",
    "secondary": [
     "positions"
    ],
-   "evidence": "abstract"
+   "evidence": "fulltext"
   },
   {
    "title": "GRANITE: A Graph Neural Network Model for Basic Block Throughput Estimation",
@@ -1234,6 +1234,19 @@
    "evidence": "fulltext"
   },
   {
+   "title": "Uncovering the performance bottleneck of modern HPC processor with static code analyzer: a case study on Kunpeng 920",
+   "function": "exemplifies",
+   "split": "passing",
+   "year": 2023,
+   "venue": "CCF Transactions on High Performance Computing",
+   "authors": "Shaojie Tan, Qingcai Jiang, Zhenwei Cao et al.",
+   "url": "https://doi.org/10.1007/s42514-023-00160-0",
+   "cited_by": 10,
+   "centrality": "peripheral",
+   "confidence": "high",
+   "evidence": "fulltext"
+  },
+  {
    "title": "AnICA: analyzing inconsistencies in microarchitectural code analyzers",
    "function": "exemplifies",
    "split": "passing",
@@ -1326,19 +1339,6 @@
    "centrality": "peripheral",
    "confidence": "high",
    "evidence": "fulltext"
-  },
-  {
-   "title": "DeepCM: Deep neural networks to improve accuracy prediction of database cost models",
-   "function": "exemplifies",
-   "split": "passing",
-   "year": 2021,
-   "venue": "Concurrency and Computation Practice and Experience",
-   "authors": "Abdelkader Ouared, Abdelhafid Chadli, Mohamed Amine Daoud",
-   "url": "https://doi.org/10.1002/cpe.6724",
-   "cited_by": 16,
-   "centrality": "peripheral",
-   "confidence": "low",
-   "evidence": "abstract"
   },
   {
    "title": "Hardware Acceleration of Sparse and Irregular Tensor Computations of ML Models: A Survey and Insights",
@@ -1725,8 +1725,8 @@
    "url": "https://doi.org/10.23919/date69613.2026.11539194",
    "cited_by": 0,
    "centrality": "peripheral",
-   "confidence": "low",
-   "evidence": "abstract"
+   "confidence": "high",
+   "evidence": "fulltext"
   },
   {
    "title": "Panoptes: A Profile Clustering Framework for Context-Aware Binary Optimization",
@@ -1828,6 +1828,19 @@
    "authors": "Ming Zhong, Fang Lv, Lulin Wang et al.",
    "url": "https://doi.org/10.1145/3696443.3708931",
    "cited_by": 16,
+   "centrality": "peripheral",
+   "confidence": "high",
+   "evidence": "fulltext"
+  },
+  {
+   "title": "Dataflow Models of Computation for Programming Heterogeneous Multicores",
+   "function": "passing-citation",
+   "split": "passing",
+   "year": 2024,
+   "venue": "Springer eBooks",
+   "authors": "Jerónimo Castrillón, Karol Desnos, Andrés Goens et al.",
+   "url": "https://doi.org/10.1007/978-981-97-9314-3_45",
+   "cited_by": 2,
    "centrality": "peripheral",
    "confidence": "high",
    "evidence": "fulltext"
@@ -2100,6 +2113,19 @@
    "evidence": "fulltext"
   },
   {
+   "title": "DeepCM: Deep neural networks to improve accuracy prediction of database cost models",
+   "function": "passing-citation",
+   "split": "passing",
+   "year": 2021,
+   "venue": "Concurrency and Computation Practice and Experience",
+   "authors": "Abdelkader Ouared, Abdelhafid Chadli, Mohamed Amine Daoud",
+   "url": "https://doi.org/10.1002/cpe.6724",
+   "cited_by": 16,
+   "centrality": "peripheral",
+   "confidence": "medium",
+   "evidence": "fulltext"
+  },
+  {
    "title": "Efficient automatic scheduling of imaging and vision pipelines for the GPU",
    "function": "passing-citation",
    "split": "passing",
@@ -2204,6 +2230,19 @@
    "evidence": "fulltext"
   },
   {
+   "title": "Technical Debt Management and Energy Consumption Evaluation in Implantable Medical Devices: The SDK4ED Approach",
+   "function": "passing-citation",
+   "split": "passing",
+   "year": 2020,
+   "venue": "Lecture notes in computer science",
+   "authors": "Charalampos Marantos, Angeliki-Agathi Tsintzira, Lazaros Papadopoulos et al.",
+   "url": "https://doi.org/10.1007/978-3-030-60939-9_25",
+   "cited_by": 2,
+   "centrality": "peripheral",
+   "confidence": "medium",
+   "evidence": "fulltext"
+  },
+  {
    "title": "Absinthe: Learning an Analytical Performance Model to Fuse and Tile Stencil Codes in One Shot",
    "function": "passing-citation",
    "split": "passing",
@@ -2283,28 +2322,6 @@
    "evidence": "title_only"
   },
   {
-   "title": "Dataflow Models of Computation for Programming Heterogeneous Multicores",
-   "function": "unclassified",
-   "split": null,
-   "year": 2024,
-   "venue": "Springer eBooks",
-   "authors": "Jerónimo Castrillón, Karol Desnos, Andrés Goens et al.",
-   "url": "https://doi.org/10.1007/978-981-97-9314-3_45",
-   "cited_by": 2,
-   "evidence": "title_only"
-  },
-  {
-   "title": "Uncovering the performance bottleneck of modern HPC processor with static code analyzer: a case study on Kunpeng 920",
-   "function": "unclassified",
-   "split": null,
-   "year": 2023,
-   "venue": "CCF Transactions on High Performance Computing",
-   "authors": "Shaojie Tan, Qingcai Jiang, Zhenwei Cao et al.",
-   "url": "https://doi.org/10.1007/s42514-023-00160-0",
-   "cited_by": 10,
-   "evidence": "title_only"
-  },
-  {
    "title": "A Flexible Tool for Estimating Applications Performance and Energy Consumption Through Static Analysis",
    "function": "unclassified",
    "split": null,
@@ -2335,17 +2352,6 @@
    "authors": "Lianmin Zheng, Ruochen Liu, Junru Shao et al.",
    "url": "https://openalex.org/W3207748736",
    "cited_by": 75,
-   "evidence": "title_only"
-  },
-  {
-   "title": "Technical Debt Management and Energy Consumption Evaluation in Implantable Medical Devices: The SDK4ED Approach",
-   "function": "unclassified",
-   "split": null,
-   "year": 2020,
-   "venue": "Lecture notes in computer science",
-   "authors": "Charalampos Marantos, Angeliki-Agathi Tsintzira, Lazaros Papadopoulos et al.",
-   "url": "https://doi.org/10.1007/978-3-030-60939-9_25",
-   "cited_by": 2,
    "evidence": "title_only"
   },
   {

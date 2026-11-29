@@ -1,13 +1,13 @@
 {
  "schema": 1,
  "key": "bruening:cgo:2003",
- "generated": "2026-11-28",
+ "generated": "2026-11-29",
  "codebook": "0.2",
  "counts": {
   "records_raw": 700,
   "works": 677,
   "commit": 6,
-  "judged": 559,
+  "judged": 562,
   "gscholar": null
  },
  "citations": [
@@ -132,7 +132,7 @@
    "cited_by": 9,
    "centrality": "core",
    "confidence": "high",
-   "evidence": "contexts"
+   "evidence": "fulltext"
   },
   {
    "title": "CRISP: critical slice prefetching",
@@ -156,9 +156,9 @@
    "authors": "Jun S. Shim, Bogyeong Han, Yeseong Kim et al.",
    "url": "https://doi.org/10.23919/date54114.2022.9774589",
    "cited_by": 6,
-   "centrality": "engaged",
+   "centrality": "peripheral",
    "confidence": "high",
-   "evidence": "contexts"
+   "evidence": "fulltext"
   },
   {
    "title": "Quantifying Throughput of Basic Blocks on ARM Microarchitectures by Static Code Analyzers: A Case Study on Kunpeng 920",
@@ -1711,6 +1711,19 @@
    "evidence": "contexts"
   },
   {
+   "title": "The Use of Traces for Inlining in Java Programs",
+   "function": "positions",
+   "split": "detailed",
+   "year": 2005,
+   "venue": "Lecture notes in computer science",
+   "authors": "Borys J. Bradel, Tarek S. Abdelrahman",
+   "url": "https://doi.org/10.1007/11532378_14",
+   "cited_by": 8,
+   "centrality": "peripheral",
+   "confidence": "high",
+   "evidence": "fulltext"
+  },
+  {
    "title": "A region-based compilation technique for a Java just-in-time compiler",
    "function": "positions",
    "split": "detailed",
@@ -1772,6 +1785,22 @@
    "evidence": "contexts"
   },
   {
+   "title": "Hardware and Application Profiling Tools",
+   "function": "surveys",
+   "split": "detailed",
+   "year": 2014,
+   "venue": "Advances in computers",
+   "authors": "Tomislav Janjusic, Krishna M. Kavi",
+   "url": "https://doi.org/10.1016/b978-0-12-420232-0.00003-9",
+   "cited_by": 3,
+   "centrality": "peripheral",
+   "confidence": "high",
+   "secondary": [
+    "exemplifies"
+   ],
+   "evidence": "fulltext"
+  },
+  {
    "title": "Deploying Dynamic Code Transformation in Modern Computing Environments",
    "function": "surveys",
    "split": "detailed",
@@ -1801,6 +1830,19 @@
     "exemplifies"
    ],
    "evidence": "contexts"
+  },
+  {
+   "title": "Simplex: Repurposing Intel Memory Protection Extensions for Secure Storage",
+   "function": "supports-claim",
+   "split": "detailed",
+   "year": 2022,
+   "venue": "Lecture notes in computer science",
+   "authors": "Matthew Cole, Aravind Prakash",
+   "url": "https://doi.org/10.1007/978-3-031-22295-5_12",
+   "cited_by": 1,
+   "centrality": "peripheral",
+   "confidence": "high",
+   "evidence": "fulltext"
   },
   {
    "title": "DMon: Efficient Detection and Correction of Data Locality Problems Using Selective Profiling",
@@ -1976,6 +2018,19 @@
    "venue": "Proceedings of the 32nd ACM International Conference on Architectural Support for Programming Languages and Operating Systems, Volume 1",
    "authors": "C. Zhang, Tian-Rui Wei, Ansh Maroo et al.",
    "url": "https://doi.org/10.1145/3845814.3850029",
+   "cited_by": 0,
+   "centrality": "peripheral",
+   "confidence": "high",
+   "evidence": "fulltext"
+  },
+  {
+   "title": "Comparative Analysis of CPU Emulation Techniques for Embedded and IoT Systems: A Performance Evaluation of Translation and Interpretation-Based Simulation in the Renode Framework",
+   "function": "exemplifies",
+   "split": "passing",
+   "year": 2026,
+   "venue": "Lecture notes in networks and systems",
+   "authors": "Rafiuddin Syed",
+   "url": "https://doi.org/10.1007/978-3-032-35078-7_33",
    "cited_by": 0,
    "centrality": "peripheral",
    "confidence": "high",
@@ -4029,6 +4084,19 @@
    "evidence": "contexts"
   },
   {
+   "title": "Asynchronous adaptive optimisation for generic data‐parallel array programming",
+   "function": "exemplifies",
+   "split": "passing",
+   "year": 2011,
+   "venue": "Concurrency and Computation Practice and Experience",
+   "authors": "Clemens Grelck, Tim van Deurzen, Stephan Herhut et al.",
+   "url": "https://doi.org/10.1002/cpe.1842",
+   "cited_by": 11,
+   "centrality": "peripheral",
+   "confidence": "high",
+   "evidence": "fulltext"
+  },
+  {
    "title": "Dynamic register promotion of stack variables",
    "function": "exemplifies",
    "split": "passing",
@@ -4927,19 +4995,6 @@
    "centrality": "peripheral",
    "confidence": "medium",
    "evidence": "abstract"
-  },
-  {
-   "title": "The Use of Traces for Inlining in Java Programs",
-   "function": "exemplifies",
-   "split": "passing",
-   "year": 2005,
-   "venue": "Lecture notes in computer science",
-   "authors": "Borys J. Bradel, Tarek S. Abdelrahman",
-   "url": "https://doi.org/10.1007/11532378_14",
-   "cited_by": 8,
-   "centrality": "peripheral",
-   "confidence": "high",
-   "evidence": "contexts"
   },
   {
    "title": "Threaded Software Dynamic Translation Master's Project",
@@ -6875,19 +6930,6 @@
    "evidence": "contexts"
   },
   {
-   "title": "Asynchronous adaptive optimisation for generic data‐parallel array programming",
-   "function": "passing-citation",
-   "split": "passing",
-   "year": 2011,
-   "venue": "Concurrency and Computation Practice and Experience",
-   "authors": "Clemens Grelck, Tim van Deurzen, Stephan Herhut et al.",
-   "url": "https://doi.org/10.1002/cpe.1842",
-   "cited_by": 11,
-   "centrality": "peripheral",
-   "confidence": "low",
-   "evidence": "abstract"
-  },
-  {
    "title": "Code cache management based on working set in dynamic binary translator",
    "function": "passing-citation",
    "split": "passing",
@@ -8307,17 +8349,6 @@
    "evidence": "contexts"
   },
   {
-   "title": "Comparative Analysis of CPU Emulation Techniques for Embedded and IoT Systems: A Performance Evaluation of Translation and Interpretation-Based Simulation in the Renode Framework",
-   "function": "unclassified",
-   "split": null,
-   "year": 2026,
-   "venue": "Lecture notes in networks and systems",
-   "authors": "Rafiuddin Syed",
-   "url": "https://doi.org/10.1007/978-3-032-35078-7_33",
-   "cited_by": 0,
-   "evidence": "title_only"
-  },
-  {
    "title": "Dynamic Features for Robust Malware Detection: A Systematic Review, Taxonomy, and Practical Analysis Framework",
    "function": "unclassified",
    "split": null,
@@ -8348,17 +8379,6 @@
    "authors": "Yilei Zhang, Haoyu Liao, Zekun Wang et al.",
    "url": "https://doi.org/10.2139/ssrn.4619728",
    "cited_by": 0,
-   "evidence": "title_only"
-  },
-  {
-   "title": "Simplex: Repurposing Intel Memory Protection Extensions for Secure Storage",
-   "function": "unclassified",
-   "split": null,
-   "year": 2022,
-   "venue": "Lecture notes in computer science",
-   "authors": "Matthew Cole, Aravind Prakash",
-   "url": "https://doi.org/10.1007/978-3-031-22295-5_12",
-   "cited_by": 1,
    "evidence": "title_only"
   },
   {
@@ -8495,17 +8515,6 @@
    "authors": "Fabien Rozar",
    "url": "https://www.semanticscholar.org/paper/bc0477b6dbdc821d6a2ff156d89ec675afa08985",
    "cited_by": 1,
-   "evidence": "title_only"
-  },
-  {
-   "title": "Hardware and Application Profiling Tools",
-   "function": "unclassified",
-   "split": null,
-   "year": 2014,
-   "venue": "Advances in computers",
-   "authors": "Tomislav Janjusic, Krishna M. Kavi",
-   "url": "https://doi.org/10.1016/b978-0-12-420232-0.00003-9",
-   "cited_by": 3,
    "evidence": "title_only"
   },
   {

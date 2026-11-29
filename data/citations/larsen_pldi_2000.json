@@ -1,13 +1,13 @@
 {
  "schema": 1,
  "key": "larsen:pldi:2000",
- "generated": "2026-11-28",
+ "generated": "2026-11-29",
  "codebook": "0.2",
  "counts": {
   "records_raw": 590,
   "works": 485,
   "commit": 18,
-  "judged": 428,
+  "judged": 429,
   "gscholar": null
  },
  "citations": [
@@ -3836,6 +3836,21 @@
    "evidence": "contexts"
   },
   {
+   "title": "Vectorization past dependent branches through speculation",
+   "function": "exemplifies",
+   "split": "passing",
+   "year": 2013,
+   "authors": "Majedul Haque Sujon, R. Clint Whaley, Qing Yi",
+   "url": "https://doi.org/10.5555/2523721.2523769",
+   "cited_by": 11,
+   "centrality": "peripheral",
+   "confidence": "high",
+   "secondary": [
+    "supports-claim"
+   ],
+   "evidence": "fulltext"
+  },
+  {
    "title": "Dynamic trace-based analysis of vectorization potential of applications",
    "function": "exemplifies",
    "split": "passing",
@@ -4734,7 +4749,7 @@
    "cited_by": 5,
    "centrality": "peripheral",
    "confidence": "high",
-   "evidence": "contexts"
+   "evidence": "fulltext"
   },
   {
    "title": "Instruction Selection for Subword Level Parallelism Optimizations for Application Specific Instruction Processors",
@@ -5237,6 +5252,19 @@
    "evidence": "contexts"
   },
   {
+   "title": "An efficient tile size selection model based on machine learning",
+   "function": "passing-citation",
+   "split": "passing",
+   "year": 2018,
+   "venue": "J. Parallel Distributed Comput.",
+   "authors": "Song Liu, Yuanzhen Cui, Qing Jiang et al.",
+   "url": "https://doi.org/10.1016/j.jpdc.2018.06.005",
+   "cited_by": 11,
+   "centrality": "peripheral",
+   "confidence": "high",
+   "evidence": "fulltext"
+  },
+  {
    "title": "Cimple: instruction and memory level parallelism: a DSL for uncovering ILP and MLP",
    "function": "passing-citation",
    "split": "passing",
@@ -5566,18 +5594,6 @@
     "polluted-contexts"
    ],
    "evidence": "abstract+contexts"
-  },
-  {
-   "title": "Vectorization past dependent branches through speculation",
-   "function": "passing-citation",
-   "split": "passing",
-   "year": 2013,
-   "authors": "Majedul Haque Sujon, R. Clint Whaley, Qing Yi",
-   "url": "https://doi.org/10.5555/2523721.2523769",
-   "cited_by": 11,
-   "centrality": "peripheral",
-   "confidence": "low",
-   "evidence": "abstract"
   },
   {
    "title": "When polyhedral transformations meet SIMD code generation",
@@ -6671,17 +6687,6 @@
    "authors": "Sheng‐Yu Fu, Ding‐Yong Hong, Yuping Liu et al.",
    "url": "https://doi.org/10.1016/j.sysarc.2019.07.008",
    "cited_by": 6,
-   "evidence": "title_only"
-  },
-  {
-   "title": "An efficient tile size selection model based on machine learning",
-   "function": "unclassified",
-   "split": null,
-   "year": 2018,
-   "venue": "J. Parallel Distributed Comput.",
-   "authors": "Song Liu, Yuanzhen Cui, Qing Jiang et al.",
-   "url": "https://doi.org/10.1016/j.jpdc.2018.06.005",
-   "cited_by": 11,
    "evidence": "title_only"
   },
   {

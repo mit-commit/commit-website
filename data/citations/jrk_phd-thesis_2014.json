@@ -1,13 +1,13 @@
 {
  "schema": 1,
  "key": "jrk:phd-thesis:2014",
- "generated": "2026-11-27",
+ "generated": "2026-11-29",
  "codebook": "0.2",
  "counts": {
   "records_raw": 23,
   "works": 22,
   "commit": 1,
-  "judged": 21,
+  "judged": 22,
   "gscholar": null
  },
  "citations": [
@@ -140,6 +140,19 @@
     "positions",
     "exemplifies"
    ],
+   "evidence": "fulltext"
+  },
+  {
+   "title": "Automatic Memory-Efficient Scheduling of CNNs",
+   "function": "adopts-idea",
+   "split": "detailed",
+   "year": 2019,
+   "venue": "Lecture notes in computer science",
+   "authors": "Luc Waeijen, Savvas Sioutas, Yifan He et al.",
+   "url": "https://doi.org/10.1007/978-3-030-27562-4_28",
+   "cited_by": 3,
+   "centrality": "engaged",
+   "confidence": "high",
    "evidence": "fulltext"
   },
   {
@@ -322,17 +335,6 @@
    "centrality": "peripheral",
    "confidence": "high",
    "evidence": "fulltext"
-  },
-  {
-   "title": "Automatic Memory-Efficient Scheduling of CNNs",
-   "function": "unclassified",
-   "split": null,
-   "year": 2019,
-   "venue": "Lecture notes in computer science",
-   "authors": "Luc Waeijen, Savvas Sioutas, Yifan He et al.",
-   "url": "https://doi.org/10.1007/978-3-030-27562-4_28",
-   "cited_by": 3,
-   "evidence": "title_only"
   }
  ]
 }

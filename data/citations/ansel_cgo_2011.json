@@ -1,13 +1,13 @@
 {
  "schema": 1,
  "key": "ansel:cgo:2011",
- "generated": "2026-11-28",
+ "generated": "2026-11-29",
  "codebook": "0.2",
  "counts": {
   "records_raw": 169,
   "works": 162,
   "commit": 6,
-  "judged": 143,
+  "judged": 144,
   "gscholar": null
  },
  "citations": [
@@ -1837,6 +1837,22 @@
    "evidence": "contexts"
   },
   {
+   "title": "Accuracy-aware optimization of approximate programs",
+   "function": "passing-citation",
+   "split": "passing",
+   "year": 2015,
+   "venue": "DSpace@MIT (Massachusetts Institute of Technology)",
+   "authors": "Saša Misailovíc",
+   "url": "https://doi.org/10.5555/2830689.2830696",
+   "cited_by": 6,
+   "centrality": "peripheral",
+   "confidence": "medium",
+   "flags": [
+    "own-group"
+   ],
+   "evidence": "fulltext"
+  },
+  {
    "title": "Energie- und Ausführungszeitmodelle zur effizienten Ausführung wissenschaftlicher Simulationen",
    "function": "passing-citation",
    "split": "passing",
@@ -2072,21 +2088,6 @@
    "url": "https://doi.org/10.1109/gucon.2018.8675095",
    "cited_by": 6,
    "flags": [
-    "polluted-contexts"
-   ],
-   "evidence": "abstract"
-  },
-  {
-   "title": "Accuracy-aware optimization of approximate programs",
-   "function": "unknown",
-   "split": null,
-   "year": 2015,
-   "venue": "DSpace@MIT (Massachusetts Institute of Technology)",
-   "authors": "Saša Misailovíc",
-   "url": "https://doi.org/10.5555/2830689.2830696",
-   "cited_by": 6,
-   "flags": [
-    "own-group",
     "polluted-contexts"
    ],
    "evidence": "abstract"

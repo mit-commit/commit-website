@@ -1,13 +1,13 @@
 {
  "schema": 1,
  "key": "kiriansky:meng-thesis:2003",
- "generated": "2026-11-27",
+ "generated": "2026-11-29",
  "codebook": "0.2",
  "counts": {
   "records_raw": 10,
   "works": 10,
   "commit": 1,
-  "judged": 5,
+  "judged": 6,
   "gscholar": null
  },
  "citations": [
@@ -51,6 +51,19 @@
    "year": 2009,
    "authors": "Jesse Sathre, Alex Baumgarten, Joseph Zambreno",
    "url": "https://doi.org/10.1109/cse.2009.49",
+   "cited_by": 1,
+   "centrality": "peripheral",
+   "confidence": "high",
+   "evidence": "fulltext"
+  },
+  {
+   "title": "Automated software attack recovery using rollback and huddle",
+   "function": "passing-citation",
+   "split": "passing",
+   "year": 2008,
+   "venue": "Design Automation for Embedded Systems",
+   "authors": "Jesse Sathre, Joseph Zambreno",
+   "url": "https://doi.org/10.1007/s10617-008-9020-4",
    "cited_by": 1,
    "centrality": "peripheral",
    "confidence": "high",
@@ -134,17 +147,6 @@
     "polluted-contexts"
    ],
    "evidence": "abstract"
-  },
-  {
-   "title": "Automated software attack recovery using rollback and huddle",
-   "function": "unclassified",
-   "split": null,
-   "year": 2008,
-   "venue": "Design Automation for Embedded Systems",
-   "authors": "Jesse Sathre, Joseph Zambreno",
-   "url": "https://doi.org/10.1007/s10617-008-9020-4",
-   "cited_by": 1,
-   "evidence": "title_only"
   }
  ]
 }

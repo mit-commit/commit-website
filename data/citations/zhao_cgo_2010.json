@@ -1,13 +1,13 @@
 {
  "schema": 1,
  "key": "zhao:cgo:2010",
- "generated": "2026-11-27",
+ "generated": "2026-11-29",
  "codebook": "0.2",
  "counts": {
   "records_raw": 92,
-  "works": 68,
+  "works": 67,
   "commit": 5,
-  "judged": 54,
+  "judged": 53,
   "gscholar": null
  },
  "citations": [
@@ -442,19 +442,6 @@
    "evidence": "contexts"
   },
   {
-   "title": "Addressing parallel application memory consumption",
-   "function": "detailed-citation",
-   "split": "detailed",
-   "year": 2026,
-   "venue": "Warwick Research Archive Portal (University of Warwick)",
-   "authors": "O. F. J. Perks",
-   "url": "https://doi.org/10.82444/warw.33634789",
-   "cited_by": 0,
-   "centrality": "peripheral",
-   "confidence": "high",
-   "evidence": "fulltext"
-  },
-  {
    "title": "Wasabi",
    "function": "detailed-citation",
    "split": "detailed",
@@ -496,6 +483,19 @@
    "evidence": "fulltext"
   },
   {
+   "title": "Addressing parallel application memory consumption",
+   "function": "detailed-citation",
+   "split": "detailed",
+   "year": 2013,
+   "venue": "Warwick Research Archive Portal (University of Warwick)",
+   "authors": "O. F. J. Perks",
+   "url": "https://doi.org/10.82444/warw.33634789",
+   "cited_by": 0,
+   "centrality": "peripheral",
+   "confidence": "high",
+   "evidence": "fulltext"
+  },
+  {
    "title": "Cache Topology Aware Mapping of Stream Processing Applications onto CMPs",
    "function": "detailed-citation",
    "split": "detailed",
@@ -517,18 +517,6 @@
    "authors": "Joseph L. Greathouse, Chelsea LeBlanc, Todd Austin et al.",
    "url": "https://doi.org/10.1109/cgo.2011.5764695",
    "cited_by": 9,
-   "centrality": "peripheral",
-   "confidence": "high",
-   "evidence": "contexts"
-  },
-  {
-   "title": "University of Warwick institutional repository: http://go",
-   "function": "detailed-citation",
-   "split": "detailed",
-   "year": 2010,
-   "authors": "S. Prosser",
-   "url": "https://www.semanticscholar.org/paper/6b2a1a59b2111f8fba82d253aa4e54bd17747b2e",
-   "cited_by": 0,
    "centrality": "peripheral",
    "confidence": "high",
    "evidence": "contexts"

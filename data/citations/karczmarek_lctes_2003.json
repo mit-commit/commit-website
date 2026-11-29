@@ -1,13 +1,13 @@
 {
  "schema": 1,
  "key": "karczmarek:lctes:2003",
- "generated": "2026-11-28",
+ "generated": "2026-11-29",
  "codebook": "0.2",
  "counts": {
   "records_raw": 80,
   "works": 70,
   "commit": 5,
-  "judged": 61,
+  "judged": 62,
   "gscholar": null
  },
  "citations": [
@@ -582,6 +582,19 @@
    "evidence": "contexts"
   },
   {
+   "title": "Mapping stream programs onto multicore platforms by local search and genetic algorithm",
+   "function": "passing-citation",
+   "split": "passing",
+   "year": 2016,
+   "venue": "Computer Languages",
+   "authors": "S. M. Farhad, Muhammad Ali Nayeem, Md. Khaledur Rahman et al.",
+   "url": "https://doi.org/10.1016/j.cl.2016.08.007",
+   "cited_by": 3,
+   "centrality": "peripheral",
+   "confidence": "high",
+   "evidence": "fulltext"
+  },
+  {
    "title": "Analysis and Optimization for Efficient Streaming Software Synthesis",
    "function": "passing-citation",
    "split": "passing",
@@ -915,17 +928,6 @@
     "polluted-contexts"
    ],
    "evidence": "contexts"
-  },
-  {
-   "title": "Mapping stream programs onto multicore platforms by local search and genetic algorithm",
-   "function": "unclassified",
-   "split": null,
-   "year": 2016,
-   "venue": "Computer Languages",
-   "authors": "S. M. Farhad, Muhammad Ali Nayeem, Md. Khaledur Rahman et al.",
-   "url": "https://doi.org/10.1016/j.cl.2016.08.007",
-   "cited_by": 3,
-   "evidence": "title_only"
   },
   {
    "title": "Execution Model for Reactive Stream Programs",

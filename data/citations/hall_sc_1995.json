@@ -1,13 +1,13 @@
 {
  "schema": 1,
  "key": "hall:sc:1995",
- "generated": "2026-11-28",
+ "generated": "2026-11-29",
  "codebook": "0.2",
  "counts": {
   "records_raw": 228,
-  "works": 182,
+  "works": 181,
   "commit": 9,
-  "judged": 143,
+  "judged": 142,
   "gscholar": null
  },
  "citations": [
@@ -475,22 +475,6 @@
    "evidence": "fulltext"
   },
   {
-   "title": "A DISSERTATION SUBMITTED TO THE DEPARTMENT OF MECHANICAL ENGINEERING AND THE COMMITTEE ON GRADUATE STUDIES OF STANFORD UNIVERSITY IN PARTIAL FULFILLMENT OF THE REQUIREMENTS FOR THE DEGREE OF DOCTOR OF PHILOSOPHY",
-   "function": "uses-tool",
-   "split": "detailed",
-   "year": 1995,
-   "authors": "Ming-Ju Edward Lee, W. Dally, Mark Horowitz",
-   "url": "https://www.semanticscholar.org/paper/e6c217e459f051042596700a5cc1d4aa4d85ba5e",
-   "cited_by": 0,
-   "centrality": "core",
-   "confidence": "high",
-   "secondary": [
-    "supports-claim",
-    "detailed-citation"
-   ],
-   "evidence": "contexts"
-  },
-  {
    "title": "Translating imperative code to MapReduce",
    "function": "adopts-idea",
    "split": "detailed",
@@ -938,6 +922,19 @@
    "commit": true
   },
   {
+   "title": "Evaluating the Effectiveness of a Parallelizing Compiler",
+   "function": "supports-claim",
+   "split": "detailed",
+   "year": 1998,
+   "venue": "Lecture notes in computer science",
+   "authors": "Dixie Hisley, Gagan Agrawal, Lori Pollock",
+   "url": "https://doi.org/10.1007/3-540-49530-4_14",
+   "cited_by": 2,
+   "centrality": "peripheral",
+   "confidence": "high",
+   "evidence": "fulltext"
+  },
+  {
    "title": "Automatic Parallelization of Affine Loops using Dependence and Cache analysis in a Binary Rewriter",
    "function": "exemplifies",
    "split": "passing",
@@ -1096,6 +1093,19 @@
    "evidence": "fulltext"
   },
   {
+   "title": "Data partitioning‐based parallel irregular reductions",
+   "function": "exemplifies",
+   "split": "passing",
+   "year": 2004,
+   "venue": "Concurrency and Computation Practice and Experience",
+   "authors": "Eladio Gutiérrez, Óscar Plata, Emilio L. Zapata",
+   "url": "https://doi.org/10.1002/cpe.769",
+   "cited_by": 9,
+   "centrality": "peripheral",
+   "confidence": "medium",
+   "evidence": "fulltext"
+  },
+  {
    "title": "Automatic Detection of Uninitialized Variables",
    "function": "exemplifies",
    "split": "passing",
@@ -1157,19 +1167,6 @@
    "authors": "Denis Barthou",
    "url": "https://www.semanticscholar.org/paper/39a2dde6a25d6894c862acd11c8bd1b0ba84fefb",
    "cited_by": 12,
-   "centrality": "peripheral",
-   "confidence": "medium",
-   "evidence": "contexts"
-  },
-  {
-   "title": "Evaluating the Effectiveness of a Parallelizing Compiler",
-   "function": "exemplifies",
-   "split": "passing",
-   "year": 1998,
-   "venue": "Lecture notes in computer science",
-   "authors": "Dixie Hisley, Gagan Agrawal, Lori Pollock",
-   "url": "https://doi.org/10.1007/3-540-49530-4_14",
-   "cited_by": 2,
    "centrality": "peripheral",
    "confidence": "medium",
    "evidence": "contexts"
@@ -1758,19 +1755,6 @@
    "evidence": "abstract+contexts"
   },
   {
-   "title": "Data partitioning‐based parallel irregular reductions",
-   "function": "passing-citation",
-   "split": "passing",
-   "year": 2004,
-   "venue": "Concurrency and Computation Practice and Experience",
-   "authors": "Eladio Gutiérrez, Óscar Plata, Emilio L. Zapata",
-   "url": "https://doi.org/10.1002/cpe.769",
-   "cited_by": 9,
-   "centrality": "peripheral",
-   "confidence": "low",
-   "evidence": "abstract"
-  },
-  {
    "title": "A framework for interprocedural locality optimization using both loop and data layout transformations",
    "function": "passing-citation",
    "split": "passing",
@@ -2110,6 +2094,20 @@
    "evidence": "abstract"
   },
   {
+   "title": "Improving whole-program locality using intra-procedural and inter-procedural transformations",
+   "function": "unknown",
+   "split": null,
+   "year": 2005,
+   "venue": "Journal of Parallel and Distributed Computing",
+   "authors": "Mahmut Kandemir",
+   "url": "https://doi.org/10.1016/j.jpdc.2004.12.004",
+   "cited_by": 6,
+   "flags": [
+    "polluted-contexts"
+   ],
+   "evidence": "fulltext"
+  },
+  {
    "title": "Preface",
    "function": "unknown",
    "split": null,
@@ -2300,17 +2298,6 @@
    "authors": "Xiaogang Li, Ruoming Jin, G. Agrawal",
    "url": "https://www.semanticscholar.org/paper/50811d8a1961bcfb54d5fa0a877412eade229c8b",
    "cited_by": 0,
-   "evidence": "title_only"
-  },
-  {
-   "title": "Improving whole-program locality using intra-procedural and inter-procedural transformations",
-   "function": "unclassified",
-   "split": null,
-   "year": 2005,
-   "venue": "Journal of Parallel and Distributed Computing",
-   "authors": "Mahmut Kandemir",
-   "url": "https://doi.org/10.1016/j.jpdc.2004.12.004",
-   "cited_by": 6,
    "evidence": "title_only"
   },
   {

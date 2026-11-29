@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "key": "randomwalk-iiswc21",
- "generated": "2026-11-27",
+ "generated": "2026-11-29",
  "codebook": "0.2",
  "counts": {
   "records_raw": 21,
@@ -266,6 +266,20 @@
    "evidence": "contexts"
   },
   {
+   "title": "Security Assessment in Optical Networks: A Path Graph-Based Framework for Attack-Induced Fault Diagnosis",
+   "function": "unknown",
+   "split": null,
+   "year": 2026,
+   "venue": "Lecture notes in computer science",
+   "authors": "Gang Qu, Liang Zhang, Hongjia Liu",
+   "url": "https://doi.org/10.1007/978-981-95-3551-4_26",
+   "cited_by": 0,
+   "flags": [
+    "polluted-contexts"
+   ],
+   "evidence": "fulltext"
+  },
+  {
    "title": "Uncovering simultaneous breakthroughs with a robust measure of disruptiveness",
    "function": "unknown",
    "split": null,
@@ -292,17 +306,6 @@
     "polluted-contexts"
    ],
    "evidence": "abstract"
-  },
-  {
-   "title": "Security Assessment in Optical Networks: A Path Graph-Based Framework for Attack-Induced Fault Diagnosis",
-   "function": "unclassified",
-   "split": null,
-   "year": 2026,
-   "venue": "Lecture notes in computer science",
-   "authors": "Gang Qu, Liang Zhang, Hongjia Liu",
-   "url": "https://doi.org/10.1007/978-981-95-3551-4_26",
-   "cited_by": 0,
-   "evidence": "title_only"
   }
  ]
 }

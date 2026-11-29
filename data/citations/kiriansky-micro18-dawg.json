@@ -1,13 +1,13 @@
 {
  "schema": 1,
  "key": "kiriansky-micro18-dawg",
- "generated": "2026-11-28",
+ "generated": "2026-11-29",
  "codebook": "0.2",
  "counts": {
   "records_raw": 439,
   "works": 399,
   "commit": 0,
-  "judged": 372,
+  "judged": 374,
   "gscholar": null
  },
  "citations": [
@@ -1628,6 +1628,19 @@
    "evidence": "abstract"
   },
   {
+   "title": "Reverse Engineering and Systematic Evaluation of Prefetcher-Based Security Vulnerabilities in Commercial RISC-V Processors",
+   "function": "exemplifies",
+   "split": "passing",
+   "year": 2026,
+   "venue": "Lecture notes in computer science",
+   "authors": "Wenxin Mao, Quancheng Wang, Ke Xu et al.",
+   "url": "https://doi.org/10.1007/978-3-032-42936-0_11",
+   "cited_by": 0,
+   "centrality": "peripheral",
+   "confidence": "high",
+   "evidence": "fulltext"
+  },
+  {
    "title": "Supporting Secured Integration of Microarchitectural Defenses",
    "function": "exemplifies",
    "split": "passing",
@@ -3033,6 +3046,19 @@
    "centrality": "peripheral",
    "confidence": "high",
    "evidence": "contexts"
+  },
+  {
+   "title": "Sentinel: An Isolation Framework for Security Services on TrustZone",
+   "function": "passing-citation",
+   "split": "passing",
+   "year": 2026,
+   "venue": "Lecture notes in computer science",
+   "authors": "Nian Liu, Kun Lu, Fengwei Zhang",
+   "url": "https://doi.org/10.1007/978-3-032-42936-0_5",
+   "cited_by": 0,
+   "centrality": "peripheral",
+   "confidence": "high",
+   "evidence": "fulltext"
   },
   {
    "title": "A Survey of Side-Channel Attacks on Branch Prediction Units",
@@ -5252,28 +5278,6 @@
    "year": 2026,
    "authors": "Martin Schwarzl, Haocheng Xiao, Albert Pedersen et al.",
    "url": "https://www.semanticscholar.org/paper/2c070649c696e54e7b5c9a5f9fb222f386f569cd",
-   "cited_by": 0,
-   "evidence": "title_only"
-  },
-  {
-   "title": "Reverse Engineering and Systematic Evaluation of Prefetcher-Based Security Vulnerabilities in Commercial RISC-V Processors",
-   "function": "unclassified",
-   "split": null,
-   "year": 2026,
-   "venue": "Lecture notes in computer science",
-   "authors": "Wenxin Mao, Quancheng Wang, Ke Xu et al.",
-   "url": "https://doi.org/10.1007/978-3-032-42936-0_11",
-   "cited_by": 0,
-   "evidence": "title_only"
-  },
-  {
-   "title": "Sentinel: An Isolation Framework for Security Services on TrustZone",
-   "function": "unclassified",
-   "split": null,
-   "year": 2026,
-   "venue": "Lecture notes in computer science",
-   "authors": "Nian Liu, Kun Lu, Fengwei Zhang",
-   "url": "https://doi.org/10.1007/978-3-032-42936-0_5",
    "cited_by": 0,
    "evidence": "title_only"
   },

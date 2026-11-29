@@ -1,13 +1,13 @@
 {
  "schema": 1,
  "key": "maydan:popl:1993",
- "generated": "2026-11-28",
+ "generated": "2026-11-29",
  "codebook": "0.2",
  "counts": {
   "records_raw": 274,
-  "works": 221,
+  "works": 220,
   "commit": 14,
-  "judged": 162,
+  "judged": 161,
   "gscholar": null
  },
  "citations": [
@@ -1195,18 +1195,6 @@
    "authors": "Vincent Lefebvre, P. Feautrier",
    "url": "https://openalex.org/W1583386943",
    "cited_by": 16,
-   "centrality": "peripheral",
-   "confidence": "high",
-   "evidence": "contexts"
-  },
-  {
-   "title": "A DISSERTATION SUBMITTED TO THE DEPARTMENT OF MECHANICAL ENGINEERING AND THE COMMITTEE ON GRADUATE STUDIES OF STANFORD UNIVERSITY IN PARTIAL FULFILLMENT OF THE REQUIREMENTS FOR THE DEGREE OF DOCTOR OF PHILOSOPHY",
-   "function": "detailed-citation",
-   "split": "detailed",
-   "year": 1995,
-   "authors": "Ming-Ju Edward Lee, W. Dally, Mark Horowitz",
-   "url": "https://www.semanticscholar.org/paper/e6c217e459f051042596700a5cc1d4aa4d85ba5e",
-   "cited_by": 0,
    "centrality": "peripheral",
    "confidence": "high",
    "evidence": "contexts"

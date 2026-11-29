@@ -1,13 +1,13 @@
 {
  "schema": 1,
  "key": "zhao:pact:2006",
- "generated": "2026-08-24",
+ "generated": "2026-11-29",
  "codebook": "0.2",
  "counts": {
   "records_raw": 33,
   "works": 27,
   "commit": 1,
-  "judged": 23,
+  "judged": 24,
   "gscholar": null
  },
  "citations": [
@@ -73,6 +73,19 @@
    "secondary": [
     "adopts-idea"
    ],
+   "evidence": "fulltext"
+  },
+  {
+   "title": "Hardware and Application Profiling Tools",
+   "function": "surveys",
+   "split": "detailed",
+   "year": 2014,
+   "venue": "Advances in computers",
+   "authors": "Tomislav Janjusic, Krishna M. Kavi",
+   "url": "https://doi.org/10.1016/b978-0-12-420232-0.00003-9",
+   "cited_by": 3,
+   "centrality": "peripheral",
+   "confidence": "high",
    "evidence": "fulltext"
   },
   {
@@ -374,17 +387,6 @@
     "polluted-contexts"
    ],
    "evidence": "abstract"
-  },
-  {
-   "title": "Hardware and Application Profiling Tools",
-   "function": "unclassified",
-   "split": null,
-   "year": 2014,
-   "venue": "Advances in computers",
-   "authors": "Tomislav Janjusic, Krishna M. Kavi",
-   "url": "https://doi.org/10.1016/b978-0-12-420232-0.00003-9",
-   "cited_by": 3,
-   "evidence": "title_only"
   },
   {
    "title": "An Overview of Software Performance Analysis Tools and Techniques : From GProf to DTrace",

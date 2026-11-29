@@ -1,13 +1,13 @@
 {
  "schema": 1,
  "key": "stephenson:cgo:2005",
- "generated": "2026-11-28",
+ "generated": "2026-11-29",
  "codebook": "0.2",
  "counts": {
   "records_raw": 304,
   "works": 236,
   "commit": 0,
-  "judged": 200,
+  "judged": 202,
   "gscholar": null
  },
  "citations": [
@@ -847,6 +847,19 @@
    "evidence": "contexts"
   },
   {
+   "title": "Guiding Code Optimizations with Deep Learning-Based Code Matching",
+   "function": "exemplifies",
+   "split": "passing",
+   "year": 2022,
+   "venue": "Lecture notes in computer science",
+   "authors": "Kewen Meng, Boyana Norris",
+   "url": "https://doi.org/10.1007/978-3-030-95953-1_2",
+   "cited_by": 0,
+   "centrality": "peripheral",
+   "confidence": "high",
+   "evidence": "fulltext"
+  },
+  {
    "title": "Learning Branch Probabilities in Compiler from Datacenter Workloads",
    "function": "exemplifies",
    "split": "passing",
@@ -1000,6 +1013,19 @@
    "centrality": "peripheral",
    "confidence": "high",
    "evidence": "contexts"
+  },
+  {
+   "title": "An efficient tile size selection model based on machine learning",
+   "function": "exemplifies",
+   "split": "passing",
+   "year": 2018,
+   "venue": "Journal of Parallel and Distributed Computing",
+   "authors": "Song Liu, Yuanzhen Cui, Qing Jiang et al.",
+   "url": "https://doi.org/10.1016/j.jpdc.2018.06.005",
+   "cited_by": 11,
+   "centrality": "peripheral",
+   "confidence": "high",
+   "evidence": "fulltext"
   },
   {
    "title": "Machine Learning in Compilers",
@@ -2998,17 +3024,6 @@
    "evidence": "title_only"
   },
   {
-   "title": "Guiding Code Optimizations with Deep Learning-Based Code Matching",
-   "function": "unclassified",
-   "split": null,
-   "year": 2022,
-   "venue": "Lecture notes in computer science",
-   "authors": "Kewen Meng, Boyana Norris",
-   "url": "https://doi.org/10.1007/978-3-030-95953-1_2",
-   "cited_by": 0,
-   "evidence": "title_only"
-  },
-  {
    "title": "Introduction to Optimization",
    "function": "unclassified",
    "split": null,
@@ -3049,17 +3064,6 @@
    "authors": "A. H. Ashouri",
    "url": "https://www.semanticscholar.org/paper/8f914d9ed223489795b415d754fdb7181e12bf17",
    "cited_by": 1,
-   "evidence": "title_only"
-  },
-  {
-   "title": "An efficient tile size selection model based on machine learning",
-   "function": "unclassified",
-   "split": null,
-   "year": 2018,
-   "venue": "Journal of Parallel and Distributed Computing",
-   "authors": "Song Liu, Yuanzhen Cui, Qing Jiang et al.",
-   "url": "https://doi.org/10.1016/j.jpdc.2018.06.005",
-   "cited_by": 11,
    "evidence": "title_only"
   },
   {

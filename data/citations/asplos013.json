@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "key": "asplos013",
- "generated": "2026-11-27",
+ "generated": "2026-11-29",
  "codebook": "0.2",
  "counts": {
   "records_raw": 26,
@@ -140,6 +140,19 @@
    "evidence": "contexts"
   },
   {
+   "title": "Fugue: Online Elasticity for Distributed Stateful Stream Processing",
+   "function": "exemplifies",
+   "split": "passing",
+   "year": 2026,
+   "venue": "Proceedings of the VLDB Endowment",
+   "authors": "Yuqiu Zhang, Yunhao Mao, Hans‐Arno Jacobsen",
+   "url": "https://doi.org/10.14778/3836663.3836689",
+   "cited_by": 0,
+   "centrality": "peripheral",
+   "confidence": "high",
+   "evidence": "fulltext"
+  },
+  {
    "title": "Enhancing self-adaptation for efficient decision-making at run-time in streaming applications on multicores",
    "function": "exemplifies",
    "split": "passing",
@@ -177,19 +190,6 @@
    "centrality": "peripheral",
    "confidence": "high",
    "evidence": "fulltext"
-  },
-  {
-   "title": "Fugue: Online Elasticity for Distributed Stateful Stream Processing",
-   "function": "passing-citation",
-   "split": "passing",
-   "year": 2026,
-   "venue": "Proceedings of the VLDB Endowment",
-   "authors": "Yuqiu Zhang, Yunhao Mao, Hans‐Arno Jacobsen",
-   "url": "https://doi.org/10.14778/3836663.3836689",
-   "cited_by": 0,
-   "centrality": "peripheral",
-   "confidence": "low",
-   "evidence": "abstract"
   },
   {
    "title": "Optimizing Timeliness for Distributed Stream Processing via Coflow Transmission",

@@ -1,13 +1,13 @@
 {
  "schema": 1,
  "key": "zhao:cgo:2007",
- "generated": "2026-11-27",
+ "generated": "2026-11-29",
  "codebook": "0.2",
  "counts": {
   "records_raw": 29,
   "works": 28,
   "commit": 4,
-  "judged": 22,
+  "judged": 23,
   "gscholar": null
  },
  "citations": [
@@ -167,6 +167,22 @@
    "cited_by": 69,
    "centrality": "peripheral",
    "confidence": "high",
+   "evidence": "fulltext"
+  },
+  {
+   "title": "NUMAPROF, A NUMA Memory Profiler",
+   "function": "passing-citation",
+   "split": "passing",
+   "year": 2018,
+   "venue": "Lecture notes in computer science",
+   "authors": "Sebastien Valat, Othman Bouizi",
+   "url": "https://doi.org/10.1007/978-3-030-10549-5_13",
+   "cited_by": 4,
+   "centrality": "peripheral",
+   "confidence": "low",
+   "flags": [
+    "polluted-contexts"
+   ],
    "evidence": "fulltext"
   },
   {
@@ -346,17 +362,6 @@
     "polluted-contexts"
    ],
    "evidence": "abstract"
-  },
-  {
-   "title": "NUMAPROF, A NUMA Memory Profiler",
-   "function": "unclassified",
-   "split": null,
-   "year": 2018,
-   "venue": "Lecture notes in computer science",
-   "authors": "Sebastien Valat, Othman Bouizi",
-   "url": "https://doi.org/10.1007/978-3-030-10549-5_13",
-   "cited_by": 4,
-   "evidence": "title_only"
   },
   {
    "title": "Perf-Insight : A Simple, Scalable Approach to Optimal Data Prefetching in Multicores",

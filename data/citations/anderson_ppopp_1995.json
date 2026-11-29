@@ -1,13 +1,13 @@
 {
  "schema": 1,
  "key": "anderson:ppopp:1995",
- "generated": "2026-11-28",
+ "generated": "2026-11-29",
  "codebook": "0.2",
  "counts": {
   "records_raw": 205,
   "works": 202,
   "commit": 7,
-  "judged": 134,
+  "judged": 151,
   "gscholar": null
  },
  "citations": [
@@ -110,6 +110,22 @@
    "cited_by": 2,
    "centrality": "engaged",
    "confidence": "high",
+   "evidence": "fulltext"
+  },
+  {
+   "title": "Reshaping cache misses to improve row-buffer locality in multicore systems",
+   "function": "adopts-idea",
+   "split": "detailed",
+   "year": 2013,
+   "venue": "International Conference on Parallel Architectures and Compilation Techniques",
+   "authors": "W. Ding, Jun Liu, Mahmut Kandemir et al.",
+   "url": "https://doi.org/10.5555/2523721.2523754",
+   "cited_by": 4,
+   "centrality": "engaged",
+   "confidence": "high",
+   "secondary": [
+    "detailed-citation"
+   ],
    "evidence": "fulltext"
   },
   {
@@ -231,6 +247,22 @@
    "evidence": "fulltext"
   },
   {
+   "title": "Auto-CFD-NOW: A pre-compiler for effectively parallelizing CFD applications on networks of workstations",
+   "function": "positions",
+   "split": "detailed",
+   "year": 2006,
+   "venue": "The Journal of Supercomputing",
+   "authors": "Li Xiao, Xiaodong Zhang, Zhengqian Kuang et al.",
+   "url": "https://doi.org/10.1007/s11227-006-8324-z",
+   "cited_by": 2,
+   "centrality": "engaged",
+   "confidence": "high",
+   "secondary": [
+    "supports-claim"
+   ],
+   "evidence": "fulltext"
+  },
+  {
    "title": "Combining program recovery, auto-parallelisation and locality analysis for C programs on multi-processor embedded systems",
    "function": "positions",
    "split": "detailed",
@@ -339,6 +371,22 @@
    "evidence": "abstract"
   },
   {
+   "title": "An I/O-Conscious Tiling Strategy for Disk-Resident Data Sets",
+   "function": "positions",
+   "split": "detailed",
+   "year": 2002,
+   "venue": "The Journal of Supercomputing",
+   "authors": "Mahmut Kandemir, Alok Choudhary, Jagannathan Ramanujam",
+   "url": "https://doi.org/10.1023/a:1014156327748",
+   "cited_by": 9,
+   "centrality": "engaged",
+   "confidence": "high",
+   "secondary": [
+    "exemplifies"
+   ],
+   "evidence": "fulltext"
+  },
+  {
    "title": "Automatic partitioning of data and computations on scalable shared memory multiprocessors",
    "function": "positions",
    "split": "detailed",
@@ -410,6 +458,22 @@
    "evidence": "fulltext"
   },
   {
+   "title": "Parallel Data Mining for Association Rules on Shared-Memory Systems",
+   "function": "positions",
+   "split": "detailed",
+   "year": 2001,
+   "venue": "Knowledge and Information Systems",
+   "authors": "Srinivasan Parthasarathy, Mohammed Javeed Zaki, Mitsunori Ogihara et al.",
+   "url": "https://doi.org/10.1007/pl00011656",
+   "cited_by": 138,
+   "centrality": "engaged",
+   "confidence": "high",
+   "secondary": [
+    "supports-claim"
+   ],
+   "evidence": "fulltext"
+  },
+  {
    "title": "Static and dynamic locality optimizations using integer linear programming",
    "function": "positions",
    "split": "detailed",
@@ -439,6 +503,19 @@
    "secondary": [
     "detailed-citation"
    ],
+   "evidence": "fulltext"
+  },
+  {
+   "title": "Inter-array Data Regrouping",
+   "function": "positions",
+   "split": "detailed",
+   "year": 2000,
+   "venue": "Lecture notes in computer science",
+   "authors": "Chen Ding, Ken Kennedy",
+   "url": "https://doi.org/10.1007/3-540-44905-1_10",
+   "cited_by": 40,
+   "centrality": "engaged",
+   "confidence": "high",
    "evidence": "fulltext"
   },
   {
@@ -481,6 +558,22 @@
    "cited_by": 120,
    "centrality": "engaged",
    "confidence": "high",
+   "evidence": "fulltext"
+  },
+  {
+   "title": "Nonsingular Data Transformations: Definition, Validity, and Applications",
+   "function": "positions",
+   "split": "detailed",
+   "year": 1999,
+   "venue": "International Journal of Parallel Programming",
+   "authors": "Michael F. P. O’boyle, Peter M. W. Knijnenburg",
+   "url": "https://doi.org/10.1023/a:1018744411700",
+   "cited_by": 20,
+   "centrality": "engaged",
+   "confidence": "high",
+   "secondary": [
+    "supports-claim"
+   ],
    "evidence": "fulltext"
   },
   {
@@ -765,6 +858,45 @@
    "evidence": "fulltext"
   },
   {
+   "title": "Transformations of a 3D Image Reconstruction Algorithm for Data Transfer and Storage Optimisation",
+   "function": "exemplifies",
+   "split": "passing",
+   "year": 2000,
+   "venue": "Design Automation for Embedded Systems",
+   "authors": "Tanja Van Achteren, Marleen Adé, Rudy Lauwereins et al.",
+   "url": "https://doi.org/10.1023/a:1008958303888",
+   "cited_by": 3,
+   "centrality": "peripheral",
+   "confidence": "high",
+   "evidence": "fulltext"
+  },
+  {
+   "title": "Evaluating the Effectiveness of a Parallelizing Compiler",
+   "function": "exemplifies",
+   "split": "passing",
+   "year": 1998,
+   "venue": "Lecture notes in computer science",
+   "authors": "Dixie M. Hisley, Gagan Agrawal, Lori Pollock",
+   "url": "https://doi.org/10.1007/3-540-49530-4_14",
+   "cited_by": 2,
+   "centrality": "peripheral",
+   "confidence": "high",
+   "evidence": "fulltext"
+  },
+  {
+   "title": "Locality optimization for program instances",
+   "function": "exemplifies",
+   "split": "passing",
+   "year": 1998,
+   "venue": "Lecture notes in computer science",
+   "authors": "Claudia Leopold",
+   "url": "https://doi.org/10.1007/3-540-64359-1_692",
+   "cited_by": 0,
+   "centrality": "peripheral",
+   "confidence": "high",
+   "evidence": "fulltext"
+  },
+  {
    "title": "Modelado analítico del comportamiento de memorias caché",
    "function": "detailed-citation",
    "split": "detailed",
@@ -932,6 +1064,19 @@
    "evidence": "fulltext"
   },
   {
+   "title": "Memory Partitioning in the Limit",
+   "function": "passing-citation",
+   "split": "passing",
+   "year": 2015,
+   "venue": "International Journal of Parallel Programming",
+   "authors": "Emre Kültürsay, Kemal Ebcioğlu, Gürhan Küçük et al.",
+   "url": "https://doi.org/10.1007/s10766-015-0380-7",
+   "cited_by": 0,
+   "centrality": "peripheral",
+   "confidence": "high",
+   "evidence": "fulltext"
+  },
+  {
    "title": "Optimizing off-chip accesses in multicores",
    "function": "passing-citation",
    "split": "passing",
@@ -953,8 +1098,8 @@
    "url": "https://doi.org/10.5555/2738600.2738612",
    "cited_by": 3,
    "centrality": "peripheral",
-   "confidence": "low",
-   "evidence": "abstract"
+   "confidence": "high",
+   "evidence": "fulltext"
   },
   {
    "title": "Synthesizing imperative distributed-memory implementations from functional data-parallel programs",
@@ -1137,6 +1282,19 @@
    "evidence": "abstract"
   },
   {
+   "title": "Layer Assignment Techniques for Low Energy in Multi-Layered Memory Organizations",
+   "function": "passing-citation",
+   "split": "passing",
+   "year": 2007,
+   "venue": "Springer eBooks",
+   "authors": "Erik Brockmeyer, Bart Durinck, Henk Corporaal et al.",
+   "url": "https://doi.org/10.1007/978-1-4020-5869-1_7",
+   "cited_by": 15,
+   "centrality": "peripheral",
+   "confidence": "high",
+   "evidence": "fulltext"
+  },
+  {
    "title": "Lightweight barrier-based parallelization support for non-cache-coherent MPSoC platforms",
    "function": "passing-citation",
    "split": "passing",
@@ -1196,6 +1354,32 @@
    "authors": "Sanjaya Kumar Sahoo, R. Panuganti, Sriram Krishnamoorthy et al.",
    "url": "https://doi.org/10.1109/ipdps.2005.134",
    "cited_by": 5,
+   "centrality": "peripheral",
+   "confidence": "high",
+   "evidence": "fulltext"
+  },
+  {
+   "title": "Empirical Performance-Model Driven Data Layout Optimization",
+   "function": "passing-citation",
+   "split": "passing",
+   "year": 2005,
+   "venue": "Lecture notes in computer science",
+   "authors": "Qingda Lu, Xiaoyang Gao, Sriram Krishnamoorthy et al.",
+   "url": "https://doi.org/10.1007/11532378_7",
+   "cited_by": 4,
+   "centrality": "peripheral",
+   "confidence": "high",
+   "evidence": "fulltext"
+  },
+  {
+   "title": "Improving whole-program locality using intra-procedural and inter-procedural transformations",
+   "function": "passing-citation",
+   "split": "passing",
+   "year": 2005,
+   "venue": "Journal of Parallel and Distributed Computing",
+   "authors": "Mahmut Kandemir",
+   "url": "https://doi.org/10.1016/j.jpdc.2004.12.004",
+   "cited_by": 7,
    "centrality": "peripheral",
    "confidence": "high",
    "evidence": "fulltext"
@@ -1422,6 +1606,19 @@
    "evidence": "abstract"
   },
   {
+   "title": "Precise Data Locality Optimization of Nested Loops",
+   "function": "passing-citation",
+   "split": "passing",
+   "year": 2002,
+   "venue": "The Journal of Supercomputing",
+   "authors": "Vincent Loechner, Benoît Meister, Philippe Clauss",
+   "url": "https://doi.org/10.1023/a:1013535431127",
+   "cited_by": 59,
+   "centrality": "peripheral",
+   "confidence": "high",
+   "evidence": "fulltext"
+  },
+  {
    "title": "Program partitioning optimizations in an HPF prototype compiler",
    "function": "passing-citation",
    "split": "passing",
@@ -1487,6 +1684,19 @@
    "evidence": "fulltext"
   },
   {
+   "title": "Data-Centric Transformations for Locality Enhancement",
+   "function": "passing-citation",
+   "split": "passing",
+   "year": 2001,
+   "venue": "International Journal of Parallel Programming",
+   "authors": "Induprakas Kodukula, Keshav K. Pingali",
+   "url": "https://doi.org/10.1023/a:1011172104768",
+   "cited_by": 18,
+   "centrality": "peripheral",
+   "confidence": "medium",
+   "evidence": "fulltext"
+  },
+  {
    "title": "Hardware/compiler codevelopment for an embedded media processor",
    "function": "passing-citation",
    "split": "passing",
@@ -1510,6 +1720,19 @@
    "cited_by": 38,
    "centrality": "peripheral",
    "confidence": "medium",
+   "evidence": "fulltext"
+  },
+  {
+   "title": "A Loop Transformation Algorithm for Communication Overlapping",
+   "function": "passing-citation",
+   "split": "passing",
+   "year": 2000,
+   "venue": "International Journal of Parallel Programming",
+   "authors": "Kazuaki Ishizaki, Hideaki Komatsu, Toshio Nakatani",
+   "url": "https://doi.org/10.1023/a:1007554715418",
+   "cited_by": 13,
+   "centrality": "peripheral",
+   "confidence": "low",
    "evidence": "fulltext"
   },
   {
@@ -1624,6 +1847,19 @@
    "authors": "Jaeheon Jeong, Michel Dubois",
    "url": "https://doi.org/10.1145/305619.305636",
    "cited_by": 30,
+   "centrality": "peripheral",
+   "confidence": "high",
+   "evidence": "fulltext"
+  },
+  {
+   "title": "System-Level Energy-Delay Exploration for Multimedia Applications on Embedded Cores with Hardware Cache",
+   "function": "passing-citation",
+   "split": "passing",
+   "year": 1999,
+   "venue": "The Journal of VLSI Signal Processing Systems for Signal Image and Video Technology",
+   "authors": "Chidamber Kulkarni, Dennis Moolenaar, Lode Nachtergaele et al.",
+   "url": "https://doi.org/10.1023/a:1008121818984",
+   "cited_by": 7,
    "centrality": "peripheral",
    "confidence": "high",
    "evidence": "fulltext"
@@ -1917,18 +2153,18 @@
    "evidence": "fulltext"
   },
   {
-   "title": "Reshaping cache misses to improve row-buffer locality in multicore systems",
+   "title": "A Memory Complexity Model for Circular Sentences",
    "function": "unknown",
    "split": null,
-   "year": 2013,
-   "venue": "International Conference on Parallel Architectures and Compilation Techniques",
-   "authors": "W. Ding, Jun Liu, Mahmut Kandemir et al.",
-   "url": "https://doi.org/10.5555/2523721.2523754",
-   "cited_by": 4,
+   "year": 2012,
+   "venue": "Lecture notes in electrical engineering",
+   "authors": "Xu Hai Yan",
+   "url": "https://doi.org/10.1007/978-3-642-28744-2_1",
+   "cited_by": 0,
    "flags": [
     "polluted-contexts"
    ],
-   "evidence": "abstract"
+   "evidence": "fulltext"
   },
   {
    "title": "A Lattice Model for the Optimization of Communication in Parallel Algorithms",
@@ -2329,28 +2565,6 @@
    "commit": true
   },
   {
-   "title": "Memory Partitioning in the Limit",
-   "function": "unclassified",
-   "split": null,
-   "year": 2015,
-   "venue": "International Journal of Parallel Programming",
-   "authors": "Emre Kültürsay, Kemal Ebcioğlu, Gürhan Küçük et al.",
-   "url": "https://doi.org/10.1007/s10766-015-0380-7",
-   "cited_by": 0,
-   "evidence": "title_only"
-  },
-  {
-   "title": "A Memory Complexity Model for Circular Sentences",
-   "function": "unclassified",
-   "split": null,
-   "year": 2012,
-   "venue": "Lecture notes in electrical engineering",
-   "authors": "Xu Hai Yan",
-   "url": "https://doi.org/10.1007/978-3-642-28744-2_1",
-   "cited_by": 0,
-   "evidence": "title_only"
-  },
-  {
    "title": "Empirical performance model-driven data layout optimization and library call selection for tensor contraction expressions",
    "function": "unclassified",
    "split": null,
@@ -2373,50 +2587,6 @@
    "evidence": "title_only"
   },
   {
-   "title": "Layer Assignment Techniques for Low Energy in Multi-Layered Memory Organizations",
-   "function": "unclassified",
-   "split": null,
-   "year": 2007,
-   "venue": "Springer eBooks",
-   "authors": "Erik Brockmeyer, Bart Durinck, Henk Corporaal et al.",
-   "url": "https://doi.org/10.1007/978-1-4020-5869-1_7",
-   "cited_by": 15,
-   "evidence": "title_only"
-  },
-  {
-   "title": "Auto-CFD-NOW: A pre-compiler for effectively parallelizing CFD applications on networks of workstations",
-   "function": "unclassified",
-   "split": null,
-   "year": 2006,
-   "venue": "The Journal of Supercomputing",
-   "authors": "Li Xiao, Xiaodong Zhang, Zhengqian Kuang et al.",
-   "url": "https://doi.org/10.1007/s11227-006-8324-z",
-   "cited_by": 2,
-   "evidence": "title_only"
-  },
-  {
-   "title": "Empirical Performance-Model Driven Data Layout Optimization",
-   "function": "unclassified",
-   "split": null,
-   "year": 2005,
-   "venue": "Lecture notes in computer science",
-   "authors": "Qingda Lu, Xiaoyang Gao, Sriram Krishnamoorthy et al.",
-   "url": "https://doi.org/10.1007/11532378_7",
-   "cited_by": 4,
-   "evidence": "title_only"
-  },
-  {
-   "title": "Improving whole-program locality using intra-procedural and inter-procedural transformations",
-   "function": "unclassified",
-   "split": null,
-   "year": 2005,
-   "venue": "Journal of Parallel and Distributed Computing",
-   "authors": "Mahmut Kandemir",
-   "url": "https://doi.org/10.1016/j.jpdc.2004.12.004",
-   "cited_by": 7,
-   "evidence": "title_only"
-  },
-  {
    "title": "Improving effective bandwidth through compiler enhancement of global cache reuse",
    "function": "unclassified",
    "split": null,
@@ -2425,17 +2595,6 @@
    "authors": "Chen Ding, Ken Kennedy",
    "url": "https://doi.org/10.1016/j.jpdc.2003.09.005",
    "cited_by": 94,
-   "evidence": "title_only"
-  },
-  {
-   "title": "An I/O-Conscious Tiling Strategy for Disk-Resident Data Sets",
-   "function": "unclassified",
-   "split": null,
-   "year": 2002,
-   "venue": "The Journal of Supercomputing",
-   "authors": "Mahmut Kandemir, Alok Choudhary, Jagannathan Ramanujam",
-   "url": "https://doi.org/10.1023/a:1014156327748",
-   "cited_by": 9,
    "evidence": "title_only"
   },
   {
@@ -2450,17 +2609,6 @@
    "evidence": "title_only"
   },
   {
-   "title": "Precise Data Locality Optimization of Nested Loops",
-   "function": "unclassified",
-   "split": null,
-   "year": 2002,
-   "venue": "The Journal of Supercomputing",
-   "authors": "Vincent Loechner, Benoît Meister, Philippe Clauss",
-   "url": "https://doi.org/10.1023/a:1013535431127",
-   "cited_by": 59,
-   "evidence": "title_only"
-  },
-  {
    "title": "A Fast Parallel Algorithm for the Poisson Equation on a Disk",
    "function": "unclassified",
    "split": null,
@@ -2469,17 +2617,6 @@
    "authors": "Leonardo Borges, Prabir K. Daripa",
    "url": "https://doi.org/10.1006/jcph.2001.6720",
    "cited_by": 41,
-   "evidence": "title_only"
-  },
-  {
-   "title": "Data-Centric Transformations for Locality Enhancement",
-   "function": "unclassified",
-   "split": null,
-   "year": 2001,
-   "venue": "International Journal of Parallel Programming",
-   "authors": "Induprakas Kodukula, Keshav K. Pingali",
-   "url": "https://doi.org/10.1023/a:1011172104768",
-   "cited_by": 18,
    "evidence": "title_only"
   },
   {
@@ -2494,50 +2631,6 @@
    "evidence": "title_only"
   },
   {
-   "title": "Parallel Data Mining for Association Rules on Shared-Memory Systems",
-   "function": "unclassified",
-   "split": null,
-   "year": 2001,
-   "venue": "Knowledge and Information Systems",
-   "authors": "Srinivasan Parthasarathy, Mohammed Javeed Zaki, Mitsunori Ogihara et al.",
-   "url": "https://doi.org/10.1007/pl00011656",
-   "cited_by": 138,
-   "evidence": "title_only"
-  },
-  {
-   "title": "A Loop Transformation Algorithm for Communication Overlapping",
-   "function": "unclassified",
-   "split": null,
-   "year": 2000,
-   "venue": "International Journal of Parallel Programming",
-   "authors": "Kazuaki Ishizaki, Hideaki Komatsu, Toshio Nakatani",
-   "url": "https://doi.org/10.1023/a:1007554715418",
-   "cited_by": 13,
-   "evidence": "title_only"
-  },
-  {
-   "title": "Inter-array Data Regrouping",
-   "function": "unclassified",
-   "split": null,
-   "year": 2000,
-   "venue": "Lecture notes in computer science",
-   "authors": "Chen Ding, Ken Kennedy",
-   "url": "https://doi.org/10.1007/3-540-44905-1_10",
-   "cited_by": 40,
-   "evidence": "title_only"
-  },
-  {
-   "title": "Transformations of a 3D Image Reconstruction Algorithm for Data Transfer and Storage Optimisation",
-   "function": "unclassified",
-   "split": null,
-   "year": 2000,
-   "venue": "Design Automation for Embedded Systems",
-   "authors": "Tanja Van Achteren, Marleen Adé, Rudy Lauwereins et al.",
-   "url": "https://doi.org/10.1023/a:1008958303888",
-   "cited_by": 3,
-   "evidence": "title_only"
-  },
-  {
    "title": "A Matrix-Based Approach to Global Locality Optimization",
    "function": "unclassified",
    "split": null,
@@ -2549,17 +2642,6 @@
    "evidence": "title_only"
   },
   {
-   "title": "Nonsingular Data Transformations: Definition, Validity, and Applications",
-   "function": "unclassified",
-   "split": null,
-   "year": 1999,
-   "venue": "International Journal of Parallel Programming",
-   "authors": "Michael F. P. O’boyle, Peter M. W. Knijnenburg",
-   "url": "https://doi.org/10.1023/a:1018744411700",
-   "cited_by": 20,
-   "evidence": "title_only"
-  },
-  {
    "title": "Restructuring I/O-intensive computations for locality",
    "function": "unclassified",
    "split": null,
@@ -2568,28 +2650,6 @@
    "authors": "M. Kandemir, A. Choudhary, Jagannathan Ramanujam",
    "url": "https://doi.org/10.1007/bfb0100670",
    "cited_by": 0,
-   "evidence": "title_only"
-  },
-  {
-   "title": "System-Level Energy-Delay Exploration for Multimedia Applications on Embedded Cores with Hardware Cache",
-   "function": "unclassified",
-   "split": null,
-   "year": 1999,
-   "venue": "The Journal of VLSI Signal Processing Systems for Signal Image and Video Technology",
-   "authors": "Chidamber Kulkarni, Dennis Moolenaar, Lode Nachtergaele et al.",
-   "url": "https://doi.org/10.1023/a:1008121818984",
-   "cited_by": 7,
-   "evidence": "title_only"
-  },
-  {
-   "title": "Evaluating the Effectiveness of a Parallelizing Compiler",
-   "function": "unclassified",
-   "split": null,
-   "year": 1998,
-   "venue": "Lecture notes in computer science",
-   "authors": "Dixie M. Hisley, Gagan Agrawal, Lori Pollock",
-   "url": "https://doi.org/10.1007/3-540-49530-4_14",
-   "cited_by": 2,
    "evidence": "title_only"
   },
   {
@@ -2623,17 +2683,6 @@
    "authors": "Trung Ngoc Nguyen, Zhiyuan Li",
    "url": "https://doi.org/10.1016/s0167-8191(98)00022-2",
    "cited_by": 4,
-   "evidence": "title_only"
-  },
-  {
-   "title": "Locality optimization for program instances",
-   "function": "unclassified",
-   "split": null,
-   "year": 1998,
-   "venue": "Lecture notes in computer science",
-   "authors": "Claudia Leopold",
-   "url": "https://doi.org/10.1007/3-540-64359-1_692",
-   "cited_by": 0,
    "evidence": "title_only"
   },
   {

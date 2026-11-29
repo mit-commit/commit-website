@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "key": "bruening:vee:2012",
- "generated": "2026-11-28",
+ "generated": "2026-11-29",
  "codebook": "0.2",
  "counts": {
   "records_raw": 191,
@@ -778,6 +778,22 @@
    "evidence": "abstract"
   },
   {
+   "title": "PEBIL: binary instrumentation for practical data-intensive program analysis",
+   "function": "supports-claim",
+   "split": "detailed",
+   "year": 2013,
+   "venue": "Cluster Computing",
+   "authors": "Michael A. Laurenzano, Joshua Peraza, Laura Carrington et al.",
+   "url": "https://doi.org/10.1007/s10586-013-0307-2",
+   "cited_by": 15,
+   "centrality": "peripheral",
+   "confidence": "high",
+   "secondary": [
+    "detailed-citation"
+   ],
+   "evidence": "fulltext"
+  },
+  {
    "title": "DFIT: A Framework for Building Instrumentation Tools Across Heterogeneous Dataflow Accelerators",
    "function": "exemplifies",
    "split": "passing",
@@ -1325,19 +1341,6 @@
    "authors": "Erzhou Zhu, Xuejun Li, Feng Liu et al.",
    "url": "https://doi.org/10.4304/jcp.9.3.566-575",
    "cited_by": 3,
-   "centrality": "peripheral",
-   "confidence": "high",
-   "evidence": "contexts"
-  },
-  {
-   "title": "PEBIL: binary instrumentation for practical data-intensive program analysis",
-   "function": "exemplifies",
-   "split": "passing",
-   "year": 2013,
-   "venue": "Cluster Computing",
-   "authors": "Michael A. Laurenzano, Joshua Peraza, Laura Carrington et al.",
-   "url": "https://doi.org/10.1007/s10586-013-0307-2",
-   "cited_by": 15,
    "centrality": "peripheral",
    "confidence": "high",
    "evidence": "contexts"

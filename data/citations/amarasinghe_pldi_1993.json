@@ -1,13 +1,13 @@
 {
  "schema": 1,
  "key": "amarasinghe:pldi:1993",
- "generated": "2026-11-28",
+ "generated": "2026-11-29",
  "codebook": "0.2",
  "counts": {
   "records_raw": 365,
   "works": 299,
   "commit": 9,
-  "judged": 225,
+  "judged": 226,
   "gscholar": null
  },
  "citations": [
@@ -2643,6 +2643,19 @@
    "evidence": "contexts"
   },
   {
+   "title": "Converting best manual practice into generic automatable strategies for unstructured mesh parallelisation",
+   "function": "passing-citation",
+   "split": "passing",
+   "year": 1999,
+   "venue": "Concurrency Practice and Experience",
+   "authors": "Kevin McManus, S.P. Johnson, M. Cross",
+   "url": "https://doi.org/10.1002/(sici)1096-9128(199909)11:11<593::aid-cpe446>3.0.co;2-l",
+   "cited_by": 1,
+   "centrality": "peripheral",
+   "confidence": "high",
+   "evidence": "fulltext"
+  },
+  {
    "title": "An active layer extension to MPI",
    "function": "passing-citation",
    "split": "passing",
@@ -3451,20 +3464,6 @@
     "polluted-contexts"
    ],
    "evidence": "contexts"
-  },
-  {
-   "title": "Converting best manual practice into generic automatable strategies for unstructured mesh parallelisation",
-   "function": "unknown",
-   "split": null,
-   "year": 1999,
-   "venue": "Concurrency Practice and Experience",
-   "authors": "Kevin McManus, S.P. Johnson, M. Cross",
-   "url": "https://doi.org/10.1002/(sici)1096-9128(199909)11:11<593::aid-cpe446>3.0.co;2-l",
-   "cited_by": 1,
-   "flags": [
-    "polluted-contexts"
-   ],
-   "evidence": "abstract"
   },
   {
    "title": "CRAFT: a framework for F90/HPF compiler optimizations",
