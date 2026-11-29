@@ -14,10 +14,10 @@
   {
    "slug": "autotuning",
    "title": "PetaBricks and OpenTuner lineage",
-   "count": 267,
+   "count": 206,
    "generations": 4,
    "roots": 18,
-   "outside": 252
+   "outside": 194
   },
   {
    "slug": "slp",
@@ -30,10 +30,10 @@
   {
    "slug": "raw",
    "title": "Raw lineage",
-   "count": 215,
+   "count": 217,
    "generations": 2,
    "roots": 38,
-   "outside": 201
+   "outside": 203
   },
   {
    "slug": "suif",
@@ -46,10 +46,10 @@
   {
    "slug": "dynamorio",
    "title": "DynamoRIO and Program Shepherding lineage",
-   "count": 321,
+   "count": 320,
    "generations": 5,
    "roots": 25,
-   "outside": 317
+   "outside": 316
   },
   {
    "slug": "metaopt",
@@ -62,26 +62,26 @@
   {
    "slug": "streamit",
    "title": "StreamIt lineage",
-   "count": 242,
+   "count": 248,
    "generations": 3,
    "roots": 37,
-   "outside": 231
+   "outside": 237
   },
   {
    "slug": "taco-finch",
    "title": "TACO and Finch lineage",
-   "count": 151,
+   "count": 150,
    "generations": 2,
    "roots": 24,
-   "outside": 143
+   "outside": 142
   },
   {
    "slug": "dmtcp",
    "title": "DMTCP lineage",
-   "count": 123,
+   "count": 122,
    "generations": 2,
    "roots": 1,
-   "outside": 123
+   "outside": 122
   },
   {
    "slug": "bitwise",
@@ -140,6 +140,6 @@
    "outside": 40
   }
  ],
- "generation1": "2026-11-27",
- "citations_commit": "7581d4a2e9bb507e1cea0d49e1915784f229adc5"
+ "generation1": "2026-11-28",
+ "citations_commit": "c754fe43671959e6a350a9451bcef01abfa46ae1"
 }

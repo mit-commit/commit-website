@@ -43,3 +43,16 @@ recorded as building on them yet; generations 2 and later are as traced on
 2026-10-12. Four records labelled as building on Halide are held out of the map
 because they are not papers (three proceedings volumes and a repository landing
 page). The DMTCP map's time axis was extended to 2026.
+
+Updated 2026-11-28. Added: 8 papers in the StreamIt and Raw lines and 5 further
+links for papers already there (citing works of six COMMIT papers that the
+November refresh had classified but not yet published). Corrected
+(`curate/lineage/fix_maps.py`; every change is listed in the pipeline's
+`map-fixes.json` for that run): 63 entries that duplicated another entry for
+the same paper were merged (61 in PetaBricks and OpenTuner, where the first maps
+held 60 papers twice, one each in TACO/Finch and DMTCP); one entry was dropped
+with its citation record (an unnamed repository copy of a paper the DynamoRIO
+map already holds); three titles were corrected (repository cover-page text, and
+two entries titled "Untitled"); one broken character in an evidence quote was
+repaired. No paper was moved. The four records held out on 2026-11-27 are no
+longer in the citation data, so nothing is held out now.
