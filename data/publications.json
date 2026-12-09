@@ -1,5 +1,23 @@
 [
  {
+  "title": "The Future of Compilers in the Intelligence Age",
+  "summary": "This position paper argues that agents will carry out the compilation process and that they still need a compiler, built as a toolkit, to do it. It sets out six properties expected of a compilation process, six abilities that agents bring to it, and five limits on them, and defines eight levels of agent access to a compiler, from using it unchanged to rewriting it, each with the proof it requires. It then lists thirteen characteristics of a next-generation compiler that is performance-first and correctness-gated.\n\nIt is the companion of <a href=\"papers/2026/amarasinghe-zenodo26-source-of-truth.pdf\">the source-of-truth paper</a>, which describes what such a compiler reads. Several of the characteristics generalize earlier systems: the schedule of <a href=\"papers/2013/halide-pldi13.pdf\">Halide</a>, which lets a programmer steer the compiler; the measurement-driven search of <a href=\"papers/2014/ansel-pact14-opentuner.pdf\">OpenTuner</a>; the algorithmic choice of <a href=\"papers/2009/ansel-pldi09.pdf\">PetaBricks</a>; and the vectorizer that <a href=\"papers/2021/vegen.pdf\">VeGen</a> generates from a description of the target's instructions.",
+  "author0": "Saman Amarasinghe",
+  "journal": "Zenodo preprint",
+  "month": "Dec",
+  "year": "2026",
+  "url": "papers/2026/amarasinghe-zenodo26-future-of-compilers.pdf",
+  "bibtexKey": "zenodo:25021528",
+  "itemType": "article",
+  "topics": [
+   "Compiler Optimization",
+   "Machine Learning for Compilers",
+   "Program Synthesis & LLMs"
+  ],
+  "venue": "Zenodo preprint",
+  "doi": "10.5281/zenodo.25021528"
+ },
+ {
   "title": "Rethinking the Source of Truth for Programming in the Intelligence Age",
   "summary": "This position paper asks what a software project should store when agents write the code and a compiler reads it. It anchors the question on the source of truth (SOT): the one artifact that is kept, and from which everything that runs is generated. The paper states seven properties any SOT must provide, compares six paths from human intent to execution against them, and argues for the path that keeps the compiler, adds an independent checker, and replaces languages designed for human programmers with a new SOT. It then lists twelve characteristics of such an SOT, covering what the human specifies, what agents add, its format, and its interfaces, and names the problems that remain open.\n\nThe paper proposes carrying to general-purpose software the separations demonstrated in narrow domains by <a href=\"papers/2013/halide-pldi13.pdf\">Halide</a>, which divides the algorithm from its schedule, and <a href=\"papers/2017/kjolstad-oopsla17-tensor-compiler.pdf\">TACO</a>, which divides the tensor expression from <a href=\"papers/2018/chou-oopsla18-taco-formats.pdf\">its storage format</a>.",
   "author0": "Saman Amarasinghe",
